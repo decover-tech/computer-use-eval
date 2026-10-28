@@ -123,8 +123,13 @@ def cmd_run(a):
     if s.mode != "adapter":
         sys.exit(f"{s.id} is operator-run: use `cueval operator-pack` then `cueval import`")
     rubric = find_rubric(t, list(reversed(dirs)))
+    adapter = ADAPTERS[s.adapter]()
+    try:
+        adapter.prepare(s, interactive=not a.no_login_prompt)  # browser: get a person to sign in, off the clock
+    except RuntimeError as e:
+        sys.exit(str(e))
     for rep in range(1, a.repeats + 1):
-        rec = run_live(t, rubric, s, ADAPTERS[s.adapter](), a.tier, rep, root / "runs", root / "tasks",
+        rec = run_live(t, rubric, s, adapter, a.tier, rep, root / "runs", root / "tasks",
                        allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
         print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)}")
 
@@ -258,6 +263,7 @@ def main(argv=None):
     sp = add("run", cmd_run, help="run an adapter-driven system")
     sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True, choices=["smoke", "standard", "long"])
     sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
+    sp.add_argument("--no-login-prompt", action="store_true", help="unattended: fail instead of opening a browser for sign-in")
     sp = add("operator-pack", cmd_operator_pack)
     sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True); sp.add_argument("--repeat", type=int, default=1); sp.add_argument("--out", default="operator")
     sp = add("import", cmd_import, help="build the run bundle from an operator capture directory"); sp.add_argument("--capture", required=True)

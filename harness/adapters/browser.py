@@ -38,6 +38,7 @@ DEFAULTS = {
     "upload_settle_s": 2.0,
     "cancel_wait_s": 10.0,
     "strict_prompt": True,      # a prompt that does not read back byte-exact is an evaluator failure
+    "login_timeout_s": 300,     # how long to wait for a person to sign in
     "final_message_mode": "inner_text",  # or "copy_button" (needs selectors.copy_button)
     "viewport": {"width": 1440, "height": 900},
 }
@@ -81,6 +82,41 @@ class BrowserAdapter(Adapter):
         if system.model_routing == "unknown":
             problems.append("model/mode shown by the product is not recorded (model_routing)")
         return problems
+
+    def session_valid(self, system: SystemManifest) -> bool:
+        """True if the saved session opens the product with its prompt box visible."""
+        from playwright.sync_api import sync_playwright
+        cfg = merged(system)
+        sp = storage_path(system)
+        if not sp.exists():
+            return False
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"))
+            try:
+                ctx = browser.new_context(storage_state=str(sp), viewport=cfg["viewport"])
+                page = ctx.new_page()
+                page.goto(cfg["start_url"], wait_until="domcontentloaded")
+                page.wait_for_selector(cfg["selectors"]["prompt_input"], state="visible", timeout=cfg["setup_timeout_s"] * 1000)
+                return True
+            except Exception:
+                return False
+            finally:
+                browser.close()
+
+    def prepare(self, system: SystemManifest, interactive: bool = True, login_hook=None) -> None:
+        """Before the first run: reuse the saved session if it still works, else get the user to sign in."""
+        problems = [p for p in self.preflight(system) if "browser-login" not in p and "not verified" not in p]
+        if problems:
+            raise RuntimeError("browser adapter is not configured:\n  - " + "\n  - ".join(problems))
+        if self.session_valid(system):
+            return
+        if not interactive:
+            raise RuntimeError(f"no valid saved login for {system.id}; run `cueval browser-login --system {system.id}` or drop --no-login-prompt")
+        print(f"\nNo valid session for {system.display_name}. A browser window will open: sign in with the dedicated eval account "
+              f"(complete MFA if asked). The run continues automatically once the product's prompt box appears.")
+        login(system, on_page=login_hook, headless=bool(merged(system).get("login_headless", False)))
+        if not self.session_valid(system):
+            raise RuntimeError("signed in, but the saved session does not open the product; check start_url and selectors.prompt_input")
 
     def check_live(self, system: SystemManifest) -> list[str]:
         """Open the page with the saved login and report which configured selectors do not match."""
@@ -395,19 +431,35 @@ class BrowserAdapter(Adapter):
             return None
 
 
-def login(system: SystemManifest, wait=input) -> Path:
-    """Open a visible browser so a person signs in (MFA included), then save only the storage state."""
+def login(system: SystemManifest, wait=input, on_page=None, headless: bool = False) -> Path:
+    """Open a browser so a person signs in (MFA included), then save only the storage state.
+
+    Done as soon as the product's prompt box is visible. If no prompt_input selector is configured,
+    waits for the person to press Enter. The password is typed by the person into the product's own
+    page and is never read, logged or stored by this code.
+    """
     from playwright.sync_api import sync_playwright
     cfg = merged(system)
     sp = storage_path(system)
     sp.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(headless=False, channel=cfg.get("channel"))
-        ctx = browser.new_context(viewport=cfg["viewport"])
-        page = ctx.new_page()
-        page.goto(cfg["start_url"])
-        wait(f"Sign in to {system.display_name} with the dedicated eval account, then press Enter here... ")
-        ctx.storage_state(path=str(sp))
-        browser.close()
+        browser = pw.chromium.launch(headless=headless, channel=cfg.get("channel"))
+        try:
+            ctx = browser.new_context(viewport=cfg["viewport"])
+            page = ctx.new_page()
+            page.goto(cfg["start_url"])
+            if on_page:  # test hook that stands in for the person
+                on_page(page)
+            sel = cfg["selectors"].get("prompt_input")
+            if sel and not _unset(sel):
+                try:
+                    page.wait_for_selector(sel, state="visible", timeout=cfg["login_timeout_s"] * 1000)
+                except Exception:
+                    raise RuntimeError(f"timed out after {cfg['login_timeout_s']}s waiting for sign-in (prompt box never appeared)") from None
+            else:
+                wait(f"Sign in to {system.display_name} with the dedicated eval account, then press Enter here... ")
+            ctx.storage_state(path=str(sp))
+        finally:
+            browser.close()
     sp.chmod(0o600)
     return sp
