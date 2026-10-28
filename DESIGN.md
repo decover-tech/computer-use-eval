@@ -37,6 +37,25 @@ Include long-document navigation, conflicting dates/definitions, source outages,
 
 Run an independent **10-minute budget condition on the same 22 pilot tasks**, with a fresh session and randomized condition order. Compare paired quality and usability at 10 versus 30 minutes. This tests whether extra time helps without interrupting one run to request intermediate answers. Passive snapshots at 5/10/20/30 minutes are optional diagnostics; unavailable snapshots are N/A, not evidence of no progress. Do not derive a quality-over-time curve from systems with unequal snapshot access.
 
+## 3a. Run tiers and cadence
+
+Not every run needs the full 30-minute budget, and not every question needs a four-system campaign. Run tiers set the **budget cap and cadence** for a run. They are run conditions, not a second task set: a tier does not change a task's split, its rubric, or the 30-minute design target in section 3. A task's type decides which tiers it is eligible for.
+
+| Tier | Budget cap | Eligible tasks | Systems | When | Max agent-hours per pass |
+|---|---|---|---|---|---|
+| **Smoke** | C: 5 min; T: 10 min | 11 C and 11 T development tasks, plus the six unscored harness fixtures | Decover by default | Every change to Decover agent behavior (prompts, tools, model, orchestration) | 2.75 per system (11 × 5 + 11 × 10 min); 11 for four systems |
+| **Standard** | 10 min | The 22 pilot R/M/F/A development tasks | Decover by default | Weekly, and on each release candidate | 3.67 per system (22 × 10 min); 14.67 for four systems |
+| **Long** | 30 min | Pilot and remaining development R/M/F/A tasks; the held-out campaign | All four | Pilot, pre-launch, and confirmatory claims | See section 9 |
+
+Rules:
+- **Caps are ceilings, not targets.** Never penalize a system for finishing early (section 3). Terminal states and partial-output handling in section 5 apply at the tier's cap.
+- **Same caps for every system** in a comparison. The tier fixes the cap, so a Smoke run that is still going at its cap ends as `timed_out`, exactly as at 30 minutes.
+- **Smoke T runs use a 10-minute cap** as a regression condition. Do not pool them with the 30-minute T diagnostic in section 5.
+- **Held-out tasks run only in the confirmatory Long campaign.** Smoke and Standard use development tasks only, so routine use cannot leak the sealed set (section 2).
+- **Standard is a regression signal, not a proxy for 30-minute quality.** In the pilot, measure the per-system rank correlation between each task's 10-minute and 30-minute quality. Provisional gate: Spearman ≥ 0.6. If it fails, Standard cannot gate a release and Long runs are required for that decision.
+- **Decover-only regression runs are not comparable to competitor baselines from another window.** Section 5 requires paired runs within a comparison campaign. Refresh competitor Smoke and Standard baselines monthly with product versions logged, and run a full Long campaign before any comparative claim.
+- **The rubric is the same in every tier** (Appendix B). Under a short cap, an unfinished critical requirement triggers the unfinished cap in B.4.
+
 ## 4. Product configurations and access gate
 
 Freeze one surface per product for the primary comparison before scored runs. Proposed selections are below; account access, available settings, artifact export, cancellation, and permitted automation must be checked in Phase 0. An unverified configuration blocks that product's comparative results, not task authoring.
@@ -58,7 +77,7 @@ If UI automation is unavailable or unsupported, a trained operator may upload in
 
 1. Preflight authentication, quota, tools, empty session, and byte-identical input manifest. Upload the bundle before submission; record upload/setup duration separately. Input parsing after submission counts toward runtime.
 2. Start the clock when the exact prompt is submitted, including product queue time. Run each task's four products in a randomized paired block within 24 hours where practical, and complete a comparison campaign within 48 hours. Record actual UTC timestamps and deviations. If a backend version changes, split the campaign or rerun the affected block; do not silently pool versions.
-3. Allow 30 minutes for R/M/F/A/T and five minutes for C. A fixed spending ceiling per configuration is declared before runs. A credit cap hit is an operational failure, not grounds to discard the run. No minimum runtime.
+3. Allow 30 minutes for R/M/F/A/T and five minutes for C (Smoke and Standard runs use the caps in section 3a). A fixed spending ceiling per configuration is declared before runs. A credit cap hit is an operational failure, not grounds to discard the run. No minimum runtime.
 4. Use a task-specific clarification response table. For optional preferences, reply once: “Use the assumptions stated in the task; otherwise state reasonable assumptions and proceed.” Supply an essential missing fact only if it is in the sealed script. Necessary clarification is not a quality penalty. Repeated pauses are reflected in intervention and completion metrics. Log reply timing; operator response delay over 60 seconds is an evaluator deviation requiring review.
 5. At the deadline, snapshot/hash available artifacts and final messages, then request cancellation. Grade only content demonstrably available by the cutoff; later improvements are excluded. If the product cannot stop, record continued time/cost separately. No answer or artifact at cutoff means usability failure and zero quality; partial artifacts receive earned credit but cannot pass unfinished critical requirements.
 6. Record one terminal state: completed, timed_out, product_error, budget_exhausted, unsupported_capability, or evaluator_invalid. All except evaluator_invalid stay in the denominator. An inaccessible artifact link is not a successful delivery.
@@ -88,6 +107,25 @@ Two independent humans score a stratified development calibration sample coverin
 
 On held-out runs, independently double-grade at least 20% of task IDs (stratified across personas), plus every suspected critical error and unresolved disagreement. Adjudicate blind. Rubric corrections after test exposure must be logged and applied to every product; material changes invalidate the confirmatory result and require fresh held-out tasks.
 
+## 7a. One rubric across harnesses
+
+The four products run in different harnesses (a desktop app, a CLI, a web UI, a deployed API) and present work differently. The goal is that the same work gets the same score whichever product produced it and however it was shown. Score differences must come from the content and artifacts delivered by the deadline, not from the harness.
+
+1. **Canonical run bundle.** Every adapter or operator converts a run into the same layout before any judging, and judges see only the bundle:
+   - `final_message.md`: the product's final message, verbatim.
+   - `artifacts/`: native files exactly as delivered by the cutoff, with hashes and availability times.
+   - `sources.json`: every source the product cited, in any form (inline link, footnote, source panel, ledger), as `{identifier, claim location}`.
+   - `run.json`: terminal state, timestamps, caps, interventions, usage. Analysis reads it; content judges do not.
+
+   Conversion is lossless. Adapters may not summarize, repair, reformat or reorder content. Keep the raw capture, hash it, and check that the bundle text matches it. If a product shows sources only in its UI (hover cards, side panels), the operator captures them at the cutoff with the same scripted procedure for every product. A source the product never surfaced to the user is not credited.
+2. **Judge the deliverable, not the trace.** Checklist items and D1-D5 are scored from the bundle. Tool-call logs, reasoning traces, event streams and UI polish are not scoring inputs. D6 stays a diagnostic and is N/A where no trace exists. No rubric item rewards or penalizes a harness-specific feature such as an inline citation widget, progress narration or tool-call count.
+3. **Format-neutral items.** Items state what the deliverable must contain, not how a harness displays it. A format is required only when the task prompt requires it, identically for every product, and a missing required artifact follows the unsupported-capability rule in section 5. Citations in any traceable form (URL, DOI, accession number, file and page, section) count equally.
+4. **Two views for judges.** Content items (checklist and D1-D4) are judged on a normalized text view: the final message plus text extracted from artifacts, with product identity and harness boilerplate (UI chrome, tool preambles) removed, no truncation and no rewriting. Usability (D5) is judged on the native rendering (rendered documents and slides, spreadsheets with live formulas, the running app). One shared, versioned extractor builds the normalized view for every product.
+5. **One frozen scoring stack.** One rubric version per task, one set of judge prompts, one panel, the same decoding settings and the same citation pipeline for every product. There are no per-harness rubric branches or prompts. Record rubric, prompt, extractor and validator versions and hashes in every score record.
+6. **Invariance test before freezing.** Take 12 development outputs spanning personas and R/M/F/A types, and re-present each as if from every harness: chat-style markdown, an exported document, a UI-style export with citations in a side list, and CLI output with workspace files. Hold the content and artifacts constant, and vary only the message presentation and where citations appear. Score every variant with the full panel. Provisional gate: mean absolute task-score difference ≤ 3 points, no usability-indicator flip, and no change on critical items. A failure means the rubric or extractor leaks presentation. Fix it and repeat before freezing, and repeat the test whenever a rubric, judge or extractor version changes.
+7. **Cross-harness audit on real runs.** After the pilot, report within-task associations between score and harness-level variables (answer length, citation count, formatting richness, files present, operator-run versus adapter-run capture). Report human-panel agreement per product as well as pooled. If one product's ICC is more than 0.1 below the pooled value, investigate that product's bundle capture and extraction before freezing.
+8. **Operator-run and adapter-run parity.** Operator-run products produce the same bundle by the same scripted capture checklist as adapter-run ones. Verify at preflight that downloads work, sources are visible and the final message is complete. A capture failure is an evaluator failure (section 5, step 7). A product that does not deliver the required content is a scored result.
+
 ## 8. Analysis and repeat policy
 
 Pilot: one run per product per task at each budget. Final campaign: **three total independent 30-minute runs per product on each of the 22 held-out tasks**. Report all runs; do not use pass-at-three or best-of-three as the primary measure. Development results never enter the held-out headline.
@@ -111,6 +149,8 @@ Publish pairwise expert preferences as a secondary tie-aware win matrix. Bradley
 
 Controls actually stop at five minutes. Smoke fixtures, evaluator-invalid replacements, judging, and any additional robustness conditions are separate line items; budget a disclosed reserve rather than assuming they are free. The original scheme of 66 × 4 plus two extra repeats on 20 tasks would require 424 runs, not roughly 350.
 
+Routine regression passes (section 3a) sit outside the core total. A Decover-only Smoke pass is at most 2.75 agent-hours and a Standard pass at most 3.67. The pilot's 10-minute condition above already covers the first Standard pass for all four systems.
+
 Estimate spend after the pilot: per-product observed mean and upper-tail run cost × scheduled runs, plus judge calls, storage, operator time, and expert time. Do not fabricate cross-vendor dollar/credit conversions. For planning, 66 tasks × 2–4 authoring/solution hours = 132–264 expert hours before independent review and output grading. Measure grading minutes/output in the pilot; the previous estimate of a few hours per persona cannot cover this work. Actual budget and staffing are Phase 0 decisions, not assumptions that the benchmark has funding.
 
 ## 10. Implementation sequence and acceptance gates
@@ -119,8 +159,8 @@ Estimate spend after the pilot: per-product observed mean and upper-tail run cos
 |---|---|---|
 | 0: access and protocol | Eval lead + product owners | Four verified configuration manifests, operator scripts, spending limits, named experts, split custodian, frozen run/clarification policy |
 | 1: development pilot | Domain experts + data engineer | 22 concrete tasks, input bundles, expert solutions, source snapshots, critical checks, artifact validators; no unresolved placeholders |
-| 2: harness and grading | Two engineers + eval lead | Adapters pass smoke fixtures; deadline capture and replayable score calculation work; judge calibration passes |
-| 3: pilot and revision | Eval lead + experts | 176 budget-comparison runs; failure taxonomy; measured cost and reviewer effort; freeze thresholds, weights, and product configs |
+| 2: harness and grading | Two engineers + eval lead | Adapters pass smoke fixtures; deadline capture and replayable score calculation work; judge calibration passes; harness invariance test (section 7a) passes |
+| 3: pilot and revision | Eval lead + experts | 176 budget-comparison runs; failure taxonomy; measured cost and reviewer effort; 10- vs 30-minute rank correlation (section 3a) and cross-harness audit (section 7a) reported; freeze thresholds, weights, and product configs |
 | 4: remaining tasks and holdout | Experts + independent custodian | Remaining development and sealed test tasks verified; leakage audit passes; then 352 remaining runs |
 | 5: analysis and review | Analyst + independent reviewers | Reproducible scorecards, intervals, cost report, protocol deviations, and critical-error adjudications; public claims require review sign-off |
 
@@ -128,9 +168,9 @@ Plan for roughly 6–8 weeks only if system access and domain experts are availa
 
 Proposed repository layout (future implementation, not present in this PR): `tasks/dev/`, `schemas/`, `adapters/`, `validators/`, `judges/`, `analysis/`, and `reports/`. Store restricted holdout bundles and raw runs in access-controlled storage outside agent workspaces. Required contracts:
 
-- **Task manifest:** version, ID, persona, type, split/family, source mode, as-of date, exact prompt, input filenames/hashes, output requirements, deadline, scripted clarifications, expert sign-off; private companion rubric contains evidence, tolerances, weights, critical checks, and caps.
+- **Task manifest:** version, ID, persona, type, split/family, source mode, as-of date, exact prompt, input filenames/hashes, output requirements, deadline, eligible run tiers and per-tier caps, scripted clarifications, expert sign-off; private companion rubric contains evidence, tolerances, weights, critical checks, and caps.
 - **System manifest:** product/surface, observed build/version or unknown, model/routing or unknown, tier, tool/skill inventory, permissions, budgets, adapter version, and verification evidence.
-- **Run record:** task/system/config hashes, repeat and condition IDs, UTC submit/deadline/end, terminal state, artifact hashes and availability times, observable events, interventions, usage/cost with accounting basis, invalidation reason, and replacement lineage.
+- **Run record:** task/system/config hashes, repeat, run tier and condition IDs, UTC submit/deadline/end, bundle and raw-capture hashes, terminal state, artifact hashes and availability times, observable events, interventions, usage/cost with accounting basis, invalidation reason, and replacement lineage.
 - **Score record:** judge/rubric versions, checklist evidence and scores, claim/citation audits, artifact checks, critical flags, penalties/caps, raw/final quality, usability result, human adjudication, and provenance.
 
 The first implementation milestone is the 22-task pilot with four verified product surfaces. This PR improves the design and preserves the candidate catalog; it does not claim to implement adapters, validate domain answers, or run the benchmark.
@@ -375,6 +415,10 @@ data_sources:
   files: [...]                    # supplied inputs, if any
   as_of: 2026-10-27
   solvable_with_open_web: verified   # author's confirmation
+run:
+  eligible_tiers: [standard, long]   # section 3a; R/M/F/A: standard, long; T: smoke, long; C: smoke
+  caps_min: {standard: 10, long: 30}   # smoke caps: T 10, C 5
+  token_budget: <set from pilot>
 ```
 
 ---
@@ -533,7 +577,7 @@ A system that builds a confident answer on the false premise scores 0 on the who
 
 ## B.7 Judging protocol
 
-Follow section 7 for blinding, calibration, and held-out adjudication. Each judgment includes `{item_id, score, evidence_location, evidence_quote, rationale, judge_version}`. Check scores against the item's allowed values and preserve invalid judge responses for retry; missing evidence does not silently turn a judge failure into a product failure.
+Follow section 7 for blinding, calibration, and held-out adjudication, and section 7a for the run bundle, the normalized and native views, and the invariance gate. Judges never see `run.json` or traces. The rubric is identical for every harness and every run tier. Each judgment includes `{item_id, score, evidence_location, evidence_quote, rationale, judge_version}`. Check scores against the item's allowed values and preserve invalid judge responses for retry; missing evidence does not silently turn a judge failure into a product failure.
 
 Take the panel median per item. Escalate any disagreement on a binary or critical item, a range of at least 0.5 on 0/0.5/1 items, and a range greater than 1 on 0–4 dimensions. Record all escalations and human decisions. The citation pipeline supplies evidence and support judgments to D2; it is not a deterministic truth oracle. Record score associations with answer length and citation volume as bias diagnostics, not automatic corrections.
 
@@ -618,4 +662,5 @@ auto_fail: Any invented citation presented as real scores the whole task 0.
 - Item-level failure heatmap (which checklist items each system misses), so product teams see specific gaps, not only totals.
 - Penalty log: counts of fabricated sources, unsupported numbers, claimed-but-not-done work, and ignored files.
 - Judge reliability report: kappa, ICC, share of items escalated to humans, length-bias correlation.
+- Harness-invariance report: results of the section 7a invariance test, per-product judge-human agreement, and score associations with length, citation count, formatting richness and operator-run versus adapter-run capture.
 - Uniformly passed or failed items are inspected for ambiguity and retained if they test essential requirements. Test-set revisions require a new version and cannot be used to tune the current comparison.
