@@ -8,4 +8,4 @@ The headline result is the usable-deliverable rate on held-out **depth** tasks, 
 
 This repository currently contains the design, not an executable harness or benchmark results. The next milestone is a 22-task development pilot with verified access to all four products. Held-out prompts and answer keys must remain outside product-accessible workspaces.
 
-Task visualizer: https://decover-tech.github.io/computer-use/ (source in [docs/index.html](docs/index.html); open the file locally to preview).
+Task visualizer: https://animated-engine-9e3rgog.pages.github.io/ (org members only; source in [docs/index.html](docs/index.html); open the file locally to preview).
