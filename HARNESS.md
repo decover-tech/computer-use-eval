@@ -32,10 +32,11 @@ cueval plan --tier standard --split dev --repeats 1 --out campaign.json     # ra
 
 # automated product
 cueval run --task L1 --system codex --tier standard
-# browser-driven product (sign in once, a person handles MFA)
-cueval browser-login --system perplexity-computer
+# browser-driven product: `run` checks the saved session first. If it is missing or expired, a browser
+# window opens, you sign in (MFA included), and the run continues once the prompt box appears.
 cueval preflight --system perplexity-computer --live
-cueval run --task L1 --system perplexity-computer --tier standard
+cueval run --task L1 --system perplexity-computer --tier standard          # --no-login-prompt for unattended runs
+cueval browser-login --system perplexity-computer                          # optional: sign in ahead of time
 # operator products
 cueval operator-pack --task L1 --system decover-computer --tier standard --out operator
 cueval import --capture operator/L1__decover-computer__standard__r1
@@ -67,5 +68,6 @@ cueval tier-correlation; cueval budget; cueval schemas
 - Config lives in `adapter_args.browser` of the system manifest: `start_url`, `selectors`, `limit_patterns`, `error_patterns`, `channel` (use `chrome` to drive an installed Chrome), `headless`, `settle_s`, `strict_prompt`.
 - Setup is not clocked: session check, empty-session check, upload, typing the prompt and reading it back byte-exact. A failure here is `evaluator_invalid` with a screenshot, never a product failure.
 - The clock starts at the submit click. At the cap the final message, sources and screenshot are captured first, then cancellation is requested. A link first seen after the cutoff is not graded. Artifact availability is the time the link was first seen, not the download time.
-- The module never handles a password and has no stealth or bot-evasion code. If a product blocks scripted use, it stays operator-run, and that is a Phase 0 finding.
+- Sign-in happens before the first run of each `cueval run` invocation, off the clock. A saved session that still opens the product is reused, so you are only asked when it has expired. With `--no-login-prompt` a missing session is an error, not a prompt.
+- The module never reads, logs or stores a password: you type it into the product's own page, and only the resulting session is saved (mode 600, outside the repo). It has no stealth or bot-evasion code. If a product blocks scripted use, it stays operator-run, and that is a Phase 0 finding.
 - Whether each vendor permits scripted use of its UI has not been checked.

@@ -33,5 +33,11 @@ class Adapter:
         """Return a list of problems. Empty means ready."""
         return []
 
+    def prepare(self, system: SystemManifest, interactive: bool = True) -> None:
+        """Run once before the first run of an invocation, never on the clock. Raise RuntimeError if not ready.
+
+        The browser adapter uses this to get a person to sign in. Other adapters need nothing.
+        """
+
     def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
         raise NotImplementedError

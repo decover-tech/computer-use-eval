@@ -169,3 +169,57 @@ def test_through_the_run_protocol_builds_a_bundle_with_downloaded_artifact(tasks
     ids = {x["identifier"] for x in json.loads((d / "bundle/sources.json").read_text())}
     assert {"https://example.org/s1", "https://example.org/panel-only", "https://example.org/inline-cite"} <= ids
     assert (d / "raw/prompt.txt").read_text() == tasks["L1"].prompt
+
+
+# ---------- sign-in before the first run ----------
+def signin_system(server, tmp_path, **kw):
+    s = system(server, tmp_path, login_headless=True, login_timeout_s=kw.pop("login_timeout_s", 8), **kw)
+    s.adapter_args["browser"]["storage_state"] = str(tmp_path / "auth" / "fake.json")  # nothing saved yet
+    return s
+
+
+def test_prepare_opens_a_browser_when_there_is_no_saved_session_then_saves_it(tasks, tmp_path, server):
+    s = signin_system(server, tmp_path)
+    ad = BrowserAdapter()
+    assert not storage_path(s).exists()
+    calls = []
+    ad.prepare(s, interactive=True, login_hook=lambda page: (calls.append(page.url), page.click("#login-btn")))
+    sp = storage_path(s)
+    assert len(calls) == 1 and sp.exists() and (sp.stat().st_mode & 0o777) == 0o600
+    state = json.loads(sp.read_text())
+    assert [c["name"] for c in state["cookies"]] == ["session"] and "password" not in sp.read_text().lower()
+    assert ad.session_valid(s)
+    r = run(tasks["L1"], s, tmp_path, cap_s=20)  # the saved session is good enough to run
+    assert r.state == "completed"
+
+
+def test_prepare_reuses_a_valid_session_without_opening_a_login(tmp_path, server):
+    s = system(server, tmp_path)
+    BrowserAdapter().prepare(s, interactive=True, login_hook=lambda page: pytest.fail("login must not open when the session is valid"))
+
+
+def test_prepare_re_logs_in_when_the_saved_session_has_expired(tmp_path, server):
+    s = system(server, tmp_path, authed=False)  # a state file exists but holds no session cookie
+    called = []
+    BrowserAdapter().prepare(s, interactive=True, login_hook=lambda page: (called.append(1), page.click("#login-btn")))
+    assert called == [1] and BrowserAdapter().session_valid(s)
+
+
+def test_unattended_mode_fails_instead_of_opening_a_browser(tmp_path, server):
+    s = signin_system(server, tmp_path)
+    with pytest.raises(RuntimeError, match="no valid saved login"):
+        BrowserAdapter().prepare(s, interactive=False, login_hook=lambda page: pytest.fail("must not open"))
+
+
+def test_login_times_out_if_nobody_signs_in(tmp_path, server):
+    s = signin_system(server, tmp_path, login_timeout_s=2)
+    with pytest.raises(RuntimeError, match="timed out"):
+        BrowserAdapter().prepare(s, interactive=True, login_hook=lambda page: None)
+    assert not storage_path(s).exists()  # nothing is saved for a failed sign-in
+
+
+def test_prepare_refuses_an_unconfigured_system(tmp_path):
+    s = SystemManifest(id="p", display_name="P", surface="s", mode="adapter", adapter="browser",
+                       adapter_args={"browser": {"start_url": "SET_ME", "selectors": {}}})
+    with pytest.raises(RuntimeError, match="not configured"):
+        BrowserAdapter().prepare(s)
