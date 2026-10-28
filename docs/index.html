@@ -127,7 +127,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
 <body>
 <div class="wrap">
   <h1>Long-horizon research agent eval</h1>
-  <p class="sub">An interactive view of <code>DESIGN.md</code>: Claude, Codex, Perplexity Computer and Decover Computer on a 30-minute research budget. Nothing here runs the benchmark. It shows how the pieces fit before anyone builds them.</p>
+  <p class="sub">An interactive view of <code>DESIGN.md</code>: Claude, Codex, Perplexity Computer and Decover Computer on a 30-minute research budget. The headline is the usable-deliverable rate on held-out <b>depth</b> tasks. <b>Breadth</b> tasks get their own rate. Nothing here runs the benchmark. It shows how the pieces fit before anyone builds them.</p>
   <nav role="tablist" id="tabs"></nav>
 
   <!-- 1. TASKS -->
@@ -135,7 +135,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
     <div class="row">
       <div class="panel">
         <h2>Who runs where</h2>
-        <p class="sub">11 personas × 6 task types. Each persona gets two sealed held-out tasks (one R/M, one F/A). The other R/M/F/A tasks form the development pilot. T and C tasks are diagnostics for Smoke runs.</p>
+        <p class="sub">11 personas × 6 task types. Each persona gets two sealed held-out tasks (one R/M, one F/A). The other two R/M/F/A tasks per persona are the whole development pilot. T and C tasks are diagnostics for Smoke runs. A <b>B</b> marks the breadth task in each persona (the R task, except M for Founders and CEOs); every other R/M/F/A task is depth. At least 6 held-out tasks are breadth.</p>
         <div class="seedrow">
           <label for="seed">Allocation seed</label>
           <input id="seed" type="number" value="20261027">
@@ -148,7 +148,18 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
       </div>
       <div class="panel" id="detail"></div>
     </div>
-    <div class="note" id="inconsistency"><b>Worth checking in the design.</b> Held-out takes 22 of the 44 R/M/F/A tasks, so the 22-task pilot is every remaining development R/M/F/A task. Section 9 also lists "Remaining development tasks, 22 × 4 runs at 30 min", but the only development tasks left would be the 22 T/C tasks, which are capped at 5 or 10 minutes. Either that row is mislabeled or the split needs more development R/M/F/A tasks.</div>
+    <div class="panel" style="margin-top:16px">
+      <h3>Long-horizon admission: five gates before a task joins the 30-minute set</h3>
+      <div class="scroll"><table>
+        <tr><th>Gate</th><th>What it checks</th></tr>
+        <tr><td><b>1 Memory screen</b></td><td>A pinned model outside the four products gets the prompt with no tools. If it reaches the usable bar, the task is memory-solvable and leaves the Long set. The custodian runs this on held-out prompts and reports only pass or fail.</td></tr>
+        <tr><td><b>2 Hop graph</b></td><td>Depth: at least four dependent steps. Breadth: at least six parallel units plus a synthesis step.</td></tr>
+        <tr><td><b>3 Dossier</b></td><td>The deliverable carries a source ledger (claim, locator, decision, what would reverse it). Numeric tasks add live formulas or runnable code. The ledger is a critical requirement.</td></tr>
+        <tr><td><b>4 Expert solve</b></td><td>An expert solves it from open or supplied sources in 45 to 180 minutes. A few lookups means it is a control.</td></tr>
+        <tr><td><b>5 Plateau check</b></td><td>Development only, after the paired 10 and 30 minute pilot. If the median depth quality gain is under 5 points and the depth usable rate does not rise, the Long construct fails and held-out depth tasks are redesigned.</td></tr>
+      </table></div>
+      <p class="sub" style="margin-top:8px">A task that fails admission can stay a Standard regression task.</p>
+    </div>
   </section>
 
   <!-- 2. RUN CLOCK -->
@@ -234,7 +245,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
         <div class="node"><b>Adapter or operator</b>Lossless conversion by a scripted capture checklist. No summarizing, repairing, reformatting or reordering.<ul><li>Raw capture is hashed</li><li>Bundle text must match it</li></ul></div>
         <div class="node key"><b>Canonical run bundle</b><span class="mono">final_message.md</span><br><span class="mono">artifacts/</span><br><span class="mono">sources.json</span><br><span class="mono">run.json</span></div>
         <div class="node"><b>Two views</b>Normalized text for content items and D1 to D4.<br>Native rendering for D5 usability.<ul><li>One shared extractor</li></ul></div>
-        <div class="node"><b>Frozen scoring stack</b>One rubric, one prompt set, one judge panel, same decoding. Three judge families, blinded and order-randomized.<ul><li>Median per item</li><li>Escalate disagreements</li></ul></div>
+        <div class="node"><b>Frozen scoring stack</b>One rubric, one prompt set, one judge panel, same decoding. Three judge families, blinded and order-randomized.<ul><li>Same-family judge dropped per output</li><li>Median per item</li><li>Escalate disagreements</li></ul></div>
       </div>
     </div>
     <div class="row" style="margin-top:16px">
@@ -266,7 +277,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
   <section class="view" id="v-budget" hidden>
     <div class="panel">
       <h2>Run budget</h2>
-      <p class="sub">Change the number of systems or held-out repeats to see the agent-hours move. Judging, replacements and the PI extension are separate line items.</p>
+      <p class="sub">Change the number of systems or held-out repeats to see the agent-hours move. The memory screen, judging, replacements, the optional 30-minute T diagnostic (44 runs, 22 hours) and the PI extension are separate line items.</p>
       <div class="seedrow">
         <label for="nsys">Systems</label><input id="nsys" type="number" min="1" max="8" value="4">
         <label for="nrep">Held-out repeats</label><input id="nrep" type="number" min="1" max="6" value="3">
@@ -281,7 +292,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--m
           <tr><th>Tier</th><th>Cap</th><th>Tasks</th><th>When</th><th class="n">Hours / pass / system</th></tr>
           <tr><td>Smoke</td><td>C 5, T 10 min</td><td>11 C, 11 T dev + 6 fixtures</td><td>Every Decover behavior change</td><td class="n">2.75</td></tr>
           <tr><td>Standard</td><td>10 min</td><td>22 pilot R/M/F/A</td><td>Weekly, each release candidate</td><td class="n">3.67</td></tr>
-          <tr><td>Long</td><td>30 min</td><td>Pilot, dev, held-out</td><td>Pilot, pre-launch, claims</td><td class="n">see budget</td></tr>
+          <tr><td>Long</td><td>30 min</td><td>Dev tasks that pass admission, then held-out</td><td>Pilot, pre-launch, claims</td><td class="n">see budget</td></tr>
         </table></div>
         <p class="sub" style="margin-top:8px">Standard can gate a release only if per-system Spearman between 10-min and 30-min quality is at least 0.6 in the pilot.</p>
       </div>
@@ -333,14 +344,17 @@ function pickSet(n,k,r){ const idx=[...Array(n).keys()]; for(let i=n-1;i>0;i--){
 const STATE = {held:["Held-out (sealed)","--held"],pilot:["Development pilot","--pilot"],trap:["T: Smoke only, 10 min","--trap"],ctrl:["C: Smoke only, 5 min","--ctrl"]};
 let alloc = [], filter = null, selected = null;
 
+const BREADTH_TYPE = PERSONAS.map(p=>p[1]==="Fo"||p[1]==="C"?"M":"R");
 function allocate(seed){
   const r = rng(seed);
-  const rSet = pickSet(11,6,r), fSet = pickSet(11,5,r);
+  let rSet, fSet, n=0;
+  do { rSet = pickSet(11,6,r); fSet = pickSet(11,5,r); n = PERSONAS.filter((p,i)=>(rSet.has(i)?"R":"M")===BREADTH_TYPE[i]).length; } while(n<6);
   alloc = PERSONAS.map((p,i)=>{
     const rmHeld = rSet.has(i) ? "R":"M", faHeld = fSet.has(i) ? "F":"A";
     return TYPES.map(t=> t==="T"?"trap": t==="C"?"ctrl" : (t===rmHeld||t===faHeld) ? "held":"pilot");
   });
 }
+const isBreadth = (i,j)=> TYPES[j]===BREADTH_TYPE[i];
 function renderLegend(){
   const lg=$("#legend"); lg.innerHTML="";
   Object.entries(STATE).forEach(([k,[name,v]])=>{
@@ -357,8 +371,8 @@ function renderMatrix(){
     m.append(el("div",{className:"pn",textContent:p[0]}));
     TYPES.forEach((t,j)=>{
       const s=alloc[i][j];
-      const c=el("button",{className:"cell"+(filter&&filter!==s?" dim":"")+(selected&&selected[0]===i&&selected[1]===j?" sel":""),textContent:p[1]+(j+1)});
-      c.dataset.s=s; c.title=p[2][j];
+      const c=el("button",{className:"cell"+(filter&&filter!==s?" dim":"")+(selected&&selected[0]===i&&selected[1]===j?" sel":""),textContent:p[1]+(j+1)+(isBreadth(i,j)?" B":"")});
+      c.dataset.s=s; c.title=p[2][j]+(isBreadth(i,j)?" (breadth)":"");
       c.onclick=()=>{ selected=[i,j]; renderMatrix(); renderDetail(); };
       m.append(c);
     });
@@ -366,15 +380,15 @@ function renderMatrix(){
   const count=(s,t)=>alloc.flat().filter((x,k)=>x===s&&(!t||TYPES[k%6]===t)).length;
   const ho = t=>alloc.filter(row=>row[TYPES.indexOf(t)]==="held").length;
   $("#tstats").innerHTML = [
-    ["22","held-out",`${ho("R")}R ${ho("M")}M ${ho("F")}F ${ho("A")}A`,"--held"],
-    ["22","pilot","two per persona","--pilot"],
+    ["22","held-out",`${ho("R")}R ${ho("M")}M ${ho("F")}F ${ho("A")}A · ${alloc.reduce((a,row,i)=>a+(row[TYPES.indexOf(BREADTH_TYPE[i])]==="held"?1:0),0)} breadth`,"--held"],
+    ["22","pilot","all remaining dev R/M/F/A","--pilot"],
     ["11","T tasks","10 min Smoke","--trap"],
     ["11","C tasks","5 min Smoke","--ctrl"]
   ].map(([n,l,s,v])=>`<div class="stat" style="border-color:var(${v})"><b>${n}</b>${l}<br><span>${s}</span></div>`).join("");
 }
 function tiersFor(s,t){
   if(s==="held") return ["Long only (confirmatory campaign)","30 min, 3 repeats per system"];
-  if(s==="pilot") return ["Standard (10 min) and Long (30 min)","Standard: Decover by default, weekly"];
+  if(s==="pilot") return ["Standard (10 min), and Long (30 min) if it passes admission","Standard: Decover by default, weekly"];
   if(s==="trap") return ["Smoke (10 min) and Long diagnostic","Do not pool Smoke T with 30-min T"];
   return ["Smoke (5 min)","Controls actually stop at five minutes"];
 }
@@ -389,7 +403,8 @@ function renderDetail(){
    <dt>Split</dt><dd><span class="sw" style="background:var(${STATE[s][1]})"></span> ${STATE[s][0]}</dd>
    <dt>Tiers</dt><dd>${tier}</dd><dt>Note</dt><dd>${note}</dd>
    <dt>Rubric</dt><dd>${rub}</dd>
-   <dt>Headline?</dt><dd>${"RMFA".includes(t)?"Counts toward the 44-task research population":"Diagnostic only, reported separately"}</dd></dl>`;
+   <dt>Work shape</dt><dd>${"RMFA".includes(t)?(isBreadth(i,j)?"Breadth: parallel cases, then a synthesis":"Depth: a later step waits on an earlier result"):"Untagged diagnostic"}</dd>
+   <dt>Headline?</dt><dd>${"RMFA".includes(t)?(isBreadth(i,j)?"Breadth rate, reported beside the depth headline":"Depth rate, the headline"):"Diagnostic only, reported separately"}</dd></dl>`;
 }
 $("#seed").oninput=e=>{ allocate(+e.target.value||0); renderMatrix(); renderDetail(); };
 $("#reseed").onclick=()=>{ const v=Math.floor(Math.random()*1e9); $("#seed").value=v; allocate(v); renderMatrix(); renderDetail(); };
@@ -495,16 +510,16 @@ function calc(){
 }
 
 /* ---------- 5. budget ---------- */
-const PHASES=[["0","Access and protocol","Eval lead + product owners","Four verified configs, operator scripts, spending limits, split custodian, frozen run policy"],
-["1","Development pilot","Domain experts + data engineer","22 concrete tasks, bundles, expert solutions, validators"],
+const PHASES=[["0","Access and protocol","Eval lead + product owners","Four verified configs, capability matrix, operator scripts, spending limits, split custodian, frozen run policy"],
+["1","Development pilot","Domain experts + data engineer","22 concrete tasks with bundles, expert solutions, validators, hop graphs, expert times and memory-screen results"],
 ["2","Harness and grading","Two engineers + eval lead","Adapters pass smoke fixtures, judge calibration (κ ≥ 0.6, ICC ≥ 0.75), invariance test"],
-["3","Pilot and revision","Eval lead + experts","176 runs, failure taxonomy, 10 vs 30 min correlation, freeze thresholds"],
-["4","Remaining tasks and holdout","Experts + custodian","Leakage audit, then 352 remaining runs"],
+["3","Pilot and revision","Eval lead + experts","176 runs, failure taxonomy, 10 vs 30 min correlation, plateau and precision checks, freeze thresholds"],
+["4","Holdout","Experts + custodian","Sealed tasks pass the admission gates, leakage audit, then 264 held-out runs"],
 ["5","Analysis and review","Analyst + reviewers","Scorecards, intervals, cost report, sign-off before public claims"]];
 $("#phases").innerHTML=`<h3>Implementation phases</h3>`+PHASES.map(p=>`<div class="phase"><div><b>Phase ${p[0]}</b><br><small>${p[2]}</small></div><div><b>${p[1]}</b><br>${p[3]}</div></div>`).join("")+`<p class="sub" style="margin-top:8px">Roughly 6 to 8 weeks only if access and experts are available. Re-estimate after Phase 3.</p>`;
 function renderBudget(){
   const S=Math.max(1,+$("#nsys").value||1), R=Math.max(1,+$("#nrep").value||1);
-  const rows=[["Pilot at 30 min",22*S,22*S*.5],["Pilot at 10 min",22*S,22*S/6],["Remaining development",22*S,22*S*.5],["Held-out campaign",22*S*R,22*S*R*.5]];
+  const rows=[["Pilot at 30 min",22*S,22*S*.5],["Pilot at 10 min",22*S,22*S/6],["Held-out campaign",22*S*R,22*S*R*.5]];
   const tot=rows.reduce((a,r)=>[a[0]+r[1],a[1]+r[2]],[0,0]), mx=Math.max(...rows.map(r=>r[2]));
   $("#hbars").innerHTML=rows.map(r=>`<div class="hbar"><span class="l">${r[0]} <span class="sub">(${r[1]} runs)</span></span><span class="b" style="width:${r[2]/mx*45}%"></span><span class="v">${fmt(r[2])} h</span></div>`).join("");
   $("#bstats").innerHTML=[[tot[0],"core runs"],[fmt(tot[1]),"agent-hours"],[fmt(S*2.75),"h per Smoke pass"],[fmt(S*22/6),"h per Standard pass"]].map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join("");
