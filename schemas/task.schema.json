@@ -1,0 +1,363 @@
+{
+  "$defs": {
+    "Clarification": {
+      "additionalProperties": false,
+      "properties": {
+        "trigger": {
+          "title": "Trigger",
+          "type": "string"
+        },
+        "reply": {
+          "title": "Reply",
+          "type": "string"
+        }
+      },
+      "required": [
+        "trigger",
+        "reply"
+      ],
+      "title": "Clarification",
+      "type": "object"
+    },
+    "DataSources": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "default": "web",
+          "enum": [
+            "web",
+            "files",
+            "web+files",
+            "none"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "allowed_domains_hint": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Domains Hint",
+          "type": "array"
+        },
+        "files": {
+          "items": {
+            "$ref": "#/$defs/InputFile"
+          },
+          "title": "Files",
+          "type": "array"
+        },
+        "as_of": {
+          "default": "2026-10-27",
+          "title": "As Of",
+          "type": "string"
+        },
+        "solvable_with_open_web": {
+          "default": "unverified",
+          "enum": [
+            "verified",
+            "unverified"
+          ],
+          "title": "Solvable With Open Web",
+          "type": "string"
+        }
+      },
+      "title": "DataSources",
+      "type": "object"
+    },
+    "InputFile": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sha256"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "InputFile",
+      "type": "object"
+    },
+    "RequiredArtifact": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "docx",
+            "pptx",
+            "xlsx",
+            "html",
+            "py",
+            "ipynb",
+            "csv",
+            "zip",
+            "any"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "filename": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Filename"
+        },
+        "mandatory_checks": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Mandatory Checks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "RequiredArtifact",
+      "type": "object"
+    },
+    "RunSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "eligible_tiers": {
+          "items": {
+            "enum": [
+              "smoke",
+              "standard",
+              "long"
+            ],
+            "type": "string"
+          },
+          "title": "Eligible Tiers",
+          "type": "array"
+        },
+        "caps_min": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Caps Min",
+          "type": "object"
+        },
+        "token_budget": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Token Budget"
+        }
+      },
+      "required": [
+        "eligible_tiers",
+        "caps_min"
+      ],
+      "title": "RunSpec",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "track": {
+      "default": "core",
+      "enum": [
+        "core",
+        "pi"
+      ],
+      "title": "Track",
+      "type": "string"
+    },
+    "persona": {
+      "title": "Persona",
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "R",
+        "M",
+        "F",
+        "A",
+        "T",
+        "C"
+      ],
+      "title": "Type",
+      "type": "string"
+    },
+    "work_shape": {
+      "anyOf": [
+        {
+          "enum": [
+            "depth",
+            "breadth"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Work Shape"
+    },
+    "split": {
+      "default": "unassigned",
+      "enum": [
+        "unassigned",
+        "dev",
+        "held_out"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "family": {
+      "default": "",
+      "title": "Family",
+      "type": "string"
+    },
+    "status": {
+      "default": "draft",
+      "enum": [
+        "draft",
+        "admitted"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "data_sources": {
+      "$ref": "#/$defs/DataSources"
+    },
+    "brief": {
+      "title": "Brief",
+      "type": "string"
+    },
+    "prompt": {
+      "title": "Prompt",
+      "type": "string"
+    },
+    "prompt_status": {
+      "default": "auto_drafted",
+      "enum": [
+        "auto_drafted",
+        "expert_reviewed"
+      ],
+      "title": "Prompt Status",
+      "type": "string"
+    },
+    "output_requirements": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Output Requirements",
+      "type": "array"
+    },
+    "required_artifacts": {
+      "items": {
+        "$ref": "#/$defs/RequiredArtifact"
+      },
+      "title": "Required Artifacts",
+      "type": "array"
+    },
+    "run": {
+      "$ref": "#/$defs/RunSpec"
+    },
+    "clarifications": {
+      "items": {
+        "$ref": "#/$defs/Clarification"
+      },
+      "title": "Clarifications",
+      "type": "array"
+    },
+    "placeholders": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Placeholders",
+      "type": "array"
+    },
+    "memory_screen": {
+      "default": "pending",
+      "enum": [
+        "pending",
+        "pass",
+        "fail"
+      ],
+      "title": "Memory Screen",
+      "type": "string"
+    },
+    "expert_time_min": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expert Time Min"
+    },
+    "expert_signoff": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expert Signoff"
+    },
+    "catalog_source": {
+      "default": "DESIGN.md",
+      "title": "Catalog Source",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "persona",
+    "type",
+    "brief",
+    "prompt",
+    "run"
+  ],
+  "title": "Task",
+  "type": "object"
+}

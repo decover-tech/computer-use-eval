@@ -1,0 +1,15 @@
+id: decover-computer
+display_name: Decover Computer
+surface: Deployed Decover Computer product
+mode: operator
+adapter: operator
+build_version: unknown        # pin the deployment commit
+model_routing: unknown
+tier_plan: unknown
+model_family: []              # set from verified model routing; unknown means no judge family is excluded
+tools: []
+permissions: "personal memory off; private connectors off"
+budget_usd_per_run: null
+verified: false
+verification_evidence: ""     # Phase 0: pin commit, prompts, tools, retries, quotas, feature flags. If an API adapter is added, validate it against the same product.
+notes: Operator-run. Replace with an adapter after validating an API route against the deployed product.

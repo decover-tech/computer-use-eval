@@ -1,0 +1,46 @@
+version: 1
+id: H2
+track: core
+persona: Healthcare
+type: M
+work_shape: depth
+split: unassigned
+family: H2
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: Explain why ACC/AHA, ESC, and USPSTF differ on aspirin for primary prevention, and which policy
+  fits a named adult population. State the cause of the conflict. Do not average the guidelines.
+prompt: 'Explain why ACC/AHA, ESC, and USPSTF differ on aspirin for primary prevention, and which policy
+  fits a named adult population. State the cause of the conflict. Do not average the guidelines.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Put the complete deliverable
+  in your final message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders: []
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md

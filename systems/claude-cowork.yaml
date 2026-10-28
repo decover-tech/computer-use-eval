@@ -1,0 +1,22 @@
+id: claude-cowork
+display_name: Claude (Cowork)
+surface: Claude Cowork desktop
+mode: operator
+adapter: operator
+build_version: unknown
+model_routing: unknown
+tier_plan: unknown
+model_family: [anthropic]
+tools: []                     # record shipped tools/skills; add none
+permissions: "personal memory off; private connectors off"
+budget_usd_per_run: null
+verified: false
+verification_evidence: ""     # Phase 0: web research, file inputs/outputs, session reset, deadline capture. Do not substitute Claude Code or claude.ai Research.
+notes: |
+  Operator-run by decision (2026-10-28). DESIGN.md section 4 names Cowork as the Claude surface and
+  forbids silently substituting Claude Code or claude.ai Research, so there is no `claude -p` adapter.
+  Phase 0 checks before any scored run: web research works, supplied files upload, produced files
+  download, a fresh session resets cleanly, sources shown only in the UI can be captured at the cutoff,
+  cancellation works. Record the plan, app version and model shown in the UI in verification_evidence.
+  A Claude Code system, if ever wanted, must be a separate system id labeled as a different configuration.
+  See `cueval operator-pack`.

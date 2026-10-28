@@ -1,0 +1,5 @@
+# Offline panel for harness tests only. Never use for results.
+panel:
+  - {id: mock-a, family: mockA, provider: mock, model: mock-a, params: {mode: good}}
+  - {id: mock-b, family: mockB, provider: mock, model: mock-b, params: {mode: good}}
+  - {id: mock-c, family: mockC, provider: mock, model: mock-c, params: {mode: good}}

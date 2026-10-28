@@ -1,0 +1,47 @@
+version: 1
+id: C2
+track: core
+persona: CEOs
+type: M
+work_shape: breadth
+split: unassigned
+family: C2
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: Conflicting public analyst forecasts for [industry]. Build base, bull, and bear cases, and mark
+  any figure from a paywalled report as unverified.
+prompt: 'Conflicting public analyst forecasts for [industry]. Build base, bull, and bear cases, and mark
+  any figure from a paywalled report as unverified.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Put the complete deliverable
+  in your final message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders:
+- '[industry]'
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md

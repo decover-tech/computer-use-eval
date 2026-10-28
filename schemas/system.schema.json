@@ -1,0 +1,109 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "display_name": {
+      "title": "Display Name",
+      "type": "string"
+    },
+    "surface": {
+      "title": "Surface",
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "adapter",
+        "operator"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "adapter": {
+      "default": "operator",
+      "title": "Adapter",
+      "type": "string"
+    },
+    "build_version": {
+      "default": "unknown",
+      "title": "Build Version",
+      "type": "string"
+    },
+    "model_routing": {
+      "default": "unknown",
+      "title": "Model Routing",
+      "type": "string"
+    },
+    "tier_plan": {
+      "default": "unknown",
+      "title": "Tier Plan",
+      "type": "string"
+    },
+    "model_family": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Model Family",
+      "type": "array"
+    },
+    "tools": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tools",
+      "type": "array"
+    },
+    "permissions": {
+      "default": "",
+      "title": "Permissions",
+      "type": "string"
+    },
+    "budget_usd_per_run": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Budget Usd Per Run"
+    },
+    "adapter_version": {
+      "default": "0.1.0",
+      "title": "Adapter Version",
+      "type": "string"
+    },
+    "adapter_args": {
+      "additionalProperties": true,
+      "title": "Adapter Args",
+      "type": "object"
+    },
+    "verified": {
+      "default": false,
+      "title": "Verified",
+      "type": "boolean"
+    },
+    "verification_evidence": {
+      "default": "",
+      "title": "Verification Evidence",
+      "type": "string"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "display_name",
+    "surface",
+    "mode"
+  ],
+  "title": "SystemManifest",
+  "type": "object"
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "computer-use-eval"
+version = "0.1.0"
+description = "Harness for the long-horizon research agent evaluation in DESIGN.md"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.5", "pyyaml>=6"]
+
+[project.optional-dependencies]
+office = ["python-docx", "python-pptx", "openpyxl", "pypdf"]
+browser = ["playwright"]
+dev = ["pytest"]
+
+[project.scripts]
+cueval = "harness.cli:main"
+
+[tool.setuptools]
+packages = ["harness", "harness.adapters", "harness.validators", "harness.judges", "harness.analysis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["browser: launches a real browser (slow, about 3 minutes); deselect with -m \"not browser\""]

@@ -1,0 +1,21 @@
+id: codex
+display_name: Codex
+surface: Codex CLI (codex exec --json) with live web search
+mode: adapter
+adapter: codex
+build_version: unknown        # pin, e.g. "codex-cli 0.158.0"; preflight compares
+model_routing: unknown        # pin the model id passed with -m; preflight fails while unknown
+tier_plan: unknown            # account/plan and billing basis (usage vs subscription)
+model_family: [openai]        # judges from these families are excluded when scoring this system
+tools: [shell, web_search, file_edit]
+permissions: "sandbox workspace-write; network per Codex defaults; no private connectors"
+budget_usd_per_run: null      # declare a spending ceiling before scored runs
+adapter_args:
+  executable: codex
+  global_args: ["--search"]   # live web search; verify with `codex --help` after upgrades
+  sandbox: workspace-write
+  ephemeral: true
+  ignore_user_config: true    # no personal memory or config
+  extra_args: []
+verified: false
+verification_evidence: ""     # Phase 0: inputs, JSON event capture, file export, cancellation checked on <date> by <who>

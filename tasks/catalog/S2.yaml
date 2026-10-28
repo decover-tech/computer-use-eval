@@ -1,0 +1,49 @@
+version: 1
+id: S2
+track: core
+persona: Students
+type: M
+work_shape: depth
+split: unassigned
+family: S2
+status: draft
+data_sources:
+  mode: web+files
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: Three supplied historian excerpts give competing accounts of the 2008 crisis. Reconcile them and
+  verify the quotations against open copies.
+prompt: 'Three supplied historian excerpts give competing accounts of the 2008 crisis. Reconcile them
+  and verify the quotations against open copies.
+
+
+  The supplied input files are attached. Use them.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Put the complete deliverable
+  in your final message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders: []
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md

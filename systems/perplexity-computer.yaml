@@ -1,0 +1,37 @@
+id: perplexity-computer
+display_name: Perplexity Computer
+surface: Perplexity Computer in its supported UI
+mode: adapter
+adapter: browser
+build_version: unknown
+model_routing: unknown        # record the mode/model the UI shows; preflight fails while unknown
+tier_plan: unknown
+model_family: []              # set once routing is known; unknown means no judge family is excluded
+tools: []
+permissions: "dedicated eval account; personal memory off; private connectors off"
+budget_usd_per_run: null
+verified: false
+verification_evidence: ""     # Phase 0: tier, file handling, downloads, stop behavior, and that scripted use is permitted by the vendor
+notes: |
+  Browser-driven (Playwright). Every SET_ value below must be filled by inspecting the live UI, then
+  `cueval preflight --system perplexity-computer --live` reports selectors that match nothing.
+  Sign in once with `cueval browser-login --system perplexity-computer` (a person completes MFA).
+  Fallback: operator-run with `cueval operator-pack`, which still works for this system.
+adapter_args:
+  browser:
+    start_url: SET_ME
+    headless: false
+    storage_state: ~/.cueval/auth/perplexity-computer.json   # outside the repo
+    selectors:
+      prompt_input: SET_ME
+      submit: SET_ME
+      final_message: SET_ME
+      busy: SET_ME
+      stop: SET_ME
+      file_input: SET_ME
+      new_session: SET_ME
+      sources_toggle: SET_ME
+      sources_panel: SET_ME
+      download_links: []
+    limit_patterns: []
+    error_patterns: []
