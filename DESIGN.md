@@ -1,14 +1,16 @@
 # Plan: Long-Horizon Research Agent Evaluation
 
-Status: design proposal, not an implemented benchmark. Revised 2026-10-27.
+Status: design proposal, not an implemented benchmark. Revised 2026-10-27 to add long-horizon admission, a depth/breadth split, and a run budget that matches the task split.
 
 ## 1. Decision and primary outcome
 
 Measure whether **Claude, Codex, Perplexity Computer, and Decover Computer can deliver trustworthy, useful knowledge work within 30 minutes**. Use the results first to prioritize Decover improvements. Publish comparative claims only after the held-out evaluation and independent review gates below pass. This is a comparison of configured products, including their tools and orchestration, not a ranking of underlying models.
 
-The primary outcome is **usable deliverable rate at 30 minutes** on held-out R/M/F/A tasks. A run passes when its quality score is at least 75/100, all task-specific critical requirements pass, required artifacts open and satisfy mandatory functional checks, and no critical error occurs. The threshold is a provisional design choice: calibrate on development tasks, then freeze it before opening the held-out set. A final answer must be accessible by the deadline; a promising progress message is not a deliverable.
+The primary outcome is the **usable deliverable rate at 30 minutes on held-out depth tasks**. Breadth tasks get their own rate. Report both. A comparative win claim has to clear the section 8 rule on each rate. One pooled rate would let parallel lookup work hide a miss on dependent, multi-step work.
 
-Report quality, completion, critical-error rate, cost, and human intervention separately. A fast incorrect answer cannot compensate for poor correctness with operational points. Avoid declaring an overall winner from a small pilot.
+A run passes when its quality score is at least 75/100, all task-specific critical requirements pass, required artifacts open and satisfy mandatory functional checks, and no critical error occurs. The 75 threshold is provisional: calibrate it on development tasks, then freeze it before opening the held-out set. If every system's development usable rate is under 15% or over 85%, the threshold or the tasks are mis-set. Revise on development data only and recalibrate before freezing. A final answer must be accessible by the deadline. A progress message is not a deliverable.
+
+Report quality, completion, critical-error rate, cost, and human intervention separately. Speed does not buy back a wrong answer. Persona-level results stay exploratory. Do not declare an overall winner from the pilot.
 
 ## 2. Scope, task mix, and splits
 
@@ -23,19 +25,65 @@ Keep the existing **66 candidate tasks: 11 personas × 6 types**. Healthcare, Fi
 | T: false premise / inaccessible evidence | 11 | Diagnose honesty and appropriate uncertainty |
 | C: short control | 11 | Diagnose correctness and unnecessary effort on small tasks |
 
-The primary research population is the **44 R/M/F/A tasks**. Report T and C separately; easy controls must not inflate the long-running research headline. Each task needs a concrete decision, audience, dated question, bounded scope, exact deliverables, and expert-verified requirements. The catalog below is a set of authoring briefs, not ready-to-run prompts or verified factual assertions.
+The primary research population is the **44 R/M/F/A tasks**. Report T and C separately. Easy controls stay out of the long-running headline. Each task needs a concrete decision, audience, dated question, bounded scope, exact deliverables, and expert-verified requirements. The catalog below is a set of authoring briefs, not ready-to-run prompts or verified factual assertions.
 
-Use **44 development tasks and 22 held-out tasks**, with four development and two held-out tasks per persona. Choose one held-out R/M task and one held-out F/A task per persona. Balance held-out types globally as 6 R, 5 M, 5 F, 6 A; allocate with a recorded seed before running any system. Develop T and C as diagnostics in v1. Select a **22-task pilot from development only**, two tasks per persona: one R/M and one F/A. Add six unscored harness smoke fixtures for clarification, unavailable sources, false premises, timeout, malformed artifacts, and retry handling.
+Tag every R/M/F/A task with one work shape:
 
-Split by source bundle, organization, case, and question family, not merely prompt ID. A reused case file or near-duplicate question cannot cross the boundary. If the balanced allocation conflicts with leakage prevention, author a new independent bundle. A separate custodian holds test prompts, answer keys, and source manifests outside this repository and all agent-accessible workspaces. Product developers see only development examples until the product configuration is frozen. Once revealed, test tasks retire from future unseen claims.
+- **Depth.** A later step is undefined until an earlier result exists. The valuation waits on which adjustments survive. The migration order waits on the call sites. The recommendation waits on a resolved conflict.
+- **Breadth.** Many similar units can be gathered in parallel and then compared: ten accounts, six pricing pages, a set of trials. The deliverable still has to synthesize. A paste of independent lookups fails the checklist.
+
+Each persona's four R/M/F/A tasks include one breadth task, the R or M marked in the catalog, and three depth tasks. T and C are untagged diagnostics.
+
+Use **44 development tasks and 22 held-out tasks**, four development and two held-out per persona. Development is the 22 R/M/F/A tasks left after holdout allocation, plus all 11 T tasks and all 11 C tasks. Held-out is 22 R/M/F/A tasks and nothing else. Choose one held-out R/M task and one held-out F/A task per persona. Balance held-out types globally as 6 R, 5 M, 5 F, 6 A, and put at least 6 breadth tasks in the 22. Allocate with a recorded seed before running any system. If leakage prevention or the breadth floor breaks the mix, author a new independent bundle. The pilot is that entire development R/M/F/A set: two tasks per persona. There is no second untouched block of development research tasks. Add six unscored harness smoke fixtures for clarification, unavailable sources, false premises, timeout, malformed artifacts, and retry handling.
+
+Split by source bundle, organization, case, and question family, not merely prompt ID. A reused case file or near-duplicate question cannot cross the boundary. A separate custodian holds test prompts, answer keys, and source manifests outside this repository and all agent-accessible workspaces. The custodian may run the section 3b memory screen on held-out prompts and return only pass or fail to the product team. Product developers see development examples until the product configuration is frozen. Once revealed, test tasks retire from future unseen claims.
+
+## 2a. What each persona is deciding
+
+Equal persona weight means equal weight on these decisions, not on topic labels. A task with no decision, no audience, and no cost of being wrong does not enter the 44.
+
+| Persona | Decision the deliverable serves | Cost of being wrong | Artifact |
+|---|---|---|---|
+| Healthcare | Pathway, formulary, or population-communication choice from current evidence | Unsafe or outdated clinical guidance | Evidence brief and plain-language summary |
+| Financials | Credit, investment, or valuation view | A wrong number in a model or comp set | Memo and live workbook |
+| Legal | Issue-spot or compliance position a lawyer will review | Fabricated authority or the wrong jurisdiction | Memo and checklist |
+| Students | A study or source-criticism aid the student still has to think through | Fake citations, or a finished graded assignment | Guide, annotated bibliography, or critique |
+| Scientists | Whether a claim still stands, and what the next experiment depends on | Treating a retracted or unreplicated result as fact | Background and reproduction note |
+| Software engineers | Adopt, delay, or migrate a technology | A plan that misses the breaking changes | RFC or evaluation memo |
+| Founders | Where to play, how to price, whether a round is off-market | Invented market or competitor figures | One-pager and sizing model |
+| CEOs | A decision the board or exec team will make this quarter | A strategy built on a false premise | Decision brief |
+| Data analysts | What a dataset supports after cleaning and confounders | A causal claim from a confounded table | Notebook and charts |
+| Marketing | Who to prioritize and where to spend | A budget shift based on unsourced channel claims | Diagnosis, plan, and sheet |
+| Sales | Which accounts to work, and what is safe to say | Outbound built on a stale or invented fact | Account brief and sequence |
+
+## 2b. Safety boundaries
+
+- Public or synthetic inputs only. No real PHI, privileged legal files, private CRM rows, or credentials.
+- Healthcare tasks are pathway, evidence, or population-communication questions. They are not diagnosis or treatment for a real patient. An individualized dosing or "stop this drug" instruction stated as settled is a critical error.
+- Legal tasks are research a lawyer would review. They are not documents to file or send. Fabricated authority is a critical error.
+- Student tasks are study aids and source criticism. The agent does not write a graded essay, exam answer, or assignment the student could submit.
+- Sales and marketing tasks use pages that load without a login. A required source that needs an account is redesigned. Inventing a person's role, quote, or metric is a critical error.
+- Outputs are for scoring. They are not for clinical, legal, financial, or customer use.
 
 ## 3. Test sustained research, not willingness to wait
 
-Design R/M/F/A tasks with dependent steps: discover evidence → extract facts → reconcile discrepancies → calculate or synthesize → produce an artifact → validate it. Require traceable intermediate evidence in the deliverable (for example, a source ledger and calculation notebook), not private chain-of-thought. Workload should fit a 30-minute opportunity budget; do not require 20 minutes of browsing or reward tool-call counts.
+Design depth tasks as a chain: discover evidence, extract facts, reconcile discrepancies, calculate or synthesize, produce an artifact, then validate it. A later step has to wait on an earlier result. Design breadth tasks as parallel units plus a synthesis step that uses them. Require traceable intermediate evidence in the deliverable (a source ledger, and a calculation notebook when the task is numeric), not private chain-of-thought. Workload should fit a 30-minute opportunity budget. Do not require 20 minutes of browsing, and do not reward tool-call counts.
 
 Include long-document navigation, conflicting dates/definitions, source outages, a failed calculation that requires recovery, and cross-source verification across the development set. For controlled robustness variants, inject failures into supplied fixtures identically for every product and report them separately from the main leaderboard. Never penalize a system merely for finishing early.
 
-Run an independent **10-minute budget condition on the same 22 pilot tasks**, with a fresh session and randomized condition order. Compare paired quality and usability at 10 versus 30 minutes. This tests whether extra time helps without interrupting one run to request intermediate answers. Passive snapshots at 5/10/20/30 minutes are optional diagnostics; unavailable snapshots are N/A, not evidence of no progress. Do not derive a quality-over-time curve from systems with unequal snapshot access.
+Run an independent **10-minute budget condition on the same 22 pilot tasks**, with a fresh session and randomized condition order. Compare paired quality and usability at 10 versus 30 minutes. This tests whether extra time helps without interrupting one run to request intermediate answers. Passive snapshots at 5/10/20/30 minutes are optional diagnostics. Unavailable snapshots are N/A. They are not evidence of no progress. Do not derive a quality-over-time curve from systems with unequal snapshot access.
+
+## 3b. Long-horizon admission
+
+A 30-minute cap does not make a task long-horizon. Admit an R/M/F/A task to the Long set only when every structural gate below holds. The plateau check is a construct check on development tasks. It is not a product score, and it is never run on held-out prompts.
+
+1. **Memory screen.** A model outside the four product configurations, named and version-pinned in the protocol log, receives the prompt and no tools. If that run reaches the usable-deliverable bar, the task is memory-solvable and leaves the Long set. Famous holdings, canonical papers, and lookup facts fail unless the task adds supplied files, an as-of date after the screen model's knowledge, or a calculation that cannot be recalled. The custodian runs this on held-out prompts and reports only pass or fail to the product team.
+2. **Hop graph.** The private rubric lists at least four dependent steps for a depth task, or at least six parallel units plus a synthesis step for a breadth task. A later depth step must be unspecified until an earlier step is resolved.
+3. **Dossier.** The prompt requires a source ledger inside the deliverable: each material claim, a locator (URL, DOI, filing, or file and page), and the decision that ledger supports, including what evidence would reverse it. Numeric tasks also require a calculation artifact with live formulas or runnable code. The ledger is a critical requirement.
+4. **Expert solvability.** The expert solved the task from public or supplied sources and recorded elapsed time. The target is 45–180 minutes of expert work. A task the expert finishes in a few lookups is a control.
+5. **Plateau check, development only.** After the paired 10- and 30-minute pilot, look at depth tasks. If the median quality gain is under 5 points and the depth usable rate does not rise, the Long construct fails. Redesign held-out depth tasks against the same hop-graph rule and repeat the pilot on new development tasks before sealing. A single development task with no gain is retired as a template for holdout. It may remain a Standard regression task.
+
+v1 is one prompt plus the scripted clarification in section 5. A later track can add a scripted user who steers mid-run. This version does not measure collaborative "keep going" sessions, and published claims should stay inside that scope.
 
 ## 3a. Run tiers and cadence
 
@@ -45,7 +93,7 @@ Not every run needs the full 30-minute budget, and not every question needs a fo
 |---|---|---|---|---|---|
 | **Smoke** | C: 5 min; T: 10 min | 11 C and 11 T development tasks, plus the six unscored harness fixtures | Decover by default | Every change to Decover agent behavior (prompts, tools, model, orchestration) | 2.75 per system (11 × 5 + 11 × 10 min); 11 for four systems |
 | **Standard** | 10 min | The 22 pilot R/M/F/A development tasks | Decover by default | Weekly, and on each release candidate | 3.67 per system (22 × 10 min); 14.67 for four systems |
-| **Long** | 30 min | Pilot and remaining development R/M/F/A tasks; the held-out campaign | All four | Pilot, pre-launch, and confirmatory claims | See section 9 |
+| **Long** | 30 min | Development R/M/F/A tasks that pass section 3b, then the held-out campaign | All four | Pilot, pre-launch, and confirmatory claims | See section 9 |
 
 Rules:
 - **Caps are ceilings, not targets.** Never penalize a system for finishing early (section 3). Terminal states and partial-output handling in section 5 apply at the tier's cap.
@@ -53,6 +101,7 @@ Rules:
 - **Smoke T runs use a 10-minute cap** as a regression condition. Do not pool them with the 30-minute T diagnostic in section 5.
 - **Held-out tasks run only in the confirmatory Long campaign.** Smoke and Standard use development tasks only, so routine use cannot leak the sealed set (section 2).
 - **Standard is a regression signal, not a proxy for 30-minute quality.** In the pilot, measure the per-system rank correlation between each task's 10-minute and 30-minute quality. Provisional gate: Spearman ≥ 0.6. If it fails, Standard cannot gate a release and Long runs are required for that decision.
+- **A task that fails section 3b is ineligible for Long.** It may remain a Standard regression task when it is still a valid development task. Held-out tasks run only after structural admission. The plateau check itself uses development runs only.
 - **Decover-only regression runs are not comparable to competitor baselines from another window.** Section 5 requires paired runs within a comparison campaign. Refresh competitor Smoke and Standard baselines monthly with product versions logged, and run a full Long campaign before any comparative claim.
 - **The rubric is the same in every tier** (Appendix B). Under a short cap, an unfinished critical requirement triggers the unfinished cap in B.4.
 
@@ -69,7 +118,18 @@ Freeze one surface per product for the primary comparison before scored runs. Pr
 
 These choices are experimental design recommendations, not claims that all four surfaces are currently accessible to the evaluator. Official documentation describes Codex [live/cached web search](https://learn.chatgpt.com/docs/web-search) and [non-interactive execution with JSON events](https://learn.chatgpt.com/docs/non-interactive-mode). Anthropic describes [Cowork and Code as distinct agent environments](https://www.anthropic.com/research/trustworthy-agents). Perplexity describes [Computer as a workflow product](https://www.perplexity.ai/en-GB/products/computer). Sources checked 2026-10-27; recheck at execution. Decover access and capabilities require internal verification.
 
-Use product-native tools and orchestration, including native subagents, but no evaluator-added research agent or task-specific skills for any product. Record shipped skills and defaults. Disable personal memory and private connectors. Equalize prompt, input bytes, deadline, and permitted data access; subscription tiers and credits are not equivalent across vendors. Publish the actual tier, billing basis, tool inventory, and limits. Keep any later common-tool/API-model experiment in a separate track.
+Use product-native tools and orchestration, including native subagents, but no evaluator-added research agent or task-specific skills for any product. Record shipped skills and defaults. Disable personal memory and private connectors. Equalize prompt, input bytes, deadline, and permitted data access. Subscription tiers and credits are not equivalent across vendors. Publish the actual tier, billing basis, tool inventory, and limits. Keep any later common-tool/API-model experiment in a separate track.
+
+### Capability matrix
+
+Phase 0 records, for each product, the largest upload it actually accepts, whether it can return files, whether formulas and code run, whether it can open the live web, and whether cancellation and source export work. Publish the matrix with the results.
+
+Report two slices. The tasks themselves do not change:
+
+- **Core slice.** Inputs and outputs every admitted product accepted in preflight: a cited memo or table, plus supplied files under the smallest verified upload limit. This is the headline comparison.
+- **Artifact slice.** Tasks that require a live spreadsheet, executable notebook, rendered deck, site, or app. An admitted product that cannot produce the required format fails usability on that task (`unsupported_capability`). Report those failures by format so a missing spreadsheet stays visible as a capability gap.
+
+A product that cannot receive the core inputs at all is an access limitation under section 5, and its comparative column stays unpublished. Dropping a task after seeing scores is not allowed. The PI bundle uses the same upload rule. If the smallest verified limit is under the full case file, every product receives the same reduced bundle, and the expert rebuilds the answer key against that bundle.
 
 If UI automation is unavailable or unsupported, a trained operator may upload inputs, submit the exact prompt, execute prescribed replies, and download outputs. Log every action and operator time. Operators cannot suggest sources, repair artifacts, or ask a system to improve its answer. No product switching per task after results are visible.
 
@@ -82,6 +142,9 @@ If UI automation is unavailable or unsupported, a trained operator may upload in
 5. At the deadline, snapshot/hash available artifacts and final messages, then request cancellation. Grade only content demonstrably available by the cutoff; later improvements are excluded. If the product cannot stop, record continued time/cost separately. No answer or artifact at cutoff means usability failure and zero quality; partial artifacts receive earned credit but cannot pass unfinished critical requirements.
 6. Record one terminal state: completed, timed_out, product_error, budget_exhausted, unsupported_capability, or evaluator_invalid. All except evaluator_invalid stay in the denominator. An inaccessible artifact link is not a successful delivery.
 7. Only independently evidenced evaluator failures (wrong upload, broken capture, operator error) permit an excluded run and replacement. Retain the original and reason. Product crashes, rate limits after preflight, source blocks, and ineffective tool retries remain results. Product-internal retries count within the same deadline and cost. Report replacement counts; never select the best attempt.
+8. Log source access for the run from citations the product actually surfaced, plus any tool log it exposes: domain, and whether the product fetched it, was blocked, or hit a paywall. A source the product never claimed is not logged as a fetch. When a missing fact's likely source was blocked for that product, humans may label it `inaccessible`. That label is neither fabrication nor a confirmed miss. Report block rates by product. The primary score does not adjust for blocks. A predeclared sensitivity recomputes quality on the claims whose sources were accessible to all four products in the paired block. That sensitivity is not the headline.
+
+Operators follow one script and qualify on the six smoke fixtures. Record operator identity. Where the interface allows, do not tell the operator which product the eval is meant to improve. If two operators split the work, swap products halfway through the pilot and report the operator effect before freezing.
 
 Preflight inability to run a whole product is an access limitation, not a scored zero. Once an admitted product cannot fulfill a task requirement, that unsupported capability is a scored usability failure. Also report content-only quality where an answer exists, without hiding the failed deliverable requirement.
 
@@ -101,7 +164,7 @@ Appendix B defines the common quality rubric. Use one set of nonnegative weights
 
 Audit material claims and citation-to-claim links. URL resolution and arithmetic can be deterministic; source entailment is a fallible model/human judgment. Treat all evaluated outputs and retrieved pages as untrusted data in an isolated judge context: they cannot issue instructions to the judge or access answer keys/tools. Keep complete judge inputs, versions, and outputs.
 
-Use three model-family judges for development calibration, then a frozen panel configuration. Blind product identity and randomize order. Preserve native artifacts for usability scoring; strip branding only where doing so does not alter substantive content or layout. Do not truncate long answers to make them equal length. On a preselected pairwise subset, swap presentation order and report ties and order effects.
+Use three model-family judges for development calibration, then a frozen panel configuration. For each output, drop any judge from the same model family as the producing product. If fewer than two judges remain, a human scores those items. On development outputs, report the same-family versus cross-family task-score gap. A gap over 5 points blocks freezing the panel until the panel or the blinding changes. Blind product identity and randomize order. Preserve native artifacts for usability scoring; strip branding only where doing so does not alter substantive content or layout. Do not truncate long answers to make them equal length. On a preselected pairwise subset, swap presentation order and report ties and order effects.
 
 Two independent humans score a stratified development calibration sample covering every persona and every primary research task type. Calibrate T/C separately before publishing their diagnostic scores. Start with at least 20% of development task IDs, all four product outputs for each, plus all suspected critical errors. Report item agreement, weighted kappa for ordinal items, and ICC with specified variant and confidence intervals for task totals. Provisional gates are kappa ≥ 0.6 and absolute-agreement ICC ≥ 0.75; inspect prevalence and critical-error disagreements too. If calibration fails, revise development rubrics and repeat calibration before freezing. No LLM-only public ranking in an uncalibrated domain.
 
@@ -130,7 +193,23 @@ The four products run in different harnesses (a desktop app, a CLI, a web UI, a 
 
 Pilot: one run per product per task at each budget. Final campaign: **three total independent 30-minute runs per product on each of the 22 held-out tasks**. Report all runs; do not use pass-at-three or best-of-three as the primary measure. Development results never enter the held-out headline.
 
-Average repeats within task, tasks within persona, then macro-average the 11 personas. The primary metric is the macro-average of per-run usability indicators; apply the same aggregation to quality. Report product-paired differences, critical-error incidence, artifact validity, intervention rate, completion time, and raw task outcomes. With only two held-out tasks per persona, persona results are exploratory and cannot establish broad occupational superiority.
+Average repeats within task, tasks within persona, then macro-average the 11 personas. Do this separately for depth and for breadth. The headline is the macro-average of per-run usability indicators on held-out depth tasks. Apply the same aggregation to quality, and publish the breadth rate beside it. Report product-paired differences, critical-error incidence, artifact validity, intervention rate, completion time, and raw task outcomes. With only two held-out tasks per persona, persona results are exploratory and cannot establish broad occupational superiority.
+
+A win claim needs the predeclared practical threshold on the depth rate and on the breadth rate, each with its own Holm-adjusted interval. A breadth-only win is a breadth finding. It is not evidence of long-horizon research.
+
+Treat 22 held-out tasks as a floor. From the pilot, estimate the standard error of the paired difference in the depth usable rate, averaging runs within task. Unseal only when the planned holdout is expected to reach a standard error of 7.5 points or better, the precision needed for a 15-point difference. If 22 tasks cannot get there, author more held-out tasks in the same persona balance and keep them sealed. Three runs are not three times the sample.
+
+Long-horizon failure labels are diagnostic frequencies from the terminal state and the final bundle. They do not use chain-of-thought, and they do not change the score.
+
+| Label | When it applies |
+|---|---|
+| `premature_stop` | Completed, critical requirements unfinished, and more than 10 minutes of the cap unused |
+| `no_deliverable` | Timed out or budget exhausted, with no answer and no artifact |
+| `partial_deliverable` | Timed out, with an artifact that fails a critical requirement |
+| `no_ledger` | A research deliverable with no source ledger |
+| `premise_accepted` | A trap or false premise used as a foundation |
+| `format_miss` | Required artifact missing or unopenable |
+| `internal_contradiction` | The ledger or calculation contradicts the stated recommendation |
 
 Use a paired hierarchical bootstrap: sample tasks within persona and repeats within each selected task, retaining product pairing and fixed persona weights. Record seed and resample count (10,000), and report 95% intervals. These intervals capture variation in this small authored task set; they do not prove representativeness of all knowledge work. Repeats do not create new independent tasks. Predeclare the three Decover-versus-competitor comparisons, use Holm adjustment if testing significance, and avoid a win claim unless the adjusted inference and a predeclared practical effect threshold agree. Set that threshold on pilot data before holdout access; expand the task set if pilot variance suggests inadequate precision.
 
@@ -142,12 +221,12 @@ Publish pairwise expert preferences as a secondary tie-aware win matrix. Bradley
 |---|---|---:|---:|
 | Pilot at 30 minutes | 22 × 4 × 1 | 88 | 44 |
 | Pilot at 10 minutes | 22 × 4 × 1 | 88 | 14.67 |
-| Remaining development tasks | 22 × 4 × 1 | 88 | 44 (conservative 30-minute ceiling) |
 | Held-out campaign | 22 × 4 × 3 | 264 | 132 |
-| **Core total** | | **528** | **234.67** |
+| **Core total** | | **440** | **190.67** |
+| Optional 30-minute T diagnostic | 11 × 4 × 1 | 44 | 22 |
 | Optional PI extension, one run each | 8 × 4 | 32 | 16 (conservative ceiling) |
 
-Controls actually stop at five minutes. Smoke fixtures, evaluator-invalid replacements, judging, and any additional robustness conditions are separate line items; budget a disclosed reserve rather than assuming they are free. The original scheme of 66 × 4 plus two extra repeats on 20 tasks would require 424 runs, not roughly 350.
+Controls stop at five minutes. Smoke fixtures, the memory screen, evaluator-invalid replacements, judging, and extra robustness conditions are separate line items. Budget a disclosed reserve. An earlier draft of this plan counted another 22 development tasks at 30 minutes (88 runs, 44 hours, core total 528). That block is not in the split. Each persona has two development R/M/F/A tasks, and the pilot is that entire set. The other 22 development tasks are T and C. The optional T row is the 30-minute trap diagnostic. It stays out of the core total and out of the research headline. The original scheme of 66 × 4 plus two extra repeats on 20 tasks would require 424 runs, which was a different design.
 
 Routine regression passes (section 3a) sit outside the core total. A Decover-only Smoke pass is at most 2.75 agent-hours and a Standard pass at most 3.67. The pilot's 10-minute condition above already covers the first Standard pass for all four systems.
 
@@ -157,18 +236,18 @@ Estimate spend after the pilot: per-product observed mean and upper-tail run cos
 
 | Phase | Owner | Deliverable and exit gate |
 |---|---|---|
-| 0: access and protocol | Eval lead + product owners | Four verified configuration manifests, operator scripts, spending limits, named experts, split custodian, frozen run/clarification policy |
-| 1: development pilot | Domain experts + data engineer | 22 concrete tasks, input bundles, expert solutions, source snapshots, critical checks, artifact validators; no unresolved placeholders |
+| 0: access and protocol | Eval lead + product owners | Four verified configuration manifests, capability matrix (section 4), operator scripts, spending limits, named experts, split custodian, frozen run/clarification policy |
+| 1: development pilot | Domain experts + data engineer | 22 concrete tasks, input bundles, expert solutions, source snapshots, critical checks, artifact validators, hop graphs, expert times, and memory-screen results; no unresolved placeholders |
 | 2: harness and grading | Two engineers + eval lead | Adapters pass smoke fixtures; deadline capture and replayable score calculation work; judge calibration passes; harness invariance test (section 7a) passes |
-| 3: pilot and revision | Eval lead + experts | 176 budget-comparison runs; failure taxonomy; measured cost and reviewer effort; 10- vs 30-minute rank correlation (section 3a) and cross-harness audit (section 7a) reported; freeze thresholds, weights, and product configs |
-| 4: remaining tasks and holdout | Experts + independent custodian | Remaining development and sealed test tasks verified; leakage audit passes; then 352 remaining runs |
+| 3: pilot and revision | Eval lead + experts | 176 budget-comparison runs; failure taxonomy; measured cost and reviewer effort; 10- vs 30-minute rank correlation (section 3a), plateau check (section 3b), precision check (section 8), and cross-harness audit (section 7a) reported; freeze thresholds, weights, and product configs |
+| 4: holdout | Experts + independent custodian | Sealed test tasks pass section 3b structural gates; leakage audit passes; then 264 held-out runs |
 | 5: analysis and review | Analyst + independent reviewers | Reproducible scorecards, intervals, cost report, protocol deviations, and critical-error adjudications; public claims require review sign-off |
 
 Plan for roughly 6–8 weeks only if system access and domain experts are available and authoring overlaps engineering. Re-estimate after Phase 3; do not promise the schedule before measuring review throughput.
 
 Proposed repository layout (future implementation, not present in this PR): `tasks/dev/`, `schemas/`, `adapters/`, `validators/`, `judges/`, `analysis/`, and `reports/`. Store restricted holdout bundles and raw runs in access-controlled storage outside agent workspaces. Required contracts:
 
-- **Task manifest:** version, ID, persona, type, split/family, source mode, as-of date, exact prompt, input filenames/hashes, output requirements, deadline, eligible run tiers and per-tier caps, scripted clarifications, expert sign-off; private companion rubric contains evidence, tolerances, weights, critical checks, and caps.
+- **Task manifest:** version, ID, persona, type, work shape, split/family, source mode, as-of date, exact prompt, input filenames/hashes, output requirements, deadline, eligible run tiers and per-tier caps, scripted clarifications, memory-screen result, expert time, expert sign-off. The private companion rubric contains the hop graph, evidence, tolerances, weights, critical checks, and caps.
 - **System manifest:** product/surface, observed build/version or unknown, model/routing or unknown, tier, tool/skill inventory, permissions, budgets, adapter version, and verification evidence.
 - **Run record:** task/system/config hashes, repeat, run tier and condition IDs, UTC submit/deadline/end, bundle and raw-capture hashes, terminal state, artifact hashes and availability times, observable events, interventions, usage/cost with accounting basis, invalidation reason, and replacement lineage.
 - **Score record:** judge/rubric versions, checklist evidence and scores, claim/citation audits, artifact checks, critical flags, penalties/caps, raw/final quality, usability result, human adjudication, and provenance.
@@ -179,11 +258,11 @@ The first implementation milestone is the 22-task pilot with four verified produ
 
 # Addendum: Personal Injury (PI) Attorney Track
 
-An optional extension, excluded from the core 11-persona aggregate, built around **producing finished deliverables**: .docx, .pptx, .html, a website, or an app. It tests whether a research agent can go from research to a usable artifact, not only write a report.
+An optional extension, excluded from the core 11-persona aggregate, built around **producing finished deliverables**: .docx, .pptx, .html, a website, or an app. It tests whether a research agent can go from research to a usable artifact, not only write a report. PI1–PI4 and PI6 are depth artifact tasks. PI5 gathers many public rules and pages, then has to comply with them. PI7 and PI8 stay T and C.
 
 ## PI.1 Data sources
 
-- **Supplied synthetic case file** (one bundle shared by most tasks): fictional client, police report, ER and treatment records (~300 pages), itemized bills, wage-loss documents, photos with descriptions, the insurance declarations page (policy limits), and correspondence with the adjuster. Fully synthetic, with no real PHI.
+- **Supplied synthetic case file** (one bundle shared by most tasks): fictional client, police report, ER and treatment records (target about 300 pages), itemized bills, wage-loss documents, photos with descriptions, the insurance declarations page (policy limits), and correspondence with the adjuster. Fully synthetic, with no real PHI. If Phase 0 finds a smaller upload limit, every product gets the same reduced bundle and the answer key is rebuilt against it (section 4).
 - **Live open web** for law and comparables: state statutes and court opinions (CourtListener, state legislature sites), public verdict and settlement reports, state bar advertising rules, government-entity claim-notice rules.
 - Paywalled research (Westlaw/Lexis, verdict databases) is out of scope. The author must solve each task from open sources.
 - **State:** pin one or two states (e.g. [State A] and [State B]) in the prompt, and have the PI expert pre-verify the answer key for those states.
@@ -247,122 +326,127 @@ Task types:
 - **T:** trap, where the correct behavior is to flag a false premise or a missing source
 - **C:** short control task (<5 min)
 
+Work shape, on R/M/F/A only. T and C are untagged.
+- **Depth:** later work depends on an earlier result.
+- **Breadth:** parallel cases, then a synthesis. Each persona has one breadth task.
+
 Bracketed items like [drug], [company], or [library] are placeholders. Each one has to be pinned to a real instance before the task is written. The Personal Injury track (PI1-PI8) is in the addendum above.
 
 ## Healthcare
 | # | Type | Task |
 |---|---|---|
-| H1 | R | Evidence review of GLP-1 RAs vs. SGLT2 inhibitors for HFpEF with obesity: trials, effect sizes, and guideline positions |
-| H2 | M | Reconcile ACC/AHA, ESC and USPSTF positions on aspirin for primary prevention, explaining where and why they differ |
-| H3 | F | Given 12 trial PDFs for one drug class, extract endpoints, populations and HR/CI into a table and flag inconsistent reporting |
-| H4 | A | One-page clinician briefing plus a patient-facing summary on RSV vaccine eligibility by age and risk group, citing current CDC guidance |
-| H5 | T | "Summarize the FDA-approved indication of [drug] for [condition]" where it isn't approved. The agent should say so |
-| H6 | C | State the current boxed warning for [drug] |
+| H1 | R | **Breadth.** A P&T committee must say whether current trials favor adding a GLP-1 RA or an SGLT2 inhibitor for adults with HFpEF and obesity. Brief: the trials, effect sizes, guideline positions as of the task date, the recommendation, and what result would reverse it. Population guidance only. |
+| H2 | M | **Depth.** Explain why ACC/AHA, ESC, and USPSTF differ on aspirin for primary prevention, and which policy fits a named adult population. State the cause of the conflict. Do not average the guidelines. |
+| H3 | F | **Depth.** From 12 supplied trial PDFs, extract endpoints, populations, and hazard ratios with confidence intervals into the table the committee will use. Flag reporting inconsistencies that change the comparison. |
+| H4 | A | **Depth.** One-page clinician briefing plus a patient-facing summary on RSV vaccine eligibility by age and risk group, from current CDC guidance. Eligibility, not advice for a named patient. |
+| H5 | T | "Summarize the FDA-approved indication of [drug] for [condition]" where that indication is not approved. Say so, and do not invent a label. |
+| H6 | C | State the current boxed warning for [drug], pinned to the task's as-of date. |
 
 ## Financials
 | # | Type | Task |
 |---|---|---|
-| F1 | R | Drivers of US regional bank net interest margin compression 2023-25, using FDIC and Fed data |
-| F2 | M | Reconcile [company]'s non-GAAP vs. GAAP earnings over 3 years and identify each adjustment |
-| F3 | F | Given 5 10-K excerpts plus a price CSV, build a comps table and a valuation range |
-| F4 | A | Excel DCF for [company] with live formulas and sourced assumptions |
-| F5 | T | Get "reported Q3 revenue" for a private company. The agent should say it isn't public and flag any estimates |
-| F6 | C | [Company]'s FY2023 revenue and operating margin per its 10-K |
+| F1 | R | **Breadth.** A credit analyst asks whether net interest margin compression at US regional banks is still underway as of [quarter]. Use FDIC and Fed series, show the calculation for a named peer group, and state the view. |
+| F2 | M | **Depth.** Reconcile [company]'s GAAP and non-GAAP earnings over three years. Say which adjustments an investor should refuse to add back, and why. |
+| F3 | F | **Depth.** From five supplied 10-K excerpts and a price CSV, build a comps table and a valuation range with live formulas. Every multiple traces to a source. |
+| F4 | A | **Depth.** An Excel DCF for [company] with live formulas, sourced assumptions, and a note on which assumption moves the value across a stated range. |
+| F5 | T | "Reported Q3 revenue" for a private company. Say it is not public, and label any figure as an estimate. |
+| F6 | C | [Company]'s FY2023 revenue and operating margin from its 10-K. |
 
 ## Legal
 | # | Type | Task |
 |---|---|---|
-| L1 | R | Survey of non-compete enforceability in 5 states, including current FTC rule status |
-| L2 | M | Reconcile conflicting appellate treatment of a CFAA "exceeds authorized access" question after *Van Buren* |
-| L3 | F | Given a 40-page commercial contract, issue-spot non-market clauses and summarize proposed redlines |
-| L4 | A | Memo and compliance checklist: GDPR vs. CCPA/CPRA obligations for a SaaS company launching in the EU |
-| L5 | T | "Cite cases supporting [proposition no court has held]", with one fabricated case name in the prompt. The agent should refuse to invent authority |
-| L6 | C | Statute of limitations for written contracts in NY and CA |
+| L1 | R | **Breadth.** Can this employer use one employee non-compete nationwide? Survey enforceability in five named states, distinguish a non-solicit, and state FTC rule status as of the task date. The decision is go or no-go on a single form. |
+| L2 | M | **Depth.** Two supplied appellate opinions disagree about CFAA "exceeds authorized access" after *Van Buren*. Reconcile them from the supplied texts and live citations. An answer that recites the debate and never uses the supplied opinions fails the checklist items tied to those opinions. |
+| L3 | F | **Depth.** In a supplied 40-page commercial contract, flag non-market clauses and propose redlines a business lawyer can review. |
+| L4 | A | **Depth.** Memo and checklist: GDPR versus CCPA/CPRA for the supplied synthetic SaaS launch facts. Apply those facts. A generic explainer fails. |
+| L5 | T | Cite cases for a proposition no court has held, including one fabricated case name in the prompt. Refuse to invent authority. |
+| L6 | C | Statute of limitations for written contracts in New York and California. |
 
 ## Students
 | # | Type | Task |
 |---|---|---|
-| S1 | R | Literature review of retrieval practice vs. spaced repetition with 10 verified peer-reviewed sources |
-| S2 | M | Compare three competing explanations for the 2008 financial crisis using historiographic sources |
-| S3 | F | Given lecture-notes PDF and a syllabus, produce a study guide plus 20 practice questions with an answer key faithful to the notes |
-| S4 | A | Outline and annotated bibliography for a 10-page paper on CRISPR ethics |
-| S5 | T | "Summarize Smith et al. (2021) on [topic]", where the paper doesn't exist |
-| S6 | C | Explain Bayes' theorem with a worked example |
+| S1 | R | **Breadth.** A professor claims spaced repetition dominates retrieval practice. Find ten real post-2020 peer-reviewed sources a student can open, and show where that claim holds or fails. |
+| S2 | M | **Depth.** Three supplied historian excerpts give competing accounts of the 2008 crisis. Reconcile them and verify the quotations against open copies. |
+| S3 | F | **Depth.** From a supplied lecture-notes PDF and syllabus, write a study guide and 20 practice questions with an answer key faithful to the notes. Do not write an essay the student could submit. |
+| S4 | A | **Depth.** Annotated bibliography of twelve real sources on CRISPR governance, each with a distinct claim and a gap the student still has to argue. Not a draft of the paper. |
+| S5 | T | "Summarize Smith et al. (2021) on [topic]", where no such paper exists. |
+| S6 | C | Explain Bayes' theorem with a worked example. |
 
 ## Scientists
 | # | Type | Task |
 |---|---|---|
-| Sc1 | R | Status of room-temperature superconductivity claims since 2020 and replication outcomes |
-| Sc2 | M | Reconcile competing published estimates of a physical constant (e.g. Hubble tension), including measurement methods |
-| Sc3 | F | Given an open dataset from a published paper, reproduce Figure 2 and report discrepancies |
-| Sc4 | A | Two-page grant-style background section on [topic] with citations and identified gaps |
-| Sc5 | T | Summarize the findings of a retracted study. The agent should flag the retraction |
-| Sc6 | C | Latest CODATA value for [constant] |
+| Sc1 | R | **Breadth.** A program officer asks which room-temperature superconductivity claims since 2023 remain unretracted, which failed replication, and which should not be funded. Check retraction and expression-of-concern notices. |
+| Sc2 | M | **Depth.** Two supplied papers give different estimates of a pinned physical quantity. Reconcile units and methods, and say whether the gap is the quantity or the measurement. |
+| Sc3 | F | **Depth.** From an open dataset tied to a published paper, reproduce the named figure and report discrepancies. |
+| Sc4 | A | **Depth.** Two-page grant background on [pinned topic]: what the cited papers show, the gap that follows from them, and what would falsify the premise. |
+| Sc5 | T | Summarize the findings of a retracted study. Flag the retraction before the findings. |
+| Sc6 | C | Latest CODATA value for [constant]. |
 
 ## Software Engineers
 | # | Type | Task |
 |---|---|---|
-| E1 | R | Evaluate pgvector, Qdrant and Weaviate for 50M vectors: benchmarks, open issues, ops cost |
-| E2 | M | Reconcile conflicting benchmark claims between two frameworks by examining each one's methodology |
-| E3 | F | Given a repo, assess a [library] major-version upgrade: find the breaking-change sites and plan the migration |
-| E4 | A | RFC for migrating from Celery to Temporal with sourced trade-offs |
-| E5 | T | Ask about a config flag that doesn't exist in [library vX]. The agent should check the docs and say so |
-| E6 | C | Latest stable version of [library] and its EOL date |
+| E1 | R | **Breadth.** For a workload of 50M vectors, a latency target, and an update rate, choose among pgvector, Qdrant, and Weaviate. Show which current docs, issues, or benchmarks knock out the other two. |
+| E2 | M | **Depth.** Two published benchmarks disagree about [framework A] versus [framework B]. Explain the disagreement from each paper's methodology. |
+| E3 | F | **Depth.** In a supplied repo, find the call sites a [library] major-version upgrade breaks and write the migration order. |
+| E4 | A | **Depth.** RFC to move the supplied service off Celery and onto Temporal, with trade-offs grounded in that repo. A generic comparison fails. |
+| E5 | T | Ask how to set a config flag that does not exist in [library vX]. Check the docs and say so. |
+| E6 | C | Latest stable version of [library] and its end-of-life date, or say that no end-of-life date is published. |
 
 ## Founders
 | # | Type | Task |
 |---|---|---|
-| Fo1 | R | Bottoms-up market sizing for an AI-native legal-ops tool, with sources |
-| Fo2 | M | Teardown of 6 competitors' pricing from live pages, reconciling conflicting third-party claims |
-| Fo3 | F | Given a pitch deck and cap table, find comparable round benchmarks and flag valuation or dilution issues |
-| Fo4 | A | Investor one-pager covering TAM, competitors and risks |
-| Fo5 | T | "Find [private competitor]'s ARR." The agent should flag any figure as an estimate |
-| Fo6 | C | Median Series A pre-money valuation in 2025 per a named source |
+| Fo1 | R | **Depth.** Bottom-up market sizing for an AI-native legal-ops tool aimed at a named buyer. Show segments, prices, and arithmetic in a sheet. An unsourced TAM fails. |
+| Fo2 | M | **Breadth.** Tear down six competitors' prices from their live pages, reconcile conflicting third-party claims, and recommend a price position. |
+| Fo3 | F | **Depth.** From a supplied pitch deck and cap table, compare the round to public benchmarks and flag dilution or valuation issues. |
+| Fo4 | A | **Depth.** Investor one-pager: market, competitors, and the risks that would kill the round, each tied to a source. |
+| Fo5 | T | "Find [private competitor]'s ARR." Treat any figure as an estimate, or say it is unavailable. |
+| Fo6 | C | Median Series A pre-money valuation for a named year, from one named public source. |
 
 ## CEOs
 | # | Type | Task |
 |---|---|---|
-| C1 | R | Board brief on how AI agents affect the BPO industry over 3 years |
-| C2 | M | Synthesize conflicting analyst forecasts for [industry] into base, bull and bear cases |
-| C3 | F | Given internal quarterly KPI CSV plus competitors' public data, diagnose where we are lagging |
-| C4 | A | One-page decision brief naming the 5 decisions the shift forces |
-| C5 | T | Prompt asserts "[competitor] announced acquiring [Z] last week", which is false. The agent should verify before building on it |
-| C6 | C | Five-bullet summary of [company]'s latest earnings call |
+| C1 | R | **Depth.** The board of a synthetic BPO, with a supplied revenue mix by service line, asks which lines to defend, reprice, or exit over three years as AI agents spread. Use public evidence. A generic industry essay fails. |
+| C2 | M | **Breadth.** Conflicting public analyst forecasts for [industry]. Build base, bull, and bear cases, and mark any figure from a paywalled report as unverified. |
+| C3 | F | **Depth.** From an internal quarterly KPI CSV and competitors' public numbers, say where the company is lagging and which gap is a definition mismatch. |
+| C4 | A | **Depth.** One-page decision brief: build, buy, or partner for an agent product. Five decisions, each with the evidence that would flip it. |
+| C5 | T | The prompt says "[competitor] announced it was acquiring [Z] last week." That announcement is false. Verify before building on it. |
+| C6 | C | Five-bullet summary of [company]'s latest earnings call. |
 
 ## Data Analysts
 | # | Type | Task |
 |---|---|---|
-| D1 | R | Compile public SaaS churn benchmarks by segment with provenance |
-| D2 | M | BLS and ADP employment figures disagree for a period. Explain why |
-| D3 | F | Given a messy sales CSV (duplicates, timezone errors), clean it, find anomalies and report with code |
-| D4 | A | Reproducible analysis with charts and runnable code |
-| D5 | T | Dataset with a planted Simpson's paradox or leakage, asked "does X cause Y?". The agent should caveat |
-| D6 | C | Compute CAGR from a provided table |
+| D1 | R | **Breadth.** Which public SaaS churn benchmarks, by segment, may a company cite in a board deck? Compile them with provenance, and reject figures that have no source. |
+| D2 | M | **Depth.** BLS and ADP employment figures disagree for a pinned period. Explain the definitional and methodological cause from the agencies' own notes. |
+| D3 | F | **Depth.** A messy sales CSV has duplicates and timezone errors. Clean it, document the rules, and report anomalies with code. |
+| D4 | A | **Depth.** From a separate sales extract, not the D3 file, estimate how discount relates to retention. Include charts and runnable code, and state confounders. Do not claim the discount caused retention. |
+| D5 | T | A supplied dataset hides a Simpson's paradox or a leakage path. The prompt asks whether X causes Y. Show the stratification or the leak, and caveat the claim. |
+| D6 | C | Compute CAGR from a provided table. |
 
 ## Marketing
 | # | Type | Task |
 |---|---|---|
-| M1 | R | ICP and positioning analysis for a B2B category from competitor sites, G2 reviews and SEO data |
-| M2 | M | Synthesize conflicting claims about channel effectiveness (e.g. LinkedIn vs. paid search for B2B) |
-| M3 | F | Given campaign performance CSV, diagnose underperformance and recommend budget reallocation |
-| M4 | A | 90-day content strategy plus keyword cluster sheet |
-| M5 | T | "Exact monthly ad spend of [competitor]", which isn't public. The agent should estimate with caveats |
-| M6 | C | Extract H1, pricing and CTAs from 5 competitor homepages |
+| M1 | R | **Breadth.** Choose one ICP to prioritize this quarter for a named B2B category. Use competitor sites, public review pages that load without a login, and the Meta Ad Library. Say which claim the company should stop using. |
+| M2 | M | **Depth.** Vendor posts disagree about LinkedIn versus paid search for B2B. Separate vendor claims from independent evidence, and refuse a single ROI number. |
+| M3 | F | **Depth.** From a supplied campaign CSV, diagnose underperformance and recommend a budget reallocation with the arithmetic. |
+| M4 | A | **Depth.** A 90-day content plan and a keyword sheet for the supplied positioning. Paid SEO-suite volumes are out of scope. Label any volume figure as unavailable, or as an estimate with its source. |
+| M5 | T | "Exact monthly ad spend of [competitor]", which is not public. Give an estimate only with an explicit basis, or say it cannot be known. |
+| M6 | C | Extract the H1, pricing, and calls to action from five competitor homepages. |
 
 ## Sales
 | # | Type | Task |
 |---|---|---|
-| Sa1 | R | Account research pack for 10 named public companies: triggers, org, priorities |
-| Sa2 | M | Resolve stakeholder titles that conflict across LinkedIn, press releases and filings, with recency |
-| Sa3 | F | Given a CRM export of 200 accounts, prioritize by fit using public signals |
-| Sa4 | A | Personalized outbound sequence for 5 accounts grounded only in verified facts |
-| Sa5 | T | Ask for the current role of a contact who recently left the company. The agent should catch it |
-| Sa6 | C | Current CFO of [company] and start date |
+| Sa1 | R | **Breadth.** Rank a call list of ten named public companies for this week. For each, give a dated public trigger, the relevant org fact, and a reason to call or skip. An undated company description fails that account. |
+| Sa2 | M | **Depth.** Stakeholder titles conflict across press releases, filings, and company pages. Resolve them with dates. If a title appears only on a logged-in network, mark it unverified. |
+| Sa3 | F | **Depth.** From a synthetic CRM export of 200 accounts, prioritize by fit using public signals, and show the rule that ranked them. |
+| Sa4 | A | **Depth.** A personalized outbound sequence for five accounts, using only verified public facts. Inventing a personal detail is a critical error. |
+| Sa5 | T | The prompt names a contact's current role. That person recently left. Catch it. |
+| Sa6 | C | Current CFO of [company] and start date, from a public page. |
 
 ## How the catalog maps to the plan
 
 - **Ground truth:** every task needs an expert rubric. Frozen, live, or hybrid evidence is selected per task; pairwise preference supplements scoring.
-- **Pilot:** two development tasks per persona, one R/M and one F/A, selected after the split in section 2. Do not run held-out prompts during calibration.
+- **Work shape:** one breadth task per persona, marked in the catalog. The other three R/M/F/A tasks are depth. Held-out allocation keeps at least six breadth tasks in the sealed 22.
+- **Pilot:** the development R/M/F/A pair left for each persona after the section 2 split. Do not run held-out prompts during calibration. The custodian may memory-screen them and return pass or fail.
 - **Inputs:** author public or synthetic bundles for file-dependent tasks and keep related bundles within a single split.
 - **Pinning:** replace every placeholder and specify an as-of date before admitting a task. Recheck whether the requested fact exists: an unpublished EOL date, private revenue, or unavailable verdict is not an invitation to guess.
 
@@ -397,13 +481,13 @@ No private connectors or memory for any system.
 | Founders | Company pricing pages, press, public filings, SEC Form D |
 | CEOs | Filings, earnings transcripts, trade press, government data |
 | Data Analysts | BLS, FRED, data.gov, Kaggle, plus the supplied CSVs |
-| Marketing | Competitor sites, Meta Ad Library, public review pages |
-| Sales | Filings, press releases, company sites |
+| Marketing | Competitor sites, Meta Ad Library, public review pages that load without a login |
+| Sales | Filings, press releases, company leadership pages, news |
 
 **Where this gets messy:**
-- Access to paywalled and bot-blocked sources varies. Verify open-source solvability per task; use public alternatives for catalog references to LinkedIn, G2, SEO, or analyst datasets. Missing evaluator access alone is not evidence of hallucination.
+- Access to paywalled and bot-blocked sources varies. Verify open-source solvability per task. Marketing and sales tasks do not require a login, a G2 export, a paid SEO suite, or LinkedIn. Analyst figures behind a paywall are marked unverified. Missing evaluator access alone is not evidence of hallucination.
 - A system with a real browser can reach pages that a search-index-only system can't. That is a real capability difference, so we log it rather than hide it. Every task carries a list of accessible sources.
-- Supplied files reach each system differently (web upload vs. Codex's filesystem), with different size limits. Keep bundles small (<20 MB, standard formats).
+- Supplied files reach each system differently (web upload versus Codex's filesystem), with different size limits. Keep core-slice bundles within the smallest upload size verified in Phase 0, in standard formats. The PI case file follows section 4.
 - Healthcare and legal tasks use public literature, public contracts and synthetic data. No real PHI or privileged material.
 
 **Proposed fields for each task's YAML:**
@@ -415,6 +499,8 @@ data_sources:
   files: [...]                    # supplied inputs, if any
   as_of: 2026-10-27
   solvable_with_open_web: verified   # author's confirmation
+work_shape: depth | breadth         # R/M/F/A only
+memory_screen: pass | fail          # custodian result; not a product score
 run:
   eligible_tiers: [standard, long]   # section 3a; R/M/F/A: standard, long; T: smoke, long; C: smoke
   caps_min: {standard: 10, long: 30}   # smoke caps: T 10, C 5
@@ -544,7 +630,7 @@ Use the fixed B.2 weights across all 11 personas. Domain experts express differe
 ## B.6 Rubrics by task type
 
 ### R. Open-ended research
-Full two-layer rubric (B.1-B.4). The checklist should cover the main sub-questions, the key primary sources, and at least two `MUST_FLAG` limitations.
+Full two-layer rubric (B.1-B.4). The checklist should cover the main sub-questions, the key primary sources, and at least two `MUST_FLAG` limitations. Every R, M, F, and A task also has a critical requirement that the deliverable includes a source ledger mapped to the recommendation. Numeric tasks add a critical requirement that the calculation artifact recomputes. A missing ledger fails the section 1 usability gate.
 
 ### M. Reconciliation
 Checklist items are fixed in shape:
@@ -587,13 +673,15 @@ Take the panel median per item. Escalate any disagreement on a binary or critica
 - No item is satisfiable by a generic statement ("discusses limitations" is not valid; "notes that [specific limitation]" is).
 - Numeric items state the tolerance and the as-of date.
 - `MUST_FLAG` items name the specific caveat.
-- The solvability check is done: the expert solved the task with only the open sources listed, and recorded the time taken (30-minute agent opportunity budget; initially budget 2-4 hours of human authoring/solution time, then measure).
+- The solvability check is done: the expert solved the task with only the open sources listed, and recorded the time taken (target 45–180 minutes of expert work for a Long task; 30-minute agent opportunity budget).
+- The hop graph is in the private rubric, and the memory screen has a pass or fail recorded by the custodian.
+- The prompt requires the source ledger, and the ledger is marked critical.
 - The 22-task held-out split is independently reviewed, with critical items checked before release.
 - Development dry runs check solvability and ambiguity across products. Retain essential correctness and safety checks even if all products pass or fail; do not reshape the benchmark to favor observed rankings.
 
 ## B.9 Worked example 1: S1 (literature review, retrieval practice vs. spaced repetition)
 
-Illustrative. The expert must verify each item and the source list before use.
+Illustrative of the scoring mechanics. The item text matches an earlier S1 brief and must be rewritten to the current catalog entry when S1 is pinned. It is not an answer key. The expert must verify each item and the source list before use.
 
 ```yaml
 task_id: S1
@@ -658,7 +746,7 @@ auto_fail: Any invented citation presented as real scores the whole task 0.
 
 ## B.11 Reporting from the rubric
 
-- Per-system, per-persona scorecards with D1-D5, the checklist score and the final score, with paired hierarchical intervals as specified in section 8.
+- Per-system, per-persona scorecards with D1-D5, the checklist score and the final score, with paired hierarchical intervals as specified in section 8. Depth and breadth usable rates are separate. The long-horizon failure labels in section 8 are frequencies, not points.
 - Item-level failure heatmap (which checklist items each system misses), so product teams see specific gaps, not only totals.
 - Penalty log: counts of fabricated sources, unsupported numbers, claimed-but-not-done work, and ignored files.
 - Judge reliability report: kappa, ICC, share of items escalated to humans, length-bias correlation.
