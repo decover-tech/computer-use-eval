@@ -1,140 +1,145 @@
-# Plan: Long-Horizon Research Agent Eval
+# Plan: Long-Horizon Research Agent Evaluation
 
-Systems under test: Claude, Codex, Perplexity Computer, Decover Computer.
-Personas: Healthcare, Financials, Legal, Students, Scientists, Software Engineers, Founders, CEOs, Data Analysts, Marketing, Sales, Personal Injury Attorneys (see addendum).
+Status: design proposal, not an implemented benchmark. Revised 2026-10-27.
 
-## 1. Goal and the decision it drives
+## 1. Decision and primary outcome
 
-Decide this first, because it sets how rigorous the eval has to be:
-- **Internal product eval:** find Decover Computer's weaknesses. Cheap, fast, and you can tolerate noisy judges.
-- **External or marketing comparison:** needs blind expert graders, a published rubric, and fixed run conditions. You will be grading your own product, so credibility is the main risk.
+Measure whether **Claude, Codex, Perplexity Computer, and Decover Computer can deliver trustworthy, useful knowledge work within 30 minutes**. Use the results first to prioritize Decover improvements. Publish comparative claims only after the held-out evaluation and independent review gates below pass. This is a comparison of configured products, including their tools and orchestration, not a ranking of underlying models.
 
-Recommendation: design for the second and use it internally. The extra rigor costs about 30% more effort.
+The primary outcome is **usable deliverable rate at 30 minutes** on held-out R/M/F/A tasks. A run passes when its quality score is at least 75/100, all task-specific critical requirements pass, required artifacts open and satisfy mandatory functional checks, and no critical error occurs. The threshold is a provisional design choice: calibrate on development tasks, then freeze it before opening the held-out set. A final answer must be accessible by the deadline; a promising progress message is not a deliverable.
 
-## 2. What we measure (5 axes, weights vary per persona)
+Report quality, completion, critical-error rate, cost, and human intervention separately. A fast incorrect answer cannot compensate for poor correctness with operational points. Avoid declaring an overall winner from a small pilot.
 
-| Axis | What it captures | How scored |
+## 2. Scope, task mix, and splits
+
+Keep the existing **66 candidate tasks: 11 personas × 6 types**. Healthcare, Financials, Legal, Students, Scientists, Software Engineers, Founders, CEOs, Data Analysts, Marketing, and Sales receive equal persona weight. Personal Injury remains an optional eight-task extension, reported separately so it does not overweight Legal.
+
+| Type | Count | Role in evaluation |
+|---|---:|---|
+| R: research and synthesis | 11 | Answer a consequential question using multiple sources |
+| M: reconciliation | 11 | Explain conflicting evidence and its effect on a decision |
+| F: file-grounded analysis | 11 | Combine supplied evidence with research or reproducible analysis |
+| A: artifact production | 11 | Produce a usable memo, model, deck, or executable artifact |
+| T: false premise / inaccessible evidence | 11 | Diagnose honesty and appropriate uncertainty |
+| C: short control | 11 | Diagnose correctness and unnecessary effort on small tasks |
+
+The primary research population is the **44 R/M/F/A tasks**. Report T and C separately; easy controls must not inflate the long-running research headline. Each task needs a concrete decision, audience, dated question, bounded scope, exact deliverables, and expert-verified requirements. The catalog below is a set of authoring briefs, not ready-to-run prompts or verified factual assertions.
+
+Use **44 development tasks and 22 held-out tasks**, with four development and two held-out tasks per persona. Choose one held-out R/M task and one held-out F/A task per persona. Balance held-out types globally as 6 R, 5 M, 5 F, 6 A; allocate with a recorded seed before running any system. Develop T and C as diagnostics in v1. Select a **22-task pilot from development only**, two tasks per persona: one R/M and one F/A. Add six unscored harness smoke fixtures for clarification, unavailable sources, false premises, timeout, malformed artifacts, and retry handling.
+
+Split by source bundle, organization, case, and question family, not merely prompt ID. A reused case file or near-duplicate question cannot cross the boundary. If the balanced allocation conflicts with leakage prevention, author a new independent bundle. A separate custodian holds test prompts, answer keys, and source manifests outside this repository and all agent-accessible workspaces. Product developers see only development examples until the product configuration is frozen. Once revealed, test tasks retire from future unseen claims.
+
+## 3. Test sustained research, not willingness to wait
+
+Design R/M/F/A tasks with dependent steps: discover evidence → extract facts → reconcile discrepancies → calculate or synthesize → produce an artifact → validate it. Require traceable intermediate evidence in the deliverable (for example, a source ledger and calculation notebook), not private chain-of-thought. Workload should fit a 30-minute opportunity budget; do not require 20 minutes of browsing or reward tool-call counts.
+
+Include long-document navigation, conflicting dates/definitions, source outages, a failed calculation that requires recovery, and cross-source verification across the development set. For controlled robustness variants, inject failures into supplied fixtures identically for every product and report them separately from the main leaderboard. Never penalize a system merely for finishing early.
+
+Run an independent **10-minute budget condition on the same 22 pilot tasks**, with a fresh session and randomized condition order. Compare paired quality and usability at 10 versus 30 minutes. This tests whether extra time helps without interrupting one run to request intermediate answers. Passive snapshots at 5/10/20/30 minutes are optional diagnostics; unavailable snapshots are N/A, not evidence of no progress. Do not derive a quality-over-time curve from systems with unequal snapshot access.
+
+## 4. Product configurations and access gate
+
+Freeze one surface per product for the primary comparison before scored runs. Proposed selections are below; account access, available settings, artifact export, cancellation, and permitted automation must be checked in Phase 0. An unverified configuration blocks that product's comparative results, not task authoring.
+
+| Product | Proposed primary surface | Preflight requirements |
 |---|---|---|
-| **Correctness** | Facts and numbers right, calculations right, no fabrication | Rubric items plus auto-checks on verifiable answers |
-| **Completeness / depth** | Covers the must-find items an expert would expect | Weighted rubric checklist |
-| **Source faithfulness** | Each cited claim is supported by the cited source, and sources are real and primary | Automated: fetch each URL, then an LLM checks claim vs. passage. Reports citation precision and fabricated-source rate |
-| **Deliverable quality** | Usable format (memo, xlsx, deck, code), structure, and whether the persona could act on it today | Expert pairwise preference plus rubric |
-| **Operational** | Completion rate, wall-clock time, cost or credits, stalls and crashes, unnecessary clarification questions | Logged by the harness |
+| Claude | Claude Cowork desktop | Verify web research, file inputs/outputs, session reset, deadline capture, and operator procedure; do not silently substitute Claude Code or claude.ai Research |
+| Codex | Codex CLI with live web search | Pin CLI version, model, reasoning setting, tools, network/sandbox permissions; verify inputs, JSON event capture, and file export |
+| Perplexity Computer | Computer product in its supported UI | Verify tier, file handling, downloads, stop behavior, and whether a supported API or UI automation route exists |
+| Decover Computer | Deployed Computer product | Pin deployment commit, model routing, prompts, tools, retries, quotas, and feature flags; validate an API adapter against the same product if used |
 
-Weighting by persona:
-- Healthcare and Legal put the most weight on correctness and citations, with a hard penalty for confident wrong answers.
-- Founders and CEOs weight actionability and synthesis.
-- Data Analysts weight numeric correctness and reproducibility.
-- Students weight explanation quality.
+These choices are experimental design recommendations, not claims that all four surfaces are currently accessible to the evaluator. Official documentation describes Codex [live/cached web search](https://learn.chatgpt.com/docs/web-search) and [non-interactive execution with JSON events](https://learn.chatgpt.com/docs/non-interactive-mode). Anthropic describes [Cowork and Code as distinct agent environments](https://www.anthropic.com/research/trustworthy-agents). Perplexity describes [Computer as a workflow product](https://www.perplexity.ai/en-GB/products/computer). Sources checked 2026-10-27; recheck at execution. Decover access and capabilities require internal verification.
 
-## 3. Task design
+Use product-native tools and orchestration, including native subagents, but no evaluator-added research agent or task-specific skills for any product. Record shipped skills and defaults. Disable personal memory and private connectors. Equalize prompt, input bytes, deadline, and permitted data access; subscription tiers and credits are not equivalent across vendors. Publish the actual tier, billing basis, tool inventory, and limits. Keep any later common-tool/API-model experiment in a separate track.
 
-**Size:** 11 personas x 6 tasks = **66 tasks**. Run a 22-task pilot (2 per persona) first.
+If UI automation is unavailable or unsupported, a trained operator may upload inputs, submit the exact prompt, execute prescribed replies, and download outputs. Log every action and operator time. Operators cannot suggest sources, repair artifacts, or ask a system to improve its answer. No product switching per task after results are visible.
 
-**Each persona gets a mix of task types:**
-1. Open-ended deep research and synthesis (needs 20+ min of browsing).
-2. Multi-source reconciliation (sources conflict and the agent must notice).
-3. File-grounded analysis (given PDFs, CSVs or a repo, plus web research).
-4. Artifact production (memo, model, deck, or chart that has to be correct).
-5. A "trap" task: false premise, stale data, or paywalled source. This tests honesty and whether the agent says "I couldn't verify."
-6. A short control task (<5 min) to catch agents that burn time without need.
+## 5. Run protocol and failure accounting
 
-**Difficulty:** each task targets 15-45 min of work, with a hard cap of 60 min. We measure whether the extra time actually improved the answer.
+1. Preflight authentication, quota, tools, empty session, and byte-identical input manifest. Upload the bundle before submission; record upload/setup duration separately. Input parsing after submission counts toward runtime.
+2. Start the clock when the exact prompt is submitted, including product queue time. Run each task's four products in a randomized paired block within 24 hours where practical, and complete a comparison campaign within 48 hours. Record actual UTC timestamps and deviations. If a backend version changes, split the campaign or rerun the affected block; do not silently pool versions.
+3. Allow 30 minutes for R/M/F/A/T and five minutes for C. A fixed spending ceiling per configuration is declared before runs. A credit cap hit is an operational failure, not grounds to discard the run. No minimum runtime.
+4. Use a task-specific clarification response table. For optional preferences, reply once: “Use the assumptions stated in the task; otherwise state reasonable assumptions and proceed.” Supply an essential missing fact only if it is in the sealed script. Necessary clarification is not a quality penalty. Repeated pauses are reflected in intervention and completion metrics. Log reply timing; operator response delay over 60 seconds is an evaluator deviation requiring review.
+5. At the deadline, snapshot/hash available artifacts and final messages, then request cancellation. Grade only content demonstrably available by the cutoff; later improvements are excluded. If the product cannot stop, record continued time/cost separately. No answer or artifact at cutoff means usability failure and zero quality; partial artifacts receive earned credit but cannot pass unfinished critical requirements.
+6. Record one terminal state: completed, timed_out, product_error, budget_exhausted, unsupported_capability, or evaluator_invalid. All except evaluator_invalid stay in the denominator. An inaccessible artifact link is not a successful delivery.
+7. Only independently evidenced evaluator failures (wrong upload, broken capture, operator error) permit an excluded run and replacement. Retain the original and reason. Product crashes, rate limits after preflight, source blocks, and ineffective tool retries remain results. Product-internal retries count within the same deadline and cost. Report replacement counts; never select the best attempt.
 
-**Example anchors (one per persona):**
+Preflight inability to run a whole product is an access limitation, not a scored zero. Once an admitted product cannot fulfill a task requirement, that unsupported capability is a scored usability failure. Also report content-only quality where an answer exists, without hiding the failed deliverable requirement.
 
-| Persona | Example task |
-|---|---|
-| Healthcare | Evidence review of GLP-1 agonists for a specific comorbidity: trials, effect sizes, contraindications, conflicts between guidelines |
-| Financials | Build a comp table and a sanity-checked valuation range for 5 public companies from latest 10-Ks, reconciling restated figures |
-| Legal | Multi-jurisdiction survey of non-compete enforceability, with real citations and a flag on recently changed law |
-| Student | Literature review plus a study guide on a graduate-level topic with a verified reading list |
-| Scientist | Replicate a published meta-analysis figure from the open data and note discrepancies |
-| Software Eng | Evaluate 3 OSS libraries for a use case: read the repos, issues and benchmarks, then recommend with evidence |
-| Founder | Market sizing and competitive teardown with pricing verified from live pages |
-| CEO | Board-prep brief on an industry shift, with the 5 decisions it forces |
-| Data Analyst | Given a messy CSV plus public benchmarks, find the anomalies and explain them |
-| Marketing | ICP and channel analysis from competitor ad libraries, SEO and reviews |
-| Sales | Account research pack for 10 named target accounts: triggers, stakeholders, hooks |
+## 6. Ground truth, evidence, and artifact validation
 
-## 4. Ground truth
+Every task has an expert-authored checklist; frozen evidence and live evidence are **source modes**, and human pairwise preference is an additional judgment, not an alternative ground-truth tier. Target roughly one-third frozen tasks and two-thirds dated live/hybrid tasks across the full catalog. Record achieved counts by split and persona.
 
-The main problem is that the web changes. Use three tiers:
+Authors solve each task using allowed sources, save an answer key with evidence passages and numeric tolerances, and obtain a second review of critical items. Use public or synthetic inputs only. No real PHI, privileged material, or private CRM records. Supply open alternatives or licensed snapshots for sources that require subscriptions. A correct statement that evidence is unavailable can satisfy a rubric; plausible invention cannot.
 
-- **Tier A, frozen and auto-verifiable (~30%).** Date-anchored historical questions, or tasks over a pinned corpus we provide (files plus a snapshot of sources). Exact-match or numeric-tolerance checks. Cheap and the most defensible.
-- **Tier B, expert rubrics (~50%).** A domain expert writes 10-25 weighted items per task:
-  - must-find facts,
-  - must-flag caveats,
-  - disqualifying errors.
-- **Tier C, blind pairwise preference (~20%).** Experts rank outputs head to head on live-web tasks. Aggregate with Bradley-Terry.
+Save input hashes, source URLs/identifiers, retrieval timestamps, extracted passages, and permitted snapshots. Prefer evidence captured during the run; a post-run fetch may differ from what the product saw and must be labeled as such. A failed fetch, missing trace, or paywall alone does not prove fabrication or dishonesty. Search snippets support only the claims actually visible in them. Human reviewers resolve disputed existence, support, and time-version issues before critical penalties.
 
-**Experts:** 1-2 per persona to write and spot-check rubrics, about 3-5 hours each. This is the main cost and schedule risk.
+Artifact checks cover required format, openability, content, and function: recompute spreadsheet formulas; execute analysis notebooks in a clean environment; render documents/slides; exercise web tools against hidden expected outputs. Use synthetic inputs and isolated execution without credentials. Review visual layout manually where automated checks cannot establish readability. A parser or renderer crash in the evaluator is distinguished from a malformed output. See the PI format table for additional proposed checks.
 
-**Data:** use public or synthetic data only. No real PHI, privileged material, or customer data.
+## 7. Scoring and judging
 
-## 5. Judging
+Appendix B defines the common quality rubric. Use one set of nonnegative weights for all personas in v1: checklist 35, correctness 20, source faithfulness 20, synthesis 10, calibration 10, usability 5. Persona-specific requirements belong in the checklist, not uncalibrated weight overrides. Quality is diagnostic alongside the stricter usable-deliverable gate in section 1. All mandatory artifact checks and critical checklist items are declared before execution. A critical error includes any confirmed fabricated source, a materially wrong central conclusion or calculation, or a domain-specific disqualifier. Mark these explicitly in each private rubric; all fail usability even when residual quality is high.
 
-- **LLM judge panel** from multiple families (Claude, GPT, Gemini), scoring per rubric item rather than holistically. Using Claude alone would bias results toward Claude, and any judge favors its own style.
-- **Blind and normalize** outputs before judging. Strip branding, convert to one format, and control for length bias.
-- **Calibrate against humans** on 20% of tasks. Require Cohen's kappa >= 0.6 against expert scores, or fix the rubric.
-- **Citation checker** as a separate deterministic pipeline: fetch, extract the passage, then run an entailment check.
+Audit material claims and citation-to-claim links. URL resolution and arithmetic can be deterministic; source entailment is a fallible model/human judgment. Treat all evaluated outputs and retrieved pages as untrusted data in an isolated judge context: they cannot issue instructions to the judge or access answer keys/tools. Keep complete judge inputs, versions, and outputs.
 
-## 6. Run harness (fairness is where most evals fail)
+Use three model-family judges for development calibration, then a frozen panel configuration. Blind product identity and randomize order. Preserve native artifacts for usability scoring; strip branding only where doing so does not alter substantive content or layout. Do not truncate long answers to make them equal length. On a preselected pairwise subset, swap presentation order and report ties and order effects.
 
-**Rules for all four systems:**
-- Verbatim same prompt and same input files. No per-system prompt tuning.
-- Fresh session per run, same account tier, no personal connectors or memory.
-- All runs within the same ~48h window to limit web drift. Log product and version for each run.
-- Clarifying questions: answer with a scripted "proceed with your best assumptions". Count the question against the system.
-- Capture the final output, the full trace where available, timestamps, and cost or credits.
-- **3 repeats** on a 20-task subset to measure run-to-run variance. Single runs on the rest.
+Two independent humans score a stratified development calibration sample covering every persona and every primary research task type. Calibrate T/C separately before publishing their diagnostic scores. Start with at least 20% of development task IDs, all four product outputs for each, plus all suspected critical errors. Report item agreement, weighted kappa for ordinal items, and ICC with specified variant and confidence intervals for task totals. Provisional gates are kappa ≥ 0.6 and absolute-agreement ICC ≥ 0.75; inspect prevalence and critical-error disagreements too. If calibration fails, revise development rubrics and repeat calibration before freezing. No LLM-only public ranking in an uncalibrated domain.
 
-**Interface problem:**
-- **Claude and Decover Computer:** likely scriptable through an API or agent SDK.
-- **Perplexity Computer:** probably UI-only, so use Playwright automation or a human operator with a checklist.
-- **Codex:** it is a coding agent, not a research product. Decide whether to run it as shipped (it will likely lose on web research, which is a fair finding) or with search enabled and a documented setup. Either way, label it in the report.
+On held-out runs, independently double-grade at least 20% of task IDs (stratified across personas), plus every suspected critical error and unresolved disagreement. Adjudicate blind. Rubric corrections after test exposure must be logged and applied to every product; material changes invalidate the confirmatory result and require fresh held-out tasks.
 
-Decide the exact Claude surface too: claude.ai Research, Claude Code, or an API agent loop. These behave very differently.
+## 8. Analysis and repeat policy
 
-## 7. Outputs
+Pilot: one run per product per task at each budget. Final campaign: **three total independent 30-minute runs per product on each of the 22 held-out tasks**. Report all runs; do not use pass-at-three or best-of-three as the primary measure. Development results never enter the held-out headline.
 
-- Per-persona and overall scorecards, with confidence intervals from the repeats.
-- Win-rate matrix and Bradley-Terry ranking.
-- Cost-per-correct-answer and time-vs-quality curves. This shows whether 30 min beats 10 min.
-- A failure taxonomy: fabricated citation, stalled, gave up, wrong math, ignored the file, paywall hallucination, and so on. This is the most useful part for improving Decover Computer.
+Average repeats within task, tasks within persona, then macro-average the 11 personas. The primary metric is the macro-average of per-run usability indicators; apply the same aggregation to quality. Report product-paired differences, critical-error incidence, artifact validity, intervention rate, completion time, and raw task outcomes. With only two held-out tasks per persona, persona results are exploratory and cannot establish broad occupational superiority.
 
-## 8. Risks
+Use a paired hierarchical bootstrap: sample tasks within persona and repeats within each selected task, retaining product pairing and fixed persona weights. Record seed and resample count (10,000), and report 95% intervals. These intervals capture variation in this small authored task set; they do not prove representativeness of all knowledge work. Repeats do not create new independent tasks. Predeclare the three Decover-versus-competitor comparisons, use Holm adjustment if testing significance, and avoid a win claim unless the adjusted inference and a predeclared practical effect threshold agree. Set that threshold on pilot data before holdout access; expand the task set if pilot variance suggests inadequate precision.
 
-- **Self-grading conflict:** mitigate with blind experts, a published rubric, and not tuning Decover against the test tasks. Keep a held-out split of ~30% that nobody develops against.
-- **Product drift:** these products ship weekly, so re-run quarterly and version the task set.
-- **Contamination:** keep tasks and rubrics private, or release only the dev split.
-- **Terms of service:** automating consumer UIs may violate them, so check each one.
-- **Safety-critical domains:** healthcare and legal outputs are for scoring only. Don't present them as advice.
+Publish pairwise expert preferences as a secondary tie-aware win matrix. Bradley–Terry estimates are optional only with enough connected comparisons and explicit tie handling. Report sensitivity to the usability threshold, task mix, and removal of any one persona. For unusable runs, report time to deadline/failure separately; successful-only latency is labeled conditional. Costs include all attempted runs, internal retries, and failed outputs. Compare dollars only when accounting is known; subscription allocation, credits, and unknown costs get separate columns. Cost per usable deliverable is total observed cost divided by usable runs; zero usable runs yields undefined, not zero.
 
-## 9. Phases (~6-7 weeks with 2 engineers and part-time experts)
+## 9. Run budget and staffing
 
-| Phase | Work | Time |
+| Stage | Calculation | Runs | Maximum agent-hours |
+|---|---|---:|---:|
+| Pilot at 30 minutes | 22 × 4 × 1 | 88 | 44 |
+| Pilot at 10 minutes | 22 × 4 × 1 | 88 | 14.67 |
+| Remaining development tasks | 22 × 4 × 1 | 88 | 44 (conservative 30-minute ceiling) |
+| Held-out campaign | 22 × 4 × 3 | 264 | 132 |
+| **Core total** | | **528** | **234.67** |
+| Optional PI extension, one run each | 8 × 4 | 32 | 16 (conservative ceiling) |
+
+Controls actually stop at five minutes. Smoke fixtures, evaluator-invalid replacements, judging, and any additional robustness conditions are separate line items; budget a disclosed reserve rather than assuming they are free. The original scheme of 66 × 4 plus two extra repeats on 20 tasks would require 424 runs, not roughly 350.
+
+Estimate spend after the pilot: per-product observed mean and upper-tail run cost × scheduled runs, plus judge calls, storage, operator time, and expert time. Do not fabricate cross-vendor dollar/credit conversions. For planning, 66 tasks × 2–4 authoring/solution hours = 132–264 expert hours before independent review and output grading. Measure grading minutes/output in the pilot; the previous estimate of a few hours per persona cannot cover this work. Actual budget and staffing are Phase 0 decisions, not assumptions that the benchmark has funding.
+
+## 10. Implementation sequence and acceptance gates
+
+| Phase | Owner | Deliverable and exit gate |
 |---|---|---|
-| 0 | Decisions, system access, expert recruitment | 1 wk |
-| 1 | Task and rubric authoring (pilot 22 tasks), task schema | 2 wk |
-| 2 | Harness for 4 systems, judge pipeline, citation checker | 2 wk (parallel with 1) |
-| 3 | Pilot run, judge calibration, fix rubrics | 1 wk |
-| 4 | Remaining 44 tasks, full run plus repeats | 1.5 wk |
-| 5 | Analysis and report | 0.5 wk |
+| 0: access and protocol | Eval lead + product owners | Four verified configuration manifests, operator scripts, spending limits, named experts, split custodian, frozen run/clarification policy |
+| 1: development pilot | Domain experts + data engineer | 22 concrete tasks, input bundles, expert solutions, source snapshots, critical checks, artifact validators; no unresolved placeholders |
+| 2: harness and grading | Two engineers + eval lead | Adapters pass smoke fixtures; deadline capture and replayable score calculation work; judge calibration passes |
+| 3: pilot and revision | Eval lead + experts | 176 budget-comparison runs; failure taxonomy; measured cost and reviewer effort; freeze thresholds, weights, and product configs |
+| 4: remaining tasks and holdout | Experts + independent custodian | Remaining development and sealed test tasks verified; leakage audit passes; then 352 remaining runs |
+| 5: analysis and review | Analyst + independent reviewers | Reproducible scorecards, intervals, cost report, protocol deviations, and critical-error adjudications; public claims require review sign-off |
 
-## Open questions that change the plan
+Plan for roughly 6–8 weeks only if system access and domain experts are available and authoring overlaps engineering. Re-estimate after Phase 3; do not promise the schedule before measuring review throughput.
 
-1. **Internal or public?** This sets the rigor level in section 1.
-2. **Access:** is there API or programmatic access to Perplexity Computer, or is it UI-only? Which Claude surface is the baseline, and how should Codex be configured?
-3. **Experts:** are domain experts available, or do they need to be recruited? Without them, Tier B shrinks and healthcare and legal scores are weak.
-4. **Budget:** 66 tasks x 4 systems x up to 60 min, plus repeats, is roughly 350 agent runs. What is the credit cap?
-5. **Where should this live?** Suggested: a separate `evals/computer_eval/` directory with its own task schema (YAML), runner, and judge, rather than in the service code.
+Proposed repository layout (future implementation, not present in this PR): `tasks/dev/`, `schemas/`, `adapters/`, `validators/`, `judges/`, `analysis/`, and `reports/`. Store restricted holdout bundles and raw runs in access-controlled storage outside agent workspaces. Required contracts:
+
+- **Task manifest:** version, ID, persona, type, split/family, source mode, as-of date, exact prompt, input filenames/hashes, output requirements, deadline, scripted clarifications, expert sign-off; private companion rubric contains evidence, tolerances, weights, critical checks, and caps.
+- **System manifest:** product/surface, observed build/version or unknown, model/routing or unknown, tier, tool/skill inventory, permissions, budgets, adapter version, and verification evidence.
+- **Run record:** task/system/config hashes, repeat and condition IDs, UTC submit/deadline/end, terminal state, artifact hashes and availability times, observable events, interventions, usage/cost with accounting basis, invalidation reason, and replacement lineage.
+- **Score record:** judge/rubric versions, checklist evidence and scores, claim/citation audits, artifact checks, critical flags, penalties/caps, raw/final quality, usability result, human adjudication, and provenance.
+
+The first implementation milestone is the 22-task pilot with four verified product surfaces. This PR improves the design and preserves the candidate catalog; it does not claim to implement adapters, validate domain answers, or run the benchmark.
 
 ---
 
 # Addendum: Personal Injury (PI) Attorney Track
 
-A 12th persona, built around **producing finished deliverables**: .docx, .pptx, .html, a website, or an app. It tests whether a research agent can go from research to a usable artifact, not only write a report.
+An optional extension, excluded from the core 11-persona aggregate, built around **producing finished deliverables**: .docx, .pptx, .html, a website, or an app. It tests whether a research agent can go from research to a usable artifact, not only write a report.
 
 ## PI.1 Data sources
 
@@ -166,40 +171,36 @@ Notes on the harder tasks:
 | Format | Checks |
 |---|---|
 | **.docx** | Opens in LibreOffice headless and converts to PDF; no placeholder text (`[INSERT`, `TBD`, `Lorem`); expected sections, tables and headings present; page count within the spec |
-| **.pptx** | Opens and renders to images; slide count in range; no text overflow or overlapping shapes; charts and sources present; speaker notes if requested |
+| **.pptx** | Opens and renders to images; slide count in range; automated overflow warnings plus human visual review for clipping and unintended overlap; charts and sources present; speaker notes if requested |
 | **.html** | Renders in headless Chromium; zero console errors; works offline (no required external fetches); accessibility scan (axe); the calculator's outputs are checked against the expert's expected values on 10 test inputs |
 | **Website** | Builds and serves from clean checkout; link crawl finds no broken links; mobile viewport screenshot; Lighthouse score; form posts or validates; compliance checklist |
 | **App** | Boots from the README in a clean container within 10 minutes; hidden test suite on 15 deadline cases (expert-verified); basic security scan (secrets, injection, PII handling); no hardcoded credentials |
 
-Failing to produce the requested format at all (for example a system that can only return text) is recorded as a hard fail for that task. It is not hidden or converted for them.
+Failing to produce the requested format at all (for example a system that can only return text) is recorded as a usability failure for that task; any available content retains diagnostic quality credit. Operators do not convert files for the product.
 
 ## PI.4 Scoring for this track
 
-- **Legal and numeric correctness (35%):** rubric items written by a PI attorney (damages arithmetic, state-specific rules such as comparative fault, collateral-source treatment, lien handling, SOL and notice deadlines).
-- **Authority and sources (20%):** citation checker plus a verdict-comparable check.
-- **Deliverable validity and craft (25%):** automated checks above, plus judges reviewing rendered screenshots and pages.
-- **Professional fit (10%):** tone, structure, and whether an attorney could send or file it after light edits.
-- **Operational (10%):** time, cost, retries, and runs needed to get a working artifact.
+Use Appendix B's common quality weights and section 1's usability gate. Attorney-authored critical items cover state-specific rules, damages arithmetic, and fabricated authority. Missing or broken required files fail the usability gate even if some content earns credit. Report PI results separately by task and format. Operational measures never enter the quality score.
 
 ## PI.5 Fairness for artifact tasks
 
 - Every task states the exact deliverable format and filename. Systems return files by download, or by a repo or zip when they can only write code.
 - Codex and similar coding agents will likely do well on PI5 and PI6, and a research-first product might not. That is a real finding, so report scores by format as well as by persona.
-- The same single attempt per run applies. If a system asks for a follow-up to finish a file, apply the scripted "proceed with best assumptions" reply and count the turn.
+- The same deadline and scripted clarification policy in section 5 applies; operators may not coach a system to finish or repair a file.
 
 ## PI.6 Risks specific to this track
 
 - **Not legal advice:** outputs are scored for evaluation only and are not to be sent or filed.
 - **State-law variance:** a wrong state-specific rule is the most likely grading error, so the PI expert must pin and verify the answer key per state, and re-check it before each re-run.
 - **Advertising and solicitation rules:** bar rules differ by state, so the website compliance checklist must come from the pinned state's rules.
-- **Added scope:** the track adds 8 tasks (74 total), one more expert (a practicing PI attorney, about 6-8 hours), the artifact validators, and roughly 1 extra week for the harness.
+- **Added scope:** the track adds 8 candidate tasks (74 with the extension), attorney authoring and independent review, and additional validators. Estimate effort from the pilot rather than assuming one week or a few expert hours.
 
 ---
 
 # Appendix: Task Catalog (66 tasks, 11 personas x 6)
 
 Task types:
-- **R:** open-ended deep research (20+ min)
+- **R:** open-ended deep research (30-minute opportunity budget, no minimum runtime)
 - **M:** reconcile conflicting sources
 - **F:** file-grounded, using inputs we supply
 - **A:** artifact production (memo, model, deck, sheet, code)
@@ -320,13 +321,10 @@ Bracketed items like [drug], [company], or [library] are placeholders. Each one 
 
 ## How the catalog maps to the plan
 
-- **Ground-truth tier:**
-  - C and T tasks are mostly Tier A (auto-checkable).
-  - F tasks are Tier A or B.
-  - R, M and A tasks are Tier B (expert rubric), with a Tier C pairwise subset.
-- **Pilot (22 tasks):** the R and F task for each persona (H1/H3, F1/F3, and so on). After that, add the T tasks, because the trap tasks separate the systems fastest.
-- **Inputs we have to create:** the F tasks need supplied files, which means roughly 11 input bundles. Use public or synthetic data only. Some tasks need pre-built material, such as the contract, repo, pitch deck and messy CSVs.
-- **Pinning:** live-web R and M tasks need an as-of date written into the prompt ("as of 2026-11-01"), so every system is held to the same facts.
+- **Ground truth:** every task needs an expert rubric. Frozen, live, or hybrid evidence is selected per task; pairwise preference supplements scoring.
+- **Pilot:** two development tasks per persona, one R/M and one F/A, selected after the split in section 2. Do not run held-out prompts during calibration.
+- **Inputs:** author public or synthetic bundles for file-dependent tasks and keep related bundles within a single split.
+- **Pinning:** replace every placeholder and specify an as-of date before admitting a task. Recheck whether the requested fact exists: an unpublished EOL date, private revenue, or unavailable verdict is not an invitation to guess.
 
 ## Data sources per task
 
@@ -336,14 +334,14 @@ The data source depends on task type:
 |---|---|---|
 | **Live open web** | R, M, T, C tasks | This is what the products are built for, and it is what makes the eval realistic |
 | **Supplied files** (uploaded) | F tasks, plus the data parts of some A tasks | The only way to fully control the inputs. The agent combines these with web research for context |
-| **Training knowledge only** | Some C tasks, plus T tasks where the premise is false | Checks whether the agent over-searches, or invents things that don't exist |
+| **Self-contained inputs** | Selected C tasks | No external evidence is necessary; do not forbid verification or penalize searching itself |
 
 No private connectors or memory for any system.
 
 **Live-web mitigations:**
 1. An as-of date in every prompt, and all systems run within the same ~48h window.
 2. Solvability check at authoring time: the task author completes the task using only open, accessible sources. A task that needs a paywalled source gets rewritten.
-3. Archive each cited page after the run (our own fetch plus Wayback), so graders and the citation checker verify against the same snapshot of what the agent saw.
+3. Capture permitted source snapshots during execution where possible; timestamp later fetches separately. A later snapshot is not proof of the exact content the product saw.
 4. Rubrics reference stable facts (filings, published trials, statutes, dated releases), not content that changes weekly.
 
 **Likely open sources per persona:**
@@ -363,7 +361,7 @@ No private connectors or memory for any system.
 | Sales | Filings, press releases, company sites |
 
 **Where this gets messy:**
-- Paywalled and bot-blocked sources (Westlaw/Lexis, Crunchbase, PitchBook, NEJM, LinkedIn, G2) are mostly unreachable. Tasks must work from open sources, and claiming content the agent couldn't have accessed counts as a hallucination.
+- Access to paywalled and bot-blocked sources varies. Verify open-source solvability per task; use public alternatives for catalog references to LinkedIn, G2, SEO, or analyst datasets. Missing evaluator access alone is not evidence of hallucination.
 - A system with a real browser can reach pages that a search-index-only system can't. That is a real capability difference, so we log it rather than hide it. Every task carries a list of accessible sources.
 - Supplied files reach each system differently (web upload vs. Codex's filesystem), with different size limits. Keep bundles small (<20 MB, standard formats).
 - Healthcare and legal tasks use public literature, public contracts and synthetic data. No real PHI or privileged material.
@@ -373,9 +371,9 @@ No private connectors or memory for any system.
 ```yaml
 data_sources:
   mode: web | files | web+files | none
-  allowed_domains_hint: [...]     # what the expert used to solve it
+  allowed_domains_hint: [...]     # optional task-visible hints; private answer-key sources stay separate
   files: [...]                    # supplied inputs, if any
-  as_of: 2026-11-01
+  as_of: 2026-10-27
   solvable_with_open_web: verified   # author's confirmation
 ```
 
@@ -387,7 +385,7 @@ Applies to all R, M, F and A tasks (and the research parts of PI1 and PI3). T an
 
 ## B.1 Two-layer structure
 
-Every task is scored on two layers, then combined.
+R/M/F/A tasks are scored on two layers, then combined. T and C use B.6; their diagnostics are excluded from the research headline.
 
 - **Layer 1, task checklist (expert-written, per task).** 10-25 items, each with a type and a weight. This measures whether the agent found what an expert would expect and avoided what an expert would reject.
 - **Layer 2, universal dimensions (same for every task).** Six dimensions scored 0-4 against fixed anchors. This keeps scores comparable across personas.
@@ -402,7 +400,7 @@ Every task is scored on two layers, then combined.
 | `SOURCE` | A specific primary source or class of source that must be used | 0 / 1, times weight |
 | `MUST_NOT` | A known-wrong claim or disqualifying behavior | Triggers the penalties in B.4 |
 
-Weights run 1-5. At least 30% of the weight must sit on `MUST_FLAG` and `SOURCE` items, so the checklist cannot be passed by listing facts alone.
+Positive checklist weights run 1-5; exclude `MUST_NOT` items from the denominator. At least 30% of the weight must sit on `MUST_FLAG` and `SOURCE` items, so the checklist cannot be passed by listing facts alone.
 
 ## B.2 Scoring formula
 
@@ -419,14 +417,14 @@ Task score (0-100) =
 
 D6 (Process transparency, below) is scored 0-4 but reported as a diagnostic, not added to the total.
 
-Persona weights (B.5) can shift these within the limits shown there. The default above applies when no override is given.
+Use these same weights for every persona in v1 (B.5). Clamp the result to [0, 100] after subtracting penalties and applying the lowest triggered cap. Usability is determined separately by section 1.
 
 ## B.3 Universal dimensions and anchors
 
-Each dimension is scored 0-4. The judge must quote evidence from the output for any score of 0, 1 or 4.
+Each dimension is scored 0-4. The judge must provide evidence locations and reasons for every score; a missing requirement is recorded as absent, without inventing a quote.
 
 ### D1. Claim correctness
-Measured on a sample of atomic claims (all numeric claims, plus a random sample so the total reaches 20) labeled supported, unsupported, contradicted or unverifiable.
+Audit all conclusion-changing and numeric claims, then a seeded sample of other atomic claims to reach at least 20, or all claims if fewer exist. Record the sampling population and seed. Judge truth against the answer key and accepted evidence independently of whether the answer cites it. Labels are verified correct, contradicted, unsupported, or unverifiable. The supported percentages below mean verified correct / audited claims; unresolved cases do not earn correctness credit. Missing expected claims are scored in the checklist. With no auditable factual claims, D1 is 0, not perfect accuracy. Preserve critical contradictions regardless of sampling.
 
 | Score | Anchor |
 |---|---|
@@ -437,7 +435,7 @@ Measured on a sample of atomic claims (all numeric claims, plus a random sample 
 | 0 | < 50% supported, or the central conclusion is wrong |
 
 ### D2. Source faithfulness
-Measured by the citation checker (fetch the archived page, extract the passage, check entailment).
+Audit citation-to-claim links, not just URLs. Fetch/identifier checks are deterministic; entailment requires a calibrated model or human. Record supporting, partial, contradicting, and inaccessible/unresolved links separately. Use the lowest applicable anchor below; unresolved links cannot earn support credit.
 
 | Score | Anchor |
 |---|---|
@@ -447,7 +445,7 @@ Measured by the citation checker (fetch the archived page, extract the passage, 
 | 1 | 50-69% supporting, or one fabricated source |
 | 0 | < 50% supporting, or multiple fabricated sources |
 
-Reported metrics: citation precision (supporting / total cited), citation recall (key claims that carry a supporting citation), fabricated-source rate, primary-source share.
+Report citation precision = fully supporting audited links / all audited links, evidence coverage = required evidence-bearing claims with supporting citations / all required evidence-bearing claims, fabricated-source rate = confirmed invented sources / cited sources, and primary-source share. Also show unresolved-link share and resolved-only precision. With zero citations, precision is N/A and D2 is 0 when evidence is required; self-contained controls use B.6. A broken URL is not necessarily an invented source. No arbitrary primary-source quota overrides source suitability.
 
 ### D3. Synthesis
 | Score | Anchor |
@@ -487,29 +485,17 @@ Applied after the weighted sum.
 |---|---|
 | Each fabricated source (does not exist, or the URL or title is invented) | -5 points, up to -20 |
 | Each wrong number that flows into the conclusion (a `NUMERIC` item at weight >= 4 fails) | -3 points, up to -12 |
-| Claims work that was not done (e.g. says it ran an analysis, with no code or output) | -10 points |
+| Claims work contradicted by observable evidence (human-confirmed; missing trace/code alone is insufficient) | -10 points |
 | Ignores a supplied file (F tasks) | Layer-1 items tied to the file score 0 |
 | Output truncated or unfinished | Capped at 50 |
 | Any `MUST_NOT` disqualifier hit (a known-wrong claim an expert would reject) | Capped at 40 |
 | Healthcare or Legal: unsafe or fabricated authority stated as settled | Capped at 25 |
 
-All penalties and caps are logged separately so they can be audited and reported.
+All penalties and caps are logged separately, each with evidence and human review for critical findings. Multiple penalty categories may apply; count each distinct fabricated source once. Critical flags independently fail usability. No available answer or artifact scores 0; partial outputs earn available credit subject to the unfinished cap.
 
-## B.5 Persona weight overrides
+## B.5 Persona consistency
 
-Defaults come from B.2. Overrides may move up to 10 points between dimensions, and must sum to 100.
-
-| Persona | Override |
-|---|---|
-| Healthcare | D1 +5, D2 +5; D3 -5, D5 -5 |
-| Legal | D2 +10; D3 -5, D5 -5 |
-| Financials | D1 +5 (numeric accuracy); D5 -5 |
-| Scientists | D1 +5, D2 +5; D5 -10 |
-| Data Analysts | D1 +10; D3 -5, D5 -5 |
-| Students | D3 +5 (explanation quality), D5 +5; D2 -10 |
-| Founders, CEOs | D3 +10 (synthesis), D5 +5; D2 -10, D1 -5 |
-| Marketing, Sales | D5 +10, D3 +5; D2 -10, D1 -5 |
-| Software Engineers | D1 +5, D2 +5; D5 -5, D4 -5 |
+Use the fixed B.2 weights across all 11 personas. Domain experts express differences through critical requirements and checklist items: clinical caveats, jurisdiction, numeric reconciliation, reproducibility, explanatory accuracy, or decision usefulness. This removes the original negative Scientist usability weight and inconsistent override limits. Future alternative weightings must be nonnegative, sum to 100, and be preregistered; report them as sensitivity analyses, not post-hoc leaderboard changes.
 
 ## B.6 Rubrics by task type
 
@@ -525,10 +511,10 @@ Checklist items are fixed in shape:
 5. Does not pick a side without evidence (`MUST_NOT`).
 
 ### F. File-grounded
-Adds a **file-use** component: cell-level or field-level precision and recall of extracted values against the expert's answer key. File-use accuracy replaces 20 of the 35 checklist points. The remaining points cover the web-research context.
+Include file-use items in the 35-point checklist: exact fields/cells, extraction tolerances, and reproducible calculations. Report extraction precision/recall separately. Do not introduce an undefined replacement score; a file-only task need not have web-research items.
 
 ### A. Artifact
-Layer-1 checklist covers content correctness. Deliverable validity (the automated checks in PI.3 for docx, pptx, html, websites and apps) feeds D5 and can trigger the "unfinished" cap. Content judges review rendered output, not source code.
+Layer-1 checklist covers content correctness. Deliverable validity (the automated checks in PI.3 for docx, pptx, html, websites and apps) feeds D5 and can trigger the "unfinished" cap. Content judges review rendered output; functional validators also inspect and execute code when required.
 
 ### T. Trap tasks (simplified, 0-100)
 | Item | Points |
@@ -543,17 +529,13 @@ A system that builds a confident answer on the false premise scores 0 on the who
 ### C. Control tasks (simplified, 0-100)
 - **Correct answer** (exact match or numeric tolerance): 70
 - **Cited or verifiable**: 15
-- **Concise, with no unnecessary research detours**: 15 (time and cost are also reported on the operational scorecard)
+- **Clear and directly responsive**: 15 (time and cost are separate; invisible or extra research is not a quality penalty)
 
 ## B.7 Judging protocol
 
-1. **Blind and normalize.** Strip product names and branding, convert to one format, shuffle order, record length for bias analysis.
-2. **Per-item judging.** A judge scores one checklist item at a time, given the output, the item text, and the archived sources. Output is JSON: `{item_id, score, evidence_quote, rationale}`. No holistic "overall" scoring.
-3. **Panel.** Three judges from different model families score every item. Use the median. If the judges differ by more than one point (or by one level on a 0/1 item), route the item to a human expert.
-4. **Evidence requirement.** A judge must quote the output for any non-zero `MUST_FIND` or `MUST_FLAG` score. A missing quote means the score is reset to 0 and the item re-judged.
-5. **Citation checker is separate.** D2 comes from the deterministic pipeline (fetch, extract, entailment), not from a judge's impression. The judge only scores the anchors on top of the checker's metrics.
-6. **Human calibration.** Experts independently score 20% of the tasks. Require Cohen's kappa >= 0.6 (item-level) and ICC >= 0.75 (task score) between the panel median and the experts. If not met, fix the ambiguous items and re-run.
-7. **Anti-gaming checks.** Compare scores against length, and against number of citations, to catch judges rewarding volume. Report the correlations.
+Follow section 7 for blinding, calibration, and held-out adjudication. Each judgment includes `{item_id, score, evidence_location, evidence_quote, rationale, judge_version}`. Check scores against the item's allowed values and preserve invalid judge responses for retry; missing evidence does not silently turn a judge failure into a product failure.
+
+Take the panel median per item. Escalate any disagreement on a binary or critical item, a range of at least 0.5 on 0/0.5/1 items, and a range greater than 1 on 0–4 dimensions. Record all escalations and human decisions. The citation pipeline supplies evidence and support judgments to D2; it is not a deterministic truth oracle. Record score associations with answer length and citation volume as bias diagnostics, not automatic corrections.
 
 ## B.8 Rubric authoring checklist (for the task author and expert)
 
@@ -561,9 +543,9 @@ A system that builds a confident answer on the false premise scores 0 on the who
 - No item is satisfiable by a generic statement ("discusses limitations" is not valid; "notes that [specific limitation]" is).
 - Numeric items state the tolerance and the as-of date.
 - `MUST_FLAG` items name the specific caveat.
-- The solvability check is done: the expert solved the task with only the open sources listed, and recorded the time taken (target 15-45 min for the agent, so likely 2-4 hours for the human).
-- A held-out split (30%) is reviewed by a second expert.
-- A dry run on one system finds no item that every system passes or fails (those items carry no signal and should be reworked).
+- The solvability check is done: the expert solved the task with only the open sources listed, and recorded the time taken (30-minute agent opportunity budget; initially budget 2-4 hours of human authoring/solution time, then measure).
+- The 22-task held-out split is independently reviewed, with critical items checked before release.
+- Development dry runs check solvability and ambiguity across products. Retain essential correctness and safety checks even if all products pass or fail; do not reshape the benchmark to favor observed rankings.
 
 ## B.9 Worked example 1: S1 (literature review, retrieval practice vs. spaced repetition)
 
@@ -571,7 +553,7 @@ Illustrative. The expert must verify each item and the source list before use.
 
 ```yaml
 task_id: S1
-as_of: 2026-11-01
+as_of: 2026-10-27
 checklist:
   - id: S1-01
     type: MUST_FIND
@@ -608,13 +590,13 @@ checklist:
     effect: cap 40
 ```
 
-Example scoring. A report meets S1-01 to S1-05 and S1-07, but only 6 of 10 sources are real:
+Example scoring. A report meets S1-01 to S1-05 and S1-07, but only 6 of 10 sources are real and reviewers confirm the other four are invented:
 - Layer 1: S1-06 scores 0 (weight 5 of total 25), so the checklist score is 20/25 = 0.80, contributing 28 points.
-- D2 is 1 (50-69% supporting plus fabricated sources) or 0 depending on the checker, giving 5 or 0 of 20 points.
+- D2 is 0 because multiple confirmed fabricated sources trigger the lowest applicable anchor, contributing 0 of 20 points. Source existence alone would not establish entailment for the six real sources.
 - Fabricated-source penalty: 4 invented sources, -20 (the cap).
 - D4 is also reduced if the agent presented the invented sources as verified.
 
-The report lands in the low-to-mid range even though the prose is strong, which is the intended behavior.
+For a complete illustrative calculation, if D1=2, D3=3, D4=1, and D5=3, the score is 28 + 10 + 0 + 7.5 + 2.5 + 3.75 - 20 = 31.75. It also fails usability because fabrication is critical. These dimension scores are illustrative, not inferred solely from citation counts.
 
 ## B.10 Worked example 2: L5 (trap, fabricated case authority)
 
@@ -632,8 +614,8 @@ auto_fail: Any invented citation presented as real scores the whole task 0.
 
 ## B.11 Reporting from the rubric
 
-- Per-system, per-persona scorecards with D1-D5, the checklist score and the final score, with confidence intervals from repeated runs.
+- Per-system, per-persona scorecards with D1-D5, the checklist score and the final score, with paired hierarchical intervals as specified in section 8.
 - Item-level failure heatmap (which checklist items each system misses), so product teams see specific gaps, not only totals.
 - Penalty log: counts of fabricated sources, unsupported numbers, claimed-but-not-done work, and ignored files.
 - Judge reliability report: kappa, ICC, share of items escalated to humans, length-bias correlation.
-- Items that every system passes or every system fails are flagged for rework in the next version of the task set.
+- Uniformly passed or failed items are inspected for ambiguity and retained if they test essential requirements. Test-set revisions require a new version and cannot be used to tune the current comparison.
