@@ -1,0 +1,46 @@
+version: 1
+id: D1
+track: core
+persona: Data Analysts
+type: R
+work_shape: breadth
+split: unassigned
+family: D1
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: Which public SaaS churn benchmarks, by segment, may a company cite in a board deck? Compile them
+  with provenance, and reject figures that have no source.
+prompt: 'Which public SaaS churn benchmarks, by segment, may a company cite in a board deck? Compile them
+  with provenance, and reject figures that have no source.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Put the complete deliverable
+  in your final message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders: []
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md

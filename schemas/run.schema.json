@@ -1,0 +1,268 @@
+{
+  "$defs": {
+    "ArtifactRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "available_utc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Available Utc"
+        },
+        "graded": {
+          "default": true,
+          "title": "Graded",
+          "type": "boolean"
+        },
+        "late": {
+          "default": false,
+          "title": "Late",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "ArtifactRecord",
+      "type": "object"
+    },
+    "Intervention": {
+      "additionalProperties": false,
+      "properties": {
+        "utc": {
+          "title": "Utc",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "delay_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Delay S"
+        }
+      },
+      "required": [
+        "utc",
+        "kind"
+      ],
+      "title": "Intervention",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "blind_id": {
+      "title": "Blind Id",
+      "type": "string"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "system_id": {
+      "title": "System Id",
+      "type": "string"
+    },
+    "task_hash": {
+      "title": "Task Hash",
+      "type": "string"
+    },
+    "system_hash": {
+      "title": "System Hash",
+      "type": "string"
+    },
+    "repeat": {
+      "default": 1,
+      "title": "Repeat",
+      "type": "integer"
+    },
+    "tier": {
+      "enum": [
+        "smoke",
+        "standard",
+        "long"
+      ],
+      "title": "Tier",
+      "type": "string"
+    },
+    "condition_id": {
+      "default": "primary",
+      "title": "Condition Id",
+      "type": "string"
+    },
+    "cap_min": {
+      "title": "Cap Min",
+      "type": "integer"
+    },
+    "submit_utc": {
+      "title": "Submit Utc",
+      "type": "string"
+    },
+    "deadline_utc": {
+      "title": "Deadline Utc",
+      "type": "string"
+    },
+    "end_utc": {
+      "title": "End Utc",
+      "type": "string"
+    },
+    "setup_seconds": {
+      "default": 0,
+      "title": "Setup Seconds",
+      "type": "number"
+    },
+    "terminal_state": {
+      "enum": [
+        "completed",
+        "timed_out",
+        "product_error",
+        "budget_exhausted",
+        "unsupported_capability",
+        "evaluator_invalid"
+      ],
+      "title": "Terminal State",
+      "type": "string"
+    },
+    "terminal_reason": {
+      "default": "",
+      "title": "Terminal Reason",
+      "type": "string"
+    },
+    "final_message_available": {
+      "default": false,
+      "title": "Final Message Available",
+      "type": "boolean"
+    },
+    "artifacts": {
+      "items": {
+        "$ref": "#/$defs/ArtifactRecord"
+      },
+      "title": "Artifacts",
+      "type": "array"
+    },
+    "bundle_hashes": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Bundle Hashes",
+      "type": "object"
+    },
+    "raw_capture_hash": {
+      "default": "",
+      "title": "Raw Capture Hash",
+      "type": "string"
+    },
+    "events": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "interventions": {
+      "items": {
+        "$ref": "#/$defs/Intervention"
+      },
+      "title": "Interventions",
+      "type": "array"
+    },
+    "usage": {
+      "additionalProperties": true,
+      "title": "Usage",
+      "type": "object"
+    },
+    "deviations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Deviations",
+      "type": "array"
+    },
+    "operator": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Operator"
+    },
+    "invalidation_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Invalidation Reason"
+    },
+    "replaces": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Replaces"
+    }
+  },
+  "required": [
+    "run_id",
+    "blind_id",
+    "task_id",
+    "system_id",
+    "task_hash",
+    "system_hash",
+    "tier",
+    "cap_min",
+    "submit_utc",
+    "deadline_utc",
+    "end_utc",
+    "terminal_state"
+  ],
+  "title": "RunRecord",
+  "type": "object"
+}

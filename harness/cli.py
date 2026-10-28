@@ -1,0 +1,281 @@
+"""cueval: command line for the long-horizon research agent eval."""
+from __future__ import annotations
+
+import argparse
+import json
+import random
+import sys
+from pathlib import Path
+
+import yaml
+
+from . import admission, catalog, splits
+from .adapters.browser import BrowserAdapter, login as browser_login
+from .adapters.codex import CodexAdapter
+from .adapters.mock import MockAdapter
+from .adapters.operator import load_capture, operator_sheet
+from .analysis import report as rpt
+from .analysis.aggregate import load_rows
+from .budget import core_budget
+from .extract import extract_text
+from .judges.panel import judge_run, load_panel
+from .models import RunRecord, load_system
+from .runner import find_rubric, finalize, load_tasks, run_live
+from .scoring import score_run
+from .util import slug
+from .validators.artifacts import validate_bundle
+
+ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter}
+
+
+def paths(a):
+    root = Path(a.root)
+    cust = Path(a.custodian_dir) if getattr(a, "custodian_dir", None) else None
+    task_dirs = [root / "tasks/catalog", root / "tasks/dev"] + ([cust / "holdout"] if cust else [])
+    return root, cust, task_dirs
+
+
+def get_system(root: Path, sid: str):
+    p = root / "systems" / f"{sid}.yaml"
+    if not p.exists():
+        sys.exit(f"no system manifest {p}")
+    return load_system(p)
+
+
+def cmd_catalog(a):
+    root, _, _ = paths(a)
+    ts = catalog.generate(root / "DESIGN.md", root / "tasks/catalog")
+    core = [t for t in ts if t.track == "core"]
+    print(f"wrote {len(ts)} task manifests ({len(core)} core, {len(ts) - len(core)} PI) to tasks/catalog (status=draft)")
+    print(f"{sum(1 for t in ts if t.placeholders)} contain unpinned placeholders")
+
+
+def cmd_status(a):
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    shown = [tasks[a.task]] if a.task else [t for t in tasks.values() if a.track in ("all", t.track)]
+    ready = 0
+    for t in sorted(shown, key=lambda t: t.id):
+        try:
+            b = admission.blockers(t, find_rubric(t, [d for d in reversed(dirs)]), root / "tasks", a.tier)
+        except FileNotFoundError as e:
+            b = [str(e)]
+        ready += not b
+        if a.task or a.verbose:
+            print(f"{t.id:5} {t.type} {t.work_shape or '-':8} {t.split:10} " + ("ADMITTED" if not b else f"{len(b)} blockers"))
+            for x in b if a.task else []:
+                print("    -", x)
+    print(f"\n{ready}/{len(shown)} tasks pass admission for tier {a.tier}")
+
+
+def cmd_allocate(a):
+    root, cust, _ = paths(a)
+    if not cust:
+        sys.exit("--custodian-dir is required: held-out manifests must live outside this repo")
+    ts = [t for t in load_tasks([root / "tasks/catalog"]).values()]
+    alloc = splits.allocate(ts, a.seed)
+    leaks = splits.check_family_leakage(ts, alloc)
+    if leaks:
+        sys.exit("leakage: " + "; ".join(leaks))
+    splits.write_split(root / "tasks", root / "tasks/catalog", cust, alloc)
+    print(json.dumps({k: alloc[k] for k in ("seed", "held_out_types", "held_out_breadth")}))
+    print(f"dev manifests -> {root / 'tasks/dev'} ; held-out manifests and allocation -> {cust}")
+    print("Do not commit the custodian directory. Keep prompts, keys and source manifests out of agent-accessible workspaces.")
+
+
+def cmd_systems(a):
+    root, _, _ = paths(a)
+    for p in sorted((root / "systems").glob("*.yaml")):
+        s = load_system(p)
+        print(f"{s.id:22} {s.mode:8} verified={s.verified!s:5} model={s.model_routing} plan={s.tier_plan}")
+
+
+def cmd_preflight(a):
+    root, _, _ = paths(a)
+    s = get_system(root, a.system)
+    problems = []
+    if not s.verified:
+        problems.append("configuration not verified (record Phase 0 evidence and set verified: true)")
+    if s.mode == "adapter":
+        ad = ADAPTERS[s.adapter]()
+        problems += ad.preflight(s)
+        if a.live and hasattr(ad, "check_live") and not problems:
+            problems += ad.check_live(s)
+    else:
+        problems.append("operator mode: verify uploads, downloads, visible sources and complete final message with a smoke fixture")
+    print("\n".join(f"- {p}" for p in problems) or "ready")
+    return 1 if problems else 0
+
+
+def cmd_browser_login(a):
+    root, _, _ = paths(a)
+    s = get_system(root, a.system)
+    if s.adapter != "browser":
+        sys.exit(f"{s.id} does not use the browser adapter")
+    print(f"saved login state -> {browser_login(s)} (mode 600; keep it out of the repo)")
+
+
+def cmd_run(a):
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    t = tasks[a.task]
+    s = get_system(root, a.system)
+    if s.mode != "adapter":
+        sys.exit(f"{s.id} is operator-run: use `cueval operator-pack` then `cueval import`")
+    rubric = find_rubric(t, list(reversed(dirs)))
+    for rep in range(1, a.repeats + 1):
+        rec = run_live(t, rubric, s, ADAPTERS[s.adapter](), a.tier, rep, root / "runs", root / "tasks",
+                       allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
+        print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)}")
+
+
+def cmd_operator_pack(a):
+    root, cust, dirs = paths(a)
+    t = load_tasks(dirs)[a.task]
+    s = get_system(root, a.system)
+    sheet, template = operator_sheet(t, s, a.tier, a.repeat, root / "tasks")
+    out = Path(a.out) / f"{slug(t.id)}__{slug(s.id)}__{a.tier}__r{a.repeat}"
+    (out / "artifacts").mkdir(parents=True, exist_ok=True)
+    (out / "OPERATOR_SHEET.md").write_text(sheet)
+    (out / "capture.yaml").write_text(template)
+    print(f"operator sheet and capture template -> {out}")
+
+
+def cmd_import(a):
+    root, cust, dirs = paths(a)
+    cap, raw = load_capture(Path(a.capture))
+    t = load_tasks(dirs)[cap["task_id"]]
+    s = get_system(root, cap["system_id"])
+    rec = finalize(t, s, cap["tier"], int(cap.get("repeat", 1)), raw, root / "runs")
+    print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)} late={sum(x.late for x in rec.artifacts)}")
+
+
+def cmd_score(a):
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    run_ids = [a.run] if a.run else [p.parent.name for p in sorted((root / "runs").glob("*/run.json"))]
+    panel, _ = load_panel(Path(a.judges))
+    for rid in run_ids:
+        out = root / "scores" / f"{rid}.json"
+        if out.exists() and not a.force:
+            continue
+        run = RunRecord.model_validate_json((root / "runs" / rid / "run.json").read_text())
+        if run.terminal_state == "evaluator_invalid":
+            print(f"{rid}: evaluator_invalid, excluded")
+            continue
+        t, s = tasks[run.task_id], get_system(root, run.system_id)
+        rubric = find_rubric(t, list(reversed(dirs)))
+        bundle = root / "runs" / rid / "bundle"
+        validation = validate_bundle(bundle, [r.model_dump() for r in t.required_artifacts], extract_text)
+        nodeliv = not run.final_message_available and not any(x.graded for x in run.artifacts)
+        panel_result = {} if nodeliv else judge_run(t, rubric, run, root / "runs" / rid, s, panel, validation, root / "judgments", a.check_citations)
+        ap = root / "adjudications" / f"{rid}.yaml"
+        adj = yaml.safe_load(ap.read_text()) if ap.exists() else None
+        sc = score_run(t, rubric, run, panel_result, validation, adj, panel_result.get("versions"))
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(sc.model_dump_json(indent=2))
+        print(f"{rid}: quality={sc.final_quality} usable={sc.usable} human_review={'yes' if sc.needs_human and sc.provisional else 'no'}"
+              + ("" if sc.usable else f"  ({'; '.join(sc.usable_failures)[:120]})"))
+
+
+def _rows(a):
+    root, cust, dirs = paths(a)
+    return load_rows(root / "runs", root / "scores", load_tasks(dirs))
+
+
+def cmd_analyze(a):
+    rows = _rows(a)
+    if a.split:
+        rows = [r for r in rows if r["split"] == a.split]
+    if a.tier:
+        rows = [r for r in rows if r["tier"] == a.tier]
+    text = rpt.build_report(rows, a.reference, a.resamples, a.seed, a.threshold, a.title)
+    out = Path(a.root) / "reports" / f"{slug(a.name)}.md"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(text)
+    print(f"report -> {out}")
+
+
+def cmd_tier_corr(a):
+    for s, d in rpt.tier_correlation(_rows(a)).items():
+        print(f"{s:22} n={d['n_tasks']:3} spearman={d['spearman']:.2f}  {'passes' if d['passes'] else 'FAILS'} the 0.6 gate")
+
+
+def cmd_budget(a):
+    b = core_budget(a.systems, a.repeats)
+    for r in b["rows"]:
+        print(f"{r['stage']:24} {r['runs']:4} runs {r['agent_hours']:7.2f} h")
+    print(f"{'Core total':24} {b['core_runs']:4} runs {b['core_agent_hours']:7.2f} h")
+    print(f"Smoke pass {b['smoke_pass_hours_per_system']} h/system, Standard pass {b['standard_pass_hours_per_system']} h/system")
+    print("Not included: " + ", ".join(b["not_included"]))
+
+
+def cmd_schemas(a):
+    from .models import Rubric, RunRecord, ScoreRecord, SystemManifest, Task
+    out = Path(a.root) / "schemas"
+    out.mkdir(exist_ok=True)
+    for name, m in (("task", Task), ("rubric", Rubric), ("system", SystemManifest), ("run", RunRecord), ("score", ScoreRecord)):
+        (out / f"{name}.schema.json").write_text(json.dumps(m.model_json_schema(), indent=2))
+    print(f"wrote 5 JSON schemas to {out}")
+
+
+def cmd_plan(a):
+    """Randomized paired blocks: each task's systems in a random order (section 5, step 2)."""
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    ids = a.tasks.split(",") if a.tasks else sorted(i for i, t in tasks.items() if t.split == a.split)
+    rng = random.Random(a.seed)
+    plan = []
+    for tid in ids:
+        for rep in range(1, a.repeats + 1):
+            order = a.systems.split(",")
+            rng.shuffle(order)
+            plan.append({"task": tid, "repeat": rep, "tier": a.tier, "system_order": order})
+    out = Path(a.out)
+    out.write_text(json.dumps({"seed": a.seed, "blocks": plan}, indent=1))
+    print(f"{len(plan)} paired blocks -> {out}. Run each block within 24 h; finish the campaign within 48 h; record deviations.")
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="cueval", description=__doc__)
+    p.add_argument("--root", default=".")
+    p.add_argument("--custodian-dir", default=None)
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    def add(name, fn, **kw):
+        sp = sub.add_parser(name, **kw)
+        sp.set_defaults(fn=fn)
+        return sp
+
+    add("catalog", cmd_catalog, help="generate draft task manifests from DESIGN.md")
+    sp = add("status", cmd_status, help="admission gates per task")
+    sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")
+    sp = add("allocate", cmd_allocate, help="draw the held-out split with a recorded seed")
+    sp.add_argument("--seed", type=int, required=True)
+    add("systems", cmd_systems)
+    sp = add("preflight", cmd_preflight); sp.add_argument("--system", required=True); sp.add_argument("--live", action="store_true", help="browser adapter: open the page and check selectors")
+    sp = add("browser-login", cmd_browser_login, help="sign in once in a visible browser and save the session"); sp.add_argument("--system", required=True)
+    sp = add("run", cmd_run, help="run an adapter-driven system")
+    sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True, choices=["smoke", "standard", "long"])
+    sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
+    sp = add("operator-pack", cmd_operator_pack)
+    sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True); sp.add_argument("--repeat", type=int, default=1); sp.add_argument("--out", default="operator")
+    sp = add("import", cmd_import, help="build the run bundle from an operator capture directory"); sp.add_argument("--capture", required=True)
+    sp = add("score", cmd_score, help="validate artifacts, judge, and score runs")
+    sp.add_argument("--run"); sp.add_argument("--judges", default="judges.yaml"); sp.add_argument("--check-citations", action="store_true"); sp.add_argument("--force", action="store_true")
+    sp = add("analyze", cmd_analyze, help="write the report")
+    sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
+    sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")
+    add("tier-correlation", cmd_tier_corr, help="10 vs 30 minute rank correlation gate")
+    sp = add("budget", cmd_budget); sp.add_argument("--systems", type=int, default=4); sp.add_argument("--repeats", type=int, default=3)
+    add("schemas", cmd_schemas, help="export JSON Schema for the four contracts")
+    sp = add("plan", cmd_plan, help="randomized paired run blocks")
+    sp.add_argument("--systems", default="codex,claude-cowork,perplexity-computer,decover-computer"); sp.add_argument("--tasks"); sp.add_argument("--split", default="dev")
+    sp.add_argument("--tier", default="long"); sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--seed", type=int, default=1); sp.add_argument("--out", default="campaign.json")
+
+    a = p.parse_args(argv)
+    return a.fn(a) or 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,188 @@
+{
+  "$defs": {
+    "ChecklistItem": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "MUST_FIND",
+            "MUST_FLAG",
+            "NUMERIC",
+            "SOURCE",
+            "MUST_NOT"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "weight": {
+          "default": 1,
+          "title": "Weight",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "tolerance": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tolerance"
+        },
+        "critical": {
+          "default": false,
+          "title": "Critical",
+          "type": "boolean"
+        },
+        "effect": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effect"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "title": "ChecklistItem",
+      "type": "object"
+    },
+    "ScoredItem": {
+      "additionalProperties": false,
+      "description": "Simplified-rubric item (T and C): points awarded as fraction x points.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "points": {
+          "title": "Points",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "points"
+      ],
+      "title": "ScoredItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "research",
+        "trap",
+        "control"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "checklist": {
+      "items": {
+        "$ref": "#/$defs/ChecklistItem"
+      },
+      "title": "Checklist",
+      "type": "array"
+    },
+    "scored_items": {
+      "items": {
+        "$ref": "#/$defs/ScoredItem"
+      },
+      "title": "Scored Items",
+      "type": "array"
+    },
+    "auto_fail": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Auto Fail"
+    },
+    "hop_graph": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Hop Graph",
+      "type": "array"
+    },
+    "answer_key_notes": {
+      "default": "",
+      "title": "Answer Key Notes",
+      "type": "string"
+    },
+    "domain_cap_25": {
+      "default": false,
+      "title": "Domain Cap 25",
+      "type": "boolean"
+    },
+    "signoff": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Signoff"
+    },
+    "second_reviewer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Second Reviewer"
+    }
+  },
+  "required": [
+    "task_id",
+    "kind"
+  ],
+  "title": "Rubric",
+  "type": "object"
+}

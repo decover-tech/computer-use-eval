@@ -1,0 +1,54 @@
+version: 1
+id: D3
+track: core
+persona: Data Analysts
+type: F
+work_shape: depth
+split: unassigned
+family: D3
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: A messy sales CSV has duplicates and timezone errors. Clean it, document the rules, and report
+  anomalies with code.
+prompt: 'A messy sales CSV has duplicates and timezone errors. Clean it, document the rules, and report
+  anomalies with code.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Include a calculation artifact
+  with live formulas or runnable code. Deliver a .py file. Put the complete deliverable in your final
+  message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Include a calculation artifact with live formulas or runnable code.
+- Deliver a .py file.
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts:
+- kind: py
+  filename: null
+  mandatory_checks:
+  - parses
+  - no_placeholder_text
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders: []
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md

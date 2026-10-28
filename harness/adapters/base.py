@@ -1,0 +1,37 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+from ..models import Intervention, SystemManifest, Task
+
+
+@dataclass
+class RawResult:
+    submit_utc: datetime
+    end_utc: datetime
+    state: str  # completed | timed_out | product_error | budget_exhausted | unsupported_capability | evaluator_invalid
+    reason: str = ""
+    final_message: str | None = None
+    final_message_utc: datetime | None = None
+    artifacts: list[tuple[Path, datetime | None]] = field(default_factory=list)
+    raw_dir: Path | None = None
+    events: list[dict] = field(default_factory=list)
+    interventions: list[Intervention] = field(default_factory=list)
+    usage: dict = field(default_factory=dict)
+    extra_sources_text: str | None = None
+    setup_seconds: float = 0.0
+    deviations: list[str] = field(default_factory=list)
+    operator: str | None = None
+
+
+class Adapter:
+    name = "base"
+
+    def preflight(self, system: SystemManifest) -> list[str]:
+        """Return a list of problems. Empty means ready."""
+        return []
+
+    def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
+        raise NotImplementedError

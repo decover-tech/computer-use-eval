@@ -1,0 +1,20 @@
+version: 1
+task_id: Fo4
+kind: research
+checklist:
+- id: Fo4-LEDGER
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Deliverable contains a source ledger: each material claim, a locator, the decision it supports,
+    and what evidence would reverse it.'
+  tolerance: null
+  critical: true
+  effect: null
+scored_items: []
+auto_fail: null
+hop_graph: []
+answer_key_notes: 'EXPERT: add 10-25 checklist items, hop graph, evidence passages, tolerances and critical
+  checks. At least 30% of weight on MUST_FLAG and SOURCE items.'
+domain_cap_25: false
+signoff: null
+second_reviewer: null

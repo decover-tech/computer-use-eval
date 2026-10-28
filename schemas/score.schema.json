@@ -1,0 +1,152 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "system_id": {
+      "title": "System Id",
+      "type": "string"
+    },
+    "rubric_version": {
+      "title": "Rubric Version",
+      "type": "integer"
+    },
+    "versions": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Versions",
+      "type": "object"
+    },
+    "items": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Items",
+      "type": "object"
+    },
+    "item_evidence": {
+      "additionalProperties": true,
+      "title": "Item Evidence",
+      "type": "object"
+    },
+    "dimensions": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Dimensions",
+      "type": "object"
+    },
+    "artifact_checks": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Artifact Checks",
+      "type": "array"
+    },
+    "citation_audit": {
+      "additionalProperties": true,
+      "title": "Citation Audit",
+      "type": "object"
+    },
+    "critical_flags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Critical Flags",
+      "type": "array"
+    },
+    "penalties": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Penalties",
+      "type": "array"
+    },
+    "caps": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Caps",
+      "type": "array"
+    },
+    "raw_quality": {
+      "title": "Raw Quality",
+      "type": "number"
+    },
+    "final_quality": {
+      "title": "Final Quality",
+      "type": "number"
+    },
+    "usable": {
+      "title": "Usable",
+      "type": "boolean"
+    },
+    "usable_failures": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Usable Failures",
+      "type": "array"
+    },
+    "escalations": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Escalations",
+      "type": "array"
+    },
+    "needs_human": {
+      "default": false,
+      "title": "Needs Human",
+      "type": "boolean"
+    },
+    "human_adjudication": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Human Adjudication"
+    },
+    "provisional": {
+      "default": true,
+      "title": "Provisional",
+      "type": "boolean"
+    },
+    "provenance": {
+      "additionalProperties": true,
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "required": [
+    "run_id",
+    "task_id",
+    "system_id",
+    "rubric_version",
+    "versions",
+    "items",
+    "dimensions",
+    "raw_quality",
+    "final_quality",
+    "usable"
+  ],
+  "title": "ScoreRecord",
+  "type": "object"
+}

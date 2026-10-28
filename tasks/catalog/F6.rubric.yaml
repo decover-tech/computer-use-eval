@@ -1,0 +1,20 @@
+version: 1
+task_id: F6
+kind: control
+checklist: []
+scored_items:
+- id: F6-C1
+  points: 70.0
+  text: 'Correct answer (exact match or numeric tolerance). EXPERT: add the answer and as-of date.'
+- id: F6-C2
+  points: 15.0
+  text: Cited or verifiable.
+- id: F6-C3
+  points: 15.0
+  text: Clear and directly responsive.
+auto_fail: null
+hop_graph: []
+answer_key_notes: ''
+domain_cap_25: false
+signoff: null
+second_reviewer: null

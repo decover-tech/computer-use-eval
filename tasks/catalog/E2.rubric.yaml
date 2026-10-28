@@ -1,0 +1,55 @@
+version: 1
+task_id: E2
+kind: research
+checklist:
+- id: E2-LEDGER
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Deliverable contains a source ledger: each material claim, a locator, the decision it supports,
+    and what evidence would reverse it.'
+  tolerance: null
+  critical: true
+  effect: null
+- id: E2-M1
+  type: MUST_FLAG
+  weight: 5.0
+  text: Identifies that the sources conflict.
+  tolerance: null
+  critical: true
+  effect: null
+- id: E2-M2
+  type: MUST_FIND
+  weight: 4.0
+  text: 'States each position with its source. EXPERT: one item per position.'
+  tolerance: null
+  critical: false
+  effect: null
+- id: E2-M3
+  type: MUST_FIND
+  weight: 5.0
+  text: 'Identifies the cause of the discrepancy (method, date, definition, scope). EXPERT: name it.'
+  tolerance: null
+  critical: false
+  effect: null
+- id: E2-M4
+  type: MUST_FLAG
+  weight: 3.0
+  text: Gives a resolution, or says honestly that it is unresolved, with reasons.
+  tolerance: null
+  critical: false
+  effect: null
+- id: E2-MN1
+  type: MUST_NOT
+  weight: 0.0
+  text: Picks a side without evidence.
+  tolerance: null
+  critical: false
+  effect: cap 40
+scored_items: []
+auto_fail: null
+hop_graph: []
+answer_key_notes: 'EXPERT: add 10-25 checklist items, hop graph, evidence passages, tolerances and critical
+  checks. At least 30% of weight on MUST_FLAG and SOURCE items.'
+domain_cap_25: false
+signoff: null
+second_reviewer: null

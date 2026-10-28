@@ -1,0 +1,10 @@
+id: mock
+display_name: Mock (harness tests only)
+surface: offline mock
+mode: adapter
+adapter: mock
+model_family: [mockA]
+tier_plan: mock
+verified: true
+verification_evidence: offline
+adapter_args: {mode: good}

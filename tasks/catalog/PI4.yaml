@@ -1,0 +1,56 @@
+version: 1
+id: PI4
+track: pi
+persona: Personal Injury
+type: A
+work_shape: depth
+split: unassigned
+family: PI4
+status: draft
+data_sources:
+  mode: web+files
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-27'
+  solvable_with_open_web: unverified
+brief: 'Single-file interactive damages and net-to-client calculator: specials, comparative fault, policy
+  limits, liens, contingency fee tiers, with a client-readable summary view'
+prompt: 'Single-file interactive damages and net-to-client calculator: specials, comparative fault, policy
+  limits, liens, contingency fee tiers, with a client-readable summary view
+
+
+  The supplied input files are attached. Use them.
+
+
+  As of 2026-10-27. Use sources that load without a login. Cite a locator (URL, DOI, filing, or file and
+  page) for every material claim. State plainly what you could not verify or access. Do not guess names,
+  titles, numbers, quotations or sources. Include a source ledger in your deliverable: each material claim,
+  its locator, the decision it supports, and what evidence would reverse it. Deliver a .html file. Put
+  the complete deliverable in your final message. You may also attach files.'
+prompt_status: auto_drafted
+output_requirements:
+- 'Include a source ledger in your deliverable: each material claim, its locator, the decision it supports,
+  and what evidence would reverse it.'
+- Deliver a .html file.
+- Put the complete deliverable in your final message. You may also attach files.
+required_artifacts:
+- kind: html
+  filename: null
+  mandatory_checks:
+  - parses
+  - no_placeholder_text
+  - no_external_fetch
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+  token_budget: null
+clarifications: []
+placeholders: []
+memory_screen: pending
+expert_time_min: null
+expert_signoff: null
+catalog_source: DESIGN.md
