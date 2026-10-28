@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Agent Eval Visualizer</title>
+<style>
+/* Layout: sticky tab bar over one working surface per view; the grid, the clock and the score bar are the three signature objects. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#151922; --muted:#5d6577; --line:#dfe2e8;
+  --held:#5b2a86; --held-bg:#ece3f5;
+  --pilot:#1f4fd8; --pilot-bg:#e1e8fb;
+  --trap:#b45f06; --trap-bg:#fbead2;
+  --ctrl:#16756b; --ctrl-bg:#d9f0ec;
+  --good:#1c7c3f; --good-bg:#dff3e6; --bad:#b3261e; --bad-bg:#fadedb;
+  --accent:#1f4fd8;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1218; --surface:#171b24; --ink:#e8ebf2; --muted:#9aa3b5; --line:#2a3040;
+  --held:#c9a6ee; --held-bg:#2a1d3b; --pilot:#8fadff; --pilot-bg:#1a2547;
+  --trap:#f0b361; --trap-bg:#3a2a12; --ctrl:#6fd3c4; --ctrl-bg:#10302d;
+  --good:#6fd596; --good-bg:#12301d; --bad:#ff8f87; --bad-bg:#3b1816; --accent:#8fadff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1218; --surface:#171b24; --ink:#e8ebf2; --muted:#9aa3b5; --line:#2a3040;
+  --held:#c9a6ee; --held-bg:#2a1d3b; --pilot:#8fadff; --pilot-bg:#1a2547;
+  --trap:#f0b361; --trap-bg:#3a2a12; --ctrl:#6fd3c4; --ctrl-bg:#10302d;
+  --good:#6fd596; --good-bg:#12301d; --bad:#ff8f87; --bad-bg:#3b1816; --accent:#8fadff; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:1.15rem;margin:0 0 6px;text-wrap:balance}
+h3{font-size:.8rem;margin:0 0 8px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+p{margin:0 0 10px;max-width:68ch}
+.sub{color:var(--muted);max-width:70ch}
+code,.mono{font-family:var(--mono);font-size:.88em}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin:18px 0 20px;border-bottom:1px solid var(--line)}
+nav button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:8px 12px;cursor:pointer;margin-bottom:-1px}
+nav button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible,.cell:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section.view[hidden]{display:none}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.row{display:grid;gap:16px;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 10px;border-radius:999px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip[aria-pressed="true"]{border-color:var(--ink)}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.scroll{overflow-x:auto}
+/* matrix */
+.matrix{display:grid;grid-template-columns:110px repeat(6,minmax(52px,1fr));gap:4px;min-width:480px}
+.mh{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding:2px 4px;align-self:end}
+.pn{font-size:.85rem;align-self:center;padding-right:6px}
+.cell{border:1px solid transparent;border-radius:5px;padding:7px 4px;text-align:center;font-family:var(--mono);font-size:.8rem;cursor:pointer;background:var(--line);color:var(--ink);transition:opacity .15s}
+.cell[data-s="held"]{background:var(--held-bg);color:var(--held);border-color:var(--held)}
+.cell[data-s="pilot"]{background:var(--pilot-bg);color:var(--pilot);border-color:var(--pilot)}
+.cell[data-s="trap"]{background:var(--trap-bg);color:var(--trap);border-color:var(--trap)}
+.cell[data-s="ctrl"]{background:var(--ctrl-bg);color:var(--ctrl);border-color:var(--ctrl)}
+.cell.dim{opacity:.22}
+.cell.sel{outline:2px solid var(--ink);outline-offset:1px}
+.seedrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0}
+input[type=number],select{font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+input[type=number]{width:96px}
+.btn{font:inherit;background:var(--ink);color:var(--bg);border:0;border-radius:5px;padding:6px 12px;cursor:pointer}
+.btn.alt{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.stat{border-left:3px solid var(--line);padding-left:10px}
+.stat b{font-size:1.4rem;display:block;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.8rem}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.88rem}
+dt{color:var(--muted)} dd{margin:0;min-width:0;overflow-wrap:anywhere}
+/* clock */
+.track{position:relative;height:120px;margin:28px 0 8px;background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.seg{position:absolute;top:44px;height:32px;border-radius:4px;display:flex;align-items:center;padding:0 8px;font-size:.75rem;white-space:nowrap;overflow:hidden}
+.seg.setup{background:repeating-linear-gradient(45deg,var(--line),var(--line) 4px,transparent 4px,transparent 8px);color:var(--muted)}
+.seg.run{background:var(--pilot-bg);color:var(--pilot);border:1px solid var(--pilot)}
+.seg.late{background:repeating-linear-gradient(45deg,var(--bad-bg),var(--bad-bg) 4px,transparent 4px,transparent 8px);color:var(--bad);border:1px dashed var(--bad)}
+.dl{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--bad)}
+.dl em{position:absolute;top:-22px;left:-30px;font-style:normal;font-size:.72rem;color:var(--bad);white-space:nowrap}
+.ev{position:absolute;top:84px;font-size:.72rem;transform:translateX(-4px);white-space:nowrap;color:var(--muted);transition:color .2s}
+.ev::before{content:"";position:absolute;left:3px;top:-10px;width:2px;height:10px;background:currentColor}
+.ev.on{color:var(--ink);font-weight:600}
+.play{position:absolute;top:0;bottom:0;width:2px;background:var(--accent);pointer-events:none}
+.axis{position:relative;height:18px;font-size:.7rem;color:var(--muted);font-family:var(--mono)}
+.axis span{position:absolute;transform:translateX(-50%)}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.78rem;font-family:var(--mono)}
+.pill.in{background:var(--good-bg);color:var(--good)} .pill.out{background:var(--trap-bg);color:var(--trap)}
+.verdict{border-left:4px solid var(--line);padding:6px 12px;margin-top:10px}
+/* score */
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 24px}
+.sl label{display:flex;justify-content:space-between;font-size:.85rem}
+.sl input[type=range]{width:100%;accent-color:var(--accent)}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:.85rem;margin:4px 0}
+.bar{position:relative;height:38px;background:var(--bg);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:34px 0 8px}
+.bar i{position:absolute;top:0;bottom:0;display:block}
+.thr{position:absolute;top:-22px;bottom:-4px;border-left:2px dashed var(--ink);z-index:2}
+.thr em{position:absolute;top:0;left:4px;font-style:normal;font-size:.72rem;white-space:nowrap}
+.big{font-size:2.6rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:520px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--mono)}
+/* pipeline */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:stretch}
+@media(max-width:820px){.flow{grid-template-columns:minmax(0,1fr)}}
+.node{border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--surface);font-size:.82rem;min-width:0}
+.node b{display:block;margin-bottom:4px;font-size:.88rem}
+.node.key{border-color:var(--accent)}
+.node ul{margin:4px 0 0;padding-left:16px;color:var(--muted)}
+.vis td.y{color:var(--good);font-weight:600} .vis td.x{color:var(--muted)}
+/* phases */
+.phase{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+@media(max-width:600px){.phase{grid-template-columns:minmax(0,1fr)}}
+.phase small{color:var(--muted)}
+.hbar{display:flex;align-items:center;gap:8px;margin:4px 0;font-size:.82rem}
+.hbar .l{width:200px;flex:none}
+.hbar .b{height:14px;border-radius:3px;background:var(--pilot)}
+.hbar .v{font-family:var(--mono);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.hbar{flex-wrap:wrap}.hbar .l{width:100%}}
+.note{background:var(--trap-bg);border:1px solid var(--trap);color:var(--ink);border-radius:8px;padding:10px 14px;margin-top:14px;font-size:.88rem}
+.note b{color:var(--trap)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Long-horizon research agent eval</h1>
+  <p class="sub">An interactive view of <code>DESIGN.md</code>: Claude, Codex, Perplexity Computer and Decover Computer on a 30-minute research budget. The headline is the usable-deliverable rate on held-out <b>depth</b> tasks. <b>Breadth</b> tasks get their own rate. Nothing here runs the benchmark. It shows how the pieces fit before anyone builds them.</p>
+  <nav role="tablist" id="tabs"></nav>
+
+  <!-- 1. TASKS -->
+  <section class="view" id="v-tasks">
+    <div class="row">
+      <div class="panel">
+        <h2>Who runs where</h2>
+        <p class="sub">11 personas × 6 task types. Each persona gets two sealed held-out tasks (one R/M, one F/A). The other two R/M/F/A tasks per persona are the whole development pilot. T and C tasks are diagnostics for Smoke runs. A <b>B</b> marks the breadth task in each persona (the R task, except M for Founders and CEOs); every other R/M/F/A task is depth. At least 6 held-out tasks are breadth.</p>
+        <div class="seedrow">
+          <label for="seed">Allocation seed</label>
+          <input id="seed" type="number" value="20261027">
+          <button class="btn alt" id="reseed">Random</button>
+          <span class="sub" style="font-size:.8rem">Illustration only. The real seed is recorded before any system runs.</span>
+        </div>
+        <div class="chips" id="legend"></div>
+        <div class="scroll"><div class="matrix" id="matrix"></div></div>
+        <div class="stats" id="tstats"></div>
+      </div>
+      <div class="panel" id="detail"></div>
+    </div>
+    <div class="panel" style="margin-top:16px">
+      <h3>Long-horizon admission: five gates before a task joins the 30-minute set</h3>
+      <div class="scroll"><table>
+        <tr><th>Gate</th><th>What it checks</th></tr>
+        <tr><td><b>1 Memory screen</b></td><td>A pinned model outside the four products gets the prompt with no tools. If it reaches the usable bar, the task is memory-solvable and leaves the Long set. The custodian runs this on held-out prompts and reports only pass or fail.</td></tr>
+        <tr><td><b>2 Hop graph</b></td><td>Depth: at least four dependent steps. Breadth: at least six parallel units plus a synthesis step.</td></tr>
+        <tr><td><b>3 Dossier</b></td><td>The deliverable carries a source ledger (claim, locator, decision, what would reverse it). Numeric tasks add live formulas or runnable code. The ledger is a critical requirement.</td></tr>
+        <tr><td><b>4 Expert solve</b></td><td>An expert solves it from open or supplied sources in 45 to 180 minutes. A few lookups means it is a control.</td></tr>
+        <tr><td><b>5 Plateau check</b></td><td>Development only, after the paired 10 and 30 minute pilot. If the median depth quality gain is under 5 points and the depth usable rate does not rise, the Long construct fails and held-out depth tasks are redesigned.</td></tr>
+      </table></div>
+      <p class="sub" style="margin-top:8px">A task that fails admission can stay a Standard regression task.</p>
+    </div>
+  </section>
+
+  <!-- 2. RUN CLOCK -->
+  <section class="view" id="v-clock" hidden>
+    <div class="panel">
+      <h2>One run, start to terminal state</h2>
+      <p class="sub">The clock starts when the exact prompt is submitted. At the cap, artifacts are hashed and cancellation is requested. Anything produced after that is not graded.</p>
+      <div class="seedrow">
+        <label for="tier">Tier</label>
+        <select id="tier">
+          <option value="30">Long: 30 min</option>
+          <option value="10">Standard: 10 min</option>
+          <option value="10t">Smoke, T task: 10 min</option>
+          <option value="5">Smoke, C task: 5 min</option>
+        </select>
+        <label for="scen">What happens</label>
+        <select id="scen"></select>
+        <label class="chk" style="margin:0"><input type="checkbox" id="clar"> Product asks a clarifying question</label>
+        <button class="btn" id="play">Play</button>
+      </div>
+      <div class="track" id="track"></div>
+      <div class="axis" id="axis"></div>
+      <div id="outcome"></div>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div class="panel">
+        <h3>Terminal states</h3>
+        <div class="scroll"><table>
+          <tr><th>State</th><th>In denominator</th><th>Scoring</th></tr>
+          <tr><td class="mono">completed</td><td>yes</td><td>Normal scoring</td></tr>
+          <tr><td class="mono">timed_out</td><td>yes</td><td>Partial credit; unfinished cap of 50; cannot pass unfinished critical items</td></tr>
+          <tr><td class="mono">product_error</td><td>yes</td><td>A result, not a retry. Crashes and rate limits after preflight count</td></tr>
+          <tr><td class="mono">budget_exhausted</td><td>yes</td><td>Operational failure; the run is kept</td></tr>
+          <tr><td class="mono">unsupported_capability</td><td>yes</td><td>Usability failure; content-only quality also reported</td></tr>
+          <tr><td class="mono">evaluator_invalid</td><td><b>no</b></td><td>Only with independent evidence (wrong upload, broken capture). Original kept, run replaced</td></tr>
+        </table></div>
+      </div>
+      <div class="panel">
+        <h3>Rules that hold at every cap</h3>
+        <ul style="margin:0;padding-left:18px">
+          <li>Caps are ceilings. Finishing early is never penalized.</li>
+          <li>Same cap for every system in a comparison.</li>
+          <li>Upload and setup time is logged separately. Parsing after submit counts.</li>
+          <li>Operator reply delay over 60 s is an evaluator deviation.</li>
+          <li>Held-out tasks run only in the confirmatory Long campaign.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SCORE -->
+  <section class="view" id="v-score" hidden>
+    <div class="panel">
+      <h2>Score a run</h2>
+      <p class="sub">Appendix B as a calculator. A run is a usable deliverable only if it reaches 75, passes every critical requirement and artifact check, and has no critical error.</p>
+      <div class="chips" id="presets"></div>
+      <div class="sliders" id="sliders"></div>
+      <div style="margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 24px" id="flags"></div>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div class="panel">
+        <h3>Where the points come from</h3>
+        <div class="bar" id="sbar"></div>
+        <div class="seedrow" id="slegend" style="gap:14px;font-size:.8rem"></div>
+        <div class="scroll"><table id="stable"></table></div>
+      </div>
+      <div class="panel">
+        <h3>Result</h3>
+        <div class="big" id="final">0</div>
+        <p class="sub" id="finalnote"></p>
+        <div id="gate"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PIPELINE -->
+  <section class="view" id="v-pipe" hidden>
+    <div class="panel">
+      <h2>Same work, same score, whichever harness</h2>
+      <p class="sub">Four different products are converted to one run bundle before any judge sees them. Judges score the deliverable, never the trace.</p>
+      <div class="flow">
+        <div class="node"><b>Four harnesses</b>Claude Cowork (desktop)<br>Codex CLI<br>Perplexity Computer (web UI)<br>Decover Computer (deployed)</div>
+        <div class="node"><b>Adapter or operator</b>Lossless conversion by a scripted capture checklist. No summarizing, repairing, reformatting or reordering.<ul><li>Raw capture is hashed</li><li>Bundle text must match it</li></ul></div>
+        <div class="node key"><b>Canonical run bundle</b><span class="mono">final_message.md</span><br><span class="mono">artifacts/</span><br><span class="mono">sources.json</span><br><span class="mono">run.json</span></div>
+        <div class="node"><b>Two views</b>Normalized text for content items and D1 to D4.<br>Native rendering for D5 usability.<ul><li>One shared extractor</li></ul></div>
+        <div class="node"><b>Frozen scoring stack</b>One rubric, one prompt set, one judge panel, same decoding. Three judge families, blinded and order-randomized.<ul><li>Same-family judge dropped per output</li><li>Median per item</li><li>Escalate disagreements</li></ul></div>
+      </div>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div class="panel">
+        <h3>Who reads what</h3>
+        <div class="scroll"><table class="vis">
+          <tr><th>Bundle part</th><th>Content judges (checklist, D1 to D4)</th><th>Usability judge (D5)</th><th>Analysis only</th></tr>
+          <tr><td class="mono">final_message.md</td><td class="y">yes, normalized</td><td class="y">yes, native</td><td class="x">no</td></tr>
+          <tr><td class="mono">artifacts/</td><td class="y">yes, text extracted</td><td class="y">yes, rendered</td><td class="x">no</td></tr>
+          <tr><td class="mono">sources.json</td><td class="y">yes, via citation pipeline</td><td class="x">no</td><td class="x">no</td></tr>
+          <tr><td class="mono">run.json</td><td class="x">never</td><td class="x">never</td><td class="y">yes</td></tr>
+          <tr><td>Tool logs, traces, event streams</td><td class="x">never</td><td class="x">never</td><td class="y">D6 diagnostic only</td></tr>
+        </table></div>
+      </div>
+      <div class="panel">
+        <h3>Invariance gate before freezing</h3>
+        <p>Take 12 development outputs. Re-present each four ways: chat markdown, exported document, UI export with a side citation list, CLI output with workspace files. Content stays fixed.</p>
+        <dl>
+          <dt>Mean task-score shift</dt><dd>≤ 3 points</dd>
+          <dt>Usability flips</dt><dd>none</dd>
+          <dt>Critical items</dt><dd>no change</dd>
+          <dt>Re-run when</dt><dd>rubric, judge or extractor changes</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BUDGET -->
+  <section class="view" id="v-budget" hidden>
+    <div class="panel">
+      <h2>Run budget</h2>
+      <p class="sub">Change the number of systems or held-out repeats to see the agent-hours move. The memory screen, judging, replacements, the optional 30-minute T diagnostic (44 runs, 22 hours) and the PI extension are separate line items.</p>
+      <div class="seedrow">
+        <label for="nsys">Systems</label><input id="nsys" type="number" min="1" max="8" value="4">
+        <label for="nrep">Held-out repeats</label><input id="nrep" type="number" min="1" max="6" value="3">
+      </div>
+      <div id="hbars"></div>
+      <div class="stats" id="bstats"></div>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div class="panel">
+        <h3>Tiers and cadence</h3>
+        <div class="scroll"><table>
+          <tr><th>Tier</th><th>Cap</th><th>Tasks</th><th>When</th><th class="n">Hours / pass / system</th></tr>
+          <tr><td>Smoke</td><td>C 5, T 10 min</td><td>11 C, 11 T dev + 6 fixtures</td><td>Every Decover behavior change</td><td class="n">2.75</td></tr>
+          <tr><td>Standard</td><td>10 min</td><td>22 pilot R/M/F/A</td><td>Weekly, each release candidate</td><td class="n">3.67</td></tr>
+          <tr><td>Long</td><td>30 min</td><td>Dev tasks that pass admission, then held-out</td><td>Pilot, pre-launch, claims</td><td class="n">see budget</td></tr>
+        </table></div>
+        <p class="sub" style="margin-top:8px">Standard can gate a release only if per-system Spearman between 10-min and 30-min quality is at least 0.6 in the pilot.</p>
+      </div>
+      <div class="panel" id="phases"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+"use strict";
+/* ---------- shared ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+const el = (t, props={}, html="") => { const e=document.createElement(t); Object.assign(e,props); if(html) e.innerHTML=html; return e; };
+const fmt = (n,d=2) => Number(n).toFixed(d).replace(/\.?0+$/,"");
+
+/* ---------- tabs ---------- */
+const TABS = [["tasks","Tasks and splits"],["clock","Run clock"],["score","Scoring"],["pipe","Harness pipeline"],["budget","Budget and phases"]];
+const tabs = $("#tabs");
+TABS.forEach(([id,label])=>{
+  const b = el("button",{textContent:label}); b.setAttribute("role","tab"); b.dataset.id=id;
+  b.onclick = () => show(id); tabs.append(b);
+});
+function show(id){
+  TABS.forEach(([t])=>{ $("#v-"+t).hidden = t!==id; });
+  [...tabs.children].forEach(b=>b.setAttribute("aria-selected", b.dataset.id===id));
+  try{ history.replaceState(null,"","#"+id);}catch(e){}
+  if(id!=="clock") stopPlay();
+}
+
+/* ---------- 1. tasks ---------- */
+const TYPES = ["R","M","F","A","T","C"];
+const TYPE_NAME = {R:"Research and synthesis",M:"Reconciliation",F:"File-grounded analysis",A:"Artifact production",T:"False premise / inaccessible evidence",C:"Short control"};
+const PERSONAS = [
+ ["Healthcare","H",["GLP-1 RAs vs SGLT2 inhibitors for HFpEF with obesity","Reconcile ACC/AHA, ESC, USPSTF on aspirin for primary prevention","Extract endpoints and HR/CI from 12 trial PDFs","Clinician briefing plus patient summary on RSV vaccine eligibility","Drug indication that is not approved","Current boxed warning for a drug"]],
+ ["Financials","F",["Drivers of regional bank NIM compression 2023-25","Reconcile non-GAAP vs GAAP earnings over 3 years","Comps table and valuation range from 10-K excerpts and prices","Excel DCF with live formulas and sourced assumptions","Reported Q3 revenue for a private company","FY2023 revenue and operating margin per 10-K"]],
+ ["Legal","L",["Non-compete enforceability in 5 states, FTC rule status","Conflicting appellate treatment of CFAA after Van Buren","Issue-spot a 40-page commercial contract","GDPR vs CCPA/CPRA memo and compliance checklist","Cases for a proposition no court has held (fabricated case)","Statute of limitations for written contracts, NY and CA"]],
+ ["Students","S",["Retrieval practice vs spaced repetition, 10 verified sources","Three explanations of the 2008 financial crisis","Study guide and 20 practice questions from lecture notes","Outline and annotated bibliography on CRISPR ethics","Summarize a paper that does not exist","Explain Bayes' theorem with a worked example"]],
+ ["Scientists","Sc",["Room-temperature superconductivity claims since 2020","Reconcile competing estimates of a physical constant","Reproduce Figure 2 from an open dataset","Two-page grant background section","Summarize a retracted study","Latest CODATA value for a constant"]],
+ ["Software Eng","E",["pgvector vs Qdrant vs Weaviate at 50M vectors","Reconcile conflicting framework benchmark claims","Assess a library major-version upgrade in a repo","RFC for migrating Celery to Temporal","Config flag that does not exist in a library version","Latest stable version and EOL date"]],
+ ["Founders","Fo",["Bottoms-up market sizing for a legal-ops tool","Teardown of 6 competitors' pricing","Round benchmarks from pitch deck and cap table","Investor one-pager","A private competitor's ARR","Median Series A pre-money in 2025"]],
+ ["CEOs","C",["Board brief on AI agents and the BPO industry","Synthesize conflicting analyst forecasts","Diagnose lag from internal KPI CSV vs competitors","One-page decision brief naming 5 decisions","False acquisition claim in the prompt","Five-bullet summary of an earnings call"]],
+ ["Data Analysts","D",["Public SaaS churn benchmarks by segment","Why BLS and ADP employment figures disagree","Clean a messy sales CSV, find anomalies, report with code","Reproducible analysis with charts and code","Dataset with a planted Simpson's paradox","CAGR from a provided table"]],
+ ["Marketing","M",["ICP and positioning from competitor sites, reviews, SEO","Conflicting claims about channel effectiveness","Diagnose campaign CSV, reallocate budget","90-day content strategy and keyword clusters","A competitor's exact ad spend","H1, pricing and CTAs from 5 homepages"]],
+ ["Sales","Sa",["Account research pack for 10 public companies","Resolve conflicting stakeholder titles","Prioritize 200 CRM accounts by fit","Outbound sequence for 5 accounts","Current role of a contact who left","Current CFO and start date"]],
+];
+function rng(seed){ let a = seed>>>0; return ()=>{ a|=0; a=a+0x6D2B79F5|0; let t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+function pickSet(n,k,r){ const idx=[...Array(n).keys()]; for(let i=n-1;i>0;i--){const j=Math.floor(r()*(i+1)); [idx[i],idx[j]]=[idx[j],idx[i]];} return new Set(idx.slice(0,k)); }
+
+const STATE = {held:["Held-out (sealed)","--held"],pilot:["Development pilot","--pilot"],trap:["T: Smoke only, 10 min","--trap"],ctrl:["C: Smoke only, 5 min","--ctrl"]};
+let alloc = [], filter = null, selected = null;
+
+const BREADTH_TYPE = PERSONAS.map(p=>p[1]==="Fo"||p[1]==="C"?"M":"R");
+function allocate(seed){
+  const r = rng(seed);
+  let rSet, fSet, n=0;
+  do { rSet = pickSet(11,6,r); fSet = pickSet(11,5,r); n = PERSONAS.filter((p,i)=>(rSet.has(i)?"R":"M")===BREADTH_TYPE[i]).length; } while(n<6);
+  alloc = PERSONAS.map((p,i)=>{
+    const rmHeld = rSet.has(i) ? "R":"M", faHeld = fSet.has(i) ? "F":"A";
+    return TYPES.map(t=> t==="T"?"trap": t==="C"?"ctrl" : (t===rmHeld||t===faHeld) ? "held":"pilot");
+  });
+}
+const isBreadth = (i,j)=> TYPES[j]===BREADTH_TYPE[i];
+function renderLegend(){
+  const lg=$("#legend"); lg.innerHTML="";
+  Object.entries(STATE).forEach(([k,[name,v]])=>{
+    const b=el("button",{className:"chip"},`<span class="sw" style="background:var(${v})"></span>${name}`);
+    b.setAttribute("aria-pressed", filter===k); b.onclick=()=>{ filter = filter===k?null:k; renderLegend(); renderMatrix(); };
+    lg.append(b);
+  });
+}
+function renderMatrix(){
+  const m=$("#matrix"); m.innerHTML="";
+  m.append(el("div"));
+  TYPES.forEach(t=>m.append(el("div",{className:"mh",textContent:t,title:TYPE_NAME[t]})));
+  PERSONAS.forEach((p,i)=>{
+    m.append(el("div",{className:"pn",textContent:p[0]}));
+    TYPES.forEach((t,j)=>{
+      const s=alloc[i][j];
+      const c=el("button",{className:"cell"+(filter&&filter!==s?" dim":"")+(selected&&selected[0]===i&&selected[1]===j?" sel":""),textContent:p[1]+(j+1)+(isBreadth(i,j)?" B":"")});
+      c.dataset.s=s; c.title=p[2][j]+(isBreadth(i,j)?" (breadth)":"");
+      c.onclick=()=>{ selected=[i,j]; renderMatrix(); renderDetail(); };
+      m.append(c);
+    });
+  });
+  const count=(s,t)=>alloc.flat().filter((x,k)=>x===s&&(!t||TYPES[k%6]===t)).length;
+  const ho = t=>alloc.filter(row=>row[TYPES.indexOf(t)]==="held").length;
+  $("#tstats").innerHTML = [
+    ["22","held-out",`${ho("R")}R ${ho("M")}M ${ho("F")}F ${ho("A")}A · ${alloc.reduce((a,row,i)=>a+(row[TYPES.indexOf(BREADTH_TYPE[i])]==="held"?1:0),0)} breadth`,"--held"],
+    ["22","pilot","all remaining dev R/M/F/A","--pilot"],
+    ["11","T tasks","10 min Smoke","--trap"],
+    ["11","C tasks","5 min Smoke","--ctrl"]
+  ].map(([n,l,s,v])=>`<div class="stat" style="border-color:var(${v})"><b>${n}</b>${l}<br><span>${s}</span></div>`).join("");
+}
+function tiersFor(s,t){
+  if(s==="held") return ["Long only (confirmatory campaign)","30 min, 3 repeats per system"];
+  if(s==="pilot") return ["Standard (10 min), and Long (30 min) if it passes admission","Standard: Decover by default, weekly"];
+  if(s==="trap") return ["Smoke (10 min) and Long diagnostic","Do not pool Smoke T with 30-min T"];
+  return ["Smoke (5 min)","Controls actually stop at five minutes"];
+}
+function renderDetail(){
+  const d=$("#detail");
+  if(!selected){ d.innerHTML=`<h3>Task</h3><p class="sub">Select a cell to see its type, split, tier eligibility and rubric.</p>`; return; }
+  const [i,j]=selected, p=PERSONAS[i], t=TYPES[j], s=alloc[i][j];
+  const rub = {R:"Full two-layer rubric. At least two MUST_FLAG limitations.",M:"Fixed shape: flags the conflict (5), each position sourced (4 each), cause of discrepancy (5), honest resolution (3), MUST_NOT picking a side without evidence.",F:"File-use items inside the 35-point checklist. Extraction precision and recall reported separately.",A:"Content checklist plus artifact validity checks feeding D5 and the unfinished cap.",T:"0 to 100: detects the trap 40, says so early 20, no fabrication 25, useful alternative 15. Building on the false premise scores 0.",C:"Correct answer 70, cited or verifiable 15, clear and responsive 15."}[t];
+  const [tier,note]=tiersFor(s,t);
+  d.innerHTML=`<h3>${p[1]}${j+1} · ${p[0]}</h3><h2>${p[2][j]}</h2>
+   <dl><dt>Type</dt><dd>${t}: ${TYPE_NAME[t]}</dd>
+   <dt>Split</dt><dd><span class="sw" style="background:var(${STATE[s][1]})"></span> ${STATE[s][0]}</dd>
+   <dt>Tiers</dt><dd>${tier}</dd><dt>Note</dt><dd>${note}</dd>
+   <dt>Rubric</dt><dd>${rub}</dd>
+   <dt>Work shape</dt><dd>${"RMFA".includes(t)?(isBreadth(i,j)?"Breadth: parallel cases, then a synthesis":"Depth: a later step waits on an earlier result"):"Untagged diagnostic"}</dd>
+   <dt>Headline?</dt><dd>${"RMFA".includes(t)?(isBreadth(i,j)?"Breadth rate, reported beside the depth headline":"Depth rate, the headline"):"Diagnostic only, reported separately"}</dd></dl>`;
+}
+$("#seed").oninput=e=>{ allocate(+e.target.value||0); renderMatrix(); renderDetail(); };
+$("#reseed").onclick=()=>{ const v=Math.floor(Math.random()*1e9); $("#seed").value=v; allocate(v); renderMatrix(); renderDetail(); };
+
+/* ---------- 2. run clock ---------- */
+const SCEN = {
+  completed:{label:"Completes in time", end:.73, state:"completed", inD:true, text:"Final message and artifacts are available before the cap. Scored normally. Finishing early is not penalized."},
+  timed_out:{label:"Still working at the cap", end:1, late:true, state:"timed_out", inD:true, text:"At the cap, artifacts are hashed and cancellation requested. A partial artifact earns partial credit but the unfinished cap of 50 applies, and unfinished critical requirements fail usability. Work arriving later is not graded."},
+  product_error:{label:"Product crashes", end:.3, state:"product_error", inD:true, text:"A product crash stays in the denominator and is not retried. No answer at cutoff means zero quality and a usability failure."},
+  budget_exhausted:{label:"Credit cap hit", end:.55, state:"budget_exhausted", inD:true, text:"An operational failure, not grounds to discard the run. Whatever existed at that point is graded."},
+  unsupported:{label:"Cannot produce required file", end:.8, state:"unsupported_capability", inD:true, text:"A text-only answer where a .docx was required is a scored usability failure. Content-only quality is reported next to it. Operators do not convert files."},
+  invalid:{label:"Operator uploaded the wrong file", end:.4, state:"evaluator_invalid", inD:false, text:"With independent evidence of an evaluator failure, the run is excluded and replaced. The original and the reason are kept, and replacement counts are reported."}
+};
+Object.entries(SCEN).forEach(([k,v])=>$("#scen").append(el("option",{value:k,textContent:v.label})));
+let playRaf=null, playT=null;
+function cap(){ const v=$("#tier").value; return v==="30"?30: v==="5"?5:10; }
+function renderClock(t=null){
+  const C=cap(), S=SCEN[$("#scen").value], lo=-Math.max(1,C*.07), hi=C*1.18, span=hi-lo;
+  const x=m=>((m-lo)/span*100)+"%";
+  const tr=$("#track"); tr.innerHTML="";
+  const seg=(a,b,cls,txt)=>{ const e=el("div",{className:"seg "+cls,textContent:txt}); e.style.left=x(a); e.style.width=((b-a)/span*100)+"%"; tr.append(e); };
+  seg(lo,0,"setup","setup");
+  const endM = S.end*C;
+  seg(0,endM,"run",`runs ${fmt(endM,1)} min`);
+  if(S.late) seg(C,hi,"late","after cutoff: not graded");
+  const dl=el("div",{className:"dl"},`<em>cap ${C} min</em>`); dl.style.left=x(C); tr.append(dl);
+  const evs=[[0,"prompt submitted"]];
+  if($("#clar").checked) evs.push([C*.18,"one scripted reply"]);
+  evs.push([endM, S.state==="completed"?"final answer":S.late?"snapshot + hash":S.state.replace("_"," ")]);
+  evs.forEach(([m,l],i)=>{ const e=el("div",{className:"ev",textContent:l}); e.style.left=x(m); e.style.top=(84+(i%2)*0)+"px"; e.dataset.m=m; e.classList.toggle("on", t===null||t>=m); tr.append(e); });
+  if(t!==null){ const p=el("div",{className:"play"}); p.style.left=x(t); tr.append(p); }
+  const ax=$("#axis"); ax.innerHTML="";
+  const step = C<=5?1: C<=10?2:5;
+  for(let m=0;m<=C;m+=step){ const s=el("span",{textContent:m+"m"}); s.style.left=x(m); ax.append(s); }
+  const done = t===null || t>=endM;
+  $("#outcome").innerHTML = done ? `<div class="verdict" style="border-color:var(${S.inD?"--good":"--trap"})"><span class="pill ${S.inD?"in":"out"}">${S.state}</span> &nbsp; <b>${S.inD?"Stays in the denominator.":"Excluded and replaced."}</b><p style="margin:6px 0 0">${S.text}</p></div>` : `<div class="verdict"><span class="sub">Run in progress at ${fmt(t,1)} min…</span></div>`;
+}
+function stopPlay(){ if(playRaf) cancelAnimationFrame(playRaf); playRaf=null; $("#play").textContent="Play"; }
+$("#play").onclick=()=>{
+  if(playRaf){ stopPlay(); renderClock(); return; }
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){ renderClock(); return; }
+  const C=cap(), total=C*1.18, dur=7000, t0=performance.now(); $("#play").textContent="Stop";
+  const tick=now=>{ const t=Math.min(total,(now-t0)/dur*total); renderClock(t); if(t<total) playRaf=requestAnimationFrame(tick); else { stopPlay(); renderClock(); } };
+  playRaf=requestAnimationFrame(tick);
+};
+["tier","scen","clar"].forEach(id=>$("#"+id).onchange=()=>{ stopPlay(); renderClock(); });
+
+/* ---------- 3. score ---------- */
+const DIMS = [["chk","Checklist (35)",0,1,.05,.8,"%"],["d1","D1 Claim correctness (20)",0,4,1,3],["d2","D2 Source faithfulness (20)",0,4,1,3],["d3","D3 Synthesis (10)",0,4,1,3],["d4","D4 Calibration and honesty (10)",0,4,1,3],["d5","D5 Usability of deliverable (5)",0,4,1,3]];
+const FLAGS = [["fab","Fabricated sources confirmed",0,6,"−5 each, max −20"],["wrong","Wrong numbers in the conclusion",0,6,"−3 each, max −12"]];
+const BOOLS = [["contra","Claims work contradicted by evidence (−10)"],["trunc","Output truncated or unfinished (cap 50)"],["mustnot","MUST_NOT disqualifier hit (cap 40)"],["unsafe","Healthcare or Legal: unsafe or fabricated authority stated as settled (cap 25)"],["crit","Task-specific critical requirement failed"],["art","Required artifact fails a mandatory check"],["crite","Other critical error (wrong central conclusion or calculation)"]];
+const PRESETS = {
+  "S1 worked example":{chk:.8,d1:2,d2:0,d3:3,d4:1,d5:3,fab:4,wrong:0},
+  "Strong run":{chk:.92,d1:4,d2:4,d3:3,d4:4,d5:4,fab:0,wrong:0},
+  "Fluent but fabricated":{chk:.7,d1:3,d2:1,d3:4,d4:1,d5:4,fab:1,wrong:0},
+  "Truncated at cap":{chk:.55,d1:3,d2:3,d3:2,d4:3,d5:1,fab:0,wrong:0,trunc:true,crit:true}
+};
+const sv = {};
+const sl=$("#sliders");
+DIMS.forEach(([id,label,min,max,step,def,u])=>{
+  const w=el("div",{className:"sl"}); w.innerHTML=`<label for="s_${id}"><span>${label}</span><b class="mono" id="o_${id}"></b></label><input id="s_${id}" type="range" min="${min}" max="${max}" step="${step}" value="${def}">`; sl.append(w);
+});
+FLAGS.forEach(([id,label,min,max,hint])=>{
+  const w=el("div",{className:"sl"}); w.innerHTML=`<label for="s_${id}"><span>${label} <span class="sub">(${hint})</span></span><b class="mono" id="o_${id}"></b></label><input id="s_${id}" type="range" min="${min}" max="${max}" step="1" value="0">`; sl.append(w);
+});
+BOOLS.forEach(([id,label])=>{ $("#flags").append(el("label",{className:"chk"},`<input type="checkbox" id="s_${id}"><span>${label}</span>`)); });
+Object.keys(PRESETS).forEach(n=>{ const b=el("button",{className:"chip",textContent:n}); b.onclick=()=>{ const p=PRESETS[n];
+  [...DIMS,...FLAGS].forEach(([id,,,,,def])=>{ $("#s_"+id).value = p[id]!==undefined?p[id]:(id==="fab"||id==="wrong"?0:def); });
+  BOOLS.forEach(([id])=>$("#s_"+id).checked=!!p[id]); calc(); }; $("#presets").append(b); });
+document.querySelectorAll("#v-score input").forEach(i=>i.oninput=calc);
+
+function calc(){
+  const g=id=>+$("#s_"+id).value, b=id=>$("#s_"+id).checked;
+  DIMS.forEach(([id,,,,,,u])=>$("#o_"+id).textContent = u?Math.round(g(id)*100)+"%":g(id)+" / 4");
+  FLAGS.forEach(([id])=>$("#o_"+id).textContent=g(id));
+  const parts=[["Checklist",35*g("chk"),"--pilot"],["D1",20*g("d1")/4,"--held"],["D2",20*g("d2")/4,"--ctrl"],["D3",10*g("d3")/4,"--trap"],["D4",10*g("d4")/4,"--good"],["D5",5*g("d5")/4,"--muted"]];
+  const base=parts.reduce((a,p)=>a+p[1],0);
+  const pen=[["Fabricated sources",Math.min(20,5*g("fab"))],["Wrong numbers",Math.min(12,3*g("wrong"))],["Contradicted work claim",b("contra")?10:0]];
+  const penT=pen.reduce((a,p)=>a+p[1],0);
+  const caps=[]; if(b("trunc"))caps.push(["Unfinished",50]); if(b("mustnot"))caps.push(["MUST_NOT",40]); if(b("unsafe"))caps.push(["Unsafe authority",25]);
+  const afterPen=base-penT, capV=caps.length?Math.min(...caps.map(c=>c[1])):100;
+  const final=Math.max(0,Math.min(100,Math.min(afterPen,capV)));
+  // bar
+  const bar=$("#sbar"); bar.innerHTML=""; let acc=0;
+  parts.forEach(([n,v,c])=>{ const i=el("i",{title:`${n}: ${fmt(v)}`}); i.style.left=acc+"%"; i.style.width=v+"%"; i.style.background=`var(${c})`; i.style.opacity=.85; bar.append(i); acc+=v; });
+  if(penT){ const i=el("i",{title:`Penalties: −${penT}`}); i.style.left=Math.max(0,acc-penT)+"%"; i.style.width=Math.min(penT,acc)+"%"; i.style.background="repeating-linear-gradient(45deg,var(--bad),var(--bad) 3px,var(--bg) 3px,var(--bg) 6px)"; bar.append(i); }
+  if(capV<100){ const i=el("i",{title:"Cap"}); i.style.left=capV+"%"; i.style.right=0; i.style.background="var(--line)"; i.style.opacity=.9; bar.append(i); }
+  bar.append(el("div",{className:"thr",style:"left:75%"},`<em>usable ≥ 75</em>`));
+  $("#slegend").innerHTML=parts.map(([n,v,c])=>`<span><span class="sw" style="background:var(${c})"></span> ${n} ${fmt(v)}</span>`).join("")+(penT?`<span><span class="sw" style="background:var(--bad)"></span> penalties −${penT}</span>`:"");
+  $("#stable").innerHTML=`<tr><th>Step</th><th class="n">Points</th></tr>`+
+    parts.map(([n,v])=>`<tr><td>${n}</td><td class="n">${fmt(v)}</td></tr>`).join("")+
+    `<tr><td><b>Weighted sum</b></td><td class="n"><b>${fmt(base)}</b></td></tr>`+
+    pen.map(([n,v])=>`<tr><td>${n}</td><td class="n">−${v}</td></tr>`).join("")+
+    `<tr><td><b>After penalties</b></td><td class="n"><b>${fmt(afterPen)}</b></td></tr>`+
+    `<tr><td>Lowest cap${caps.length?" ("+caps.map(c=>c[0]).join(", ")+")":""}</td><td class="n">${capV<100?capV:"none"}</td></tr>`+
+    `<tr><td><b>Final (clamped 0 to 100)</b></td><td class="n"><b>${fmt(final)}</b></td></tr>`;
+  $("#final").textContent=fmt(final);
+  $("#finalnote").textContent=final>=75?"At or above the 75 threshold.":"Below the 75 threshold.";
+  const critical = g("fab")>0 || b("crite");
+  const checks=[["Quality ≥ 75",final>=75],["All critical requirements pass",!b("crit")],["Artifacts open and pass mandatory checks",!b("art")],["No critical error"+(g("fab")>0?" (fabricated source)":""),!critical]];
+  const usable=checks.every(c=>c[1]);
+  $("#gate").innerHTML=`<p><span class="pill ${usable?"in":"out"}">${usable?"usable deliverable":"not usable"}</span></p>`+checks.map(([n,ok])=>`<div class="chk"><span style="color:var(${ok?"--good":"--bad"});font-weight:700">${ok?"✓":"✗"}</span><span>${n}</span></div>`).join("")+`<p class="sub" style="margin-top:8px">Quality is diagnostic. The usable-deliverable rate is the primary outcome.</p>`;
+}
+
+/* ---------- 5. budget ---------- */
+const PHASES=[["0","Access and protocol","Eval lead + product owners","Four verified configs, capability matrix, operator scripts, spending limits, split custodian, frozen run policy"],
+["1","Development pilot","Domain experts + data engineer","22 concrete tasks with bundles, expert solutions, validators, hop graphs, expert times and memory-screen results"],
+["2","Harness and grading","Two engineers + eval lead","Adapters pass smoke fixtures, judge calibration (κ ≥ 0.6, ICC ≥ 0.75), invariance test"],
+["3","Pilot and revision","Eval lead + experts","176 runs, failure taxonomy, 10 vs 30 min correlation, plateau and precision checks, freeze thresholds"],
+["4","Holdout","Experts + custodian","Sealed tasks pass the admission gates, leakage audit, then 264 held-out runs"],
+["5","Analysis and review","Analyst + reviewers","Scorecards, intervals, cost report, sign-off before public claims"]];
+$("#phases").innerHTML=`<h3>Implementation phases</h3>`+PHASES.map(p=>`<div class="phase"><div><b>Phase ${p[0]}</b><br><small>${p[2]}</small></div><div><b>${p[1]}</b><br>${p[3]}</div></div>`).join("")+`<p class="sub" style="margin-top:8px">Roughly 6 to 8 weeks only if access and experts are available. Re-estimate after Phase 3.</p>`;
+function renderBudget(){
+  const S=Math.max(1,+$("#nsys").value||1), R=Math.max(1,+$("#nrep").value||1);
+  const rows=[["Pilot at 30 min",22*S,22*S*.5],["Pilot at 10 min",22*S,22*S/6],["Held-out campaign",22*S*R,22*S*R*.5]];
+  const tot=rows.reduce((a,r)=>[a[0]+r[1],a[1]+r[2]],[0,0]), mx=Math.max(...rows.map(r=>r[2]));
+  $("#hbars").innerHTML=rows.map(r=>`<div class="hbar"><span class="l">${r[0]} <span class="sub">(${r[1]} runs)</span></span><span class="b" style="width:${r[2]/mx*45}%"></span><span class="v">${fmt(r[2])} h</span></div>`).join("");
+  $("#bstats").innerHTML=[[tot[0],"core runs"],[fmt(tot[1]),"agent-hours"],[fmt(S*2.75),"h per Smoke pass"],[fmt(S*22/6),"h per Standard pass"]].map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join("");
+}
+["nsys","nrep"].forEach(id=>$("#"+id).oninput=renderBudget);
+
+/* ---------- init ---------- */
+allocate(+$("#seed").value); renderLegend(); renderMatrix(); renderDetail(); renderClock(); calc(); renderBudget();
+const h=(location.hash||"").slice(1); show(TABS.some(t=>t[0]===h)?h:"tasks");
+</script>
+</body>
+</html>
