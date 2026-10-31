@@ -110,3 +110,16 @@ def test_the_report_marks_the_best_and_never_scores_a_task_not_run(tmp_path):
     assert "| T1 | 6.0 | 9.1 | +3.1 |" in md
     page = (out / "compare.html").read_text()
     assert page.startswith("<!doctype html>") and "<svg" in page and "Decover" in page
+
+
+def test_one_judge_view_is_its_own_table_when_asked(tmp_path):
+    data = {
+        "generated": "2026-11-01T00:00:00Z", "systems": ["a", "b"], "common_judge": "google-judge",
+        "rows": [{"task": "T1", "use_case": "Legal research", "persona": "Legal", "scores": {"a": 8.0, "b": 7.0},
+                  "common": {"a": 7.5, "b": 6.0}, "best": ["a"], "usable": {"a": True, "b": False},
+                  "secs": {"a": 300, "b": 60}, "cost": {"a": 1.0, "b": 0.1}, "support": {"a": None, "b": None}}],
+        "summary": {"Overall": {"a": {"mean": 8.0, "tasks": 1, "usable": 1, "wins": 1, "median_secs": 300, "cost": 1.0, "common_mean": 7.5},
+                                "b": {"mean": 7.0, "tasks": 1, "usable": 0, "wins": 0, "median_secs": 60, "cost": 0.1, "common_mean": 6.0}}},
+    }
+    md = (compare.write(tmp_path / "c", data, {"a": "Decover", "b": "GPT"}) / "compare.md").read_text()
+    assert "## Same judge for every system: google-judge (mean /10)" in md and "| Overall | 7.5 | 6.0 |" in md

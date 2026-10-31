@@ -314,7 +314,9 @@ def cmd_compare(a):
     before = datetime.fromisoformat(a.before.replace("Z", "+00:00")) if a.before else None
     if before is not None and before.tzinfo is None:
         before = before.replace(tzinfo=timezone.utc)
-    data = compare.build(root / "runs", root / "scores", load_tasks(dirs), systems, before)
+    tasks = load_tasks(dirs)
+    common = compare.one_judge_quality(root, tasks, dirs, a.common_judge) if a.common_judge else None
+    data = compare.build(root / "runs", root / "scores", tasks, systems, before, common, a.common_judge or "")
     out = compare.write(Path(a.out) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"), data, names)
     print((out / "compare.md").read_text())
     print(f"comparison -> {out}")
@@ -418,6 +420,8 @@ def main(argv=None):
     sp = add("compare", cmd_compare, help="every task, every system, /10 by use case, with before and after")
     sp.add_argument("--systems", required=True, help="comma-separated system ids; the first is shown before and after")
     sp.add_argument("--before", help="ISO instant: the first system's latest runs before it, beside its latest")
+    sp.add_argument("--common-judge", default="google-judge",
+                    help="also score every system from this one judge's verdicts ('' for none)")
     sp.add_argument("--out", default="reports/compare")
     sp = add("analyze", cmd_analyze, help="write the report")
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)

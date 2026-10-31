@@ -5,10 +5,13 @@ are grouped by use case; each system gets a mean per use case and overall, over
 the tasks it was run on. With ``before``, a system is also shown against its own
 latest run before that instant, so a change can be read as before and after.
 
-Scores are the harness's final quality (0-100) over ten, from the same judges for
-every system (judges-head-to-head.yaml, or judges.yaml where the system's own
-family is excluded, which leaves the same two). A system that cannot run a task
-(a private matter, local files) has no score there, never a zero.
+Scores are the harness's final quality (0-100) over ten, from a panel of two judges
+outside the system's own model family: OpenAI and Gemini for Decover, Claude and
+Perplexity; Gemini and Claude for GPT. Because the panels differ, ``common_judge``
+also scores every run from one judge that is outside every system's family (its
+stored verdict, through the same scoring), so the systems can be read side by side
+on one yardstick. A system that cannot run a task (a private matter, local files)
+has no score there, never a zero.
 
 Writes compare.md, compare.json and compare.html (a self-contained page with a
 chart) into ``out``. Nothing in them is answer text: task ids, scores, times, cost.
@@ -20,6 +23,8 @@ import json
 from datetime import datetime
 from pathlib import Path
 from statistics import mean, median
+
+from typing import Callable, Optional
 
 from ..models import RunRecord, ScoreRecord, Task
 from ..util import parse_iso
@@ -61,7 +66,35 @@ def _before_rows(runs_dir: Path, scores_dir: Path, tasks: dict[str, Task], syste
     return {tid: round(sc.final_quality / 10, 1) for tid, (_, sc) in best.items()}
 
 
-def build(runs_dir: Path, scores_dir: Path, tasks: dict[str, Task], systems: list[str], before: datetime | None = None) -> dict:
+def one_judge_quality(root: Path, tasks: dict[str, Task], rubric_dirs: list[Path], judge_id: str) -> Callable[[str], Optional[float]]:
+    """A run's final quality (0-100) from one judge's stored verdict alone, scored as
+    the panel's is; None when that judge did not score the run."""
+    from ..extract import extract_text
+    from ..judges.panel import aggregate
+    from ..runner import find_rubric
+    from ..scoring import score_run
+    from ..validators.artifacts import validate_bundle
+
+    def quality(run_id: str) -> Optional[float]:
+        path = root / "judgments" / run_id / f"{judge_id}.json"
+        if not path.exists():
+            return None
+        verdict = json.loads(path.read_text())
+        if not verdict.get("ok"):
+            return None
+        run = RunRecord.model_validate_json((root / "runs" / run_id / "run.json").read_text())
+        task = tasks[run.task_id]
+        rubric = find_rubric(task, list(reversed(rubric_dirs)))
+        # One judge: each item's score is its own median.
+        own = {"items": [{"item_id": i["item_id"], "allowed_scores": [i["score"]]} for i in verdict["parsed"]["items"]]}
+        validation = validate_bundle(root / "runs" / run_id / "bundle", [r.model_dump() for r in task.required_artifacts], extract_text)
+        return score_run(task, rubric, run, aggregate([verdict], rubric, own), validation).final_quality
+
+    return quality
+
+
+def build(runs_dir: Path, scores_dir: Path, tasks: dict[str, Task], systems: list[str], before: datetime | None = None,
+          common: Optional[Callable[[str], Optional[float]]] = None, common_name: str = "") -> dict:
     by_system = {s: {r["task"]: r for r in latest_rows(runs_dir, scores_dir, tasks, s)} for s in systems}
     task_ids = sorted({t for rows in by_system.values() for t in rows}, key=lambda t: (USE_CASES.index(use_case(tasks[t])), t))
     rows = []
@@ -78,6 +111,9 @@ def build(runs_dir: Path, scores_dir: Path, tasks: dict[str, Task], systems: lis
             "cost": {s: by_system[s][tid]["cost"] if tid in by_system[s] else None for s in systems},
             "support": {s: by_system[s][tid]["support"] if tid in by_system[s] else None for s in systems},
         })
+        if common is not None:
+            graded = {s: common(by_system[s][tid]["run"]) if tid in by_system[s] else None for s in systems}
+            rows[-1]["common"] = {s: None if v is None else round(v / 10, 1) for s, v in graded.items()}
 
     def avg(values):
         values = [v for v in values if v is not None]
@@ -96,11 +132,12 @@ def build(runs_dir: Path, scores_dir: Path, tasks: dict[str, Task], systems: lis
                 "wins": sum(s in r["best"] for r in picked),
                 "median_secs": _median([r["secs"][s] for r in picked]),
                 "cost": round(sum(r["cost"][s] or 0 for r in picked), 2),
+                **({"common_mean": avg(r["common"][s] for r in picked)} if common is not None else {}),
             }
             for s in systems
         }
     out = {"generated": datetime.utcnow().isoformat(timespec="seconds") + "Z", "systems": systems,
-           "rows": rows, "summary": summary}
+           "rows": rows, "summary": summary, **({"common_judge": common_name} if common is not None else {})}
     if before is not None:
         first = systems[0]
         earlier = _before_rows(runs_dir, scores_dir, tasks, first, before)
@@ -120,8 +157,9 @@ def _cell(v) -> str:
 def markdown(data: dict, names: dict[str, str]) -> str:
     systems = data["systems"]
     L = [f"# Head-to-head: {' vs '.join(names.get(s, s) for s in systems)}", "",
-         f"Generated {data['generated']}. Each score is the latest scored run, out of 10, judged by the same two judges "
-         "(OpenAI and Gemini). — means the system did not run that task (private data is never sent to other tools).", "",
+         f"Generated {data['generated']}. Each score is the latest scored run, out of 10, from two judges outside the "
+         "system's own model family (OpenAI and Gemini; Gemini and Claude for GPT). — means the system did not run that "
+         "task (private data is never sent to other tools).", "",
          "## By use case (mean /10; tasks run; usable; best on)", "",
          "| Use case | " + " | ".join(names.get(s, s) for s in systems) + " |",
          "|---|" + "---|" * len(systems)]
@@ -131,6 +169,11 @@ def markdown(data: dict, names: dict[str, str]) -> str:
             p = per[s]
             cells.append("—" if p["mean"] is None else f"**{p['mean']:.1f}** ({p['tasks']} run, {p['usable']} usable, best on {p['wins']})")
         L.append(f"| {case} | " + " | ".join(cells) + " |")
+    if data.get("common_judge"):
+        L += ["", f"## Same judge for every system: {data['common_judge']} (mean /10)", "",
+              "| Use case | " + " | ".join(names.get(s, s) for s in systems) + " |", "|---|" + "---:|" * len(systems)]
+        for case, per in data["summary"].items():
+            L.append(f"| {case} | " + " | ".join(_cell(per[s].get("common_mean")) for s in systems) + " |")
     L += ["", "## Every task (/10; ★ best)", "",
           "| Task | Use case | " + " | ".join(names.get(s, s) for s in systems) + " |",
           "|---|---|" + "---:|" * len(systems)]
@@ -214,7 +257,7 @@ h1{{font-size:22px}} h2{{font-size:16px;margin-top:28px}} p{{color:var(--muted)}
 table{{border-collapse:collapse;width:100%;display:block;overflow-x:auto}} th,td{{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;white-space:nowrap}}
 </style></head><body>
 <h1>Head-to-head: {html.escape(' vs '.join(names.get(s, s) for s in data['systems']))}</h1>
-<p>Generated {html.escape(data['generated'])}. Scores out of 10 from the same two judges for every system. — means not run (private data is never sent to other tools).</p>
+<p>Generated {html.escape(data['generated'])}. Scores out of 10 from two judges outside each system's model family{html.escape(f"; one table also scores every system with {data['common_judge']} alone" if data.get('common_judge') else '')}. — means not run (private data is never sent to other tools).</p>
 {_chart(data, names)}
 {body}
 </body></html>"""
