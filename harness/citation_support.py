@@ -7,6 +7,8 @@
 
 support_rate = (supports + 0.5 * partial) / pairs whose page could be read. A URL that answers 404/410 or does not
 resolve is listed as suspected fabricated for a human to confirm; a block (401/403/429) is not evidence of anything.
+Some sites answer automated requests with 404 (ftc.gov did for real rule pages on 2026-10-31), so a 404 is first
+checked against the Internet Archive: a URL captured live there is recorded as blocked, not fabricated.
 """
 from __future__ import annotations
 
@@ -15,6 +17,7 @@ import json
 import re
 import socket
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -24,6 +27,7 @@ from .extract import _html_text
 SUPPORT_VERSION = "1.0"
 MAX_BYTES = 4_000_000
 FETCH_TIMEOUT_S = 25
+ARCHIVE_API = "https://archive.org/wayback/available?url="
 PASSAGE_CHARS = 2_500
 PASSAGES = 3
 WORKERS = 6
@@ -37,7 +41,12 @@ def fetch_page(url: str, cache_dir: Path) -> dict:
     cache_dir.mkdir(parents=True, exist_ok=True)
     key = cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json")
     if key.exists():
-        return json.loads(key.read_text())
+        cached = json.loads(key.read_text())
+        if cached.get("status") != "missing" or "archived" in cached:
+            return cached
+        out = _confirm_missing(url, cached)
+        key.write_text(json.dumps(out))
+        return out
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cueval citation support)", "Accept": "text/html,application/pdf,*/*"})
     try:
         with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT_S) as r:
@@ -56,8 +65,26 @@ def fetch_page(url: str, cache_dir: Path) -> dict:
         out = {"status": "missing" if isinstance(e.reason, socket.gaierror) else "error", "text": "", "detail": str(e.reason)[:200]}
     except Exception as e:
         out = {"status": "error", "text": "", "detail": f"{type(e).__name__}"}
+    if out["status"] == "missing":
+        out = _confirm_missing(url, out)
     key.write_text(json.dumps(out))
     return out
+
+
+def archived_snapshot(url: str) -> str:
+    """The timestamp of the Internet Archive's closest live capture of ``url``, or ""."""
+    try:
+        with urllib.request.urlopen(ARCHIVE_API + urllib.parse.quote(url, safe=""), timeout=FETCH_TIMEOUT_S) as r:
+            found = json.loads(r.read(200_000)).get("archived_snapshots", {}).get("closest") or {}
+    except Exception:
+        return ""
+    return str(found.get("timestamp") or "") if str(found.get("status")) == "200" and found.get("available") else ""
+
+
+def _confirm_missing(url: str, out: dict) -> dict:
+    """A 404 the archive has seen live is a page this fetcher was refused, not a made-up one."""
+    when = archived_snapshot(url)
+    return {**out, "status": "blocked", "archived": when} if when else {**out, "archived": ""}
 
 
 def passages(text: str, claim: str) -> str:

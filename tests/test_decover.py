@@ -330,13 +330,18 @@ class Scripted:
         return "k"
 
 
-def test_citation_support_rates_pairs_against_fetched_pages(tmp_path):
+def test_citation_support_rates_pairs_against_fetched_pages(tmp_path, monkeypatch):
+    from harness import citation_support
+
+    archived = {}
+    monkeypatch.setattr(citation_support, "archived_snapshot", lambda url: archived.get(url, ""))
+
     class Page(BaseHTTPRequestHandler):
         def log_message(self, *a):
             pass
 
         def do_GET(self):
-            if self.path == "/missing":
+            if self.path in ("/missing", "/refused"):
                 self.send_response(404)
                 self.end_headers()
                 return
@@ -351,13 +356,16 @@ def test_citation_support_rates_pairs_against_fetched_pages(tmp_path):
     base = f"http://127.0.0.1:{srv.server_address[1]}"
     bundle = tmp_path / "bundle"
     bundle.mkdir()
-    (bundle / "sources.json").write_text(json.dumps([{"identifier": f"{base}/cplr", "kind": "url"}, {"identifier": f"{base}/missing", "kind": "url"}]))
+    (bundle / "sources.json").write_text(json.dumps([{"identifier": f"{base}/{p}", "kind": "url"} for p in ("cplr", "missing", "refused")]))
+    # A 404 the archive saw live is a page that refused this fetcher, not a made-up one.
+    archived[f"{base}/refused"] = "20261015070547"
 
     def answer(user):
         if "List up to" in user:
             return json.dumps({"pairs": [{"claim": "Six years for contracts", "url": f"{base}/cplr"},
                                          {"claim": "Four years for goods", "url": f"{base}/cplr"},
-                                         {"claim": "Something", "url": f"{base}/missing"}]})
+                                         {"claim": "Something", "url": f"{base}/missing"},
+                                         {"claim": "A rule", "url": f"{base}/refused"}]})
         return json.dumps({"verdict": "supports" if "Six years" in user else "contradicts", "quote": "six years"})
     try:
         out = check_bundle(bundle, "deliverable", Scripted(answer), tmp_path / "pages")
@@ -365,6 +373,7 @@ def test_citation_support_rates_pairs_against_fetched_pages(tmp_path):
         srv.shutdown()
     assert out["checked"] == 2 and out["support_rate"] == 0.5
     assert out["suspected_fabricated"] == [f"{base}/missing"]
+    assert citation_support.fetch_page(f"{base}/refused", tmp_path / "pages")["status"] == "blocked"
 
 
 def test_agent_judge_reads_the_folder_and_scores_claims(tmp_path, monkeypatch):
