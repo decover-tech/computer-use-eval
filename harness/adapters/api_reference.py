@@ -44,8 +44,12 @@ def _post(url: str, headers: dict, body: dict, timeout: float) -> dict:
         url, data=json.dumps(body).encode(),
         headers={"content-type": "application/json", **headers}, method="POST",
     )
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        # The provider's own words, so a failed run says why.
+        raise OSError(f"HTTP {e.code}: {e.read()[:500].decode('utf-8', 'replace')}") from e
 
 
 def _today(system: SystemManifest) -> str:
