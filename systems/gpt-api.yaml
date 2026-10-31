@@ -1,0 +1,24 @@
+id: gpt-api
+display_name: GPT-5.6 Sol (API, web search)
+surface: OpenAI Responses API, gpt-5.6-sol with the web_search tool at high reasoning effort; not ChatGPT
+mode: adapter
+adapter: openai_responses
+build_version: gpt-5.6-sol
+model_routing: gpt-5.6-sol
+tier_plan: OpenAI API (dev key)
+model_family: [openai]        # judged by the Gemini and Claude judges (the OpenAI judge is same-family)
+tools: [web_search]
+permissions: "prompt and today's date only; no matter, no local files, no memory"
+budget_usd_per_run: 15
+adapter_version: "1.0.0"
+adapter_args:
+  model: gpt-5.6-sol
+  effort: high
+  max_tokens: 32000
+  client_tz: Asia/Kolkata
+verified: true
+verification_evidence: "2026-11-01: DC-FOMC smoke run completed in 24 s, 4 web searches, federalreserve.gov statements linked, $0.24."
+notes: |
+  A reference configuration for head-to-head comparison, labelled as the API, not ChatGPT. Score it
+  with judges.yaml: the OpenAI judge is dropped as same-family, so its panel is Gemini and Claude,
+  which the comparison report states. It writes text, not files. Private tasks are not sent.

@@ -2,7 +2,8 @@
 
 These are not the products. "Claude" here is Opus 5.5 on the Anthropic API with
 its server-side web search and web fetch; "Perplexity" is Sonar Deep Research
-through OpenRouter. Each is its own system id and display name saying so
+through OpenRouter; "GPT" is GPT-5.6 Sol on the OpenAI Responses API with its
+web search tool. Each is its own system id and display name saying so
 (DESIGN.md section 4: one configuration is never presented as another).
 
 They get the task prompt and today's date, nothing else: no private matter, no
@@ -29,6 +30,9 @@ from .base import Adapter, RawResult
 
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+OPENAI_URL = "https://api.openai.com/v1/responses"
+#: OpenAI list prices, USD per million tokens in and out.
+OPENAI_PRICES = {"gpt-5.6-sol": (4.0, 20.0)}
 #: Anthropic list prices, USD: per million tokens in and out, per web search.
 CLAUDE_PRICES = {"claude-opus-5-5": (4.0, 20.0)}
 SEARCH_PRICE = 0.01
@@ -197,4 +201,66 @@ class OpenRouterResearchAdapter(Adapter):
                               "reasoning": int((u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0)},
                    "searches": int(u.get("num_search_queries") or 0) or None,
                    "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+        )
+
+
+class OpenAIResponsesAdapter(Adapter):
+    """GPT on the Responses API with its web search tool, at high reasoning effort."""
+
+    name = "openai_responses"
+
+    def preflight(self, system: SystemManifest) -> list[str]:
+        return [] if os.environ.get("OPENAI_API_KEY") else ["OPENAI_API_KEY is not set"]
+
+    def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
+        raw_dir.mkdir(parents=True, exist_ok=True)
+        if _private(task):
+            return _unsupported(raw_dir)
+        a = system.adapter_args
+        model = a.get("model", "gpt-5.6-sol")
+        body = {
+            "model": model,
+            "instructions": _today(system),
+            "input": prompt,
+            "tools": [{"type": "web_search"}],
+            "reasoning": {"effort": a.get("effort", "high")},
+            "max_output_tokens": int(a.get("max_tokens", 32000)),
+        }
+        headers = {"Authorization": f"Bearer {os.environ.get('OPENAI_API_KEY', '')}"}
+        submit, started = utcnow(), time.monotonic()
+        state, reason, resp = "completed", "", {}
+        try:
+            resp = _post(OPENAI_URL, headers, body, timeout=cap_s)
+            (raw_dir / "response.json").write_text(json.dumps(resp))
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
+        urls: list[str] = []
+        parts: list[str] = []
+        searches = 0
+        for item in resp.get("output") or []:
+            if item.get("type") == "web_search_call":
+                searches += 1
+            if item.get("type") != "message":
+                continue
+            for c in item.get("content") or []:
+                if c.get("type") != "output_text":
+                    continue
+                parts.append(c.get("text", ""))
+                for note in c.get("annotations") or []:
+                    url = note.get("url")
+                    if note.get("type") == "url_citation" and url and url not in urls:
+                        urls.append(url)
+        answer = "".join(parts).strip()
+        u = resp.get("usage") or {}
+        p_in, p_out = OPENAI_PRICES.get(model, (0.0, 0.0))
+        tokens_in, tokens_out = int(u.get("input_tokens") or 0), int(u.get("output_tokens") or 0)
+        end = utcnow()
+        return RawResult(
+            submit, end, state if answer or state != "completed" else "product_error", reason or ("" if answer else "no answer text"),
+            final_message=render(answer, urls) if answer else None, final_message_utc=end if answer else None,
+            raw_dir=raw_dir,
+            usage={"basis": "API usage x OpenAI list price", "cost_usd": round((tokens_in * p_in + tokens_out * p_out) / 1e6 + searches * SEARCH_PRICE, 4),
+                   "tokens": {"prompt": tokens_in, "completion": tokens_out,
+                              "reasoning": int((u.get("output_tokens_details") or {}).get("reasoning_tokens") or 0)},
+                   "searches": searches, "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
         )

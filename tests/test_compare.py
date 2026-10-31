@@ -51,10 +51,21 @@ def test_perplexity_drops_its_reasoning_and_numbers_its_sources(tmp_path, monkey
     assert "- [1] https://fed.example/a" in result.final_message and result.usage["cost_usd"] == 0.42
 
 
+def test_gpt_counts_its_searches_and_lists_the_pages_it_cited(tmp_path, monkeypatch):
+    monkeypatch.setattr(api_reference, "_post", lambda *a, **k: {
+        "output": [{"type": "web_search_call"}, {"type": "web_search_call"},
+                   {"type": "message", "content": [{"type": "output_text", "text": "Rate held.",
+                    "annotations": [{"type": "url_citation", "url": "https://fed.example/s"}]}]}],
+        "usage": {"input_tokens": 1000, "output_tokens": 100}})
+    result = api_reference.OpenAIResponsesAdapter().execute(_task(), _system("openai_responses", model="gpt-5.6-sol"), tmp_path, 60, tmp_path / "raw", "q")
+    assert result.final_message.startswith("Rate held.") and "- [1] https://fed.example/s" in result.final_message
+    assert result.usage["searches"] == 2 and result.usage["cost_usd"] == round((1000 * 4 + 100 * 20) / 1e6 + 0.02, 4)
+
+
 def test_private_tasks_are_never_sent_to_other_tools(tmp_path, monkeypatch):
     monkeypatch.setattr(api_reference, "_post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("sent")))
     for task in (_task(scope=Scope(matter_id="m-1")), _task(scope=Scope(fixture_folder="invoices"))):
-        for adapter in (api_reference.ClaudeApiAdapter(), api_reference.OpenRouterResearchAdapter()):
+        for adapter in (api_reference.ClaudeApiAdapter(), api_reference.OpenRouterResearchAdapter(), api_reference.OpenAIResponsesAdapter()):
             assert adapter.execute(task, _system("x"), tmp_path, 60, tmp_path / "raw", "q").state == "unsupported_capability"
 
 
