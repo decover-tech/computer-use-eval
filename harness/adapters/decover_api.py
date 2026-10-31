@@ -372,7 +372,10 @@ class DecoverApiAdapter(Adapter):
         out.mkdir(parents=True, exist_ok=True)
         files: list[tuple[Path, datetime | None]] = []
         problems = []
-        for art in follower.artifacts.values():
+        # The deliverable, not the research it drew on: a legal research memo
+        # is graded as a file only when nothing else was filed.
+        arts = list(follower.artifacts.values())
+        for art in [a for a in arts if a.get("kind") != "memo"] or arts:
             for fmt in dict.fromkeys(wanted):
                 try:
                     data, headers = s.download(f"/artifacts/{art['id']}/export?ordinal={art.get('ordinal', 1)}&format={fmt}")

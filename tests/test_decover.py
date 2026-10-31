@@ -154,6 +154,36 @@ def test_adapter_runs_resumes_after_a_drop_and_exports(tmp_path):
     assert res.usage["searches"] == 2 and res.usage["sources_read"] == 3 and res.usage["first_activity_s"] is not None
 
 
+def test_only_the_deliverable_is_exported_not_the_research_memos_it_drew_on(tmp_path):
+    # Seen on the rear-end deck task: five legal research memos exported as
+    # .pptx counted 90 "continuation slide" defects against the deck.
+    events = [e for e in COMPLETED if e[0] != "artifact"]
+    events[4:4] = [("artifact", {"id": "m1", "kind": "memo", "title": "Legal research", "ordinal": 1}),
+                   ("artifact", {"id": "a1", "kind": "report", "title": "Deck", "ordinal": 1})]
+    fake = FakeDecover(events)
+    try:
+        ad = DecoverApiAdapter()
+        s = _system(fake.origin)
+        ad.prepare(s)
+        ad.execute(_task(), s, tmp_path / "work", 60, tmp_path / "raw", "q")
+    finally:
+        fake.close()
+    exported = [p for _, p, _, _ in fake.requests if "/export" in p]
+    assert exported and all("/artifacts/a1/" in p for p in exported)
+
+    only_memos = [e for e in COMPLETED if e[0] != "artifact"]
+    only_memos[4:4] = [("artifact", {"id": "m1", "kind": "memo", "title": "Legal research", "ordinal": 1})]
+    fake = FakeDecover(only_memos)
+    try:
+        ad = DecoverApiAdapter()
+        s = _system(fake.origin)
+        ad.prepare(s)
+        ad.execute(_task(), s, tmp_path / "work2", 60, tmp_path / "raw2", "q")
+    finally:
+        fake.close()
+    assert any("/artifacts/m1/" in p for _, p, _, _ in fake.requests if "/export" in p)
+
+
 def test_adapter_snapshots_then_cancels_at_the_cap(tmp_path):
     events = [("run", {"status": "running"}), ("answer_delta", {"turn": 0, "text": "Partial draft"})]
     fake = FakeDecover(events)
