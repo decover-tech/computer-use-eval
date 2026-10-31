@@ -42,7 +42,7 @@ PARKED = {"waiting_input", "waiting_approval"}
 # What the desktop app advertises (plugins/computer/src/shared/config.ts). No device.compute@1: this
 # client has no sandbox, so code runs are not offered to API-driven tasks.
 CLIENT_FEATURES = [
-    "render.blocks@1", "device.local.search_many@1", "device.local.read_many@1", "evidence.web@1", "export.pptx@1",
+    "render.blocks@1", "device.local.search_many@1", "device.local.read_many@1", "evidence.web@1", "evidence.dates@1", "export.pptx@1",
     "device.local.manifest@1", "device.fileops@1", "device.fileops@2", "device.save@1", "device.local.ocr@1",
     "device.local.ocr@2", "render.answer_draft@1", "render.suggestions@1", "render.question@1", "compute.staged_inputs@1",
 ]
