@@ -93,7 +93,7 @@ class ClaudeApiAdapter(Adapter):
         body = {
             "model": model,
             "max_tokens": int(a.get("max_tokens", 32000)),
-            "system": _today(system),
+            "system": _today(system) + " Cite the sources you rely on, with their links.",
             "output_config": {"effort": a.get("effort", "high")},
             "tools": [
                 {"type": "web_search_20260209", "name": "web_search", "max_uses": int(a.get("max_searches", 20))},
@@ -145,6 +145,14 @@ class ClaudeApiAdapter(Adapter):
                     marks.append(urls.index(url) + 1)
             parts.append(block.get("text", "") + "".join(f" [{n}]" for n in dict.fromkeys(marks)))
         answer = "".join(parts).strip()
+        if not urls and not re.search(r"https?://", answer):
+            # With the dynamic-filtering web tools the text may carry no
+            # citation blocks: list the pages it read, as the app shows them.
+            for block in content:
+                if block.get("type") == "web_fetch_tool_result":
+                    url = (block.get("content") or {}).get("url")
+                    if url and url not in urls:
+                        urls.append(url)
         p_in, p_out = CLAUDE_PRICES.get(model, (0.0, 0.0))
         cost = (usage["input"] * p_in + usage["cache_read"] * p_in * 0.05 + usage["output"] * p_out) / 1e6 + usage["searches"] * SEARCH_PRICE
         end = utcnow()

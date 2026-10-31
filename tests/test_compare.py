@@ -42,6 +42,21 @@ def test_claude_resumes_a_paused_turn_and_lists_what_it_cited(tmp_path, monkeypa
     assert result.usage["searches"] == 2 and result.usage["cost_usd"] == round((3000 * 4 + 110 * 20) / 1e6 + 0.02, 4)
 
 
+def test_claude_lists_the_pages_it_read_when_its_text_carries_no_citations(tmp_path, monkeypatch):
+    sent = []
+
+    def post(url, headers, body, timeout):
+        sent.append(body)
+        return {"stop_reason": "end_turn", "usage": {}, "content": [
+            {"type": "web_fetch_tool_result", "content": {"type": "web_fetch_result", "url": "https://leg.example/1798"}},
+            {"type": "text", "text": "The threshold is $26.6M."}]}
+
+    monkeypatch.setattr(api_reference, "_post", post)
+    result = api_reference.ClaudeApiAdapter().execute(_task(), _system("claude_api"), tmp_path, 60, tmp_path / "raw", "q")
+    assert "- [1] https://leg.example/1798" in result.final_message
+    assert "Cite the sources you rely on" in sent[0]["system"]
+
+
 def test_perplexity_drops_its_reasoning_and_numbers_its_sources(tmp_path, monkeypatch):
     monkeypatch.setattr(api_reference, "_post", lambda *a, **k: {
         "choices": [{"message": {"content": "<think>plan</think>The rate is 4% [1]."}}],
