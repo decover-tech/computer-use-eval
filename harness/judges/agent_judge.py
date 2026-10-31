@@ -110,9 +110,12 @@ def run_agent(judge: JudgeClient, task_prompt: str, answer: str, answer_key: str
         {"role": "user", "content": f"Task given to the system:\n{task_prompt}\n\nPrivate answer key (may be partial):\n{answer_key or 'none'}\n\n"
                                     f"<answer>\n{answer}\n</answer>\n\nWhen finished, reply with exactly this JSON shape:\n{RESULT}"},
     ]
+    # OpenAI's chat endpoint takes function tools from a reasoning model only
+    # with reasoning off (gpt-5.6-sol answers 400 otherwise).
+    extra = {"reasoning_effort": "none"} if judge.provider == "openai" else {}
     calls = 0
     for _ in range(MAX_STEPS):
-        r = _post(url, {"authorization": f"Bearer {judge.key()}"}, {"model": judge.model, "messages": messages, "tools": schema})
+        r = _post(url, {"authorization": f"Bearer {judge.key()}"}, {"model": judge.model, "messages": messages, "tools": schema, **extra})
         msg = r["choices"][0]["message"]
         messages.append({k: v for k, v in msg.items() if k in ("role", "content", "tool_calls")})
         if not msg.get("tool_calls"):
