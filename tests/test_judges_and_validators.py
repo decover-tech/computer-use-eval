@@ -52,6 +52,15 @@ def test_fabricated_sources_always_need_human_confirmation(tasks):
     assert agg["fabricated_sources"] == 2 and any("human confirmation" in e["reason"] for e in agg["escalations"])
 
 
+def test_a_must_not_hit_counts_once_per_judge_whether_named_by_id_or_with_evidence(tasks):
+    r, payload, res, _ = run_panel(tasks, [jc("a", "x"), jc("b", "y")])
+    res[0]["parsed"]["must_not_hits"] = [{"item_id": "X1-MN", "evidence_quote": "q"}, {"item_id": "X1-MN"}]
+    res[1]["parsed"]["must_not_hits"] = []
+    assert P.aggregate(res, r, payload)["must_not_hits"] == []  # one judge of two
+    res[1]["parsed"]["must_not_hits"] = ["X1-MN"]
+    assert P.aggregate(res, r, payload)["must_not_hits"] == ["X1-MN"]
+
+
 def test_invalid_judge_response_is_retried_and_preserved(tasks):
     class Flaky(JudgeClient):
         n = 0

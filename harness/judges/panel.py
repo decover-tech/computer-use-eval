@@ -116,7 +116,10 @@ def aggregate(results: list[dict], rubric: Rubric, payload: dict) -> dict[str, A
         esc.append({"reason": f"critical flag {f!r} raised by {n}/{len(ok)} judges"})
     mn = {}
     for r in ok:
-        for i in r["parsed"].get("must_not_hits", []):
+        # Each judge counts once per item; some name a hit with its evidence
+        # ({"item_id": ...}) rather than by id alone.
+        hits = {h.get("item_id") if isinstance(h, dict) else h for h in r["parsed"].get("must_not_hits", [])}
+        for i in hits - {None}:
             mn[i] = mn.get(i, 0) + 1
     must_not = [i for i, n in mn.items() if n > len(ok) / 2]
     for i, n in mn.items():
