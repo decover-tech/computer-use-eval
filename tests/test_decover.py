@@ -360,6 +360,18 @@ class Scripted:
         return "k"
 
 
+def test_a_404_the_archive_could_not_be_asked_about_is_not_called_fabricated(tmp_path, monkeypatch):
+    # Seen on the non-compete task: two real FTC pages refused this fetcher,
+    # the archive answered 429, and both were reported as made up.
+    from harness import citation_support
+
+    monkeypatch.setattr(citation_support, "archived_snapshot", lambda url: None)
+    out = citation_support._confirm_missing("https://www.ftc.gov/x", {"status": "missing", "text": "", "http": 404})
+    assert out["status"] == "blocked" and out["archived"] == "unknown"
+    monkeypatch.setattr(citation_support, "archived_snapshot", lambda url: "")
+    assert citation_support._confirm_missing("https://x.test/y", {"status": "missing"})["status"] == "missing"
+
+
 def test_citation_support_rates_pairs_against_fetched_pages(tmp_path, monkeypatch):
     from harness import citation_support
 

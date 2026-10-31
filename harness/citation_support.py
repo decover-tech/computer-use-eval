@@ -42,7 +42,7 @@ def fetch_page(url: str, cache_dir: Path) -> dict:
     key = cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json")
     if key.exists():
         cached = json.loads(key.read_text())
-        if cached.get("status") != "missing" or "archived" in cached:
+        if cached.get("status") != "missing" or cached.get("archived") not in (None, "unknown"):
             return cached
         out = _confirm_missing(url, cached)
         key.write_text(json.dumps(out))
@@ -71,19 +71,25 @@ def fetch_page(url: str, cache_dir: Path) -> dict:
     return out
 
 
-def archived_snapshot(url: str) -> str:
-    """The timestamp of the Internet Archive's closest live capture of ``url``, or ""."""
+def archived_snapshot(url: str) -> str | None:
+    """The timestamp of the Internet Archive's closest live capture of ``url``;
+    "" when the archive has none; ``None`` when it could not say (rate limit,
+    outage)."""
     try:
         with urllib.request.urlopen(ARCHIVE_API + urllib.parse.quote(url, safe=""), timeout=FETCH_TIMEOUT_S) as r:
             found = json.loads(r.read(200_000)).get("archived_snapshots", {}).get("closest") or {}
     except Exception:
-        return ""
+        return None
     return str(found.get("timestamp") or "") if str(found.get("status")) == "200" and found.get("available") else ""
 
 
 def _confirm_missing(url: str, out: dict) -> dict:
-    """A 404 the archive has seen live is a page this fetcher was refused, not a made-up one."""
+    """A 404 the archive has seen live is a page this fetcher was refused, not a
+    made-up one; one the archive could not be asked about is unconfirmed, not
+    missing."""
     when = archived_snapshot(url)
+    if when is None:
+        return {**out, "status": "blocked", "archived": "unknown"}
     return {**out, "status": "blocked", "archived": when} if when else {**out, "archived": ""}
 
 
