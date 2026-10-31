@@ -13,6 +13,7 @@ from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
 from .adapters.decover_api import DecoverApiAdapter
+from .adapters.api_reference import ClaudeApiAdapter, OpenRouterResearchAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
 from .analysis import report as rpt
@@ -27,7 +28,8 @@ from .scoring import expectation_failures, score_run
 from .util import parse_iso, slug
 from .validators.artifacts import validate_bundle
 
-ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter}
+ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter,
+            "claude_api": ClaudeApiAdapter, "openrouter_research": OpenRouterResearchAdapter}
 
 
 def paths(a):
@@ -296,6 +298,27 @@ def cmd_scoreboard(a):
         print(text)
 
 
+def cmd_compare(a):
+    from datetime import datetime, timezone
+
+    from .analysis import compare
+    from .models import load_system
+
+    root, cust, dirs = paths(a)
+    systems = [s.strip() for s in a.systems.split(",") if s.strip()]
+    names = {}
+    for s in systems:
+        manifest = root / "systems" / f"{s}.yaml"
+        names[s] = load_system(manifest).display_name if manifest.exists() else s
+    before = datetime.fromisoformat(a.before.replace("Z", "+00:00")) if a.before else None
+    if before is not None and before.tzinfo is None:
+        before = before.replace(tzinfo=timezone.utc)
+    data = compare.build(root / "runs", root / "scores", load_tasks(dirs), systems, before)
+    out = compare.write(Path(a.out) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"), data, names)
+    print((out / "compare.md").read_text())
+    print(f"comparison -> {out}")
+
+
 def _rows(a):
     root, cust, dirs = paths(a)
     return load_rows(root / "runs", root / "scores", load_tasks(dirs))
@@ -391,6 +414,10 @@ def main(argv=None):
     sp.add_argument("--system", required=True); sp.add_argument("--against", help="comma-separated reference names"); sp.add_argument("--judges", default="judges.yaml")
     sp = add("scoreboard", cmd_scoreboard, help="gate and per-task scoreboard; --status writes it into a STATUS.md")
     sp.add_argument("--system", required=True); sp.add_argument("--status"); sp.add_argument("--split"); sp.add_argument("--title", default="Scoreboard")
+    sp = add("compare", cmd_compare, help="every task, every system, /10 by use case, with before and after")
+    sp.add_argument("--systems", required=True, help="comma-separated system ids; the first is shown before and after")
+    sp.add_argument("--before", help="ISO instant: the first system's latest runs before it, beside its latest")
+    sp.add_argument("--out", default="reports/compare")
     sp = add("analyze", cmd_analyze, help="write the report")
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
     sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")

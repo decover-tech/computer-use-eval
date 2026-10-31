@@ -1,0 +1,200 @@
+"""Frontier models answering through their own APIs, as reference systems.
+
+These are not the products. "Claude" here is Opus 5.5 on the Anthropic API with
+its server-side web search and web fetch; "Perplexity" is Sonar Deep Research
+through OpenRouter. Each is its own system id and display name saying so
+(DESIGN.md section 4: one configuration is never presented as another).
+
+They get the task prompt and today's date, nothing else: no private matter, no
+local folder, no files. A task that needs those is recorded as
+unsupported_capability, so client documents never leave the firm. They write
+text, not files: a task that requires a file is graded on the text and its file
+checks fail, which the comparison report states.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from ..models import SystemManifest, Task
+from ..util import utcnow
+from .base import Adapter, RawResult
+
+ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+#: Anthropic list prices, USD: per million tokens in and out, per web search.
+CLAUDE_PRICES = {"claude-opus-5-5": (4.0, 20.0)}
+SEARCH_PRICE = 0.01
+MAX_PAUSES = 12
+
+
+def _post(url: str, headers: dict, body: dict, timeout: float) -> dict:
+    req = urllib.request.Request(
+        url, data=json.dumps(body).encode(),
+        headers={"content-type": "application/json", **headers}, method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read())
+
+
+def _today(system: SystemManifest) -> str:
+    zone = system.adapter_args.get("client_tz") or "UTC"
+    day = datetime.now(ZoneInfo(zone))
+    return f"Today is {day:%A}, {day.day} {day:%B %Y} ({zone})."
+
+
+def _private(task: Task) -> bool:
+    return bool(task.scope and (task.scope.matter_id or task.scope.fixture_folder))
+
+
+def _unsupported(raw_dir: Path) -> RawResult:
+    now = utcnow()
+    return RawResult(now, now, "unsupported_capability",
+                     "the task needs a private matter or local files, which are not sent to other tools",
+                     raw_dir=raw_dir)
+
+
+def render(answer: str, urls: list[str]) -> str:
+    """The answer and its numbered sources, as the product lists them."""
+    if not urls:
+        return answer
+    return answer.rstrip() + "\n\n## Sources\n" + "\n".join(f"- [{n}] {u}" for n, u in enumerate(urls, 1)) + "\n"
+
+
+class ClaudeApiAdapter(Adapter):
+    """Opus 5.5 with web search and web fetch, resuming each paused server-tool turn."""
+
+    name = "claude_api"
+
+    def preflight(self, system: SystemManifest) -> list[str]:
+        return [] if os.environ.get("ANTHROPIC_API_KEY") else ["ANTHROPIC_API_KEY is not set"]
+
+    def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
+        raw_dir.mkdir(parents=True, exist_ok=True)
+        if _private(task):
+            return _unsupported(raw_dir)
+        a = system.adapter_args
+        model = a.get("model", "claude-opus-5-5")
+        body = {
+            "model": model,
+            "max_tokens": int(a.get("max_tokens", 32000)),
+            "system": _today(system),
+            "output_config": {"effort": a.get("effort", "high")},
+            "tools": [
+                {"type": "web_search_20260209", "name": "web_search", "max_uses": int(a.get("max_searches", 20))},
+                {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": int(a.get("max_fetches", 20))},
+            ],
+            "messages": [{"role": "user", "content": prompt}],
+        }
+        headers = {"x-api-key": os.environ.get("ANTHROPIC_API_KEY", ""), "anthropic-version": "2023-06-01"}
+        submit, started = utcnow(), time.monotonic()
+        content: list = []
+        usage = {"input": 0, "output": 0, "cache_read": 0, "searches": 0, "fetches": 0}
+        state, reason, stop = "completed", "", ""
+        try:
+            for _ in range(MAX_PAUSES):
+                left = cap_s - (time.monotonic() - started)
+                if left <= 0:
+                    state, reason = "timed_out", "the cap ran out between turns"
+                    break
+                resp = _post(ANTHROPIC_URL, headers, body, timeout=left)
+                (raw_dir / f"response_{len(list(raw_dir.glob('response_*.json')))}.json").write_text(json.dumps(resp))
+                content += resp.get("content") or []
+                u = resp.get("usage") or {}
+                usage["input"] += int(u.get("input_tokens") or 0) + int(u.get("cache_creation_input_tokens") or 0)
+                usage["cache_read"] += int(u.get("cache_read_input_tokens") or 0)
+                usage["output"] += int(u.get("output_tokens") or 0)
+                tools = u.get("server_tool_use") or {}
+                usage["searches"] += int(tools.get("web_search_requests") or 0)
+                usage["fetches"] += int(tools.get("web_fetch_requests") or 0)
+                stop = resp.get("stop_reason") or ""
+                if stop != "pause_turn":
+                    break
+                # A paused server-tool turn resumes from the content it returned.
+                body["messages"] = [body["messages"][0], {"role": "assistant", "content": content}]
+            if stop == "refusal":
+                state, reason = "product_error", "the model declined"
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
+        urls: list[str] = []
+        parts: list[str] = []
+        for block in content:
+            if block.get("type") != "text":
+                continue
+            marks = []
+            for c in block.get("citations") or []:
+                url = c.get("url")
+                if url:
+                    if url not in urls:
+                        urls.append(url)
+                    marks.append(urls.index(url) + 1)
+            parts.append(block.get("text", "") + "".join(f" [{n}]" for n in dict.fromkeys(marks)))
+        answer = "".join(parts).strip()
+        p_in, p_out = CLAUDE_PRICES.get(model, (0.0, 0.0))
+        cost = (usage["input"] * p_in + usage["cache_read"] * p_in * 0.05 + usage["output"] * p_out) / 1e6 + usage["searches"] * SEARCH_PRICE
+        end = utcnow()
+        return RawResult(
+            submit, end, state if answer or state != "completed" else "product_error", reason or ("" if answer else "no answer text"),
+            final_message=render(answer, urls) if answer else None, final_message_utc=end if answer else None,
+            raw_dir=raw_dir,
+            usage={"basis": "API usage x Anthropic list price", "cost_usd": round(cost, 4),
+                   "tokens": {"prompt": usage["input"] + usage["cache_read"], "completion": usage["output"], "reasoning": 0},
+                   "searches": usage["searches"], "sources_read": usage["fetches"],
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+        )
+
+
+class OpenRouterResearchAdapter(Adapter):
+    """A search-native research model through OpenRouter (Perplexity Sonar Deep Research)."""
+
+    name = "openrouter_research"
+
+    def preflight(self, system: SystemManifest) -> list[str]:
+        return [] if os.environ.get("OPENROUTER_API_KEY") else ["OPENROUTER_API_KEY is not set"]
+
+    def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
+        raw_dir.mkdir(parents=True, exist_ok=True)
+        if _private(task):
+            return _unsupported(raw_dir)
+        a = system.adapter_args
+        model = a.get("model", "perplexity/sonar-deep-research")
+        body = {
+            "model": model,
+            "messages": [{"role": "system", "content": _today(system)}, {"role": "user", "content": prompt}],
+            "usage": {"include": True},
+            **({"reasoning": {"effort": a["effort"]}} if a.get("effort") else {}),
+        }
+        headers = {"Authorization": f"Bearer {os.environ.get('OPENROUTER_API_KEY', '')}"}
+        submit, started = utcnow(), time.monotonic()
+        state, reason, resp = "completed", "", {}
+        try:
+            resp = _post(OPENROUTER_URL, headers, body, timeout=cap_s)
+            (raw_dir / "response.json").write_text(json.dumps(resp))
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
+        message = ((resp.get("choices") or [{}])[0].get("message") or {})
+        answer = re.sub(r"(?s)<think>.*?</think>", "", str(message.get("content") or "")).strip()
+        urls = [u for u in resp.get("citations") or [] if isinstance(u, str)]
+        for note in message.get("annotations") or []:
+            url = ((note or {}).get("url_citation") or {}).get("url")
+            if url and url not in urls:
+                urls.append(url)
+        u = resp.get("usage") or {}
+        end = utcnow()
+        return RawResult(
+            submit, end, state if answer or state != "completed" else "product_error", reason or ("" if answer else "no answer text"),
+            final_message=render(answer, urls) if answer else None, final_message_utc=end if answer else None,
+            raw_dir=raw_dir,
+            usage={"basis": "OpenRouter reported cost", **({"cost_usd": round(float(u["cost"]), 4)} if u.get("cost") is not None else {}),
+                   "tokens": {"prompt": int(u.get("prompt_tokens") or 0), "completion": int(u.get("completion_tokens") or 0),
+                              "reasoning": int((u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0)},
+                   "searches": int(u.get("num_search_queries") or 0) or None,
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+        )
