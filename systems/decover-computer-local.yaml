@@ -14,6 +14,8 @@ adapter_version: "1.0.0"
 adapter_args:
   api_origin: http://localhost:9080
   effort: auto
+  # The app sends its time zone; the eval runs as the owner's desk in India.
+  client_tz: Asia/Kolkata
   web: auto
   prices:                     # USD per million tokens [input, output], OpenRouter list prices 2026-10-31
     anthropic/claude-opus-4.6: [5.0, 25.0]

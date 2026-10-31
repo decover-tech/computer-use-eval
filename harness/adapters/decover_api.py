@@ -284,7 +284,8 @@ class DecoverApiAdapter(Adapter):
         a = system.adapter_args
         return {"goal": prompt, "matter_id": task.scope.matter_id if task.scope else None, "sources": [],
                 "client_features": list(a.get("client_features", CLIENT_FEATURES)),
-                "effort": a.get("effort", "auto"), "web": a.get("web", "auto")}
+                "effort": a.get("effort", "auto"), "web": a.get("web", "auto"),
+                **({"client_tz": a["client_tz"]} if a.get("client_tz") else {})}
 
     def _execute_api(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
         s = self.session
@@ -391,6 +392,8 @@ class DecoverApiAdapter(Adapter):
     def _execute_local(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
         a = system.adapter_args
         plugins = Path(a.get("plugins_dir", Path(__file__).resolve().parents[4] / "plugins/computer"))
+        # The script runs from the app's folder, so every path it is given is absolute.
+        raw_dir = raw_dir.resolve()
         capture = raw_dir / "local_capture.json"
         replies = raw_dir / "clarifications.json"
         replies.write_text(json.dumps([c.model_dump() for c in task.clarifications]))

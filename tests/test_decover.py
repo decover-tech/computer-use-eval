@@ -187,6 +187,28 @@ def test_adapter_answers_a_question_from_the_scripted_replies(tmp_path):
     assert res.state == "completed" and res.interventions and res.interventions[0].kind == "scripted_reply"
 
 
+def test_a_local_folder_task_hands_the_app_absolute_paths(tmp_path, monkeypatch):
+    seen = {}
+
+    def run(cmd, cwd, **_):
+        seen.update(cmd=cmd, cwd=cwd)
+        return decover_api.subprocess.CompletedProcess(cmd, 1, "", "")
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(decover_api.subprocess, "run", run)
+    raw = Path("runs/X1/raw")
+    raw.mkdir(parents=True)
+    (raw / "prompt.txt").write_text("Total the invoices.")
+    DecoverApiAdapter()._execute_local(
+        _task(scope=Scope(fixture_folder="invoices")), _system("http://localhost:9080"),
+        Path("runs/X1/work"), 60, raw, "Total the invoices.",
+    )
+    cmd = seen["cmd"]
+    for flag in ("--goal-file", "--clarifications", "--out"):
+        assert Path(cmd[cmd.index(flag) + 1]).is_absolute(), flag
+    assert Path(cmd[cmd.index("--goal-file") + 1]).read_text() == "Total the invoices."
+
+
 def test_adapter_refuses_a_remote_origin():
     assert DecoverApiAdapter().preflight(_system("https://app.decover.ai"))
     with pytest.raises(RuntimeError, match="local backend"):
