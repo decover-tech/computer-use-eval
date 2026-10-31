@@ -392,16 +392,17 @@ class DecoverApiAdapter(Adapter):
     def _execute_local(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
         a = system.adapter_args
         plugins = Path(a.get("plugins_dir", Path(__file__).resolve().parents[4] / "plugins/computer"))
-        # The script runs from the app's folder, so every path it is given is absolute.
-        raw_dir = raw_dir.resolve()
-        capture = raw_dir / "local_capture.json"
-        replies = raw_dir / "clarifications.json"
+        # The script runs from the app's folder, so every path it is given is
+        # absolute; the runner gets back the raw_dir it passed in.
+        raw = raw_dir.resolve()
+        capture = raw / "local_capture.json"
+        replies = raw / "clarifications.json"
         replies.write_text(json.dumps([c.model_dump() for c in task.clarifications]))
         submit = utcnow()
         started = time.monotonic()
         with tempfile.TemporaryDirectory(prefix="cueval-fixtures-") as fixtures:
             cmd = ["node", "--experimental-strip-types", str(plugins / "scripts/eval-run.ts"),
-                   "--goal-file", str(raw_dir / "prompt.txt"), "--fixtures", fixtures, "--folder", task.scope.fixture_folder,
+                   "--goal-file", str(raw / "prompt.txt"), "--fixtures", fixtures, "--folder", task.scope.fixture_folder,
                    "--effort", a.get("effort", "auto"), "--web", a.get("web", "auto"), "--cap-ms", str(cap_s * 1000), "--clarifications", str(replies), "--out", str(capture)]
             env = {**os.environ, "DECOVER_API_ORIGIN": a["api_origin"]}
             try:

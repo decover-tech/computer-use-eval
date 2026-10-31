@@ -199,10 +199,12 @@ def test_a_local_folder_task_hands_the_app_absolute_paths(tmp_path, monkeypatch)
     raw = Path("runs/X1/raw")
     raw.mkdir(parents=True)
     (raw / "prompt.txt").write_text("Total the invoices.")
-    DecoverApiAdapter()._execute_local(
+    result = DecoverApiAdapter()._execute_local(
         _task(scope=Scope(fixture_folder="invoices")), _system("http://localhost:9080"),
         Path("runs/X1/work"), 60, raw, "Total the invoices.",
     )
+    # The runner compares it with its own path and copies when they differ.
+    assert result.raw_dir == raw
     cmd = seen["cmd"]
     for flag in ("--goal-file", "--clarifications", "--out"):
         assert Path(cmd[cmd.index(flag) + 1]).is_absolute(), flag
