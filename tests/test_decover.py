@@ -490,3 +490,19 @@ def test_decover_tasks_are_well_formed():
             assert t.data_sources.mode == "none"
     manifest = (ROOT / "tasks/decover/HELD_OUT.sha256").read_text().split("\n")
     assert len([m for m in manifest if m.strip()]) >= 20  # held-out tasks and rubrics are hash-pinned, kept outside the repo
+
+
+def test_a_bot_check_served_in_place_of_a_page_is_unreadable_not_unsupported(tmp_path):
+    import hashlib
+
+    from harness import citation_support
+
+    wall = "JavaScript is disabled. In order to continue, we need to verify that you're not a robot."
+    url = "https://eur-lex.example/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    pages = tmp_path / "pages"
+    pages.mkdir()
+    # A wall cached by an earlier version is read again as blocked.
+    (pages / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json")).write_text(
+        json.dumps({"status": "ok", "text": wall, "http": 200}))
+    assert citation_support.fetch_page(url, pages)["status"] == "blocked"
+    assert not citation_support._blocked_page("Article 33. Notification of a personal data breach " * 80)
