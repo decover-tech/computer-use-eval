@@ -55,6 +55,7 @@ def test_claude_lists_the_pages_it_read_when_its_text_carries_no_citations(tmp_p
     result = api_reference.ClaudeApiAdapter().execute(_task(), _system("claude_api"), tmp_path, 60, tmp_path / "raw", "q")
     assert "- [1] https://leg.example/1798" in result.final_message
     assert "Cite the sources you rely on" in sent[0]["system"]
+    assert sent[0]["context_management"]["edits"][0]["type"] == "compact_20260112"
 
 
 def test_perplexity_drops_its_reasoning_and_numbers_its_sources(tmp_path, monkeypatch):

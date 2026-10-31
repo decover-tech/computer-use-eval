@@ -100,8 +100,13 @@ class ClaudeApiAdapter(Adapter):
                 {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": int(a.get("max_fetches", 20))},
             ],
             "messages": [{"role": "user", "content": prompt}],
+            # Long research fetches many pages; as the Claude app does, the API
+            # summarises earlier context rather than overflowing the window.
+            "context_management": {"edits": [{"type": "compact_20260112", "trigger": {
+                "type": "input_tokens", "value": int(a.get("compact_at", 300_000))}}]},
         }
-        headers = {"x-api-key": os.environ.get("ANTHROPIC_API_KEY", ""), "anthropic-version": "2023-06-01"}
+        headers = {"x-api-key": os.environ.get("ANTHROPIC_API_KEY", ""), "anthropic-version": "2023-06-01",
+                   "anthropic-beta": "compact-2026-01-12"}
         submit, started = utcnow(), time.monotonic()
         content: list = []
         usage = {"input": 0, "output": 0, "cache_read": 0, "searches": 0, "fetches": 0}
