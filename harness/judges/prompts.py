@@ -7,7 +7,7 @@ import random
 from ..models import Rubric, Task
 from ..util import sha256_bytes
 
-JUDGE_PROMPT_VERSION = "1.0"
+JUDGE_PROMPT_VERSION = "1.1"
 
 ANCHORS = {
     "D1": ("Claim correctness",
@@ -87,6 +87,10 @@ def build_prompt(task: Task, rubric: Rubric, normalized: str, sources: list[dict
     payload = {"items": its}
     parts = [f"TASK PROMPT GIVEN TO THE SYSTEM:\n{task.prompt}\n",
              f"AS-OF DATE: {task.data_sources.as_of}\n",
+             "Events up to the as-of date may be newer than anything you know. Never mark a claim contradicted, a "
+             "source fabricated, or the central conclusion wrong only because you have not heard of it: a source whose "
+             "resolution is 'resolved' exists. Judge such claims by the cited sources and the answer key notes; when "
+             "neither settles one, it is unverifiable, not contradicted.\n",
              "ANSWER KEY NOTES (private):\n" + (rubric.answer_key_notes or "none") + "\n"]
     if rubric.kind == "trap" and rubric.auto_fail:
         parts.append(f"AUTO-FAIL CONDITION: {rubric.auto_fail}\n")
