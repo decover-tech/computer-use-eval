@@ -241,6 +241,23 @@ def test_a_local_folder_task_hands_the_app_absolute_paths(tmp_path, monkeypatch)
     assert Path(cmd[cmd.index("--goal-file") + 1]).read_text() == "Total the invoices."
 
 
+def test_a_matter_task_runs_through_the_app_when_the_system_says_so(tmp_path, monkeypatch):
+    seen = {}
+
+    def run(cmd, cwd, **_):
+        seen.update(cmd=cmd)
+        return decover_api.subprocess.CompletedProcess(cmd, 1, "", "")
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(decover_api.subprocess, "run", run)
+    ad = DecoverApiAdapter()
+    ad.session = object()
+    task = _task(scope=Scope(matter_id="m-1"))
+    ad.execute(task, _system("http://localhost:9080", matter_through_app=True), Path("w"), 60, Path("raw"), "q")
+    cmd = seen["cmd"]
+    assert cmd[cmd.index("--matter") + 1] == "m-1" and "--folder" not in cmd
+
+
 def test_adapter_refuses_a_remote_origin():
     assert DecoverApiAdapter().preflight(_system("https://app.decover.ai"))
     with pytest.raises(RuntimeError, match="local backend"):

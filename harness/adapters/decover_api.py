@@ -274,7 +274,8 @@ class DecoverApiAdapter(Adapter):
             self.prepare(system)
         raw_dir.mkdir(parents=True, exist_ok=True)
         (raw_dir / "prompt.txt").write_text(prompt)
-        if task.scope and task.scope.fixture_folder:
+        through_app = bool(system.adapter_args.get("matter_through_app"))
+        if task.scope and (task.scope.fixture_folder or (task.scope.matter_id and through_app)):
             return self._execute_local(task, system, workdir, cap_s, raw_dir, prompt)
         return self._execute_api(task, system, workdir, cap_s, raw_dir, prompt)
 
@@ -404,8 +405,12 @@ class DecoverApiAdapter(Adapter):
         submit = utcnow()
         started = time.monotonic()
         with tempfile.TemporaryDirectory(prefix="cueval-fixtures-") as fixtures:
+            # A matter task runs through the app's own run manager too, so code
+            # over the matter's spreadsheets runs on the device as it does for users.
+            scope = (["--fixtures", fixtures, "--folder", task.scope.fixture_folder] if task.scope.fixture_folder
+                     else ["--matter", task.scope.matter_id])
             cmd = ["node", "--experimental-strip-types", str(plugins / "scripts/eval-run.ts"),
-                   "--goal-file", str(raw / "prompt.txt"), "--fixtures", fixtures, "--folder", task.scope.fixture_folder,
+                   "--goal-file", str(raw / "prompt.txt"), *scope,
                    "--effort", a.get("effort", "auto"), "--web", a.get("web", "auto"), "--cap-ms", str(cap_s * 1000), "--clarifications", str(replies), "--out", str(capture)]
             env = {**os.environ, "DECOVER_API_ORIGIN": a["api_origin"]}
             try:
