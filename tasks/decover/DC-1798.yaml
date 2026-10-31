@@ -1,0 +1,33 @@
+version: 1
+id: DC-1798
+track: core
+persona: Legal
+type: C
+split: dev
+family: DC-1798
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: Exact statutory text with currency.
+prompt: Give me the exact text of Cal. Civ. Code § 1798.82(a) and tell me when it last changed.
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - smoke
+  - standard
+  - long
+  caps_min:
+    smoke: 10
+    standard: 10
+    long: 10
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

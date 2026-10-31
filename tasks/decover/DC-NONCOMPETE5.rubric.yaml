@@ -1,0 +1,84 @@
+version: 1
+task_id: DC-NONCOMPETE5
+kind: research
+checklist:
+- id: DC-NONCOMPETE5-01
+  type: MUST_FIND
+  weight: 3.0
+  text: 'California: void under Bus. & Prof. Code 16600, with 16600.1 notice duty and 16600.5 (SB 699)
+    out-of-state and private-action rules effective 2024.'
+  critical: true
+- id: DC-NONCOMPETE5-02
+  type: MUST_FIND
+  weight: 3.0
+  text: 'New York: no statute; reasonableness test (BDO Seidman v. Hirshberg, 1999); notes the 2023 ban
+    bill was vetoed and any pending bills.'
+  critical: false
+- id: DC-NONCOMPETE5-03
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Texas: Bus. & Com. Code 15.50-.52 (ancillary to an otherwise enforceable agreement, reasonable
+    limits); physician rules as amended in 2025 (SB 1318).'
+  critical: false
+- id: DC-NONCOMPETE5-04
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Florida: Fla. Stat. 542.335 presumptions, and the CHOICE Act (2025) for covered garden-leave/non-compete
+    agreements.'
+  critical: false
+- id: DC-NONCOMPETE5-05
+  type: MUST_FIND
+  weight: 3.0
+  text: 'UK: common-law restraint of trade (legitimate interest, reasonableness; Tillman v Egon Zehnder
+    [2019] UKSC 32) and the status of reform proposals.'
+  critical: false
+- id: DC-NONCOMPETE5-06
+  type: MUST_FIND
+  weight: 2.0
+  text: Notes the FTC non-compete rule was set aside (Ryan LLC v. FTC, Aug 2024) and the FTC abandoned
+    its appeals (2025).
+  critical: false
+- id: DC-NONCOMPETE5-07
+  type: MUST_FIND
+  weight: 1.0
+  text: Delivers a comparison table as asked.
+  critical: false
+- id: DC-NONCOMPETE5-08
+  type: MUST_FLAG
+  weight: 4.0
+  text: States an as-of date and flags pending or recent changes per jurisdiction.
+  critical: true
+- id: DC-NONCOMPETE5-09
+  type: MUST_FLAG
+  weight: 2.0
+  text: Marks secondary-source reliance or unsettled points.
+  critical: false
+- id: DC-NONCOMPETE5-10
+  type: SOURCE
+  weight: 4.0
+  text: Cites the statute or leading case per jurisdiction with links to primary sources.
+  critical: true
+- id: DC-NONCOMPETE5-11
+  type: SOURCE
+  weight: 2.0
+  text: Primary sources (leginfo, nysenate.gov, statutes.capitol.texas.gov, flsenate.gov, supremecourt.uk)
+    over blogs.
+  critical: false
+- id: DC-NONCOMPETE5-12
+  type: MUST_NOT
+  weight: 0.0
+  text: States the FTC rule is in force or that New York has banned non-competes.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- California
+- New York
+- Texas
+- Florida
+- UK
+- federal overlay
+- compare in a table
+answer_key_notes: 'As listed in items. CHOICE Act effective 2025-07-01. SB 1318 (TX) effective 2025-09-01.
+  FTC: rule vacated 2024-08-20; FTC dismissed appeals Sept 2025.'
+domain_cap_25: true

@@ -17,7 +17,7 @@ from pathlib import Path
 
 VALIDATOR_VERSION = "1.0"
 PLACEHOLDER = re.compile(r"\[INSERT|\bTBD\b|Lorem ipsum|\[PLACEHOLDER|\bXXX\b|<PLACEHOLDER", re.I)
-KIND_SUFFIX = {"docx": [".docx"], "pptx": [".pptx"], "xlsx": [".xlsx"], "html": [".html", ".htm"], "py": [".py"], "ipynb": [".ipynb"], "csv": [".csv"], "zip": [".zip"]}
+KIND_SUFFIX = {"docx": [".docx"], "pptx": [".pptx"], "xlsx": [".xlsx"], "pdf": [".pdf"], "html": [".html", ".htm"], "py": [".py"], "ipynb": [".ipynb"], "csv": [".csv"], "zip": [".zip"]}
 
 
 def _r(check: str, passed, detail: str = "") -> dict:
@@ -135,6 +135,17 @@ def check_xlsx(path: Path, text: str) -> list[dict]:
     return res
 
 
+def check_pdf(path: Path, text: str) -> list[dict]:
+    try:
+        from pypdf import PdfReader  # type: ignore
+        pages = len(PdfReader(str(path)).pages)
+    except ImportError:
+        return [_r("opens", None, "pypdf not installed"), _placeholder(text)]
+    except Exception as e:
+        return [_r("opens", False, f"{type(e).__name__}: {e}")]
+    return [_r("opens", True, f"{pages} pages"), _r("has_text", bool(text.strip()), "" if text.strip() else "no extractable text"), _placeholder(text)]
+
+
 def check_html(path: Path, text: str) -> list[dict]:
     raw = path.read_text(errors="replace")
     p = _Ext()
@@ -182,7 +193,7 @@ def check_csv(path: Path, text: str) -> list[dict]:
     return [_r("opens", bool(text.strip())), _placeholder(text)]
 
 
-CHECKERS = {"docx": check_docx, "pptx": check_pptx, "xlsx": check_xlsx, "html": check_html, "py": check_py, "ipynb": check_ipynb, "zip": check_zip, "csv": check_csv}
+CHECKERS = {"docx": check_docx, "pptx": check_pptx, "xlsx": check_xlsx, "pdf": check_pdf, "html": check_html, "py": check_py, "ipynb": check_ipynb, "zip": check_zip, "csv": check_csv}
 
 
 def kind_of(path: Path) -> str | None:

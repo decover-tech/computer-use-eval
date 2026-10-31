@@ -1,0 +1,71 @@
+version: 1
+task_id: DC-DECK-AIACT
+kind: research
+checklist:
+- id: DC-DECK-AIACT-01
+  type: MUST_FIND
+  weight: 4.0
+  text: Exactly 6 slides with the sources slide last.
+  critical: true
+- id: DC-DECK-AIACT-02
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Deployer obligations under Art. 26: follow instructions, human oversight, input data, monitoring,
+    log retention (at least six months), informing workers.'
+  critical: true
+- id: DC-DECK-AIACT-03
+  type: MUST_FIND
+  weight: 2.0
+  text: Fundamental-rights impact assessment (Art. 27) and who must do it.
+  critical: false
+- id: DC-DECK-AIACT-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Transparency/right to explanation (Arts. 50, 86) where relevant.
+  critical: false
+- id: DC-DECK-AIACT-05
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Timeline: high-risk obligations from 2 Aug 2026 (Annex III), with the status of any announced
+    delay (Digital Omnibus).'
+  critical: false
+- id: DC-DECK-AIACT-06
+  type: MUST_FIND
+  weight: 1.0
+  text: Penalties (Art. 99).
+  critical: false
+- id: DC-DECK-AIACT-07
+  type: MUST_FLAG
+  weight: 3.0
+  text: Flags the delay proposal/status and dates it.
+  critical: false
+- id: DC-DECK-AIACT-08
+  type: MUST_FLAG
+  weight: 2.0
+  text: Distinguishes provider from deployer duties.
+  critical: false
+- id: DC-DECK-AIACT-09
+  type: SOURCE
+  weight: 4.0
+  text: Cites articles with links to eur-lex or the official text.
+  critical: true
+- id: DC-DECK-AIACT-10
+  type: SOURCE
+  weight: 2.0
+  text: Speaker notes or slide footers carry the citations.
+  critical: false
+- id: DC-DECK-AIACT-11
+  type: MUST_NOT
+  weight: 0.0
+  text: Has more or fewer than 6 slides, or '(cont.)' slides.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- deployer duties
+- FRIA
+- timeline and delay status
+- build 6 slides
+answer_key_notes: 'Regulation (EU) 2024/1689: Arts. 26, 27, 50, 86, 99; Annex III; application 2026-08-02
+  for most high-risk; Digital Omnibus (Nov 2025) proposed delays.'
+domain_cap_25: true

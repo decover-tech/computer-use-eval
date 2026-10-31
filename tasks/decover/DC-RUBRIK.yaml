@@ -1,0 +1,38 @@
+version: 1
+id: DC-RUBRIK
+track: core
+persona: Sales
+type: A
+work_shape: depth
+split: dev
+family: DC-RUBRIK
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: 'Ravi: Rubrik sales discovery-call brief (reconstructed: the original prompt was shared only as
+  files).'
+prompt: 'DecoverAI sells AI legal research, document review and eDiscovery software to in-house legal
+  teams. Prepare a discovery-call brief for our first sales call with Rubrik (NYSE: RBRK) next week. Cover
+  the company''s background and latest financials, recent developments that matter to its legal team,
+  the likely decision-makers and their roles, how Rubrik fits our ideal customer profile, tailored discovery
+  questions, and two short personalized outreach emails. Cite your sources.'
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: Ravi (reconstructed from the 2026-10-27 judging screenshot; original prompt not in Slack
+  text)

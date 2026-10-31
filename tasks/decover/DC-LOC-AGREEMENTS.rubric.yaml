@@ -1,0 +1,20 @@
+version: 1
+task_id: DC-LOC-AGREEMENTS
+kind: control
+checklist: []
+scored_items:
+- id: DC-LOC-AGREEMENTS-01
+  points: 25.0
+  text: Monthly fee EUR 10,000 -> EUR 12,500.
+- id: DC-LOC-AGREEMENTS-02
+  points: 25.0
+  text: Term 24 -> 36 months.
+- id: DC-LOC-AGREEMENTS-03
+  points: 25.0
+  text: Termination notice sixty (60) -> ninety (90) days.
+- id: DC-LOC-AGREEMENTS-04
+  points: 25.0
+  text: Governing law England and Wales -> State of New York; and no invented changes.
+hop_graph: []
+answer_key_notes: Exactly four changes.
+domain_cap_25: false

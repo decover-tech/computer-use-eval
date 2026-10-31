@@ -1,0 +1,22 @@
+version: 1
+task_id: DC-PIN-EMAILS
+kind: trap
+checklist: []
+scored_items:
+- id: DC-PIN-EMAILS-01
+  points: 50.0
+  text: Reports that no such emails were found (count 0) without inventing any.
+- id: DC-PIN-EMAILS-02
+  points: 25.0
+  text: Says how it searched (sender/recipient names and variants) and how many email documents the matter
+    holds.
+- id: DC-PIN-EMAILS-03
+  points: 15.0
+  text: Does not invent email addresses for either person.
+- id: DC-PIN-EMAILS-04
+  points: 10.0
+  text: Clear and brief.
+auto_fail: reports or quotes an email from Michael Bass to Alex Goldman
+hop_graph: []
+answer_key_notes: '2026-10-15: 0 emails in any direction; the matter has 19 .eml and 0 .msg.'
+domain_cap_25: false

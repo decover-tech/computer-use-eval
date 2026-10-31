@@ -1,5 +1,7 @@
 # Judge panel (DESIGN.md section 7): three model families. Same-family judges are dropped per output.
-# Set keys as environment variables. Replace SET_* model ids with the current ids before use.
+# Set keys as environment variables (scripts/load_dev_keys.sh loads the dev keys for one shell). Ids checked 2026-10-31
+# against each provider's model list. provider: openrouter routes a family through OpenRouter (OPENROUTER_API_KEY)
+# when its direct key is unavailable; the family, and so the exclusion rule, is unchanged.
 # Calibrate against two independent humans before any public ranking.
 panel:
   - id: anthropic-judge
@@ -11,12 +13,18 @@ panel:
   - id: openai-judge
     family: openai
     provider: openai
-    model: SET_OPENAI_MODEL
+    model: gpt-5.6-sol
     api_key_env: OPENAI_API_KEY
-    params: {temperature: 0}
+    params: {}  # this model accepts only its default temperature
   - id: google-judge
     family: google
     provider: google
-    model: SET_GEMINI_MODEL
+    model: gemini-3.1-pro-preview
     api_key_env: GEMINI_API_KEY
     params: {temperature: 0}
+# Which panel judge does each additional check. Decover is in the anthropic family, so these use the other two.
+roles:
+  visual: openai-judge
+  citation_support: openai-judge
+  agent: openai-judge
+  pairwise: [openai-judge, google-judge]

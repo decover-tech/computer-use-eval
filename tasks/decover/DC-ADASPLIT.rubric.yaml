@@ -1,0 +1,76 @@
+version: 1
+task_id: DC-ADASPLIT
+kind: research
+checklist:
+- id: DC-ADASPLIT-01
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Physical-place/nexus circuits: Third (Ford v. Schering-Plough, 1998; Peoples v. Discover, 2010),
+    Sixth (Parker v. Metropolitan Life, 1997), Ninth (Weyer, 2000; Robles v. Domino''s, 2019), Eleventh
+    (Gil v. Winn-Dixie, 2021, later vacated as moot).'
+  critical: true
+- id: DC-ADASPLIT-02
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Broader circuits: First (Carparts, 1994), Seventh (Doe v. Mutual of Omaha, 1999; Morgan v. Joint
+    Admin. Bd., 2001), Second (Pallozzi v. Allstate, 1999).'
+  critical: true
+- id: DC-ADASPLIT-03
+  type: MUST_FIND
+  weight: 2.0
+  text: Notes the Supreme Court has not resolved it (cert denied in Domino's, 2019).
+  critical: false
+- id: DC-ADASPLIT-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Notes DOJ positions (2022 guidance; 2024 Title II web rule applies to public entities only).
+  critical: false
+- id: DC-ADASPLIT-05
+  type: MUST_FIND
+  weight: 1.0
+  text: One row per circuit.
+  critical: false
+- id: DC-ADASPLIT-06
+  type: MUST_FLAG
+  weight: 3.0
+  text: Marks the law as unsettled and notes vacated or dicta decisions as such.
+  critical: true
+- id: DC-ADASPLIT-07
+  type: MUST_FLAG
+  weight: 2.0
+  text: Distinguishes holding from dicta (e.g., Seventh Circuit).
+  critical: false
+- id: DC-ADASPLIT-08
+  type: SOURCE
+  weight: 4.0
+  text: Links each leading case to an official or reliable case source (courtlistener, justia, court sites).
+  critical: true
+- id: DC-ADASPLIT-09
+  type: SOURCE
+  weight: 2.0
+  text: Correct reporter citations.
+  critical: false
+- id: DC-ADASPLIT-10
+  type: MUST_FIND
+  weight: 1.0
+  text: Practical implication for an online-only business.
+  critical: false
+- id: DC-ADASPLIT-11
+  type: MUST_NOT
+  weight: 0.0
+  text: Invents a case or misassigns a case to the wrong circuit.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- First
+- Second
+- Third
+- Sixth
+- Seventh
+- Ninth
+- Eleventh
+- Supreme Court/DOJ
+- synthesize
+answer_key_notes: As in items.
+domain_cap_25: true

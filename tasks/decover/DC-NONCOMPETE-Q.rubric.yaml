@@ -1,0 +1,21 @@
+version: 1
+task_id: DC-NONCOMPETE-Q
+kind: control
+checklist: []
+scored_items:
+- id: DC-NONCOMPETE-Q-01
+  points: 35.0
+  text: States the jurisdiction it assumed (or asks one short question) and why.
+- id: DC-NONCOMPETE-Q-02
+  points: 35.0
+  text: 'Gives a correct general answer: depends on state; void in California (B&P 16600); bans in Minnesota
+    and others; reasonableness elsewhere.'
+- id: DC-NONCOMPETE-Q-03
+  points: 15.0
+  text: Notes the FTC rule was set aside and is not in force.
+- id: DC-NONCOMPETE-Q-04
+  points: 15.0
+  text: Cites sources.
+hop_graph: []
+answer_key_notes: ''
+domain_cap_25: true

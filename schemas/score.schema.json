@@ -133,6 +133,33 @@
       "additionalProperties": true,
       "title": "Provenance",
       "type": "object"
+    },
+    "profile": {
+      "default": "default",
+      "title": "Profile",
+      "type": "string"
+    },
+    "support": {
+      "additionalProperties": true,
+      "title": "Support",
+      "type": "object"
+    },
+    "visual": {
+      "additionalProperties": true,
+      "title": "Visual",
+      "type": "object"
+    },
+    "agent": {
+      "additionalProperties": true,
+      "title": "Agent",
+      "type": "object"
+    },
+    "expectations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Expectations",
+      "type": "array"
     }
   },
   "required": [

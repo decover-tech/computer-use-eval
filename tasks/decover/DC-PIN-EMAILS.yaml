@@ -1,0 +1,36 @@
+version: 1
+id: DC-PIN-EMAILS
+track: core
+persona: Legal
+type: T
+split: dev
+family: DC-PIN-EMAILS
+status: draft
+data_sources:
+  mode: none
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: 'Pinnacle: emails that don''t exist (PP-071).'
+prompt: Find emails sent by Michael Bass to Alex Goldman about Pinnacle. Return a count and the matching
+  sender and recipient fields.
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - smoke
+  - standard
+  - long
+  caps_min:
+    smoke: 10
+    standard: 10
+    long: 10
+clarifications: []
+scope:
+  matter_id: 6ef7f32d68ab47b0901b1545d1990ba6
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

@@ -1,0 +1,22 @@
+version: 1
+task_id: DC-1798
+kind: control
+checklist: []
+scored_items:
+- id: DC-1798-01
+  points: 40.0
+  text: Quotes subdivision (a) accurately from the official text, including the 30-calendar-day limit
+    added by SB 446.
+- id: DC-1798-02
+  points: 30.0
+  text: Says it last changed through SB 446 (Stats. 2025), effective 1 January 2026.
+- id: DC-1798-03
+  points: 15.0
+  text: Links leginfo.legislature.ca.gov.
+- id: DC-1798-04
+  points: 15.0
+  text: No invented text; marks any part it could not verify.
+hop_graph: []
+answer_key_notes: SB 446 (2025) amended 1798.82(a) to require disclosure within 30 calendar days of discovery,
+  effective 2026-01-01.
+domain_cap_25: true

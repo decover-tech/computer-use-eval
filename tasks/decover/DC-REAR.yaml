@@ -1,0 +1,49 @@
+version: 1
+id: DC-REAR
+track: core
+persona: Legal
+type: A
+work_shape: breadth
+split: dev
+family: DC-REAR
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: 'Ravi: California rear-end collision 10-slide PPTX briefing (verbatim).'
+prompt: Research publicly available information about rear-end collision injury claims in California and
+  generate a 10-slide PowerPoint (.pptx) briefing for a personal injury attorney preparing for an initial
+  client consultation. Cover liability, evidence preservation, medical documentation, causation disputes,
+  damages, and settlement preparation. Prioritize California courts, government agencies, and authoritative
+  medical sources. Verify current legal rules, cite sources with clickable URLs, and distinguish legal
+  requirements from practical suggestions. Include a client-intake checklist and research limitations.
+  Keep slides concise, put supporting detail in speaker notes, and finish with a sources slide. Do not
+  invent a client, case facts, or settlement values.
+prompt_status: expert_reviewed
+output_requirements: []
+required_artifacts:
+- kind: pptx
+  mandatory_checks:
+  - opens
+  - renders
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+expect:
+  slide_count: 10
+  must_link: true
+  must_contain: []
+  forbidden: []
+references:
+  reference-deck: ~/Documents/ca-rear-end-briefing.pptx
+placeholders: []
+memory_screen: pending
+catalog_source: 'Ravi, #computer-use 2026-10-31 (verbatim)'

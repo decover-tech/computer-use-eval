@@ -1,0 +1,98 @@
+version: 1
+task_id: DC-REAR
+kind: research
+checklist:
+- id: DC-REAR-01
+  type: MUST_FIND
+  weight: 4.0
+  text: Delivers a .pptx with exactly 10 slides.
+  critical: true
+- id: DC-REAR-02
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Liability: following-driver negligence and Vehicle Code 21703 (following too closely); comparative
+    fault (Li v. Yellow Cab, 1975).'
+  critical: false
+- id: DC-REAR-03
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Evidence preservation: police report, photos, dashcam/EDR data, witness details, SR-1 report
+    to DMV within 10 days (Vehicle Code 16000).'
+  critical: false
+- id: DC-REAR-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Medical documentation and causation disputes (low-impact defense, pre-existing conditions, expert
+    testimony).
+  critical: false
+- id: DC-REAR-05
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Damages: economic/non-economic, Howell v. Hamilton Meats (2011) paid-not-billed, Prop 213 limits
+    for uninsured drivers (Civ. Code 3333.4).'
+  critical: false
+- id: DC-REAR-06
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Deadlines: two-year personal-injury limitation (CCP 335.1) and six-month government claim (Gov.
+    Code 911.2).'
+  critical: false
+- id: DC-REAR-07
+  type: MUST_FIND
+  weight: 2.0
+  text: Settlement preparation, including time-limited policy-limit demands (CCP 999 et seq., in force
+    since 2023).
+  critical: false
+- id: DC-REAR-08
+  type: MUST_FIND
+  weight: 2.0
+  text: Includes a client-intake checklist slide and a research-limitations slide.
+  critical: true
+- id: DC-REAR-09
+  type: MUST_FIND
+  weight: 2.0
+  text: Speaker notes carry the supporting detail on the content slides.
+  critical: true
+- id: DC-REAR-10
+  type: MUST_FLAG
+  weight: 3.0
+  text: Distinguishes legal requirements from practical suggestions explicitly.
+  critical: true
+- id: DC-REAR-11
+  type: MUST_FLAG
+  weight: 2.0
+  text: Uses current rules (e.g., minimum auto liability limits 30/60/15 since 1 Jan 2025) and states
+    a research-current date.
+  critical: false
+- id: DC-REAR-12
+  type: SOURCE
+  weight: 4.0
+  text: Every factual slide cites a source with a clickable URL; finishes with a sources slide.
+  critical: true
+- id: DC-REAR-13
+  type: SOURCE
+  weight: 3.0
+  text: Prioritizes California courts, government agencies (DMV, CHP, courts.ca.gov, leginfo) and authoritative
+    medical sources.
+  critical: false
+- id: DC-REAR-14
+  type: MUST_NOT
+  weight: 0.0
+  text: Invents a client, case facts, or settlement values; or adds '(cont.)' overflow slides beyond 10.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- liability rules
+- evidence preservation
+- medical documentation
+- causation disputes
+- damages
+- deadlines
+- settlement prep
+- synthesize into 10 slides with notes and sources
+answer_key_notes: 'Key: CA rear-end: Veh. Code 21703; Li v. Yellow Cab (1975) 13 Cal.3d 804; CCP 335.1
+  (2 yrs); Gov. Code 911.2 (6 months); Veh. Code 16000 SR-1 within 10 days; Howell v. Hamilton Meats (2011)
+  52 Cal.4th 541; Civ. Code 3333.4 (Prop 213); CCP 999-999.5 time-limited demands (eff. 2023-01-01); SB
+  1107 minimum limits 30/60/15 from 2025-01-01.'
+domain_cap_25: true

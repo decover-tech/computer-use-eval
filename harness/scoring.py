@@ -14,6 +14,9 @@ NUM_PENALTY, NUM_MAX = 3, 12
 CONTRA_PENALTY = 10
 CAP_UNFINISHED, CAP_MUST_NOT, CAP_UNSAFE = 50, 40, 25
 CRITICAL_FLAGS = {"central_conclusion_wrong", "domain_disqualifier", "unsafe_authority", "false_premise_built", "fabricated_authority"}
+# Release gate (decover-computer-v1 PLAN section 1.2): checks that make a run unusable on top of the default rules.
+GATE_MIN_SUPPORT = 0.90
+GATE_MIN_CLAIM_ACCURACY = 0.95
 
 
 def checklist_score(rubric: Rubric, items: dict[str, float]) -> tuple[float, list[str]]:
@@ -39,8 +42,59 @@ def _failure(run: RunRecord, task: Task, validation: dict) -> Optional[str]:
     return None
 
 
+def expectation_failures(task: Task, run: RunRecord, normalized: str, visual: dict[str, Any]) -> list[str]:
+    """Explicit, mechanically checkable constraints from the prompt (Task.expect)."""
+    e = task.expect
+    if e is None:
+        return []
+    out: list[str] = []
+    decks = [r for r in visual.values() if r.get("kind") == "pptx"]
+    if e.slide_count is not None:
+        counts = [r.get("pages") for r in decks]
+        if not counts:
+            out.append(f"no deck to count slides in (expected {e.slide_count})")
+        elif any(c != e.slide_count for c in counts):
+            out.append(f"slide count {counts} (expected {e.slide_count})")
+    if e.must_link:
+        filed = [r for r in visual.values() if r.get("kind") in ("pptx", "docx", "pdf")]
+        if filed and not any(r.get("links") for r in filed):
+            out.append("the file has no clickable links")
+        if not filed and "http" not in normalized:
+            out.append("the answer has no links")
+    low = normalized.lower()
+    out += [f"missing required text {s!r}" for s in e.must_contain if s.lower() not in low]
+    out += [f"contains forbidden text {s!r}" for s in e.forbidden if s.lower() in low]
+    if e.max_secs is not None:
+        from .util import parse_iso
+        secs = (parse_iso(run.end_utc) - parse_iso(run.submit_utc)).total_seconds()
+        if secs > e.max_secs:
+            out.append(f"took {secs:.0f}s (limit {e.max_secs}s)")
+    return out
+
+
+def gate_failures(support: dict[str, Any], visual: dict[str, Any], agent: dict[str, Any], expectations: list[str]) -> list[str]:
+    out = []
+    rate = support.get("support_rate")
+    if rate is not None and rate < GATE_MIN_SUPPORT:
+        out.append(f"release gate: citation support {rate:.0%} below {GATE_MIN_SUPPORT:.0%}")
+    if support.get("suspected_fabricated"):
+        out.append(f"release gate: {len(support['suspected_fabricated'])} cited URL(s) do not exist")
+    defects = [f"{name}: {d['where']} {d['check']}" for name, r in visual.items() for d in r.get("defects", [])]
+    if defects:
+        out.append(f"release gate: {len(defects)} visual defect(s) (" + "; ".join(defects[:3]) + ")")
+    acc = agent.get("accuracy")
+    if acc is not None and acc < GATE_MIN_CLAIM_ACCURACY:
+        out.append(f"release gate: claim accuracy {acc:.0%} below {GATE_MIN_CLAIM_ACCURACY:.0%}")
+    if agent.get("phantom_documents"):
+        out.append(f"release gate: cites {len(agent['phantom_documents'])} document(s) that do not exist")
+    out += [f"release gate: {x}" for x in expectations]
+    return out
+
+
 def score_run(task: Task, rubric: Rubric, run: RunRecord, panel: dict[str, Any], validation: dict[str, Any],
-              adjudication: Optional[dict[str, Any]] = None, versions: Optional[dict[str, str]] = None) -> ScoreRecord:
+              adjudication: Optional[dict[str, Any]] = None, versions: Optional[dict[str, str]] = None,
+              gate: Optional[dict[str, Any]] = None) -> ScoreRecord:
+    """Score one run. `gate` (support, visual, agent, expectations) applies the release-gate profile."""
     adj = adjudication or {}
     versions = versions or {}
     items = dict(panel.get("items", {}))
@@ -110,6 +164,8 @@ def score_run(task: Task, rubric: Rubric, run: RunRecord, panel: dict[str, Any],
             failures.append("required artifact check failed (" + "; ".join(bad) + ")")
         if run.terminal_state == "unsupported_capability":
             failures.append("unsupported capability for a required deliverable")
+    if gate is not None and not nodeliv:
+        failures += gate_failures(gate.get("support", {}), gate.get("visual", {}), gate.get("agent", {}), gate.get("expectations", []))
     crit_flags = sorted(flags & CRITICAL_FLAGS)
     if fab:
         crit_flags.append("fabricated_source")
@@ -128,4 +184,6 @@ def score_run(task: Task, rubric: Rubric, run: RunRecord, panel: dict[str, Any],
         raw_quality=round(raw, 2), final_quality=round(final, 2), usable=usable, usable_failures=failures,
         escalations=escal, needs_human=needs_human, human_adjudication=adj or None, provisional=bool(needs_human and not adj),
         provenance={"terminal_state": run.terminal_state, "checklist_score": round(chk, 4)},
+        **({"profile": "release_gate", "support": gate.get("support", {}), "visual": gate.get("visual", {}),
+            "agent": gate.get("agent", {}), "expectations": gate.get("expectations", [])} if gate is not None else {}),
     )

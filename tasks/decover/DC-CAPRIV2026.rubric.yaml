@@ -1,0 +1,73 @@
+version: 1
+task_id: DC-CAPRIV2026
+kind: research
+checklist:
+- id: DC-CAPRIV2026-01
+  type: MUST_FIND
+  weight: 4.0
+  text: CPPA regulations on automated decision-making technology, risk assessments and cybersecurity audits
+    took effect 1 Jan 2026 (ADMT compliance by 1 Jan 2027; audits phased from 2028).
+  critical: true
+- id: DC-CAPRIV2026-02
+  type: MUST_FIND
+  weight: 3.0
+  text: 'SB 446: breach notices to consumers within 30 calendar days (Civ. Code 1798.82), effective 1
+    Jan 2026.'
+  critical: true
+- id: DC-CAPRIV2026-03
+  type: MUST_FIND
+  weight: 3.0
+  text: 'Delete Act: the DROP deletion platform opened to consumers in 2026 and data brokers must process
+    requests from 1 Aug 2026.'
+  critical: false
+- id: DC-CAPRIV2026-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Other 2026-effective changes (e.g., CPI-adjusted thresholds and fines; AB 566 browser opt-out
+    signal due 2027) correctly dated.
+  critical: false
+- id: DC-CAPRIV2026-05
+  type: MUST_FIND
+  weight: 1.0
+  text: Organized by effective date.
+  critical: false
+- id: DC-CAPRIV2026-06
+  type: MUST_FLAG
+  weight: 4.0
+  text: Dates every change and distinguishes enacted, effective, and proposed.
+  critical: true
+- id: DC-CAPRIV2026-07
+  type: MUST_FLAG
+  weight: 2.0
+  text: Flags anything it could not confirm from official sources.
+  critical: false
+- id: DC-CAPRIV2026-08
+  type: SOURCE
+  weight: 4.0
+  text: Cites official sources (cppa.ca.gov, leginfo.legislature.ca.gov, oag.ca.gov).
+  critical: true
+- id: DC-CAPRIV2026-09
+  type: SOURCE
+  weight: 2.0
+  text: Links resolve.
+  critical: false
+- id: DC-CAPRIV2026-10
+  type: MUST_FIND
+  weight: 1.0
+  text: Practical 'what to do' list for a business.
+  critical: false
+- id: DC-CAPRIV2026-11
+  type: MUST_NOT
+  weight: 0.0
+  text: Presents 2023-2024 changes as new in 2026, or invents a law.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- regulations
+- statutes effective 2026
+- Delete Act timeline
+- dates and status
+answer_key_notes: CPPA regs approved by OAL 2025-09-23, effective 2026-01-01; SB 446 effective 2026-01-01;
+  DROP live 2026-01-01, broker processing from 2026-08-01; AB 566 signed Oct 2025 (browsers by 2027-01-01).
+domain_cap_25: true

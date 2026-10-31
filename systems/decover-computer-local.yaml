@@ -1,0 +1,27 @@
+id: decover-computer-local
+display_name: Decover Computer, Auto effort (local slot)
+surface: Decover Computer through its desktop API against the local backend slot (http://localhost:9080)
+mode: adapter
+adapter: decover_api
+build_version: backend 119ccc8a0      # update to the backend commit under test
+model_routing: "COMPUTER_MODEL (anthropic/claude-opus-4.6 until P1.4)"
+tier_plan: dev keys (OpenRouter, direct Anthropic fallback)
+model_family: [anthropic]     # the OpenAI and Gemini judges score it; the Claude judge is excluded
+tools: [web_search, matter_search, matter_read, local files through eval-run.ts, legal_research]
+permissions: "dev identity on a local backend only; fixture folders generated per run; never the eval repo"
+budget_usd_per_run: 15
+adapter_version: "1.0.0"
+adapter_args:
+  api_origin: http://localhost:9080
+  effort: auto
+  web: auto
+  prices:                     # USD per million tokens [input, output], OpenRouter list prices 2026-10-31
+    anthropic/claude-opus-4.6: [5.0, 25.0]
+    anthropic/claude-opus-5.5: [4.0, 20.0]
+    anthropic/claude-sonnet-5.5: [2.0, 10.0]
+    anthropic/claude-haiku-5.5: [0.1, 0.5]
+    openai/gpt-4.1-mini: [0.4, 1.6]
+    claude-opus-4-6: [5.0, 25.0]
+verified: true
+verification_evidence: "2026-10-31: sign-in, run, SSE follow, citations, effort and usage read back on the slot (scratchpad smoke run)."
+notes: Local slot only; the adapter refuses any non-local origin. Re-pin build_version after each backend change.

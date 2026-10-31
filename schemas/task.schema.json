@@ -65,6 +65,57 @@
       "title": "DataSources",
       "type": "object"
     },
+    "Expect": {
+      "additionalProperties": false,
+      "description": "Explicit, mechanically checkable constraints from the prompt. A failed expectation makes the run unusable.",
+      "properties": {
+        "slide_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Slide Count"
+        },
+        "must_link": {
+          "default": false,
+          "title": "Must Link",
+          "type": "boolean"
+        },
+        "must_contain": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Contain",
+          "type": "array"
+        },
+        "forbidden": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Forbidden",
+          "type": "array"
+        },
+        "max_secs": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Secs"
+        }
+      },
+      "title": "Expect",
+      "type": "object"
+    },
     "InputFile": {
       "additionalProperties": false,
       "properties": {
@@ -104,6 +155,7 @@
             "docx",
             "pptx",
             "xlsx",
+            "pdf",
             "html",
             "py",
             "ipynb",
@@ -180,6 +232,38 @@
         "caps_min"
       ],
       "title": "RunSpec",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "description": "Private sources a product reads beside the open web (adapter-driven systems that support them).",
+      "properties": {
+        "matter_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Matter Id"
+        },
+        "fixture_folder": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fixture Folder"
+        }
+      },
+      "title": "Scope",
       "type": "object"
     }
   },
@@ -302,6 +386,35 @@
       },
       "title": "Clarifications",
       "type": "array"
+    },
+    "scope": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Scope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "expect": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Expect"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "references": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "References",
+      "type": "object"
     },
     "placeholders": {
       "items": {

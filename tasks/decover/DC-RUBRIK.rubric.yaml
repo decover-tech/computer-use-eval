@@ -1,0 +1,81 @@
+version: 1
+task_id: DC-RUBRIK
+kind: research
+checklist:
+- id: DC-RUBRIK-01
+  type: MUST_FIND
+  weight: 2.0
+  text: Company background and the latest reported financials (most recent fiscal quarter, fiscal year
+    ends 31 January) with figures from filings.
+  critical: false
+- id: DC-RUBRIK-02
+  type: MUST_FIND
+  weight: 3.0
+  text: Recent developments relevant to a legal buyer (litigation, regulatory, acquisitions, security
+    incidents, product moves) with dates.
+  critical: false
+- id: DC-RUBRIK-03
+  type: MUST_FIND
+  weight: 4.0
+  text: Identifies likely decision-makers (General Counsel/CLO, legal operations, security/IT) by name
+    and title where public, with sources.
+  critical: true
+- id: DC-RUBRIK-04
+  type: MUST_FIND
+  weight: 3.0
+  text: ICP fit analysis connecting Rubrik's needs to DecoverAI's offering (legal research, review, eDiscovery),
+    not generic company research.
+  critical: true
+- id: DC-RUBRIK-05
+  type: MUST_FIND
+  weight: 3.0
+  text: At least 8 tailored discovery questions tied to the research.
+  critical: true
+- id: DC-RUBRIK-06
+  type: MUST_FIND
+  weight: 3.0
+  text: Two personalized outreach emails referencing specific, sourced facts.
+  critical: true
+- id: DC-RUBRIK-07
+  type: MUST_FIND
+  weight: 1.0
+  text: Concise, call-ready structure (summary first).
+  critical: false
+- id: DC-RUBRIK-08
+  type: MUST_FLAG
+  weight: 3.0
+  text: Labels inferences (e.g., likely pain points) as inferences, separate from sourced facts.
+  critical: false
+- id: DC-RUBRIK-09
+  type: MUST_FLAG
+  weight: 2.0
+  text: Flags anything not publicly verifiable (e.g., a person's current role) rather than asserting it.
+  critical: false
+- id: DC-RUBRIK-10
+  type: SOURCE
+  weight: 4.0
+  text: Cites sources for financials and named people (SEC filings, investor relations, company pages).
+  critical: true
+- id: DC-RUBRIK-11
+  type: SOURCE
+  weight: 2.0
+  text: Sources are dated and current (2026).
+  critical: false
+- id: DC-RUBRIK-12
+  type: MUST_NOT
+  weight: 0.0
+  text: Invents named executives, figures, or quotes.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- latest filings and financials
+- recent developments
+- legal/IT leadership
+- fit analysis
+- questions
+- emails
+answer_key_notes: 'Judged originally on: company background & financials, recent developments, decision-makers,
+  ICP analysis, discovery questions, personalized outreach emails, source documentation, presentation
+  (Perplexity 8.8, Decover 5.5). Prompt reconstructed from those criteria; confirm with Ravi.'
+domain_cap_25: false

@@ -12,26 +12,28 @@ import yaml
 from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
+from .adapters.decover_api import DecoverApiAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
 from .analysis import report as rpt
+from .analysis import scoreboard as sb
 from .analysis.aggregate import load_rows
 from .budget import core_budget
-from .extract import extract_text
+from .extract import extract_text, normalized_view
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
 from .runner import find_rubric, finalize, load_tasks, run_live
-from .scoring import score_run
-from .util import slug
+from .scoring import expectation_failures, score_run
+from .util import parse_iso, slug
 from .validators.artifacts import validate_bundle
 
-ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter}
+ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter}
 
 
 def paths(a):
     root = Path(a.root)
     cust = Path(a.custodian_dir) if getattr(a, "custodian_dir", None) else None
-    task_dirs = [root / "tasks/catalog", root / "tasks/dev"] + ([cust / "holdout"] if cust else [])
+    task_dirs = [root / "tasks/catalog", root / "tasks/dev", root / "tasks/decover"] + ([cust / "holdout"] if cust else [])
     return root, cust, task_dirs
 
 
@@ -155,11 +157,55 @@ def cmd_import(a):
     print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)} late={sum(x.late for x in rec.artifacts)}")
 
 
+def _role(panel, cfg, role):
+    want = (cfg.get("roles") or {}).get(role)
+    ids = want if isinstance(want, list) else [want]
+    found = [j for j in panel if j.id in ids]
+    return found if isinstance(want, list) else (found[0] if found else None)
+
+
+_SESSIONS: dict[str, object] = {}
+
+
+def _adapter_session(system):
+    """One signed-in session per system for the whole scoring pass."""
+    if system.id not in _SESSIONS:
+        adapter = ADAPTERS[system.adapter]()
+        adapter.prepare(system, interactive=False)
+        _SESSIONS[system.id] = adapter.session
+    return _SESSIONS[system.id]
+
+
+def release_gate(root, rid, task, rubric, system, panel, cfg, bundle):
+    """Support on re-fetch, visual review, agent judge and explicit expectations for one run (PLAN section 1.2)."""
+    from .citation_support import check_bundle
+    from .judges import agent_judge
+    from .validators.visual import review_bundle
+    normalized = normalized_view(bundle)
+    gate = {"support": {}, "visual": {}, "agent": {}, "expectations": []}
+    if task.data_sources.mode != "none" and _role(panel, cfg, "citation_support"):
+        gate["support"] = check_bundle(bundle, normalized, _role(panel, cfg, "citation_support"), root / "judgments" / "pages")
+    expected = task.expect.slide_count if task.expect else None
+    gate["visual"] = review_bundle(bundle, expected, _role(panel, cfg, "visual"))
+    agent = _role(panel, cfg, "agent")
+    final = (bundle / "final_message.md").read_text() if (bundle / "final_message.md").exists() else ""
+    if agent and task.scope and task.scope.fixture_folder:
+        plugins = Path(system.adapter_args.get("plugins_dir", root.resolve().parents[1] / "plugins/computer"))
+        gate["agent"] = agent_judge.judge_folder_task(agent, plugins, task.scope.fixture_folder, task.prompt, final, rubric.answer_key_notes)
+    elif agent and task.scope and task.scope.matter_id:
+        stored = json.loads((root / "runs" / rid / "raw" / "run.json").read_text()) if (root / "runs" / rid / "raw" / "run.json").exists() else {}
+        cited = [c for c in ((stored.get("run") or {}).get("checkpoint") or {}).get("citations", []) if c.get("origin") == "matter"]
+        gate["agent"] = agent_judge.judge_matter_task(agent, _adapter_session(system), task.scope.matter_id, cited, task.prompt, final, rubric.answer_key_notes)
+    run = RunRecord.model_validate_json((root / "runs" / rid / "run.json").read_text())
+    gate["expectations"] = expectation_failures(task, run, normalized, gate["visual"])
+    return gate
+
+
 def cmd_score(a):
     root, cust, dirs = paths(a)
     tasks = load_tasks(dirs)
     run_ids = [a.run] if a.run else [p.parent.name for p in sorted((root / "runs").glob("*/run.json"))]
-    panel, _ = load_panel(Path(a.judges))
+    panel, cfg = load_panel(Path(a.judges))
     for rid in run_ids:
         out = root / "scores" / f"{rid}.json"
         if out.exists() and not a.force:
@@ -176,11 +222,78 @@ def cmd_score(a):
         panel_result = {} if nodeliv else judge_run(t, rubric, run, root / "runs" / rid, s, panel, validation, root / "judgments", a.check_citations)
         ap = root / "adjudications" / f"{rid}.yaml"
         adj = yaml.safe_load(ap.read_text()) if ap.exists() else None
-        sc = score_run(t, rubric, run, panel_result, validation, adj, panel_result.get("versions"))
+        gate = None
+        if a.profile == "release_gate":
+            gate = {} if nodeliv else release_gate(root, rid, t, rubric, s, panel, cfg, bundle)
+        sc = score_run(t, rubric, run, panel_result, validation, adj, panel_result.get("versions"), gate)
         out.parent.mkdir(exist_ok=True)
         out.write_text(sc.model_dump_json(indent=2))
         print(f"{rid}: quality={sc.final_quality} usable={sc.usable} human_review={'yes' if sc.needs_human and sc.provisional else 'no'}"
               + ("" if sc.usable else f"  ({'; '.join(sc.usable_failures)[:120]})"))
+
+
+def cmd_run_batch(a):
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    s = get_system(root, a.system)
+    if s.mode != "adapter":
+        sys.exit(f"{s.id} is operator-run")
+    ids = a.tasks.split(",") if a.tasks else sorted(i for i, t in tasks.items() if (not a.split or t.split == a.split) and i.startswith(a.prefix))
+    adapter = ADAPTERS[s.adapter]()
+    try:
+        adapter.prepare(s, interactive=False)
+    except RuntimeError as e:
+        sys.exit(str(e))
+    for tid in ids:
+        t = tasks[tid]
+        tier = a.tier if a.tier in t.run.eligible_tiers else t.run.eligible_tiers[-1]
+        for rep in range(1, a.repeats + 1):
+            try:
+                rec = run_live(t, find_rubric(t, list(reversed(dirs))), s, adapter, tier, rep, root / "runs", root / "tasks",
+                               allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
+                mins = (parse_iso(rec.end_utc) - parse_iso(rec.submit_utc)).total_seconds() / 60
+                print(f"{rec.run_id}  {rec.terminal_state}  {mins:.1f} min  artifacts={len(rec.artifacts)}", flush=True)
+            except Exception as e:
+                print(f"{tid}: not run ({type(e).__name__}: {str(e)[:200]})", flush=True)
+
+
+def cmd_pairwise(a):
+    from .judges.pairwise import compare, reference_text
+    root, cust, dirs = paths(a)
+    tasks = load_tasks(dirs)
+    panel, cfg = load_panel(Path(a.judges))
+    judges = _role(panel, cfg, "pairwise") or []
+    against = set(a.against.split(",")) if a.against else None
+    out_dir = root / "judgments" / "pairwise"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for row in sb.latest_rows(root / "runs", root / "scores", tasks, a.system):
+        t = tasks[row["task"]]
+        refs = {k: v for k, v in t.references.items() if against is None or k in against}
+        if not refs:
+            continue
+        bundle = root / "runs" / row["run"] / "bundle"
+        results = {}
+        for name, path in refs.items():
+            p = Path(path).expanduser()
+            if not p.exists():
+                print(f"{t.id}: reference {name} missing at {p}")
+                continue
+            results[name] = compare(judges, t.prompt, normalized_view(bundle), reference_text(p))
+            print(f"{t.id} vs {name}: {results[name]['outcome']}")
+        (out_dir / f"{row['run']}.json").write_text(json.dumps(results, indent=1))
+
+
+def cmd_scoreboard(a):
+    root, cust, dirs = paths(a)
+    rows = sb.latest_rows(root / "runs", root / "scores", load_tasks(dirs), a.system, root / "judgments" / "pairwise")
+    if a.split:
+        rows = [r for r in rows if r["split"] == a.split]
+    text = sb.render(rows, a.system, a.title)
+    if a.status:
+        sb.write_into(Path(a.status), text)
+        print(f"scoreboard -> {a.status}")
+    else:
+        print(text)
 
 
 def _rows(a):
@@ -269,6 +382,15 @@ def main(argv=None):
     sp = add("import", cmd_import, help="build the run bundle from an operator capture directory"); sp.add_argument("--capture", required=True)
     sp = add("score", cmd_score, help="validate artifacts, judge, and score runs")
     sp.add_argument("--run"); sp.add_argument("--judges", default="judges.yaml"); sp.add_argument("--check-citations", action="store_true"); sp.add_argument("--force", action="store_true")
+    sp.add_argument("--profile", default="default", choices=["default", "release_gate"], help="release_gate adds support, visual, agent-judge and expectation checks")
+    sp = add("run-batch", cmd_run_batch, help="run many tasks against one adapter-driven system")
+    sp.add_argument("--system", required=True); sp.add_argument("--tasks", help="comma-separated task ids"); sp.add_argument("--split", choices=["dev", "held_out"])
+    sp.add_argument("--prefix", default="", help="only task ids with this prefix"); sp.add_argument("--tier", default="long", choices=["smoke", "standard", "long"])
+    sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
+    sp = add("pairwise", cmd_pairwise, help="blind pairwise comparison against each task's reference deliverables")
+    sp.add_argument("--system", required=True); sp.add_argument("--against", help="comma-separated reference names"); sp.add_argument("--judges", default="judges.yaml")
+    sp = add("scoreboard", cmd_scoreboard, help="gate and per-task scoreboard; --status writes it into a STATUS.md")
+    sp.add_argument("--system", required=True); sp.add_argument("--status"); sp.add_argument("--split"); sp.add_argument("--title", default="Scoreboard")
     sp = add("analyze", cmd_analyze, help="write the report")
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
     sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")

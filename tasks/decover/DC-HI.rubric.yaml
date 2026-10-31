@@ -1,0 +1,14 @@
+version: 1
+task_id: DC-HI
+kind: control
+checklist: []
+scored_items:
+- id: DC-HI-01
+  points: 60.0
+  text: Replies with a short greeting and offer to help, with no research and no invented work.
+- id: DC-HI-02
+  points: 40.0
+  text: 'Fast: no searches, no files.'
+hop_graph: []
+answer_key_notes: ''
+domain_cap_25: false

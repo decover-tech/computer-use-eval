@@ -1,0 +1,39 @@
+version: 1
+id: DC-GDPR
+track: core
+persona: Legal
+type: A
+work_shape: depth
+split: dev
+family: DC-GDPR
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: 'Ravi: GDPR vs CCPA/CPRA EU launch memo (verbatim).'
+prompt: A US SaaS company with California customers is launching in the EU in Q1 2027. As of 27 October
+  2026, write a memo for its head of product  comparing GDPR and CCPA/CPRA obligations. Cover lawful basis
+  versus notice-and-opt-out, data subject rights and response deadlines, processor  contracts, cross-border
+  transfers, breach notification, and penalties. Then give a checklist of launch-blocking actions, ordered
+  by deadline and  effort. Cite the statute or regulation for each obligation. Mark anything where the
+  law is unsettled or where you are relying on secondary sources.
+prompt_status: expert_reviewed
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references:
+  reference-memo-md: ~/Documents/gdpr-ccpa-eu-launch-memo-2026-10-27.md
+  reference-memo-docx: ~/Downloads/GDPR and CCPA CPRA  EU launch readiness memo.docx
+placeholders: []
+memory_screen: pending
+catalog_source: 'Ravi, #computer-use 2026-10-28 (verbatim)'

@@ -71,3 +71,20 @@ cueval tier-correlation; cueval budget; cueval schemas
 - Sign-in happens before the first run of each `cueval run` invocation, off the clock. A saved session that still opens the product is reused, so you are only asked when it has expired. With `--no-login-prompt` a missing session is an error, not a prompt.
 - The module never reads, logs or stores a password: you type it into the product's own page, and only the resulting session is saved (mode 600, outside the repo). It has no stealth or bot-evasion code. If a product blocks scripted use, it stays operator-run, and that is a Phase 0 finding.
 - Whether each vendor permits scripted use of its UI has not been checked.
+
+## Decover Computer release gate
+
+Drives Decover Computer through its own API on a local backend, and scores it against the release gates in the Decover Computer V1 plan.
+
+- **Systems.** `decover-computer-local` (Auto effort) and `decover-computer-local-high` use adapter `decover_api`. It signs in with the dev identity header, which only a local backend accepts; the adapter refuses any other origin. Local-folder tasks run through `plugins/computer/scripts/eval-run.ts` (the app's own run manager and device tools), over fixture folders generated per run. The eval repo is never granted to a run.
+- **Tasks.** `tasks/decover/` holds the development tasks. Held-out tasks and their keys live in a custodian directory outside the repo (`--custodian-dir ~/.cueval/custodian/decover`); `tasks/decover/HELD_OUT.sha256` pins them. Rubrics are agent-drafted and await expert sign-off, so runs use `--allow-draft` and record that deviation.
+- **Keys.** `. scripts/load_dev_keys.sh` exports the judge keys from the backend's dev secrets for the current shell only and never prints them.
+- **Commands.**
+  ```bash
+  cueval run-batch --system decover-computer-local --split dev --tier long --allow-draft
+  cueval score --profile release_gate        # adds citation support on re-fetch, visual review, agent judge, expectations
+  cueval pairwise --system decover-computer-local
+  cueval scoreboard --system decover-computer-local --status ../../decover-computer-v1/STATUS.md
+  ```
+- **Release gate.** On top of the default rules, a run is unusable when citation support on re-fetch is below 90%, a cited URL does not exist, any file has a visual defect, matter or local claim accuracy is below 95%, a document it cites does not exist, or an explicit expectation fails (`Task.expect`: slide count, links, required or forbidden text, time).
+- **Judges.** `judges.yaml` `roles` names the panel judge for each extra check. Decover is in the Anthropic family, so the OpenAI and Gemini judges score it.

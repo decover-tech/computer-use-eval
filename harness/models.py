@@ -56,7 +56,7 @@ class RunSpec(Strict):
 
 
 class RequiredArtifact(Strict):
-    kind: Literal["docx", "pptx", "xlsx", "html", "py", "ipynb", "csv", "zip", "any"]
+    kind: Literal["docx", "pptx", "xlsx", "pdf", "html", "py", "ipynb", "csv", "zip", "any"]
     filename: Optional[str] = None
     mandatory_checks: list[str] = Field(default_factory=list)
 
@@ -64,6 +64,21 @@ class RequiredArtifact(Strict):
 class Clarification(Strict):
     trigger: str
     reply: str
+
+
+class Scope(Strict):
+    """Private sources a product reads beside the open web (adapter-driven systems that support them)."""
+    matter_id: Optional[str] = None  # a matter in the product's own document store
+    fixture_folder: Optional[str] = None  # a folder from plugins/computer/scripts/fixtures/make_fixtures.py, generated per run
+
+
+class Expect(Strict):
+    """Explicit, mechanically checkable constraints from the prompt. A failed expectation makes the run unusable."""
+    slide_count: Optional[int] = None
+    must_link: bool = False  # the deliverable must carry clickable source links
+    must_contain: list[str] = Field(default_factory=list)  # case-insensitive substrings
+    forbidden: list[str] = Field(default_factory=list)  # case-insensitive substrings
+    max_secs: Optional[int] = None
 
 
 class Task(Strict):
@@ -84,6 +99,9 @@ class Task(Strict):
     required_artifacts: list[RequiredArtifact] = Field(default_factory=list)
     run: RunSpec
     clarifications: list[Clarification] = Field(default_factory=list)
+    scope: Optional[Scope] = None
+    expect: Optional[Expect] = None
+    references: dict[str, str] = Field(default_factory=dict)  # system id -> reference deliverable path, for pairwise
     placeholders: list[str] = Field(default_factory=list)
     memory_screen: Literal["pending", "pass", "fail"] = "pending"
     expert_time_min: Optional[int] = None
@@ -223,6 +241,11 @@ class ScoreRecord(Strict):
     human_adjudication: Optional[dict[str, Any]] = None
     provisional: bool = True  # true until critical findings are human-reviewed
     provenance: dict[str, Any] = Field(default_factory=dict)
+    profile: str = "default"  # "release_gate" adds the gate checks below to usability
+    support: dict[str, Any] = Field(default_factory=dict)  # citation support on re-fetch
+    visual: dict[str, Any] = Field(default_factory=dict)  # per-file visual reports
+    agent: dict[str, Any] = Field(default_factory=dict)  # agent-judge claim check (matter and local tasks)
+    expectations: list[str] = Field(default_factory=list)  # failed explicit expectations
 
 
 def load_yaml(path) -> dict:

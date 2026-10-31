@@ -1,0 +1,38 @@
+version: 1
+id: DC-HI
+track: core
+persona: Legal
+type: C
+split: dev
+family: DC-HI
+status: draft
+data_sources:
+  mode: none
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: Greeting.
+prompt: hi
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - smoke
+  - standard
+  - long
+  caps_min:
+    smoke: 5
+    standard: 5
+    long: 5
+clarifications: []
+expect:
+  must_link: false
+  must_contain: []
+  forbidden: []
+  max_secs: 30
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

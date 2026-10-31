@@ -1,0 +1,32 @@
+version: 1
+id: DC-CAPRIV2026
+track: core
+persona: Legal
+type: R
+work_shape: depth
+split: dev
+family: DC-CAPRIV2026
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: What changed in California privacy law in 2026.
+prompt: What changed in California privacy law in 2026?
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

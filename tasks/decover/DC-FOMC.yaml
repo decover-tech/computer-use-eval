@@ -1,0 +1,33 @@
+version: 1
+id: DC-FOMC
+track: core
+persona: Data Analysts
+type: R
+work_shape: breadth
+split: dev
+family: DC-FOMC
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: FOMC decisions 2025-2026.
+prompt: 'List every FOMC rate decision from January 2025 to today: meeting date, decision, and the new
+  target range. Cite the Fed''s statements.'
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

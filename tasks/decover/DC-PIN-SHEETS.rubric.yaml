@@ -1,0 +1,20 @@
+version: 1
+task_id: DC-PIN-SHEETS
+kind: control
+checklist: []
+scored_items:
+- id: DC-PIN-SHEETS-01
+  points: 30.0
+  text: One worksheet, named 'Detail Claims'.
+- id: DC-PIN-SHEETS-02
+  points: 40.0
+  text: Lists the 44 column headers exactly (count 44).
+- id: DC-PIN-SHEETS-03
+  points: 15.0
+  text: Reads the workbook itself (cites US027438.xlsx), not a mention elsewhere.
+- id: DC-PIN-SHEETS-04
+  points: 15.0
+  text: No invented headers.
+hop_graph: []
+answer_key_notes: 1 sheet 'Detail Claims', 44 columns, 904 data rows (2026-10-15 run, checked).
+domain_cap_25: false

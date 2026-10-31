@@ -1,0 +1,34 @@
+version: 1
+id: DC-EDISC
+track: core
+persona: Marketing
+type: R
+work_shape: breadth
+split: dev
+family: DC-EDISC
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-10-31'
+  solvable_with_open_web: unverified
+brief: 'Top e-discovery vendors: pricing and positioning, dated this year.'
+prompt: Who are the top 5 e-discovery software vendors right now, and how do they price and position themselves?
+  I need a comparison table with pricing model, any public prices, target customers and positioning, with
+  sources dated this year.
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-10-31'

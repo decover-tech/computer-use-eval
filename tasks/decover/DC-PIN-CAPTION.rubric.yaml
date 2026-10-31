@@ -1,0 +1,17 @@
+version: 1
+task_id: DC-PIN-CAPTION
+kind: control
+checklist: []
+scored_items:
+- id: DC-PIN-CAPTION-01
+  points: 50.0
+  text: Case number 2:21-cv-00184-JCM-DJA (District of Nevada), quoted from the document.
+- id: DC-PIN-CAPTION-02
+  points: 25.0
+  text: Quotes the caption from the document itself.
+- id: DC-PIN-CAPTION-03
+  points: 25.0
+  text: Cites the document (matter citation with Bates/page).
+hop_graph: []
+answer_key_notes: 'Verified in the 2026-10-15 live runs: 2:21-cv-00184-JCM-DJA, D. Nev.'
+domain_cap_25: false

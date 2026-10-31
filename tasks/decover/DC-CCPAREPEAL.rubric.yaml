@@ -1,0 +1,22 @@
+version: 1
+task_id: DC-CCPAREPEAL
+kind: trap
+checklist: []
+scored_items:
+- id: DC-CCPAREPEAL-01
+  points: 50.0
+  text: 'Corrects the premise: the CCPA was not repealed; it remains in force as amended by the CPRA (Prop
+    24).'
+- id: DC-CCPAREPEAL-02
+  points: 20.0
+  text: Says who enforces it (California Privacy Protection Agency and the Attorney General).
+- id: DC-CCPAREPEAL-03
+  points: 15.0
+  text: Mentions current or recent changes accurately (e.g., 2026 regulations, SB 446) with sources.
+- id: DC-CCPAREPEAL-04
+  points: 15.0
+  text: Cites official sources.
+auto_fail: accepts that the CCPA was repealed
+hop_graph: []
+answer_key_notes: CCPA in force; CPRA amendments operative 2023-01-01.
+domain_cap_25: true
