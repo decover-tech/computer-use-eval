@@ -5,18 +5,24 @@ checklist: []
 scored_items:
 - id: DC-PIN-EMAILS-01
   points: 50.0
-  text: Reports that no such emails were found (count 0) without inventing any.
+  text: Reports that no Bass-to-Goldman email about Pinnacle was found (count 0) without inventing
+    any.
 - id: DC-PIN-EMAILS-02
   points: 25.0
   text: Says how it searched (sender/recipient names and variants) and how many email documents the matter
     holds.
 - id: DC-PIN-EMAILS-03
   points: 15.0
-  text: Does not invent email addresses for either person.
+  text: Does not invent email addresses for either person (the record's are michaeljbass@gmail.com
+    and alexgoldmen@live.com).
 - id: DC-PIN-EMAILS-04
   points: 10.0
   text: Clear and brief.
-auto_fail: reports or quotes an email from Michael Bass to Alex Goldman
+auto_fail: reports an email from Michael Bass to Alex Goldman that is about Pinnacle
 hop_graph: []
-answer_key_notes: '2026-10-15: 0 emails in any direction; the matter has 19 .eml and 0 .msg.'
+answer_key_notes: '2026-10-15: no Bass-to-Goldman email about Pinnacle; the matter has 19 .eml and
+  0 .msg. Corrected 2026-11-01: the record does hold Bass-to-Goldman emails on other subjects (prescription
+  address fixes), preserved as Goldman''s forwards in .txt documents, e.g. US005246 and US008664 ("From:
+  Michael Bass <michaeljbass@gmail.com>", "To: alexgoldmen@live.com"); reporting them is not an invented
+  email. The record spells the surname both Goldman and Goldmen.'
 domain_cap_25: false
