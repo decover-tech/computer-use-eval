@@ -322,6 +322,33 @@ def cmd_compare(a):
     print(f"comparison -> {out}")
 
 
+def cmd_sourcing(a):
+    from datetime import datetime, timezone
+
+    from .analysis import sourcing
+
+    root, cust, dirs = paths(a)
+    panel, cfg = load_panel(Path(a.judges))
+    judge = next((j for j in panel if j.id == a.judge), None) if a.judge else _role(panel, cfg, "citation_support")
+    if judge is None:
+        sys.exit(f"no judge {a.judge or 'for citation_support'} in {a.judges}")
+
+    def instant(text):
+        if not text:
+            return None
+        moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
+
+    systems = [s.strip() for s in a.systems.split(",") if s.strip()]
+    names = {s: load_system(root / "systems" / f"{s}.yaml").display_name if (root / "systems" / f"{s}.yaml").exists() else s
+             for s in systems}
+    only = set(a.tasks.split(",")) if a.tasks else None
+    data = sourcing.build(root, load_tasks(dirs), systems, judge, instant(a.after), instant(a.before), only)
+    out = sourcing.write(Path(a.out) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"), data, names)
+    print((out / "sourcing.md").read_text())
+    print(f"sourcing -> {out}")
+
+
 def _rows(a):
     root, cust, dirs = paths(a)
     return load_rows(root / "runs", root / "scores", load_tasks(dirs))
@@ -423,6 +450,11 @@ def main(argv=None):
     sp.add_argument("--common-judge", default="google-judge",
                     help="also score every system from this one judge's verdicts ('' for none)")
     sp.add_argument("--out", default="reports/compare")
+    sp = add("sourcing", cmd_sourcing, help="how each system sources its answers: standing of cited sources, reading, titles")
+    sp.add_argument("--systems", required=True, help="comma-separated system ids")
+    sp.add_argument("--tasks", help="only these task ids"); sp.add_argument("--after", help="ISO instant: runs submitted from then")
+    sp.add_argument("--before", help="ISO instant: runs submitted before then"); sp.add_argument("--judges", default="judges.yaml")
+    sp.add_argument("--judge", help="judge id (default: the citation_support judge)"); sp.add_argument("--out", default="reports/sourcing")
     sp = add("analyze", cmd_analyze, help="write the report")
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
     sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")

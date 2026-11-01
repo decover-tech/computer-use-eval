@@ -1,5 +1,5 @@
 id: perplexity-api
-display_name: Perplexity Sonar Deep Research (API)
+display_name: Perplexity API
 surface: OpenRouter perplexity/sonar-deep-research; not the Perplexity app
 mode: adapter
 adapter: openrouter_research

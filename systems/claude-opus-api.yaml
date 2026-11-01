@@ -1,5 +1,5 @@
 id: claude-opus-api
-display_name: Claude Opus 5.5 (API, web search and fetch)
+display_name: Claude API
 surface: Anthropic Messages API, claude-opus-5-5 with server-side web_search and web_fetch; not the Claude app
 mode: adapter
 adapter: claude_api

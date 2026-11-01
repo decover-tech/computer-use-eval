@@ -7,3 +7,5 @@ scores/
 judgments/
 .venv/
 reports/compare/
+reports/sourcing/
+reports/ui/
