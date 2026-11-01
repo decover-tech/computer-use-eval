@@ -506,3 +506,15 @@ def test_a_bot_check_served_in_place_of_a_page_is_unreadable_not_unsupported(tmp
         json.dumps({"status": "ok", "text": wall, "http": 200}))
     assert citation_support.fetch_page(url, pages)["status"] == "blocked"
     assert not citation_support._blocked_page("Article 33. Notification of a personal data breach " * 80)
+
+
+def test_the_agent_judge_reads_a_fixture_scan_as_the_image_shows_it(tmp_path):
+    from harness.judges.agent_judge import FolderTools
+
+    folder = tmp_path / "Acme Invoices"
+    folder.mkdir()
+    (folder / "scan0007.pdf").write_bytes(b"%PDF-1.4\n%%EOF")
+    (tmp_path / "expected.json").write_text(json.dumps({"invoices": {
+        "folder": "Acme Invoices", "pictured": {"scan0007.pdf": ["Invoice number: 2024-004", "Total due: EUR 1,875.25"]}}}))
+    read = FolderTools(folder).read_file("scan0007.pdf")
+    assert "what the image shows" in read and "EUR 1,875.25" in read

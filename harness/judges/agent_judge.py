@@ -31,10 +31,21 @@ RESULT = ('{"claims": [{"claim": "...", "verdict": "correct|incorrect|unverifiab
 
 
 class FolderTools:
-    """Read-only tools over a local folder."""
+    """Read-only tools over a local folder.
+
+    A scan or photo has no text layer; the fixture generator records what it
+    drew on each (``expected.json`` beside the folder, ``pictured``), so the
+    judge reads it as a person looking at the image would.
+    """
 
     def __init__(self, root: Path):
         self.root = root
+        self.pictured: dict[str, list[str]] = {}
+        expected = root.parent / "expected.json"
+        if expected.exists():
+            for section in json.loads(expected.read_text()).values():
+                if isinstance(section, dict) and section.get("folder") == root.name:
+                    self.pictured = dict(section.get("pictured") or {})
 
     def _safe(self, rel: str) -> Path:
         p = (self.root / rel).resolve()
@@ -50,6 +61,9 @@ class FolderTools:
         p = self._safe(path)
         if not p.exists():
             return f"no such file: {path}"
+        shown = self.pictured.get(str(p.relative_to(self.root)))
+        if shown:
+            return "(a scan or photo with no text layer; what the image shows:)\n" + "\n".join(shown)
         text = extract_text(p)
         if not text.strip() and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".pdf"):
             return "(no text layer: a scan or image; its content cannot be read here)"
