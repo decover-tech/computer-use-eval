@@ -43,14 +43,24 @@ def _html_text(raw: str) -> str:
     return html.unescape(re.sub(r"\n\s*\n+", "\n\n", "".join(p.parts))).strip()
 
 
+def _docx_para(p) -> str:
+    """A paragraph's text, each link followed by the address it opens."""
+    out = []
+    for item in p.iter_inner_content():
+        text = item.text
+        address = getattr(item, "address", "")
+        out.append(f"{text} <{address}>" if address and address not in text else text)
+    return "".join(out)
+
+
 def _docx_text(path: Path) -> str:
     try:
         import docx  # type: ignore
         d = docx.Document(str(path))
-        parts = [p.text for p in d.paragraphs]
+        parts = [_docx_para(p) for p in d.paragraphs]
         for t in d.tables:
             for row in t.rows:
-                parts.append(" | ".join(c.text for c in row.cells))
+                parts.append(" | ".join(" ".join(_docx_para(p) for p in c.paragraphs) for c in row.cells))
         return "\n".join(parts)
     except ImportError:
         with zipfile.ZipFile(path) as z:
@@ -61,12 +71,23 @@ def _docx_text(path: Path) -> str:
 def _pptx_text(path: Path) -> str:
     try:
         from pptx import Presentation  # type: ignore
+        def para(p) -> str:
+            # A linked run is shown with the address it opens, as a reader
+            # clicking it would find.
+            return "".join(
+                f"{r.text} <{r.hyperlink.address}>" if r.hyperlink.address else r.text for r in p.runs
+            )
+
         out = []
         for i, s in enumerate(Presentation(str(path)).slides, 1):
             out.append(f"--- slide {i} ---")
             for sh in s.shapes:
                 if sh.has_text_frame:
-                    out.append(sh.text_frame.text)
+                    out.append("\n".join(para(p) for p in sh.text_frame.paragraphs))
+                elif getattr(sh, "has_table", False) and sh.has_table:
+                    for row in sh.table.rows:
+                        out.append(" | ".join(
+                            " ".join(para(p) for p in cell.text_frame.paragraphs) for cell in row.cells))
             if s.has_notes_slide:
                 out.append("[notes] " + s.notes_slide.notes_text_frame.text)
         return "\n".join(out)
@@ -102,7 +123,16 @@ def _pdf_text(path: Path) -> str:
         from pypdf import PdfReader  # type: ignore
     except ImportError:
         return f"[pdf text extraction unavailable: install pypdf] {path.name}"
-    return "\n".join((p.extract_text() or "") for p in PdfReader(str(path)).pages)
+    pages = []
+    for page in PdfReader(str(path)).pages:
+        links = []
+        for annot in page.get("/Annots") or []:
+            uri = (annot.get_object().get("/A") or {}).get("/URI")
+            if uri and uri not in links:
+                links.append(str(uri))
+        text = page.extract_text() or ""
+        pages.append(text + (f"\n[links on this page: {' '.join(links)}]" if links else ""))
+    return "\n".join(pages)
 
 
 def _ipynb_text(path: Path) -> str:

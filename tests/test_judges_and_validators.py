@@ -124,3 +124,24 @@ def test_extractor_shows_formulas_and_values(tmp_path):
     import openpyxl
     wb = openpyxl.Workbook(); ws = wb.active; ws["A1"] = 2; ws["A2"] = "=A1*3"; wb.save(tmp_path / "m.xlsx")
     assert "=A1*3" in extract_text(tmp_path / "m.xlsx")
+
+
+def test_a_decks_tables_and_link_addresses_reach_the_judges(tmp_path):
+    from pptx import Presentation
+    from pptx.util import Inches
+
+    prs = Presentation()
+    slide = prs.slides.add_slide(prs.slide_layouts[5])
+    slide.shapes.title.text = "Deadlines"
+    box = slide.shapes.add_textbox(Inches(1), Inches(1), Inches(4), Inches(1)).text_frame
+    run = box.paragraphs[0].add_run()
+    run.text = "[3]"
+    run.hyperlink.address = "https://law.example/335"
+    table = slide.shapes.add_table(2, 2, Inches(1), Inches(3), Inches(4), Inches(1)).table
+    table.cell(0, 0).text, table.cell(1, 0).text = "Claim", "Personal injury"
+    table.cell(0, 1).text, table.cell(1, 1).text = "Period", "Two years"
+    path = tmp_path / "deck.pptx"
+    prs.save(path)
+    text = extract_text(path)
+    assert "[3] <https://law.example/335>" in text
+    assert "Personal injury | Two years" in text
