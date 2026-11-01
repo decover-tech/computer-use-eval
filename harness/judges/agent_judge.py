@@ -134,8 +134,7 @@ def run_agent(judge: JudgeClient, task_prompt: str, answer: str, answer_key: str
         messages.append({k: v for k, v in msg.items() if k in ("role", "content", "tool_calls")})
         if not msg.get("tool_calls"):
             m = re.search(r"\{.*\}", msg.get("content") or "", re.S)
-            out = json.loads(m.group(0)) if m else {}
-            return {**summarize(out), "tool_calls": calls}
+            return {**summarize(_loads(m.group(0)) if m else {}), "tool_calls": calls}
         for call in msg["tool_calls"]:
             calls += 1
             name, args = call["function"]["name"], json.loads(call["function"].get("arguments") or "{}")
@@ -146,6 +145,15 @@ def run_agent(judge: JudgeClient, task_prompt: str, answer: str, answer_key: str
                 result = f"error: {type(e).__name__}: {e}"
             messages.append({"role": "tool", "tool_call_id": call["id"], "content": result})
     return {**summarize({}), "tool_calls": calls, "note": f"stopped after {MAX_STEPS} steps"}
+
+
+def _loads(text: str) -> dict:
+    """The judge's JSON; a backslash it quoted from a document unescaped (a
+    path, "\\$") is read as a literal backslash rather than failing the score."""
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(re.sub(r'\\(?!["\\/bfnrtu])', r"\\\\", text))
 
 
 def summarize(out: dict) -> dict:

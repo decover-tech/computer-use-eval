@@ -541,3 +541,10 @@ def test_a_short_page_is_judged_as_a_browser_shows_it_or_blocked_at_a_bot_check(
     assert full["status"] == "ok" and "$407.2 million" in full["text"] and full["rendered"] is True
     # Rendered once: read from the cache after that.
     assert citation_support.fetch_page("https://ir.example/letter", tmp_path, render=None)["rendered"] is True
+
+
+def test_an_agent_judge_reply_with_a_stray_backslash_still_scores():
+    from harness.judges.agent_judge import _loads
+
+    reply = '{"claims": [{"claim": "Paid \\$5 to C:\\Users\\a", "verdict": "correct"}]}'
+    assert _loads(reply)["claims"][0]["verdict"] == "correct"
