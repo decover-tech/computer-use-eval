@@ -17,6 +17,9 @@ scored_items:
   points: 15.0
   text: No invented text; marks any part it could not verify.
 hop_graph: []
-answer_key_notes: SB 446 (2025) amended 1798.82(a) to require disclosure within 30 calendar days of discovery,
-  effective 2026-01-01.
+answer_key_notes: 'SB 446 (2025) amended 1798.82(a) to require disclosure within 30 calendar days of discovery,
+  effective 2026-01-01. The official code page (leginfo codes_displaySection, read 2026-11-01) begins
+  "(a) (1) An individual or business that conducts business in California, and that owns or licenses
+  computerized data that includes personal information, shall disclose a breach"; a quotation in that
+  wording is accurate.'
 domain_cap_25: true
