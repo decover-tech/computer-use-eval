@@ -1,0 +1,37 @@
+version: 1
+id: DC-BR-03
+track: core
+persona: Software Engineers
+type: R
+work_shape: breadth
+split: dev
+family: DC-BR-03
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-11-01'
+  solvable_with_open_web: unverified
+brief: 'PostgreSQL 13 end of life on AWS, Google Cloud and Azure: support, cost, upgrade path.'
+prompt: 'We run PostgreSQL 13 on managed services across AWS RDS, Google Cloud SQL and Azure Database
+  for PostgreSQL Flexible Server. Community support for 13 has ended. For each provider: what are the
+  end-of-standard-support dates, is there paid extended support and what does it cost, which newer major
+  versions can we upgrade to today (including whether PostgreSQL 18 is generally available), and what
+  in-place or blue/green upgrade options exist? Recommend a target version and upgrade path, with trade-offs,
+  using the providers'' own documentation.'
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-11-01'

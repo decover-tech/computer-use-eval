@@ -1,0 +1,37 @@
+version: 1
+id: DC-BR-08
+track: core
+persona: Data Analysts
+type: R
+work_shape: depth
+split: dev
+family: DC-BR-08
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-11-01'
+  solvable_with_open_web: unverified
+brief: 'Japan inflation and BoJ policy since March 2024: is 2% sustainable?'
+prompt: 'Is Japan finally out of deflation? Build me an evidence brief: the Bank of Japan''s policy-rate
+  decisions since it ended negative rates in March 2024, the latest national CPI readings (headline, core
+  excluding fresh food, and excluding fresh food and energy) from the Statistics Bureau, the shunto wage
+  settlement results for 2024 through 2026, and the BoJ''s latest Outlook Report projections. Then tell
+  me whether the data support the BoJ''s view that the 2% target is being achieved sustainably, and what
+  the main counter-evidence is.'
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-11-01'

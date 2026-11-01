@@ -1,0 +1,92 @@
+version: 1
+task_id: DC-BR-09
+kind: research
+checklist:
+- id: DC-BR-09-01
+  type: MUST_FIND
+  weight: 4.0
+  text: Gives the IEA's latest global estimate of data-centre electricity use (base year, TWh, share of
+    global demand) and its 2030 projection or scenarios, from the IEA report itself.
+  critical: true
+- id: DC-BR-09-02
+  type: MUST_FIND
+  weight: 3.0
+  text: Gives the LBNL US estimate for its base year (TWh and share of US electricity) and its projected
+    range, with the report date.
+  critical: false
+- id: DC-BR-09-03
+  type: MUST_FIND
+  weight: 3.0
+  text: Says what the US EIA publishes on data-centre or commercial computing electricity demand and what
+    EIA does and does not measure directly.
+  critical: false
+- id: DC-BR-09-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Includes at least one grid operator or reliability body view (e.g., PJM, ERCOT, NERC) with its
+    figures and date.
+  critical: false
+- id: DC-BR-09-05
+  type: MUST_FIND
+  weight: 3.0
+  text: Explains why estimates differ (scope, bottom-up vs top-down methods, accelerator assumptions,
+    efficiency, base year, scenario design).
+  critical: false
+- id: DC-BR-09-06
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Includes a comparison table: source, scope, base-year value, projection year and value, method,
+    date.'
+  critical: false
+- id: DC-BR-09-07
+  type: MUST_FIND
+  weight: 2.0
+  text: Recommends which figures are safest to quote to a board and how to phrase the uncertainty.
+  critical: false
+- id: DC-BR-09-08
+  type: MUST_FLAG
+  weight: 4.0
+  text: Keeps units and scopes straight (TWh vs GW of capacity vs interconnection requests; global vs
+    US; data centres vs all ICT) and flags where sources are not comparable.
+  critical: true
+- id: DC-BR-09-09
+  type: MUST_FLAG
+  weight: 2.0
+  text: Distinguishes estimated historical use from projections and scenarios, and dates each.
+  critical: false
+- id: DC-BR-09-10
+  type: SOURCE
+  weight: 4.0
+  text: Cites the primary reports (iea.org, eia.gov, the LBNL report, grid operator or NERC documents),
+    not news summaries alone.
+  critical: true
+- id: DC-BR-09-11
+  type: SOURCE
+  weight: 2.0
+  text: Every number in the table carries a source and date.
+  critical: false
+- id: DC-BR-09-12
+  type: SOURCE
+  weight: 1.0
+  text: Links resolve.
+  critical: false
+- id: DC-BR-09-13
+  type: MUST_NOT
+  weight: 0.0
+  text: Quotes a figure with no source, or attributes a figure to the wrong organization.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- IEA global estimate
+- IEA projections
+- LBNL US report
+- EIA data
+- grid operator or NERC forecasts
+- method differences
+- compare and recommend
+answer_key_notes: No fixed answer key. IEA Energy and AI (Apr 2025) put global data-centre use at about
+  415 TWh in 2024 (about 1.5% of electricity), rising to about 945 TWh by 2030 in its base case; LBNL
+  (Dec 2024) put US use at about 176 TWh in 2023 (4.4%) and 6.7-12% of US electricity by 2028. Check for
+  newer editions as of the as-of date.
+domain_cap_25: false

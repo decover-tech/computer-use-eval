@@ -1,0 +1,37 @@
+version: 1
+id: DC-BR-05
+track: core
+persona: Students
+type: R
+work_shape: depth
+split: dev
+family: DC-BR-05
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-11-01'
+  solvable_with_open_web: unverified
+brief: Drafting history of UDHR Article 19, 1947-48, from UN primary documents.
+prompt: For a seminar paper, trace how the text of Article 19 (freedom of opinion and expression) of the
+  Universal Declaration of Human Rights developed during drafting in 1947-48. For each stage, from the
+  first Secretariat draft to adoption by the General Assembly, give the date, the drafting body, the wording
+  (or a precise summary of the change) and the UN document symbol, so I can find the primary sources myself.
+  Point me to the archives and research guides I should use, and tell me where accounts in the secondary
+  literature disagree.
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-11-01'

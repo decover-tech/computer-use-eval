@@ -1,0 +1,36 @@
+version: 1
+id: DC-BR-04
+track: core
+persona: Founders
+type: R
+work_shape: depth
+split: dev
+family: DC-BR-04
+status: draft
+data_sources:
+  mode: web
+  allowed_domains_hint: []
+  files: []
+  as_of: '2026-11-01'
+  solvable_with_open_web: unverified
+brief: Australia's Paid Parental Leave scheme now, what changed since 2024, and employer duties.
+prompt: We're a startup hiring our first employees in Australia in early 2027. What does the government's
+  Paid Parental Leave scheme provide right now (number of weeks, payment rate, who pays it, eligibility
+  and income tests, superannuation), what changed since 2024, and what do we as an employer have to do?
+  We're considering a top-up policy, so explain how employer-paid leave interacts with government PPL
+  and with the National Employment Standards. Cite official government sources.
+prompt_status: auto_drafted
+output_requirements: []
+required_artifacts: []
+run:
+  eligible_tiers:
+  - standard
+  - long
+  caps_min:
+    standard: 10
+    long: 30
+clarifications: []
+references: {}
+placeholders: []
+memory_screen: pending
+catalog_source: 'decover: agent-drafted 2026-11-01'

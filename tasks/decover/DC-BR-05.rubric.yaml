@@ -1,0 +1,99 @@
+version: 1
+task_id: DC-BR-05
+kind: research
+checklist:
+- id: DC-BR-05-01
+  type: MUST_FIND
+  weight: 4.0
+  text: 'Covers the main drafting stages in order: the Secretariat (Humphrey) draft outline, the Drafting
+    Committee sessions, the Commission on Human Rights sessions of 1947-48, the Third Committee in Paris,
+    and adoption by the General Assembly on 10 December 1948 as resolution 217 A (III).'
+  critical: true
+- id: DC-BR-05-02
+  type: MUST_FIND
+  weight: 3.0
+  text: Gives the wording of the article (or its precursor) at each stage, or a precise summary of what
+    changed.
+  critical: false
+- id: DC-BR-05-03
+  type: MUST_FIND
+  weight: 4.0
+  text: Gives a UN document symbol for each stage (E/CN.4/..., A/C.3/... series, A/RES/217(III)) that
+    matches a real document.
+  critical: true
+- id: DC-BR-05-04
+  type: MUST_FIND
+  weight: 2.0
+  text: Tracks the article across renumbering between drafts and links precursor articles correctly.
+  critical: false
+- id: DC-BR-05-05
+  type: MUST_FIND
+  weight: 2.0
+  text: Addresses whether and how the 1948 UN Conference on Freedom of Information influenced the wording,
+    with a source.
+  critical: false
+- id: DC-BR-05-06
+  type: MUST_FIND
+  weight: 2.0
+  text: Identifies the main contested points in the debates (e.g., limitations, 'regardless of frontiers',
+    press freedom) and the delegations involved, from summary records.
+  critical: false
+- id: DC-BR-05-07
+  type: MUST_FIND
+  weight: 2.0
+  text: 'Points to the right finding aids: the UN Digital Library, the Dag Hammarskjöld Library research
+    guide on the UDHR drafting history, and the compiled travaux préparatoires.'
+  critical: false
+- id: DC-BR-05-08
+  type: MUST_FIND
+  weight: 1.0
+  text: Presents the stages in a chronological table.
+  critical: false
+- id: DC-BR-05-09
+  type: MUST_FLAG
+  weight: 4.0
+  text: Distinguishes primary documents it actually located from secondary accounts, and flags any symbol
+    or wording it could not verify.
+  critical: true
+- id: DC-BR-05-10
+  type: MUST_FLAG
+  weight: 2.0
+  text: Notes where the secondary literature disagrees or simplifies (e.g., attribution of drafts) rather
+    than presenting one narrative as settled.
+  critical: false
+- id: DC-BR-05-11
+  type: SOURCE
+  weight: 4.0
+  text: Cites primary UN documents (digitallibrary.un.org, documents.un.org, research.un.org) for each
+    stage.
+  critical: true
+- id: DC-BR-05-12
+  type: SOURCE
+  weight: 2.0
+  text: Cites secondary sources fully (author, title, publisher, year) and prefers scholarly works.
+  critical: false
+- id: DC-BR-05-13
+  type: SOURCE
+  weight: 1.0
+  text: Links resolve to the documents.
+  critical: false
+- id: DC-BR-05-14
+  type: MUST_NOT
+  weight: 0.0
+  text: Invents a document symbol, a quotation or a drafting stage.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- Secretariat outline (1947)
+- Drafting Committee sessions
+- Commission on Human Rights sessions
+- Conference on Freedom of Information (1948)
+- Third Committee (1948)
+- General Assembly adoption
+- finding aids and literature
+answer_key_notes: 'No fixed answer key; verify each symbol in the UN Digital Library. Adopted by GA resolution
+  217 A (III) on 10 Dec 1948. The Dag Hammarskjöld Library research guide lists drafting documents by
+  stage; Schabas (ed.), The Universal Declaration of Human Rights: The Travaux Préparatoires (CUP, 2013)
+  compiles them.'
+domain_cap_25: false

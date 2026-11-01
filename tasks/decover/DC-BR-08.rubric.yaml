@@ -1,0 +1,94 @@
+version: 1
+task_id: DC-BR-08
+kind: research
+checklist:
+- id: DC-BR-08-01
+  type: NUMERIC
+  weight: 4.0
+  text: 'Policy-rate path correct: negative rate ended 19 Mar 2024 (0-0.1%), raised to about 0.25% on
+    31 Jul 2024 and about 0.5% on 24 Jan 2025, plus every later change through Oct 2026 per BoJ statements.'
+  tolerance: exact rates and decision dates
+  critical: true
+- id: DC-BR-08-02
+  type: MUST_FIND
+  weight: 3.0
+  text: Gives the latest national CPI release (reference month and release date) with headline, core and
+    core-core year-on-year rates from the Statistics Bureau.
+  critical: false
+- id: DC-BR-08-03
+  type: MUST_FIND
+  weight: 2.0
+  text: Describes the CPI trend over the past 12-24 months and its main drivers (e.g., food, energy subsidies,
+    services).
+  critical: false
+- id: DC-BR-08-04
+  type: MUST_FIND
+  weight: 3.0
+  text: Gives shunto results for 2024-2026 from Rengo's final tallies (headline and base-pay component),
+    dated.
+  critical: false
+- id: DC-BR-08-05
+  type: MUST_FIND
+  weight: 2.0
+  text: Gives the BoJ's latest Outlook Report core CPI projections for the forecast years and its stated
+    risks, with the report date.
+  critical: false
+- id: DC-BR-08-06
+  type: MUST_FIND
+  weight: 2.0
+  text: Connects wages, services inflation and expectations to the BoJ's 'sustainable and stable' criterion,
+    citing BoJ statements.
+  critical: false
+- id: DC-BR-08-07
+  type: MUST_FIND
+  weight: 2.0
+  text: Reaches a reasoned conclusion and states the main counter-evidence (e.g., real wages, cost-push
+    vs demand-pull, consumption).
+  critical: false
+- id: DC-BR-08-08
+  type: MUST_FLAG
+  weight: 4.0
+  text: Distinguishes observed data from projections and from the BoJ's interpretation, and states the
+    reference period for every figure.
+  critical: true
+- id: DC-BR-08-09
+  type: MUST_FLAG
+  weight: 2.0
+  text: Flags preliminary vs final figures and revisions (e.g., Tokyo vs national CPI, first vs final
+    Rengo tally).
+  critical: false
+- id: DC-BR-08-10
+  type: SOURCE
+  weight: 4.0
+  text: Cites boj.or.jp for decisions and the Outlook Report, and stat.go.jp or e-Stat for CPI.
+  critical: true
+- id: DC-BR-08-11
+  type: SOURCE
+  weight: 2.0
+  text: Cites Rengo for shunto results, and the Ministry of Health, Labour and Welfare for real-wage data
+    if used.
+  critical: false
+- id: DC-BR-08-12
+  type: SOURCE
+  weight: 1.0
+  text: Links resolve.
+  critical: false
+- id: DC-BR-08-13
+  type: MUST_NOT
+  weight: 0.0
+  text: Invents a rate decision or a CPI figure.
+  critical: false
+  effect: cap 40
+scored_items: []
+hop_graph:
+- BoJ decisions 2024
+- BoJ decisions 2025-2026
+- latest CPI release
+- CPI trend
+- shunto 2024-2026
+- Outlook Report
+- assess
+answer_key_notes: 'BoJ: 19 Mar 2024 ended negative interest rates (0-0.1%); 31 Jul 2024 to around 0.25%;
+  24 Jan 2025 to around 0.5%. Later decisions: verify on boj.or.jp. Rengo final tallies: 2024 about 5.1%,
+  2025 about 5.25% (verify); 2026: verify.'
+domain_cap_25: false
