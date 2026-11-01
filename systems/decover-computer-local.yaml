@@ -3,7 +3,7 @@ display_name: Decover Computer, Auto effort (local slot)
 surface: Decover Computer through its desktop API against the local backend slot (http://localhost:9080)
 mode: adapter
 adapter: decover_api
-build_version: backend 13b6e56d5      # update to the backend commit under test
+build_version: backend 20327294a      # update to the backend commit under test
 model_routing: "COMPUTER_MODEL and COMPUTER_WORKER_MODEL anthropic/claude-opus-5.5, triage claude-haiku-5.5, QA claude-opus-5.5 (OpenRouter)"
 tier_plan: dev keys (OpenRouter, direct Anthropic fallback)
 model_family: [anthropic]     # the OpenAI and Gemini judges score it; the Claude judge is excluded
