@@ -44,7 +44,8 @@ PARKED = {"waiting_input", "waiting_approval"}
 CLIENT_FEATURES = [
     "render.blocks@1", "device.local.search_many@1", "device.local.read_many@1", "evidence.web@1", "evidence.dates@1", "export.pptx@1",
     "device.local.manifest@1", "device.fileops@1", "device.fileops@2", "device.save@1", "device.local.ocr@1",
-    "device.local.ocr@2", "render.answer_draft@1", "render.suggestions@1", "render.question@1", "render.method@1", "compute.staged_inputs@1",
+    "device.local.ocr@2", "render.answer_draft@1", "render.answer_draft@2", "render.citations_live@1", "evidence.standing@1",
+    "render.suggestions@1", "render.question@1", "render.method@1", "compute.staged_inputs@1",
 ]
 EXPORTABLE = ("docx", "pdf", "pptx", "xlsx")
 STREAM_IDLE_S = 90
