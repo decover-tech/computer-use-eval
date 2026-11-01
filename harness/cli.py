@@ -267,15 +267,23 @@ def cmd_pairwise(a):
     panel, cfg = load_panel(Path(a.judges))
     judges = _role(panel, cfg, "pairwise") or []
     against = set(a.against.split(",")) if a.against else None
+    # Other systems' latest scored runs of the same task, compared as run bundles.
+    rivals = {name: {r["task"]: r for r in sb.latest_rows(root / "runs", root / "scores", tasks, name)}
+              for name in (a.against_systems.split(",") if a.against_systems else [])}
+    only = set(a.tasks.split(",")) if a.tasks else None
     out_dir = root / "judgments" / "pairwise"
     out_dir.mkdir(parents=True, exist_ok=True)
     for row in sb.latest_rows(root / "runs", root / "scores", tasks, a.system):
         t = tasks[row["task"]]
-        refs = {k: v for k, v in t.references.items() if against is None or k in against}
-        if not refs:
+        if only is not None and t.id not in only:
+            continue
+        refs = {k: v for k, v in t.references.items() if (against is None and not rivals) or (against and k in against)}
+        opponents = {name: rows[t.id]["run"] for name, rows in rivals.items() if t.id in rows}
+        if not refs and not opponents:
             continue
         bundle = root / "runs" / row["run"] / "bundle"
-        results = {}
+        target = out_dir / f"{row['run']}.json"
+        results = json.loads(target.read_text()) if target.exists() else {}
         for name, path in refs.items():
             p = Path(path).expanduser()
             if not p.exists():
@@ -283,7 +291,13 @@ def cmd_pairwise(a):
                 continue
             results[name] = compare(judges, t.prompt, normalized_view(bundle), reference_text(p))
             print(f"{t.id} vs {name}: {results[name]['outcome']}")
-        (out_dir / f"{row['run']}.json").write_text(json.dumps(results, indent=1))
+        for name, run_id in opponents.items():
+            if name in results and results[name].get("opponent_run") == run_id:
+                continue  # already judged against this very run
+            rival = normalized_view(root / "runs" / run_id / "bundle")
+            results[name] = {**compare(judges, t.prompt, normalized_view(bundle), rival), "opponent_run": run_id}
+            print(f"{t.id} vs {name} ({run_id}): {results[name]['outcome']}", flush=True)
+        target.write_text(json.dumps(results, indent=1))
 
 
 def cmd_scoreboard(a):
@@ -442,6 +456,8 @@ def main(argv=None):
     sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
     sp = add("pairwise", cmd_pairwise, help="blind pairwise comparison against each task's reference deliverables")
     sp.add_argument("--system", required=True); sp.add_argument("--against", help="comma-separated reference names"); sp.add_argument("--judges", default="judges.yaml")
+    sp.add_argument("--against-systems", help="comma-separated system ids: their latest scored run of each task is the opponent")
+    sp.add_argument("--tasks", help="comma-separated task ids to compare (default: every task with a scored run)")
     sp = add("scoreboard", cmd_scoreboard, help="gate and per-task scoreboard; --status writes it into a STATUS.md")
     sp.add_argument("--system", required=True); sp.add_argument("--status"); sp.add_argument("--split"); sp.add_argument("--title", default="Scoreboard")
     sp = add("compare", cmd_compare, help="every task, every system, /10 by use case, with before and after")
