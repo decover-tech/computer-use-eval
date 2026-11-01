@@ -518,3 +518,26 @@ def test_the_agent_judge_reads_a_fixture_scan_as_the_image_shows_it(tmp_path):
         "folder": "Acme Invoices", "pictured": {"scan0007.pdf": ["Invoice number: 2024-004", "Total due: EUR 1,875.25"]}}}))
     read = FolderTools(folder).read_file("scan0007.pdf")
     assert "what the image shows" in read and "EUR 1,875.25" in read
+
+
+def test_a_short_page_is_judged_as_a_browser_shows_it_or_blocked_at_a_bot_check(tmp_path):
+    import hashlib
+
+    from harness import citation_support
+
+    def cached(url, text):
+        (tmp_path / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json")).write_text(
+            json.dumps({"status": "ok", "text": text, "http": 200}))
+
+    shell = "Rubrik - Financials - Quarterly Results Skip to main content Overview"
+    cached("https://ir.example/results", shell)
+    walled = citation_support.fetch_page("https://ir.example/results", tmp_path,
+        render=lambda url: (403, "Performing security verification. This website verifies you are not a bot."))
+    assert walled["status"] == "blocked"
+
+    cached("https://ir.example/letter", shell)
+    full = citation_support.fetch_page("https://ir.example/letter", tmp_path,
+        render=lambda url: (200, shell + " Q2 fiscal 2027 revenue was $407.2 million."))
+    assert full["status"] == "ok" and "$407.2 million" in full["text"] and full["rendered"] is True
+    # Rendered once: read from the cache after that.
+    assert citation_support.fetch_page("https://ir.example/letter", tmp_path, render=None)["rendered"] is True
