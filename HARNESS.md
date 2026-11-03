@@ -41,6 +41,10 @@ cueval browser-login --system perplexity-computer                          # opt
 cueval operator-pack --task L1 --system decover-computer --tier standard --out operator
 cueval import --capture operator/L1__decover-computer__standard__r1
 
+# whole plan across every system (EC2: see "Running a campaign on EC2" below)
+cueval campaign --auth-only --plan campaign.json                             # can every system open its product right now?
+cueval campaign --plan campaign.json --out campaign_out [--parallel]         # auth check, run all blocks, collect bundles
+
 cueval score --judges judges.yaml [--check-citations]
 cueval analyze --reference decover-computer --split held_out --tier long --name pilot
 cueval tier-correlation; cueval budget; cueval schemas
@@ -71,3 +75,14 @@ cueval tier-correlation; cueval budget; cueval schemas
 - Sign-in happens before the first run of each `cueval run` invocation, off the clock. A saved session that still opens the product is reused, so you are only asked when it has expired. With `--no-login-prompt` a missing session is an error, not a prompt.
 - The module never reads, logs or stores a password: you type it into the product's own page, and only the resulting session is saved (mode 600, outside the repo). It has no stealth or bot-evasion code. If a product blocks scripted use, it stays operator-run, and that is a Phase 0 finding.
 - Whether each vendor permits scripted use of its UI has not been checked.
+
+## Running a campaign on EC2
+
+`cueval campaign` reads a `cueval plan` file and, for each block, runs every adapter system (Codex, Perplexity) and writes an operator pack for every operator system (Claude Cowork, Decover Computer). Collected bundles land in `<out>/collected/<run_id>/`, with `<out>/campaign_results.json` listing every run, every run that did not start and why, and every operator pack. It is not a way past the gates: pass `--allow-draft` and `--allow-unverified` explicitly, and the runs record those deviations as usual.
+
+- **Auth is checked first, off the clock.** Each browser system must open its product with its saved session, and Codex must report `codex login status`. Anything that does not stops the campaign before the first run, and says which system. `--auth-only` runs just this check, so you can also run it before a scheduled campaign. A system that returns `evaluator_invalid` mid-campaign is halted for the remaining blocks.
+- **Sign in once on the instance, over VNC.** `deploy/ec2/vnc-login.sh <system-id>` starts a virtual display with x11vnc bound to localhost; you reach it through `ssh -L 5900:localhost:5900` and type the password and MFA into the product's own page. Only the session is saved, mode 600 under `~/.cueval/auth/`. Signing in from the instance that runs the campaign avoids a session from a new IP and device. If the product still challenges or blocks it, that is a Phase 0 finding and the system stays operator-run. There is no stealth code.
+- **API keys never enter the repo.** `deploy/ec2/campaign.sh` can pull the Codex key from SSM Parameter Store (`CUEVAL_SSM_OPENAI_PARAM`) into `codex login --with-api-key`, and can sync the collected bundles to a private S3 bucket (`CUEVAL_S3_DEST`).
+- **Operator systems are not automated.** Cowork is a desktop app, operator-run by decision. Fill each `capture.yaml` and run `cueval import`; the campaign does not wait for them. Decover Computer is operator-run until an API adapter exists.
+- **Order.** Systems run in each block's `system_order` by default. `--parallel` runs a block's automated systems together, and is recorded in `campaign_results.json` (not in the run records).
+- The three scripts in `deploy/ec2/` have not been run on a real instance. Expect to adjust package names or the VNC step on first use.

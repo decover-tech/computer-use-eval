@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import sys
 from pathlib import Path
@@ -13,10 +14,11 @@ from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
 from .adapters.mock import MockAdapter
-from .adapters.operator import load_capture, operator_sheet
+from .adapters.operator import load_capture
 from .analysis import report as rpt
 from .analysis.aggregate import load_rows
 from .budget import core_budget
+from .campaign import check_auth, collect, run_campaign, write_operator_pack
 from .extract import extract_text
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
@@ -134,16 +136,41 @@ def cmd_run(a):
         print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)}")
 
 
+def cmd_campaign(a):
+    """Auth check, then every block of a `cueval plan` file across its systems, then collect the bundles."""
+    root, cust, dirs = paths(a)
+    plan = json.loads(Path(a.plan).read_text())
+    tasks = load_tasks(dirs)
+    sids = sorted({sid for b in plan["blocks"] for sid in b["system_order"]})
+    systems = {sid: get_system(root, sid) for sid in sids}
+    adapters = {s.adapter: ADAPTERS[s.adapter]() for s in systems.values() if s.mode == "adapter"}
+    auth = [check_auth(s, adapters.get(s.adapter)) for s in systems.values()]
+    for x in auth:
+        print(f"{x.system_id:22} {x.state}" + "".join(f"\n    - {p}" for p in x.problems))
+    bad = [x for x in auth if x.state in ("needs_login", "not_configured")]
+    if a.auth_only:
+        return 1 if bad else 0
+    if bad:
+        print("\nnot starting: fix the systems above, or drop them with a narrower `cueval plan --systems`.")
+        return 1
+    if sys.platform.startswith("linux") and not os.environ.get("DISPLAY") and "browser" in adapters:
+        print("no DISPLAY: run under a virtual display, e.g. `xvfb-run -a cueval campaign ...` (deploy/ec2/campaign.sh does this)")
+        return 1
+    out = Path(a.out)
+    res = run_campaign(plan, tasks, dirs, systems, adapters, root, out, allow_draft=a.allow_draft,
+                       allow_unverified=a.allow_unverified, parallel=a.parallel)
+    got = collect(root / "runs", [r["run_id"] for r in res["runs"] if r["status"] == "ran"], out / "collected")
+    for r in res["runs"]:
+        print(f"{r['task']:5} {r['system']:22} " + (f"{r['terminal_state']:16} artifacts={len(r['artifacts'])}" if r["status"] == "ran" else f"NOT RUN  {r['reason'].splitlines()[0][:100]}"))
+    print(f"\n{len(got)} bundles -> {out / 'collected'} ; operator packs: {len(res['operator_packs'])} -> {out / 'operator'} (fill capture.yaml, then `cueval import`)")
+    return 0
+
+
 def cmd_operator_pack(a):
     root, cust, dirs = paths(a)
     t = load_tasks(dirs)[a.task]
     s = get_system(root, a.system)
-    sheet, template = operator_sheet(t, s, a.tier, a.repeat, root / "tasks")
-    out = Path(a.out) / f"{slug(t.id)}__{slug(s.id)}__{a.tier}__r{a.repeat}"
-    (out / "artifacts").mkdir(parents=True, exist_ok=True)
-    (out / "OPERATOR_SHEET.md").write_text(sheet)
-    (out / "capture.yaml").write_text(template)
-    print(f"operator sheet and capture template -> {out}")
+    print(f"operator sheet and capture template -> {write_operator_pack(t, s, a.tier, a.repeat, root / 'tasks', Path(a.out))}")
 
 
 def cmd_import(a):
@@ -264,6 +291,11 @@ def main(argv=None):
     sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True, choices=["smoke", "standard", "long"])
     sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
     sp.add_argument("--no-login-prompt", action="store_true", help="unattended: fail instead of opening a browser for sign-in")
+    sp = add("campaign", cmd_campaign, help="auth check, then run a plan's blocks across all systems and collect the bundles")
+    sp.add_argument("--plan", default="campaign.json"); sp.add_argument("--out", default="campaign_out")
+    sp.add_argument("--auth-only", action="store_true", help="only check that every system can open its product")
+    sp.add_argument("--parallel", action="store_true", help="run a block's automated systems at the same time instead of in plan order")
+    sp.add_argument("--allow-draft", action="store_true"); sp.add_argument("--allow-unverified", action="store_true")
     sp = add("operator-pack", cmd_operator_pack)
     sp.add_argument("--task", required=True); sp.add_argument("--system", required=True); sp.add_argument("--tier", required=True); sp.add_argument("--repeat", type=int, default=1); sp.add_argument("--out", default="operator")
     sp = add("import", cmd_import, help="build the run bundle from an operator capture directory"); sp.add_argument("--capture", required=True)

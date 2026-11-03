@@ -6,3 +6,5 @@ runs/
 scores/
 judgments/
 .venv/
+.DS_Store
+tasks/.DS_Store
