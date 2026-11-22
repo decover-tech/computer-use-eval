@@ -35,6 +35,17 @@ def test_coverage_counts_yes_over_applicable():
         "stop": CapabilityCheck(value="yes", evidence="a.png"), "queue_question": CapabilityCheck(value="no", evidence="b.png"),
         "plan_visible": CapabilityCheck(value="n/a", evidence="CLI")})
     assert cap.coverage(row) == (1, 11)
+    row.ux["queue_question"] = CapabilityCheck(value="yes", evidence="tests/test_x.py", evidence_kind="fake")
+    assert cap.coverage(row) == (1, 11)  # handled on a fake is not shown on the product
+
+
+def test_render_marks_fake_only_evidence():
+    row = cap.start_row("sys-f", "later")
+    row.unknown.pop("cancellation")
+    row.facts["cancellation"] = Fact(value="yes", evidence="tests/test_decover_v2.py", evidence_kind="fake")
+    cap.save_row(row)
+    text = cap.render(["sys-f"])
+    assert "| yes (fake only) |" in text and "sys-f 0/12 (12 not yet known)" in text
 
 
 def test_render_marks_unknowns_with_their_reasons():

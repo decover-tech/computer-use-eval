@@ -138,3 +138,22 @@ def test_operator_sheet_contains_exact_prompt_and_rules(tasks):
     sheet, template = operator_sheet(tasks["L1"], system(), "long", 1, Path("."))
     assert tasks["L1"].prompt in sheet and "30 minutes" in sheet and "Do not suggest sources" in sheet
     assert "Use the assumptions stated in the task" in sheet and yaml.safe_load(template)["task_id"] == "L1"
+
+
+class _RaisingPaidAdapter(MockAdapter):
+    """A run paid outside the meter (like Codex or Decover) that fails before it can report its cost."""
+    spend, external_cost = "codex", True
+
+    def execute(self, *a, **kw):
+        raise ConnectionError("the vendor went away mid-run")
+
+
+def test_a_paid_run_that_raises_is_charged_its_unspent_reservation(tasks, tmp_path):
+    from harness.meter import get_meter
+    with pytest.raises(ConnectionError):
+        runner.run_live(tasks["L1"], research_rubric(), system(), _RaisingPaidAdapter(), "standard", 1, tmp_path / "runs",
+                        tmp_path, allow_draft=True)
+    meter = get_meter()
+    [e] = meter.ledger.entries()
+    assert e.basis == "estimated" and e.usd == runner.run_cap(_RaisingPaidAdapter(), system()) > 0
+    assert "ConnectionError" in e.source and not meter.ledger.holds()

@@ -6,7 +6,9 @@ Layout of ``~/.cueval/custodian/frontier-v1/`` (mode 700):
 - ``tasks/H-<8 hex>.yaml.age`` and ``H-<8 hex>.rubric.yaml.age``: ciphertext only.
 - ``seal.json``: opaque id, family and plaintext hashes of every sealed task (no text).
 - ``access.log``: one JSON line per custodian command, each carrying the hash of the line
-  before it, so a removed or edited line is detectable.
+  before it, so a line edited, removed or reordered inside the log is detectable. Lines cut from
+  the end, or a log rewritten whole, still chain; they show only against a head hash noted
+  earlier, which is why ``verify`` prints the head for the custodian to keep outside the store.
 
 The custodian's identity (private key) never lives in the store: it is a passphrase-
 protected file the custodian keeps, unlocked in memory for one command.
@@ -70,8 +72,9 @@ def log_access(store: Path, command: str, detail: str = "") -> None:
     log.chmod(0o600)
 
 
-def verify_log(store: Path) -> tuple[bool, int]:
-    """(intact, number of entries). Any edited, removed or reordered line breaks the chain."""
+def verify_log(store: Path) -> tuple[bool, int, str]:
+    """(intact, entries checked, head hash). An edited, removed or reordered line breaks the chain; a cut tail or
+    a whole rewrite does not, so the head must match the one the custodian noted last time."""
     require_role()
     log = store / "access.log"
     prev, n = GENESIS, 0
@@ -79,9 +82,9 @@ def verify_log(store: Path) -> tuple[bool, int]:
         entry = json.loads(line)
         digest = entry.pop("hash")
         if entry.get("prev") != prev or _line_hash(prev, entry) != digest:
-            return False, n
+            return False, n, prev
         prev, n = digest, n + 1
-    return True, n
+    return True, n, prev
 
 
 # --- keys ---------------------------------------------------------------------------------

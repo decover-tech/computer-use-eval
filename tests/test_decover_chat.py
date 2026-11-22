@@ -56,7 +56,9 @@ def test_a_turn_sends_the_web_composer_body_with_a_matter_and_returns_the_final_
     assert result.final_message.startswith(CHAT_FINAL.rstrip()) and NARRATION not in result.final_message
     assert f"— {WEB_URL}" in result.final_message  # sources listed with their links
     assert json.loads((tmp_path / "raw" / "messages.json").read_text())["messages"]
-    assert result.usage["cost_basis"] == "unknown" and result.usage["context_usage"]["limit"] == 200000
+    # context_usage is the context window, never billing: the cost is the plan's per-turn estimate, labelled so.
+    assert result.usage["cost_basis"] == "estimated" and result.usage["cost_usd"] == 1.0 and "R-2" in result.usage["basis"]
+    assert result.usage["context_usage"]["limit"] == 200000
 
 
 def test_a_task_matter_is_used_before_the_eval_matter(fake, tmp_path):

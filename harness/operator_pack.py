@@ -22,7 +22,6 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
 
 import yaml
 
@@ -30,7 +29,7 @@ from .adapters.base import RawResult
 from .adapters.operator import DEFAULT_REPLY
 from .contracts import UxTelemetry
 from .models import Clarification, InputFile, Intervention, Pins, RunSpec, SystemManifest, Task
-from .pins import data_class_problems
+from .pins import data_class_problems, is_decover_origin
 from .util import parse_iso, sha256_file
 
 REPO = Path(__file__).resolve().parents[1]
@@ -61,17 +60,11 @@ class OperatorError(ValueError):
 
 # --- permissions ----------------------------------------------------------------------------
 
-#: Vendor app hosts an agent may not drive without written permission (vendor terms, decision D-05).
-COMPETITOR_HOSTS = ("perplexity.ai", "claude.ai", "claude.com", "replit.com", "chatgpt.com", "openai.com")
-
-
 def is_competitor_app(system: SystemManifest) -> bool:
-    """A labelled non-Decover app, or a browser system whose start page is a vendor's app."""
-    if system.label is not None:
-        return system.label != "Decover"
+    """Any app that is not Decover's own: a start page on the local slot or Decover's domain is Decover's app,
+    every other start page (a vendor's, an unknown one, none) counts as a competitor's. The label is not trusted."""
     start = str(((system.adapter_args or {}).get("browser") or {}).get("start_url") or "")
-    host = (urlparse(start).hostname or "").lower()
-    return any(host == h or host.endswith("." + h) for h in COMPETITOR_HOSTS)
+    return not is_decover_origin(start)
 
 
 def driving_allowed(system: SystemManifest, permissions_path: Path = PERMISSIONS) -> tuple[bool, str]:

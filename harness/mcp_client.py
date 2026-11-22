@@ -27,6 +27,7 @@ import json
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from contextlib import contextmanager
 from pathlib import Path
@@ -154,10 +155,35 @@ def _guard(what: str, secrets: tuple[Optional[str], ...]) -> Iterator[None]:
         raise McpError(redact(f"{what}: connection failed ({type(e).__name__}: {e})", secrets)) from None
 
 
+#: Plain HTTP is allowed to this machine only (the local slot, test fakes, the OAuth loopback listener).
+LOOPBACK_HOSTS = ("localhost", "127.0.0.1", "::1")
+
+
+def _allowed_url(url: str) -> bool:
+    parts = urllib.parse.urlsplit(url)
+    return parts.scheme == "https" or (parts.scheme == "http" and (parts.hostname or "") in LOOPBACK_HOSTS)
+
+
+class _HttpsRedirects(urllib.request.HTTPRedirectHandler):
+    """Follows a redirect only to a URL the first request could have gone to: never a downgrade to plain HTTP,
+    which would send a bearer token or an authorization code in the clear."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: ANN001 (urllib's signature)
+        if not _allowed_url(newurl):
+            raise McpError(f"{req.get_method()} {req.full_url.split('?')[0]}: refused a redirect to a non-HTTPS URL")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_OPENER = urllib.request.build_opener(_HttpsRedirects)
+
+
 def _open(req: urllib.request.Request, timeout: float) -> Any:
-    """The response, or the HTTPError for a 4xx/5xx: an answer the caller reads, not a transport failure."""
+    """The response, or the HTTPError for a 4xx/5xx: an answer the caller reads, not a transport failure.
+    HTTPS only, except to this machine."""
+    if not _allowed_url(req.full_url):
+        raise McpError(f"{req.get_method()} {req.full_url.split('?')[0]}: HTTPS only (plain HTTP only to this machine)")
     try:
-        return urllib.request.urlopen(req, timeout=timeout)
+        return _OPENER.open(req, timeout=timeout)
     except urllib.error.HTTPError as e:
         return e
 

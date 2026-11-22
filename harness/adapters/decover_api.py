@@ -22,6 +22,7 @@ files exported here like any other.
 """
 from __future__ import annotations
 
+import contextlib
 import json
 import os
 import socket
@@ -407,34 +408,39 @@ class DecoverApiAdapter(Adapter):
         cap_usd = self._cap(system)
         next_poll = started + USAGE_POLL_S
         last_usage: dict = {}
-        while not follower.closed and follower.status not in TERMINAL:
-            if time.monotonic() >= deadline:
-                cut = True
-                break
-            if cap_usd is not None and time.monotonic() >= next_poll:
-                next_poll = time.monotonic() + USAGE_POLL_S
-                last_usage = self._usage(run_id) or last_usage
-                if last_usage and self._bound(last_usage, follower, system) >= cap_usd:
-                    over_cap = True
+        try:
+            while not follower.closed and follower.status not in TERMINAL:
+                if time.monotonic() >= deadline:
+                    cut = True
                     break
-            try:
-                idle = min(STREAM_IDLE_S, USAGE_POLL_S if cap_usd is not None else STREAM_IDLE_S, max(5, deadline - time.monotonic()))
-                for kind, payload, eid in s.events(run_id, follower.cursor, idle_s=idle):
-                    follower.apply(kind, payload, eid)
-                    q = follower.question
-                    if q and q.get("id") not in answered and follower.status == "waiting_input":
-                        answered.add(q["id"])
-                        reply = clarification_reply(task, q)
-                        s.call("POST", f"/runs/{run_id}/answer", {"question_id": q["id"], "text": reply})
-                        interventions.append(Intervention(utc=utcnow().isoformat(), kind="scripted_reply", text=f"{q.get('question', '')} -> {reply}"))
-                    if follower.status == "waiting_approval":
-                        follower.closed = True
-                    if follower.closed or follower.status in TERMINAL or time.monotonic() >= deadline:
+                if cap_usd is not None and time.monotonic() >= next_poll:
+                    next_poll = time.monotonic() + USAGE_POLL_S
+                    last_usage = self._usage(run_id) or last_usage
+                    if last_usage and self._bound(last_usage, follower, system) >= cap_usd:
+                        over_cap = True
                         break
-                    if cap_usd is not None and time.monotonic() >= next_poll:
-                        break  # read the usage before following further
-            except (urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError, ApiError):
-                time.sleep(RECONNECT_PAUSE_S)
+                try:
+                    idle = min(STREAM_IDLE_S, USAGE_POLL_S if cap_usd is not None else STREAM_IDLE_S, max(5, deadline - time.monotonic()))
+                    for kind, payload, eid in s.events(run_id, follower.cursor, idle_s=idle):
+                        follower.apply(kind, payload, eid)
+                        q = follower.question
+                        if q and q.get("id") not in answered and follower.status == "waiting_input":
+                            answered.add(q["id"])
+                            reply = clarification_reply(task, q)
+                            s.call("POST", f"/runs/{run_id}/answer", {"question_id": q["id"], "text": reply})
+                            interventions.append(Intervention(utc=utcnow().isoformat(), kind="scripted_reply", text=f"{q.get('question', '')} -> {reply}"))
+                        if follower.status == "waiting_approval":
+                            follower.closed = True
+                        if follower.closed or follower.status in TERMINAL or time.monotonic() >= deadline:
+                            break
+                        if cap_usd is not None and time.monotonic() >= next_poll:
+                            break  # read the usage before following further
+                except (urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError, ApiError):
+                    time.sleep(RECONNECT_PAUSE_S)
+        except BaseException:  # interrupted or failed while following: stop the paid run before giving up
+            with contextlib.suppress(ApiError, OSError, AuthError):
+                s.call("POST", f"/runs/{run_id}/cancel", {})
+            raise
         snapshot = follower.answer if follower.answer is not None else (follower.visible_draft() if cut or over_cap else None)
         snapshot_at = follower.answer_at or utcnow()
         if (cut or over_cap) and follower.status not in TERMINAL:
@@ -503,9 +509,14 @@ class DecoverApiAdapter(Adapter):
         estimate = round(computer_cost.cost(usage, models, get_meter().prices, bound=False), 4) if usage else None
         # Both figures are kept so M6.4 can compare them; the ledger takes the measured one when complete.
         extra = {"usage_route": usage, "billed_usd": billed, "uncosted_calls": uncosted, "estimated_usd": estimate}
-        if billed is not None and uncosted == 0:
+        searched = computer_cost.searches_usd(usage, get_meter().prices)
+        if billed is not None and uncosted == 0 and not searched:
             result.usage = {**result.usage, **extra, "cost_usd": round(billed, 4), "cost_basis": "measured",
                             "basis": "computer usageTotals.costUsd (OpenRouter billed, every call costed)"}
+        elif billed is not None and uncosted == 0:
+            result.usage = {**result.usage, **extra, "cost_usd": round(billed + searched, 4), "cost_basis": "estimated",
+                            "basis": f"computer usageTotals.costUsd (OpenRouter billed, measured) + {usage.get('searches')} "
+                                     "Parallel searches at list price (estimated)"}
         elif estimate is not None:
             result.usage = {**result.usage, **extra, "cost_usd": estimate, "cost_basis": "estimated",
                             "basis": computer_cost.source(usage, models)

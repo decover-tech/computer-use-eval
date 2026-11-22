@@ -65,7 +65,11 @@ NETWORK_ALLOWED = {
     "harness/targets.py": "Decover device sign-in and read-only target checks",
     "harness/mcp_client.py": "vendor MCP servers (Replit, Perplexity Computer), their OAuth sign-in, and the published pages and asset downloads they return (credits recorded as an external cost)",
 }
-NETWORK_MODULES = ("urllib.request", "http.client", "socket", "httpx", "requests", "aiohttp", "websockets")
+NETWORK_MODULES = ("urllib.request", "http.client", "socket", "ssl", "httpx", "requests", "aiohttp", "websockets", "urllib3",
+                   "ftplib", "smtplib", "xmlrpc.client", "asyncio.streams", "grpc")
+#: Bare packages whose network submodules are reachable as attributes once anything has loaded them
+#: (``import urllib`` then ``urllib.request.urlopen``): flagged like the submodules themselves.
+NETWORK_PACKAGES = ("urllib", "http", "xmlrpc")
 #: Browser automation can reach any site, including competitor apps (vendor terms): listed modules only.
 BROWSER_ALLOWED = {"harness/adapters/browser.py": "Decover web UI and permitted drivers", "harness/citation_support.py": "renders cited pages"}
 #: Processes that may spend money (the Codex CLI) or touch the system: listed modules only.
@@ -83,7 +87,16 @@ def _imported(node: ast.AST) -> list[str]:
         return [a.name for a in node.names]
     if isinstance(node, ast.ImportFrom) and node.module and node.level == 0:
         return [node.module] + [f"{node.module}.{a.name}" for a in node.names]
+    if isinstance(node, ast.Call) and node.args and isinstance(node.args[0], ast.Constant) and isinstance(node.args[0].value, str):
+        func = node.func
+        name = func.id if isinstance(func, ast.Name) else func.attr if isinstance(func, ast.Attribute) else ""
+        if name in ("__import__", "import_module"):  # a dynamic import names its module as a string
+            return [node.args[0].value]
     return []
+
+
+def _network(name: str) -> bool:
+    return name in NETWORK_PACKAGES or any(name == s or name.startswith(s + ".") for s in NETWORK_MODULES)
 
 
 def scan_unmetered(repo: Path = REPO) -> list[str]:
@@ -95,7 +108,7 @@ def scan_unmetered(repo: Path = REPO) -> list[str]:
             for name in _imported(node):
                 if any(name == s or name.startswith(s + ".") for s in MODEL_SDKS):
                     problems.append(f"{rel}:{node.lineno}: imports the vendor SDK {name}")
-                elif any(name == s or name.startswith(s + ".") for s in NETWORK_MODULES) and rel not in NETWORK_ALLOWED:
+                elif _network(name) and rel not in NETWORK_ALLOWED:
                     problems.append(f"{rel}:{node.lineno}: opens network connections ({name}) outside the allow-list")
                 elif name.split(".")[0] == "playwright" and rel not in BROWSER_ALLOWED:
                     problems.append(f"{rel}:{node.lineno}: drives a browser ({name}) outside the allow-list")
@@ -149,8 +162,18 @@ def check_tasks(repo: Path = REPO) -> Result:
     return ok, lines
 
 
+def _load_labelled_system(path: Path):
+    """A manifest whose "Decover" label agrees with what it talks to (the data-class gate never trusts the label)."""
+    from .pins import label_problems
+    system = load_system(path)
+    problems = label_problems(system)
+    if problems:
+        raise ValueError(problems[0])
+    return system
+
+
 def check_systems(repo: Path = REPO) -> Result:
-    n, errors = _load_all(sorted((repo / "systems").glob("*.yaml")), load_system)
+    n, errors = _load_all(sorted((repo / "systems").glob("*.yaml")), _load_labelled_system)
     return not errors, [f"systems: {n} manifests" + (f", {len(errors)} invalid" if errors else "")] + [f"  {e}" for e in errors]
 
 

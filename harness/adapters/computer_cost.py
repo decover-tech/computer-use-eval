@@ -3,7 +3,10 @@
 Measured first: ``GET …/runs/{id}`` carries ``checkpoint.usageTotals.costUsd``, the sum of the
 cost OpenRouter billed for each call, and ``uncostedCalls`` for calls billed without a figure
 (``bach/computer/runtime/gateway.py`` _usage_of / add_usage). When every call has a figure, that
-is the run's cost (``basis: measured``). Otherwise the estimate below is used.
+is the run's model cost (``basis: measured``). Web searches go to Parallel, not OpenRouter, so they
+are not in that figure: when a run searched, its searches are added at Parallel's list price and the
+total is ``basis: estimated`` (the billed part stays in ``billed_usd``). Otherwise the estimate
+below is used.
 
 Estimated from ``GET …/runs/{id}/usage``, which reports tokens and never money.
 
@@ -53,6 +56,11 @@ def rate(models: set[str], prices: Prices, *, bound: bool) -> ModelPrice:
     return _dearest(prices.providers[PROVIDER].models.values())
 
 
+def searches_usd(usage: dict, prices: Prices) -> float:
+    """What the run's Parallel searches cost at list price (they are billed outside OpenRouter)."""
+    return int((usage or {}).get("searches") or 0) * prices.external.get("parallel_search", 0.0)
+
+
 def cost(usage: dict, models: set[str], prices: Prices, *, bound: bool) -> float:
     p = rate(models, prices, bound=bound)
     fresh, cached = int(usage.get("inputTokens") or 0), int(usage.get("cachedInputTokens") or 0)
@@ -60,7 +68,7 @@ def cost(usage: dict, models: set[str], prices: Prices, *, bound: bool) -> float
     in_rate = max(p.input, p.cache_write or 0) if bound else p.input
     usd = (fresh * in_rate + cached * (p.input if bound else (p.cache_read if p.cache_read is not None else p.input))
            + written * (p.cache_write if p.cache_write is not None else p.input) + out * p.output) / 1e6
-    return usd + int(usage.get("searches") or 0) * prices.external.get("parallel_search", 0.0)
+    return usd + searches_usd(usage, prices)
 
 
 def source(usage: dict, models: set[str]) -> str:

@@ -53,9 +53,10 @@ def start_row(system_id: str, reason: str, checked_by: str = "cueval systems pre
 
 
 def coverage(row: SystemCapabilities) -> tuple[int, int]:
-    """(yes, applicable) over the UX checks; n/a is not applicable; unknown counts as applicable, not yes."""
+    """(yes, applicable) over the UX checks; n/a is not applicable; unknown counts as applicable, not yes; a yes
+    shown only against a fake is not a product capability and does not count."""
     cat = catalog()
-    yes = sum(1 for i in cat.ux if i.id in row.ux and row.ux[i.id].value == "yes")
+    yes = sum(1 for i in cat.ux if i.id in row.ux and row.ux[i.id].value == "yes" and row.ux[i.id].evidence_kind != "fake")
     applicable = sum(1 for i in cat.ux if not (i.id in row.ux and row.ux[i.id].value == "n/a"))
     return yes, applicable
 
@@ -73,10 +74,9 @@ def render(system_ids: list[str], h: Home | None = None) -> str:
                 row = rows[s]
                 if row is None:
                     cells.append("no row")
-                elif item.id in row.facts:
-                    cells.append(row.facts[item.id].value)
-                elif item.id in row.ux:
-                    cells.append(row.ux[item.id].value)
+                elif item.id in row.facts or item.id in row.ux:
+                    answer = row.facts.get(item.id) or row.ux[item.id]
+                    cells.append(answer.value + (" (fake only)" if answer.evidence_kind == "fake" else ""))
                 else:
                     cells.append("unknown*")
                     reasons.append(f"- {s} / {item.id}: {row.unknown.get(item.id, 'no reason given')}")
@@ -85,6 +85,8 @@ def render(system_ids: list[str], h: Home | None = None) -> str:
     for s, row in rows.items():
         if row is not None:
             yes, applicable = coverage(row)
-            cov.append(f"{s} {yes}/{applicable}")
-    out = "\n".join(lines) + "\n\nUX coverage (yes / applicable): " + ", ".join(cov)
+            unknown = sum(1 for i in cat.ux if i.id in row.unknown)
+            cov.append(f"{s} {yes}/{applicable}" + (f" ({unknown} not yet known)" if unknown else ""))
+    out = ("\n".join(lines) + "\n\nUX coverage, checks shown with product evidence / checks that apply (an unknown check "
+           "counts as applying; a fake-only yes does not count): " + ", ".join(cov))
     return out + ("\n\n*Unknown, with the reason:\n" + "\n".join(dict.fromkeys(reasons)) if reasons else "")

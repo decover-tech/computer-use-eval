@@ -95,3 +95,19 @@ def test_preflight_fails_on_a_version_mismatch_or_a_missing_key(tmp_path, monkey
     assert any("is not the pinned 'codex-cli 0.171.0'" in p for p in problems)
     monkeypatch.delenv("OPENAI_API_KEY")
     assert any("OPENAI_API_KEY is not set" in p for p in CodexAdapter().preflight(_system(fake.path)))
+
+
+def test_an_interrupted_run_leaves_no_codex_process_running(tmp_path, fake_keys, monkeypatch):
+    import subprocess
+    fake = write_fake_codex(tmp_path / "bin", mode="slow", slow_s=30)
+    started = []
+
+    def interrupted(self, *a, **kw):
+        started.append(self)
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(subprocess.Popen, "communicate", interrupted)
+    with pytest.raises(KeyboardInterrupt):
+        _run(fake, tmp_path)
+    [proc] = started
+    assert proc.returncode is not None and proc.returncode < 0  # killed and reaped, not left to finish its 30 s

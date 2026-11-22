@@ -157,9 +157,15 @@ class UxDims(Strict):
     design: int = Field(ge=0, le=4)
 
 
+#: Where a matrix answer comes from. "fake" is a test against a fake server: it shows the harness handles the
+#: capability, not that the product has it, so it is marked in the table and never counted as coverage.
+EvidenceKind = Literal["live", "operator", "vendor_docs", "code", "fake"]
+
+
 class CapabilityCheck(Strict):
     value: Literal["yes", "no", "n/a"]
     evidence: str = ""  # screenshot path or timestamp; required for yes/no
+    evidence_kind: Optional[EvidenceKind] = None
 
     @model_validator(mode="after")
     def _evidence_for_a_finding(self) -> "CapabilityCheck":
@@ -192,6 +198,7 @@ class CapabilityCatalog(Strict):
 class Fact(Strict):
     value: str
     evidence: str = Field(min_length=1)
+    evidence_kind: Optional[EvidenceKind] = None
 
 
 class SystemCapabilities(Strict):

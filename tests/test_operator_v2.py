@@ -143,8 +143,14 @@ def test_an_agent_may_drive_decover_but_not_a_competitor_without_permission(tmp_
     granted.write_text(yaml.safe_dump({"permissions": [{"vendor": "Perplexity", "system_ids": ["perplexity-computer"],
                                                         "granted_by": "Vendor counsel", "date": "2026-12-01", "evidence": "mail"}]}))
     assert op.driving_allowed(competitor, granted)[0] is True
-    ours = SystemManifest(id="decover-web-ui", display_name="D", surface="web", mode="adapter", adapter="browser", label="Decover")
+    ours = SystemManifest(id="decover-web-ui", display_name="D", surface="web", mode="adapter", adapter="browser", label="Decover",
+                          adapter_args={"browser": {"start_url": "https://staging.decover.ai/"}})
     assert op.driving_allowed(ours, tmp_path / "none.yaml")[0] is True
+    # The label is not trusted: a vendor's app labelled "Decover", or a Decover label with no start page, is a competitor.
+    for start in ("https://www.perplexity.ai/", "https://decover.ai.example.com/", None):
+        mislabelled = SystemManifest(id="x", display_name="X", surface="web", mode="adapter", adapter="browser", label="Decover",
+                                     adapter_args={"browser": {"start_url": start}} if start else {})
+        assert op.driving_allowed(mislabelled, tmp_path / "none.yaml")[0] is False, start
     fixture = SystemManifest(id="fake", display_name="F", surface="x", mode="adapter", adapter="browser",
                              adapter_args={"browser": {"start_url": "http://127.0.0.1:8000/chat.html"}})
     assert op.driving_allowed(fixture, tmp_path / "none.yaml")[0] is True

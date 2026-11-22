@@ -44,7 +44,7 @@ from urllib.parse import parse_qs, quote, urlsplit
 API = "/master/api/v1"  # run.py:257, :283, :292 mount agent, skills and computer routes under /master
 COMPUTER = f"{API}/plugins/computer"  # app/routes/computer_routes.py:92
 CHAT_MODES = frozenset({"ok", "slow", "drop", "error", "usage_gate", "usage_gate_429"})
-COMPUTER_MODES = frozenset({"ok", "slow", "drop", "error", "over_budget", "busy_503", "too_many_runs", "question"})
+COMPUTER_MODES = frozenset({"ok", "slow", "drop", "error", "over_budget", "busy_503", "too_many_runs", "question", "no_search"})
 MARKER = re.compile(r"\[\[fake:(\w+)\]\]")
 POLL_S = 0.02  # how often a waiting relay, producer or parked run looks again for news or for close()
 EPOCH_MS = 1_763_856_000_000  # stream ids are Redis-shaped "<ms>-<seq>" and deterministic: entry n is EPOCH_MS+n
@@ -761,10 +761,11 @@ class FakeDecover:
                     return  # closed, or cancelled while parked (the cancel route ended it)
             yield ev(run, "run", {"status": "running"})  # executor.py:247
             yield ev(run, "status", {"text": RESUMED})  # coordinator.py:919
-        step = {"invocationId": "inv-1", "name": "web_search", "summary": "Searching public sources for the limitation period"}
-        yield ev(run, "tool", {**step, "state": "running"})
-        run.searches += 1
-        yield ev(run, "tool", {**step, "state": "ok"})
+        if run.mode != "no_search":  # no_search: a run that answers from the model alone
+            step = {"invocationId": "inv-1", "name": "web_search", "summary": "Searching public sources for the limitation period"}
+            yield ev(run, "tool", {**step, "state": "running"})
+            run.searches += 1
+            yield ev(run, "tool", {**step, "state": "ok"})
         yield ev(run, "usage", self._usage_event(run, final=False))
         while run.mode == "over_budget":
             yield ev(run, "usage", self._usage_event(run, final=False))

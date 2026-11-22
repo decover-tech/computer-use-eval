@@ -10,11 +10,17 @@ from __future__ import annotations
 import subprocess
 from pathlib import Path
 from typing import Optional
+from urllib.parse import urlparse
 
 from .models import Pins, SystemManifest, Task
 
 #: Data classes a non-Decover system may receive (PLAN section 3.10).
 COMPETITOR_CLASSES = ("public", "synthetic")
+#: Adapters that talk only to Decover's own API.
+DECOVER_ADAPTERS = ("decover_api", "decover_chat")
+#: Where Decover runs: the local slot, or Decover's own domain (stage, prod).
+LOOPBACK_HOSTS = ("localhost", "127.0.0.1", "::1")
+DECOVER_DOMAIN = "decover.ai"
 
 
 def is_v2(task: Task, system: SystemManifest) -> bool:
@@ -22,8 +28,43 @@ def is_v2(task: Task, system: SystemManifest) -> bool:
     return task.schema_version >= 3 or system.schema_version >= 3
 
 
+def is_decover_origin(url: str) -> bool:
+    """True for the local slot and Decover's own domain; anything else, or nothing, is not Decover."""
+    host = (urlparse(url or "").hostname or "").lower()
+    return host in LOOPBACK_HOSTS or host == DECOVER_DOMAIN or host.endswith("." + DECOVER_DOMAIN)
+
+
+def system_origin(system: SystemManifest) -> Optional[str]:
+    """The origin a Decover-adapter system talks to: its ``api_origin``, else its target's configured origin."""
+    origin = (system.adapter_args or {}).get("api_origin")
+    if origin:
+        return str(origin)
+    target = system.target or (system.adapter_args or {}).get("target")
+    if target in ("local", "stage", "prod"):
+        from .targets import load_targets  # targets loads config; imported here to keep pins import-light
+        return getattr(load_targets(), target).origin
+    return None
+
+
 def is_decover(system: SystemManifest) -> bool:
-    return system.label == "Decover" if system.label else system.adapter == "decover_api"
+    """Whether a system is Decover, decided by what it talks to, never by its self-declared label: a Decover
+    adapter whose origin is the local slot or Decover's domain. Anything else, an unknown origin included, is
+    treated as a competitor, so a mislabelled manifest can only receive less data, never more. (UI-driven
+    Decover systems, M9, extend this with their start page's host.)"""
+    if system.adapter not in DECOVER_ADAPTERS:
+        return False
+    origin = system_origin(system)
+    return origin is not None and is_decover_origin(origin)
+
+
+def label_problems(system: SystemManifest) -> list[str]:
+    """A v2 manifest's label must agree with what the system is: "Decover" exactly when it is Decover."""
+    if system.schema_version < 3 or system.label is None:
+        return []
+    if (system.label == "Decover") != is_decover(system):
+        return [f"{system.id}: label {system.label!r} but the system {'is' if is_decover(system) else 'is not'} Decover "
+                f"(adapter {system.adapter}, origin {system_origin(system) or 'none'})"]
+    return []
 
 
 def data_class_problems(task: Task, system: SystemManifest) -> list[str]:

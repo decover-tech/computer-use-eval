@@ -141,19 +141,20 @@ def test_the_month_cap_does_not_apply_during_a_build_phase(make):
     m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="test")
 
 
-def test_a_run_budget_is_reserved_up_front_and_spent_down(make):
+def test_a_run_budget_is_reserved_up_front_and_never_overspent(make):
     m = make(day=1.0)
-    with m.run(0.2, system_id="ref") as hold:
+    with m.run(0.5, system_id="ref") as hold:
         with pytest.raises(BudgetExceeded) as e:
-            m.run(0.9, system_id="other").__enter__()  # the first run's reservation counts against the day cap
+            m.run(0.6, system_id="other").__enter__()  # the first run's reservation counts against the day cap
         assert e.value.cap == "day"
-        for _ in range(3):
-            m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="system_run")
-        assert hold.spent == pytest.approx(0.21)
+        calls = 0
         with pytest.raises(BudgetExceeded) as e:
-            m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="system_run")
-        assert e.value.cap == "run"
-    assert not m.ledger.holds() and len(ledger_lines(m)) == 3
+            while True:  # each call costs $0.07 but may cost up to its bound (~$0.25): refused once it no longer fits
+                m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="system_run")
+                calls += 1
+        assert e.value.cap == "run" and e.value.requested > hold.unspent
+        assert hold.spent == pytest.approx(0.07 * calls) and hold.spent <= hold.usd
+    assert not m.ledger.holds() and len(ledger_lines(m)) == calls
 
 
 def test_a_crashed_process_hold_stops_counting_once_it_expires(make):
@@ -331,3 +332,77 @@ def test_a_correction_supersedes_an_entry_in_every_total(make):
     assert "correction: search price" in m.ledger.effective()[0].source
     with pytest.raises(MeterError):
         m.correct("missing", Cost(usd=1, basis="estimated", source="x"), "r")
+
+
+def test_a_server_tool_call_needs_its_estimated_bound_to_fit_in_the_run(make, fake):
+    m = make()
+    body = {"input": "q", "tools": [{"type": "web_search", "max_uses": 20}], "max_output_tokens": 1000}
+    estimate = meter_mod.server_tool_estimate("openai.responses", body, PRICES.lookup("openai", "gpt-test"), 1000)
+    assert estimate > 0.2  # 20 searches at $0.01 plus their result tokens
+    with m.run(estimate / 2, system_id="ref"):
+        with pytest.raises(BudgetExceeded):
+            m.call("openai.responses", "gpt-test", body, purpose="system_run")
+    assert fake.requests == []
+
+
+def test_an_unanswered_server_tool_call_is_charged_its_estimate_not_zero(make, fake):
+    m = make()
+    fake.mode["openai.responses"] = "slow"
+    body = {"input": "q", "tools": [{"type": "web_search", "max_uses": 5}], "max_output_tokens": 1000}
+    with m.run(5, system_id="ref"):
+        with pytest.raises(ProviderTimeout):
+            m.call("openai.responses", "gpt-test", body, purpose="system_run", timeout=0.5)
+    [row] = ledger_lines(m)
+    assert row["basis"] == "estimated" and row["usd"] > 0 and "estimated bound" in row["source"]
+
+
+def test_anthropic_attempts_in_usage_iterations_are_all_priced():
+    """With a server-side step the top-level usage covers only the last attempt; ``iterations`` holds every one."""
+    price = PRICES.lookup("anthropic", "claude-test")
+    last = {"input_tokens": 1000, "output_tokens": 100}
+    one = meter_mod.cost_of("anthropic.messages", {"model": "claude-test", "usage": last}, price, "claude-test")
+    both = meter_mod.cost_of("anthropic.messages", {"model": "claude-test", "usage": {
+        **last, "iterations": [{"type": "message", "input_tokens": 3000, "output_tokens": 50, "model": "claude-test"},
+                               {"type": "fallback_message", "input_tokens": 1000, "output_tokens": 100, "model": "claude-other"}]}},
+        price, "claude-test")
+    assert one.usd == pytest.approx((1000 * 4 + 100 * 20) / 1e6)
+    assert both.usd == pytest.approx((4000 * 4 + 150 * 20) / 1e6) and both.tokens.input == 4000
+    assert "2 attempts summed" in both.source and "claude-other" in both.source
+
+
+def test_a_runs_cost_sums_its_entries_and_an_unknown_entry_makes_it_unknown(make):
+    m = make()
+    with m.run(1.0, system_id="ref", run_id="R1"):
+        m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="system_run")
+        m.call("openrouter.chat", "x-ai/grok-test", or_body(), purpose="system_run")
+    assert m.run_cost("R1").usd == pytest.approx(0.14) and m.run_cost("R1").basis == "measured"
+    assert {e.run_id for e in m.ledger.entries()} == {"R1"} and m.run_cost("other") is None
+    with m.run(1.0, system_id="ext", run_id="R2"):
+        m.record_external(Cost(usd=0.3, basis="estimated", source="x"), purpose="system_run", provider="p", model="m")
+        m.record_external(Cost(basis="unknown", source="y"), purpose="system_run", provider="p", model="m")
+    total = m.run_cost("R2")
+    assert total.basis == "unknown" and total.usd is None and "$0.3000" in total.source
+
+
+@pytest.mark.parametrize("api,model,body,server", [
+    ("anthropic.messages", "claude-test", {"tools": [{"name": "f", "input_schema": {}}]}, False),  # a client tool has no type
+    ("anthropic.messages", "claude-test", {"mcp_servers": [{"type": "url", "url": "https://x"}]}, True),
+    ("openai.chat", "gpt-test", {"web_search_options": {}}, True),
+    ("openai.chat", "gpt-test", {"tools": [{"type": "function", "function": {"name": "f"}}]}, False),
+    ("google.generate", "gemini-test", {"tools": [{"google_search": {}}]}, True),
+    ("google.generate", "gemini-test", {"tools": [{"functionDeclarations": [{"name": "f"}]}]}, False),
+    ("openrouter.chat", "x-ai/grok-test", {"web_search_options": {"search_context_size": "high"}}, True),
+])
+def test_every_provider_side_tool_is_detected(api, model, body, server):
+    assert meter_mod._server_tools(api, model, body) is server
+
+
+def test_the_server_tool_estimate_counts_searches_and_fetches_not_client_tools():
+    price = PRICES.lookup("anthropic", "claude-test")
+    base = meter_mod.server_tool_estimate("anthropic.messages", {"tools": [{"type": "web_search_20260209", "max_uses": 1}]},
+                                          price, 1000)
+    more = meter_mod.server_tool_estimate("anthropic.messages", {"tools": [
+        {"type": "web_search_20260209", "max_uses": 1}, {"type": "web_fetch_20260209", "max_uses": 2},
+        {"name": "client_fn", "input_schema": {}}]}, price, 1000)
+    fetch_cost = 2 * meter_mod.FETCH_TOKENS * price.input / 1e6
+    assert more - base == pytest.approx(fetch_cost, rel=0.05)  # plus a few bytes of request; the client tool adds no search

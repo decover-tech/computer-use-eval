@@ -46,6 +46,7 @@ class Hold(Strict):
     system_id: Optional[str] = None
     campaign_id: Optional[str] = None
     key: Optional[str] = None
+    run_id: Optional[str] = None  # the eval run this reservation pays for; its spend is recorded under it
     created_utc: datetime
     expires_utc: datetime
 
@@ -145,7 +146,8 @@ class Ledger:
 
     # --- writing -------------------------------------------------------------------------
 
-    def reserve(self, usd: float, scope: Scope, *, purpose: str, system_id: Optional[str], expires_s: float) -> Hold:
+    def reserve(self, usd: float, scope: Scope, *, purpose: str, system_id: Optional[str], expires_s: float,
+                run_id: Optional[str] = None) -> Hold:
         """Check every applicable cap and reserve ``usd`` atomically, or raise BudgetExceeded."""
         with self.locked():
             entries, holds = self.effective(), self.holds()
@@ -154,7 +156,7 @@ class Ledger:
                 if committed + usd > limit + 1e-12:
                     raise BudgetExceeded(cap, limit, committed, usd)
             hold = Hold(hold_id=uuid.uuid4().hex, usd=usd, purpose=purpose, phase=scope.phase, profile=scope.profile,
-                        system_id=system_id, campaign_id=scope.campaign_id, key=scope.key, created_utc=_now(),
+                        system_id=system_id, campaign_id=scope.campaign_id, key=scope.key, run_id=run_id, created_utc=_now(),
                         expires_utc=_now() + timedelta(seconds=expires_s))
             self._write_hold(hold)
             return hold

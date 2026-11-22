@@ -28,6 +28,7 @@ from .home import describe as describe_home, home
 from .meter import BudgetExceeded
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
+from .pins import is_v2
 from .runner import find_rubric, finalize, load_tasks, run_live
 from .scoring import expectation_failures, score_run
 from .util import parse_iso, slug
@@ -84,8 +85,10 @@ def cmd_custodian(a):
         elif a.action == "verify":
             identity = cust.load_identity(Path(a.identity), _getpass.getpass("Passphrase: "))
             opened = cust.open_all(h, identity)
-            intact, n = cust.verify_log(cust.require_store(h))
+            intact, n, head = cust.verify_log(cust.require_store(h))
             print(f"{len(opened)} tasks decrypt and match their seal; access log {'intact' if intact else 'BROKEN'} ({n} entries)")
+            print(f"log head {head}: note it outside the store; next time it must be the same head or a later one "
+                  "(a cut tail or a rewritten log shows only that way)")
             return 0 if intact else 1
         elif a.action == "counts":
             print(dict(cust.counts(h)))
@@ -287,6 +290,11 @@ def cmd_browser_login(a):
     print(f"saved login state -> {browser_login(s)} (mode 600; keep it out of the repo)")
 
 
+def runs_dir_for(root: Path, task, system) -> Path:
+    """Eval v2 runs live in the data home (``~/.cueval/data/runs``); legacy runs stay under the repo root."""
+    return home().data / "runs" if is_v2(task, system) else root / "runs"
+
+
 def cmd_run(a):
     root, cust, dirs = paths(a)
     tasks = load_tasks(dirs)
@@ -301,7 +309,7 @@ def cmd_run(a):
     except RuntimeError as e:
         sys.exit(str(e))
     for rep in range(1, a.repeats + 1):
-        rec = run_live(t, rubric, s, adapter, a.tier, rep, root / "runs", root / "tasks",
+        rec = run_live(t, rubric, s, adapter, a.tier, rep, runs_dir_for(root, t, s), root / "tasks",
                        allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
         print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)}")
 
@@ -323,7 +331,7 @@ def cmd_import(a):
     cap, raw = load_capture(Path(a.capture))
     t = load_tasks(dirs)[cap["task_id"]]
     s = get_system(root, cap["system_id"])
-    rec = finalize(t, s, cap["tier"], int(cap.get("repeat", 1)), raw, root / "runs")
+    rec = finalize(t, s, cap["tier"], int(cap.get("repeat", 1)), raw, runs_dir_for(root, t, s))
     print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)} late={sum(x.late for x in rec.artifacts)}")
 
 
@@ -419,7 +427,7 @@ def cmd_run_batch(a):
         tier = a.tier if a.tier in t.run.eligible_tiers else t.run.eligible_tiers[-1]
         for rep in range(1, a.repeats + 1):
             try:
-                rec = run_live(t, find_rubric(t, list(reversed(dirs))), s, adapter, tier, rep, root / "runs", root / "tasks",
+                rec = run_live(t, find_rubric(t, list(reversed(dirs))), s, adapter, tier, rep, runs_dir_for(root, t, s), root / "tasks",
                                allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
                 mins = (parse_iso(rec.end_utc) - parse_iso(rec.submit_utc)).total_seconds() / 60
                 print(f"{rec.run_id}  {rec.terminal_state}  {mins:.1f} min  artifacts={len(rec.artifacts)}", flush=True)

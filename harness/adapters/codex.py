@@ -13,6 +13,7 @@ holding only CODEX_API_KEY, so no other key reaches the process; cost is the usa
 """
 from __future__ import annotations
 
+import contextlib
 import json
 import os
 import shutil
@@ -118,6 +119,11 @@ class CodexAdapter(Adapter):
                 os.killpg(proc.pid, signal.SIGKILL)
                 proc.wait()
             state, reason = "timed_out", f"cancelled at the {cap_s}s cap"
+        except BaseException:  # interrupted (Ctrl-C, an error here): never leave a paid process running
+            with contextlib.suppress(ProcessLookupError):
+                os.killpg(proc.pid, signal.SIGKILL)
+            proc.wait()
+            raise
         finally:
             events_f.close()
             err_f.close()

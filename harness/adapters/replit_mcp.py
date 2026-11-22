@@ -135,7 +135,8 @@ def capture_page(url: str, workdir: Path, raw_dir: Path, a: dict) -> tuple[Path 
         reply = http_request("GET", url, headers={"Accept": "text/html"}, timeout=float(a.get("page_timeout_s", 30)), max_bytes=limit)
     except McpError as e:
         return None, f"the published page could not be fetched: {e}"
-    (raw_dir / "published.html").write_bytes(reply.body)
+    if reply.status == 200:  # an error page is not the app: only its status is recorded
+        (raw_dir / "published.html").write_bytes(reply.body)
     (raw_dir / "published.json").write_text(json.dumps({
         "url": url, "status": reply.status, "content_type": reply.headers.get("content-type"), "bytes": len(reply.body),
         "truncated": reply.truncated, "fetched_utc": iso(utcnow())}, indent=1))

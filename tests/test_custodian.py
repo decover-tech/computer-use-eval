@@ -97,11 +97,15 @@ def test_a_tampered_task_fails_its_seal(sealed):
 def test_the_access_log_detects_a_removed_line(sealed):
     store = home().custodian
     cust.open_all(home(), cust.load_identity(sealed, PHRASE))
-    intact, n = cust.verify_log(store)
+    intact, n, head = cust.verify_log(store)
     assert intact and n == 3  # init, seal, open
     lines = (store / "access.log").read_text().splitlines()
     (store / "access.log").write_text("\n".join(lines[:1] + lines[2:]) + "\n")
-    assert cust.verify_log(store) == (False, 1)
+    assert cust.verify_log(store)[:2] == (False, 1)
+    # A cut tail still chains: only the head hash noted earlier shows it.
+    (store / "access.log").write_text("\n".join(lines[:2]) + "\n")
+    intact, n, cut_head = cust.verify_log(store)
+    assert intact and n == 2 and cut_head != head
 
 
 def test_an_unsafe_store_mode_is_refused(sealed):

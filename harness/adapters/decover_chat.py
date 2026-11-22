@@ -25,6 +25,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Iterator
 
+from ..meter import get_meter
 from ..models import Pins, SystemManifest, Task
 from ..pins import local_backend_commit
 from ..targets import get_target
@@ -255,12 +256,22 @@ class DecoverChatAdapter(Adapter):
         result = RawResult(submit, end, state, reason, final_message=render(text, turn.sources) if text else None,
                            final_message_utc=(turn.answer_at or end) if text else None, raw_dir=raw_dir,
                            events=turn.events[-200:],
-                           usage={"basis": "unknown: the chat stream reports no billing usage (R-2)", "cost_basis": "unknown",
+                           usage={**self._turn_cost(),
                                   "context_usage": turn.context_usage, "models": models, "reattached": reattached,
                                   "first_activity_s": turn.first_activity_s, "wall_seconds": round(time.monotonic() - started, 1)})
         if system.schema_version >= 3:
             result.pins = self._pins(system, s, models)
         return result
+
+    @staticmethod
+    def _turn_cost() -> dict:
+        """The chat stream reports no billing usage (R-2), but a turn that ran did spend: it is charged the plan's
+        unit estimate so the caps count it, labelled as an estimate, never as a measurement."""
+        unit = get_meter().prices.external.get("decover_chat_turn")
+        if unit is None:
+            return {"basis": "unknown: the chat stream reports no billing usage (R-2)", "cost_basis": "unknown"}
+        return {"cost_usd": unit, "cost_basis": "estimated",
+                "basis": f"PLAN 3.8 unit estimate per chat turn (${unit:g}); the stream reports no billing usage (R-2)"}
 
     def _open(self, s: Session, method: str, url: str, body: Any, last_event_id: str | None,
               deadline: float) -> Iterator[tuple[str, str, str | None]]:

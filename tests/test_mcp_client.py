@@ -453,3 +453,28 @@ def test_not_signed_in_names_the_login_command():
     assert not auth.signed_in()
     with pytest.raises(AuthError, match="cueval mcp login --system perplexity-computer-mcp"):
         auth.access_token()
+
+
+@pytest.mark.parametrize("url", ["http://example.com/mcp", "ftp://example.com/x", "file:///etc/hosts"])
+def test_plain_http_leaves_this_machine_never(url):
+    with pytest.raises(McpError, match="HTTPS only"):
+        mcp_client.http_request("GET", url, headers={"Authorization": "Bearer " + SENTINEL_TOKEN})
+
+
+def test_a_redirect_to_plain_http_elsewhere_is_refused_before_it_is_followed():
+    class Redirect(BaseHTTPRequestHandler):
+        def do_GET(self):  # noqa: N802
+            self.send_response(302)
+            self.send_header("Location", "http://example.com/steal")
+            self.end_headers()
+
+        def log_message(self, *a):
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Redirect)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        with pytest.raises(McpError, match="refused a redirect"):
+            mcp_client.http_request("GET", f"http://127.0.0.1:{server.server_address[1]}/page")
+    finally:
+        server.shutdown()

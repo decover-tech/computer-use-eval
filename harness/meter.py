@@ -56,6 +56,12 @@ DEFAULT_MAX_OUTPUT = 32_000
 REASONING_OUTSIDE_LIMIT = ("google", "openrouter")
 #: Tokens charged for one image, an allowance above every provider's per-image count.
 IMAGE_TOKENS = 8_000
+#: Estimates for calls whose provider runs tools itself (their cost is not in the request): tokens one search
+#: result or one fetched page adds to the input, and searches assumed when the request sets no limit.
+#: These make an estimated bound, not a guaranteed one; they decide whether a run can afford its next call.
+SEARCH_RESULT_TOKENS = 5_000
+FETCH_TOKENS = 25_000
+DEFAULT_SERVER_SEARCHES = 20
 #: Prompt tokens a provider adds on its side (system prompts, tool schemas). Measured 2026-11-23:
 #: x-ai/grok-4.7 billed 1,272 prompt tokens for a ~250-byte request, so the request bytes alone
 #: are not an upper bound; this allowance is added to every call's bound.
@@ -116,16 +122,29 @@ def _output_limit(api: str, body: dict) -> tuple[dict, int]:
     return b, 0  # perplexity.agent: runs inside a run budget only
 
 
+#: Google tool keys the provider runs itself (Google tools carry no ``type``).
+GOOGLE_SERVER_TOOLS = ("google_search", "googleSearch", "google_search_retrieval", "googleSearchRetrieval", "url_context",
+                       "urlContext", "code_execution", "codeExecution")
+
+
+def _client_tool(tool: dict) -> bool:
+    """A tool the caller runs (a function); any other tool is run, and billed, by the provider."""
+    return tool.get("type") in (None, "custom", "function") and not any(k in tool for k in GOOGLE_SERVER_TOOLS)
+
+
 def _server_tools(api: str, model: str, body: dict) -> bool:
-    """Tools the provider runs itself (web search, fetch): their cost is not visible in the request."""
+    """Tools the provider runs itself (web search, fetch, remote MCP): their cost is not visible in the request."""
     if api == "perplexity.agent":
         return True
+    if any(not _client_tool(t) for t in body.get("tools") or [] if isinstance(t, dict)):
+        return True
     if api == "anthropic.messages":
-        return any(str(t.get("type", "custom")) != "custom" for t in body.get("tools") or [])
-    if api == "openai.responses":
-        return any(t.get("type") != "function" for t in body.get("tools") or [])
-    if api == "openrouter.chat":
-        return bool(body.get("plugins")) or model.endswith(":online") or model.startswith("perplexity/")
+        return bool(body.get("mcp_servers"))
+    if api in ("openai.chat", "openrouter.chat"):
+        searching = "web_search_options" in body or "-search" in model
+        if api == "openrouter.chat":
+            searching = searching or bool(body.get("plugins")) or model.endswith(":online") or model.startswith("perplexity/")
+        return searching
     return False
 
 
@@ -145,14 +164,37 @@ def _input_token_bound(node: Any) -> int:
     return len(json.dumps(node).encode())
 
 
-def upper_bound(api: str, model: str, body: dict, price: ModelPrice, max_output: int) -> Optional[float]:
-    """The most this call can cost, or None when server-side tools make it unknowable."""
-    if _server_tools(api, model, body):
-        return None
+def _request_bound(api: str, body: dict, price: ModelPrice, max_output: int) -> float:
     input_tokens = _input_token_bound(body) + HIDDEN_PROMPT_TOKENS
     input_rate = max(price.input, price.cache_write or 0.0)
     out_mult = 2 if APIS[api][0] in REASONING_OUTSIDE_LIMIT else 1
     return (input_tokens * input_rate + max_output * out_mult * price.output) / 1e6
+
+
+def upper_bound(api: str, model: str, body: dict, price: ModelPrice, max_output: int) -> Optional[float]:
+    """The most this call can cost, or None when server-side tools make it unknowable."""
+    if _server_tools(api, model, body):
+        return None
+    return _request_bound(api, body, price, max_output)
+
+
+def server_tool_estimate(api: str, body: dict, price: ModelPrice, max_output: int) -> float:
+    """An estimated bound for a call with server-side tools: the request's own bound, plus each search
+    (its price and the tokens of its results) and each fetch the request allows (``max_uses``)."""
+    searches = fetches = 0
+    for tool in body.get("tools") or []:
+        if not isinstance(tool, dict) or _client_tool(tool):
+            continue
+        kind = str(tool.get("type") or next(iter(tool), ""))
+        uses = int(tool.get("max_uses") or DEFAULT_SERVER_SEARCHES)
+        if "fetch" in kind or "url_context" in kind or "urlContext" in kind:
+            fetches += uses
+        else:
+            searches += uses
+    if searches == fetches == 0:  # search-native models, plugins, remote MCP: no tool list says how many
+        searches = DEFAULT_SERVER_SEARCHES
+    return (_request_bound(api, body, price, max_output) + searches * (price.web_search or 0.0)
+            + (searches * SEARCH_RESULT_TOKENS + fetches * FETCH_TOKENS) * price.input / 1e6)
 
 
 # --- usage and cost -----------------------------------------------------------------------
@@ -189,12 +231,20 @@ def cost_of(api: str, resp: dict, price: ModelPrice, checked: str) -> Optional[C
         u = resp.get("usage")
         if not u:
             return None
-        fresh, written = int(u.get("input_tokens") or 0), int(u.get("cache_creation_input_tokens") or 0)
-        read, out = int(u.get("cache_read_input_tokens") or 0), int(u.get("output_tokens") or 0)
+        # A server-side step (compaction, a refusal fallback) bills each attempt in ``usage.iterations``; the
+        # top-level counts then cover only the attempt that produced the message, so the attempts are summed.
+        parts = [i for i in u.get("iterations") or [] if isinstance(i, dict)] or [u]
+        def total(field: str) -> int:
+            return sum(int(i.get(field) or 0) for i in parts)
+        fresh, written = total("input_tokens"), total("cache_creation_input_tokens")
+        read, out = total("cache_read_input_tokens"), total("output_tokens")
         searches = int((u.get("server_tool_use") or {}).get("web_search_requests") or 0)
         usd = (fresh * price.input + written * _rate(price.cache_write, price.input) + read * _rate(price.cache_read, price.input)
                + out * price.output) / 1e6 + searches * (price.web_search or 0.0)
-        return Cost(usd=usd, basis="estimated", source=est, tokens=TokenCounts(input=fresh + written + read, output=out, cached=read))
+        others = sorted({str(i["model"]) for i in parts if i.get("model") and i["model"] != resp.get("model", i["model"])})
+        source = est + (f"; {len(parts)} attempts summed" if parts[0] is not u else "") + \
+            (f"; attempts by {', '.join(others)} priced as the requested model" if others else "")
+        return Cost(usd=usd, basis="estimated", source=source, tokens=TokenCounts(input=fresh + written + read, output=out, cached=read))
     if api == "openai.chat":
         u = resp.get("usage")
         if not u:
@@ -311,9 +361,11 @@ class Meter:
 
     @contextmanager
     def run(self, usd: float, *, system_id: Optional[str], purpose: Purpose = "system_run", key: Optional[str] = None,
-            expires_s: float = 7200) -> Iterator[Hold]:
-        """Reserve a whole run's budget before it starts (this thread). Spend inside is debited from it."""
-        hold = self.ledger.reserve(usd, self.scope(key), purpose=purpose, system_id=system_id, expires_s=expires_s)
+            expires_s: float = 7200, run_id: Optional[str] = None) -> Iterator[Hold]:
+        """Reserve a whole run's budget before it starts (this thread). Spend inside is debited from it and
+        recorded under ``run_id``."""
+        hold = self.ledger.reserve(usd, self.scope(key), purpose=purpose, system_id=system_id, expires_s=expires_s,
+                                   run_id=run_id)
         self._runs().append(hold)
         try:
             yield hold
@@ -341,11 +393,12 @@ class Meter:
             body = {**body, "model": model}
         body, max_output = _output_limit(api, body)
         bound = upper_bound(api, model, body, price, max_output)
+        need = bound if bound is not None else server_tool_estimate(api, body, price, max_output)
         runs = self._runs()
         if runs:
             hold, close = runs[-1], False
-            if hold.unspent <= 0:
-                raise BudgetExceeded("run", hold.usd, hold.spent, bound or 0.0)
+            if need > hold.unspent:  # the run cannot afford this call's (estimated) worst case
+                raise BudgetExceeded("run", hold.usd, hold.spent, need)
         elif bound is None:
             raise MeterError(f"{api} {model}: server-side tools make the cost unbounded; call it inside meter.run()")
         else:
@@ -358,16 +411,16 @@ class Meter:
         except ProviderError as e:
             if e.maybe_billed:
                 # Sent but unanswered: charge the upper bound (or record an unknown cost) rather than nothing.
-                cost = (Cost(usd=bound, basis="estimated", source="no answer; upper bound") if bound is not None
-                        else Cost(basis="unknown", source="no answer; cost unknown"))
+                cost = Cost(usd=need, basis="estimated",
+                            source="no answer; upper bound" if bound is not None else "no answer; estimated bound (server tools)")
                 self.ledger.settle(self._entry(cost, purpose, provider, model, key_env, system_id, hold, request_hash), hold, close)
             elif close:
                 self.ledger.release(hold)
             raise
         cost = cost_of(api, resp, price, self.prices.checked)
         if cost is None:
-            cost = (Cost(usd=bound, basis="estimated", source="no usage in the answer; upper bound") if bound is not None
-                    else Cost(basis="unknown", source="no usage in the answer"))
+            cost = Cost(usd=need, basis="estimated", source="no usage in the answer; " +
+                        ("upper bound" if bound is not None else "estimated bound (server tools)"))
         entry = self._entry(cost, purpose, provider, model, key_env, system_id, hold, request_hash)
         self.ledger.settle(entry, hold, close)
         return Metered(resp, cost, entry.entry_id)
@@ -391,7 +444,26 @@ class Meter:
             phase=self.budgets.current_phase, profile=self._ctx.profile, purpose=purpose, system_id=system_id,
             provider=provider, model=model, key=key, tokens_in=cost.tokens.input, tokens_out=cost.tokens.output,
             tokens_cached=cost.tokens.cached, usd=cost.usd or 0.0, basis=cost.basis, source=cost.source,
-            credits=cost.credits, hold_id=hold.hold_id if hold is not None else None, request_hash=request_hash)
+            credits=cost.credits, hold_id=hold.hold_id if hold is not None else None, request_hash=request_hash,
+            run_id=hold.run_id if hold is not None else None)
+
+    def run_cost(self, run_id: str) -> Optional[Cost]:
+        """What one eval run cost: its ledger entries (corrections applied), summed. One entry without a figure
+        makes the total unknown (the known part is named in the source), never a silent undercount."""
+        entries = [e for e in self.ledger.effective() if e.run_id == run_id]
+        if not entries:
+            return None
+        tokens = TokenCounts(input=sum(e.tokens_in for e in entries), output=sum(e.tokens_out for e in entries),
+                             cached=sum(e.tokens_cached for e in entries))
+        usd, bases = sum(e.usd for e in entries), {e.basis for e in entries}
+        source = f"{len(entries)} ledger entr{'y' if len(entries) == 1 else 'ies'} for this run"
+        if "unknown" in bases:
+            n = sum(e.basis == "unknown" for e in entries)
+            return Cost(basis="unknown", tokens=tokens, source=f"{source}; {n} without a figure (the rest: ${usd:.4f})")
+        if "credits" in bases:
+            credits = sum(e.credits or 0.0 for e in entries)
+            return Cost(basis="credits", credits=credits, usd=usd or None, tokens=tokens, source=source)
+        return Cost(usd=usd, basis="measured" if bases == {"measured"} else "estimated", tokens=tokens, source=source)
 
     def correct(self, entry_id: str, cost: Cost, reason: str) -> str:
         """Supersede a recorded entry with a corrected cost (append-only: a new entry naming the old one)."""

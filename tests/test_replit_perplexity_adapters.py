@@ -6,7 +6,9 @@ caps). The sign-in is a sentinel token written to the isolated CUEVAL_HOME, as `
 from __future__ import annotations
 
 import json
+import threading
 import time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import pytest
@@ -225,3 +227,28 @@ def test_computer_preflight_refuses_an_unknown_mode_or_a_model():
         problems = PerplexityComputerMcpAdapter().preflight(system("perplexity-computer-mcp", fake, mode="turbo", model="fake-fast-1"))
     assert problems == ["mode 'turbo' is not one of light, standard, high, ultra",
                         "adapter_args.model is not sent: Computer takes a mode or a model, and this probe sends the mode"]
+
+
+def test_a_published_page_that_answers_an_error_is_not_saved_as_the_app(tmp_path):
+    from harness.adapters.replit_mcp import capture_page
+
+    class NotFound(BaseHTTPRequestHandler):
+        def do_GET(self):  # noqa: N802
+            self.send_response(404)
+            self.send_header("Content-Type", "text/html")
+            self.end_headers()
+            self.wfile.write(b"<h1>Not found</h1>")
+
+        def log_message(self, *a):
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), NotFound)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    (tmp_path / "raw").mkdir()
+    try:
+        page, note = capture_page(f"http://127.0.0.1:{server.server_address[1]}/app", tmp_path / "work", tmp_path / "raw", {})
+    finally:
+        server.shutdown()
+    assert page is None and "HTTP 404" in note
+    assert not (tmp_path / "raw" / "published.html").exists() and not (tmp_path / "work" / "exports").exists()
+    assert json.loads((tmp_path / "raw" / "published.json").read_text())["status"] == 404

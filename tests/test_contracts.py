@@ -311,3 +311,16 @@ def test_unmetered_scan_catches_a_planted_direct_call(tmp_path):
 
 def test_the_real_harness_has_no_unmetered_call():
     assert cc.scan_unmetered() == []
+
+
+def test_unmetered_scan_catches_bare_packages_and_dynamic_imports(tmp_path):
+    (tmp_path / "harness").mkdir()
+    (tmp_path / "harness" / "sneaky.py").write_text(
+        "import urllib\nimport http\nimport importlib\nimport urllib.parse\nfrom http.server import HTTPServer\n"
+        "m = importlib.import_module('requests')\nn = __import__('socket')\n")
+    assert cc.scan_unmetered(tmp_path) == sorted([
+        "harness/sneaky.py:1: opens network connections (urllib) outside the allow-list",
+        "harness/sneaky.py:2: opens network connections (http) outside the allow-list",
+        "harness/sneaky.py:6: opens network connections (requests) outside the allow-list",
+        "harness/sneaky.py:7: opens network connections (socket) outside the allow-list",
+    ])  # urllib.parse and http.server open no outgoing connection
