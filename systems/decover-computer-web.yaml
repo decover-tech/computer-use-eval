@@ -1,0 +1,31 @@
+# Decover Computer as a user starts it from the web app's Computer switch (decover-eval PLAN section 3.1).
+# The eval signs in with a device-login token, which the server treats as the desktop client, so the
+# adapter sends exactly the web app's four client features and matter sources only (surface: web).
+id: decover-computer-web
+display_name: Decover Computer (web)
+surface: computer
+mode: adapter
+adapter: decover_api
+schema_version: 3
+label: Decover
+target: stage
+surface_kind: computer_web
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+model_family: [anthropic]   # the writer; auxiliary models do not count (reference/SYSTEMS.md)
+settings_expected:
+  effort: auto
+  web: auto
+  # Staging's configured models (deployments/k8s/stage/.../configmap.yaml): writer, workers and QA;
+  # triage; fact-check; suggestions and OCR; the Deep Research skill. A run using any other model is
+  # pinned routing_as_expected: false and kept out of comparisons.
+  models: [anthropic/claude-opus-5.5, anthropic/claude-haiku-5.5, anthropic/claude-opus-4.6,
+           openai/gpt-4.1-mini, anthropic/claude-sonnet-4.6]
+adapter_args:
+  target: stage
+  surface: web
+  effort: auto
+  web: auto
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.2: fake tests pass; live stage runs wait for the owner's sign-in (STATUS B-1)"

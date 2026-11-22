@@ -149,6 +149,7 @@ def record_run_cost(adapter: Adapter, system: SystemManifest, raw: RawResult) ->
     """Record what an externally paid run reported it cost; no figure is recorded as an unknown cost."""
     usd = (raw.usage or {}).get("cost_usd")
     source = str((raw.usage or {}).get("basis") or adapter.name)
-    cost = Cost(usd=float(usd), basis="estimated", source=source) if usd is not None else Cost(basis="unknown", source=source)
+    basis = (raw.usage or {}).get("cost_basis", "estimated")
+    cost = Cost(usd=float(usd), basis=basis, source=source) if usd is not None else Cost(basis="unknown", source=source)
     get_meter().record_external(cost, purpose="system_run", provider=adapter.name, model=system.model_routing,
                                 system_id=system.id, key=adapter.spend_key(system))

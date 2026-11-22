@@ -299,6 +299,11 @@ class Meter:
             caps["key_week"] = self.budgets.key_week[key]
         return Scope(phase=phase, profile=self._ctx.profile, caps=caps, campaign_id=self._ctx.campaign_id, key=key)
 
+    def current_run(self) -> Optional[Hold]:
+        """The run budget this thread is spending from, if any (adapters enforce their cap against it)."""
+        runs = self._runs()
+        return runs[-1] if runs else None
+
     def _runs(self) -> list[Hold]:
         if not hasattr(self._local, "runs"):
             self._local.runs = []

@@ -1,0 +1,29 @@
+# The Decover Computer desktop app's surface: device features and the task's files granted as a local
+# folder, run through the app's own run manager (plugins/computer/scripts/eval-run.ts). Local only until
+# R-8 (eval-run.ts signs in with the local dev identity): results are labelled development.
+id: decover-computer-desktop
+display_name: Decover Computer (desktop, local)
+surface: computer
+mode: adapter
+adapter: decover_api
+schema_version: 3
+label: Decover
+target: local
+surface_kind: computer_desktop
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+model_family: [anthropic]
+settings_expected:
+  effort: auto
+  web: auto
+  models: [anthropic/claude-opus-5.5, anthropic/claude-haiku-5.5, anthropic/claude-opus-4.6,
+           openai/gpt-4.1-mini, anthropic/claude-sonnet-4.6]
+adapter_args:
+  api_origin: http://localhost:9080
+  target: local
+  surface: desktop
+  effort: auto
+  web: auto
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.2: fake tests pass; live local runs recorded in decover-eval STATUS"
