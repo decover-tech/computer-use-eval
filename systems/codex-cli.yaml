@@ -1,0 +1,34 @@
+# OpenAI Codex CLI as a paying user runs it non-interactively (decover-eval PLAN section 3.1, M2.4).
+# Pinned CLI (installed in wt-eval/.tools) and the model an API-key user gets by default: the catalog's
+# priority-1 model from `codex debug models` on 2026-11-23 (gpt-6.2-sol, default reasoning "low").
+# Live web search on; workspace-write sandbox; fresh CODEX_HOME per run; key only as CODEX_API_KEY.
+id: codex-cli
+display_name: Codex CLI
+surface: Codex CLI (codex exec --json) with live web search
+mode: adapter
+adapter: codex
+schema_version: 3
+label: App (CLI)
+target: vendor
+surface_kind: cli
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+build_version: "codex-cli 0.171.0"
+model_routing: gpt-6.2-sol
+tier_plan: "OpenAI API key (usage-billed)"
+model_family: [openai]
+tools: [shell, web_search, file_edit]
+permissions: "sandbox workspace-write; live web search; no user config, rules, memory or connectors"
+settings_expected:
+  models: [gpt-6.2-sol]
+  web_search: live
+adapter_args:
+  global_args: []
+  sandbox: workspace-write
+  ephemeral: true
+  ignore_user_config: true
+  web_search: live
+  extra_args: []
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.4: fake tests pass; live runs recorded in decover-eval STATUS"

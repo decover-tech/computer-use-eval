@@ -35,7 +35,7 @@ providers:
     models:
       gpt-5.6-sol: {input: 4.0, output: 20.0, cache_read: 0.4, web_search: 0.01}
       gpt-6.2-astra: {input: 8.0, output: 40.0, cache_read: 0.4, web_search: 0.01}
-      gpt-6.2-sol: {input: 2.0, output: 10.0, cache_read: 0.1, web_search: 0.01}
+      gpt-6.2-sol: {input: 2.0, output: 10.0, cache_read: 0.1, cache_write: 2.5, web_search: 0.01}
   google:
     source: "OpenRouter's pass-through of Google list prices (fetched 2026-11-23); verify on the vendor's pricing page when M4.3 picks the judge"
     models:
