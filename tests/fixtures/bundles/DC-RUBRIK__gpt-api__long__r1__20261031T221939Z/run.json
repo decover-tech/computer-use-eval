@@ -1,0 +1,53 @@
+{
+  "run_id": "DC-RUBRIK__gpt-api__long__r1__20261031T221939Z",
+  "blind_id": "1d7fe9b48bfe",
+  "task_id": "DC-RUBRIK",
+  "system_id": "gpt-api",
+  "task_hash": "2f7a198dedaf053377f7615080b495b39edfbb64a40445b20613c53718dd207e",
+  "system_hash": "9a7ba18a5e9e540b7e45d3c6ceccaf15ee77aabb3b30a4df5d1a5a521b811f7e",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:19:39.639094Z",
+  "deadline_utc": "2026-10-31T22:49:39.639094Z",
+  "end_utc": "2026-10-31T22:22:09.714837Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "3b1f84dfd80cf418e0d174618a3f86e906c722bfb5501c6685be7248238d1cd2",
+    "sources.json": "2a1c0d4d61bdd7ce22c415df4a8d027ea6ef928f916314850af232a56bad7919"
+  },
+  "raw_capture_hash": "65b8f867743509a72423417bb3de21f3bc065e077cfa6511db6684c943cb37a5",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "API usage x OpenAI list price",
+    "cost_usd": 0.9405,
+    "tokens": {
+      "prompt": 135994,
+      "completion": 10828,
+      "reasoning": 6779
+    },
+    "searches": 18,
+    "wall_seconds": 150.1,
+    "models": [
+      "gpt-5.6-sol"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250730a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:260"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250129a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:261"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+    "kind": "url",
+    "claim_location": "final_message:262"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "kind": "url",
+    "claim_location": "final_message:263"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+    "kind": "url",
+    "claim_location": "final_message:264"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250618a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:265"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250319a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:266"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+    "kind": "url",
+    "claim_location": "final_message:267"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260729a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:268"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "kind": "url",
+    "claim_location": "final_message:269"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260429a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:270"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:271"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260617a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:272"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260318a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:273"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250507a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:274"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:275"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+    "kind": "url",
+    "claim_location": "final_message:276"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+    "kind": "url",
+    "claim_location": "final_message:277"
+  },
+  {
+    "identifier": "https://www.cnbc.com/2026/10/28/fed-meeting-today-live-updates.html?msockid=0b0bbfadd68664081672a7add77465e4",
+    "kind": "url",
+    "claim_location": "final_message:278"
+  }
+]

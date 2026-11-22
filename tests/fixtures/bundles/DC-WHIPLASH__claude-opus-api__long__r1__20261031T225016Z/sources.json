@@ -1,0 +1,77 @@
+[
+  {
+    "identifier": "https://www.courts.ca.gov/partners/314.htm",
+    "kind": "url",
+    "claim_location": "final_message:5"
+  },
+  {
+    "identifier": "https://california-business-lawyer-corporate-lawyer.com/caci-430/",
+    "kind": "url",
+    "claim_location": "final_message:7"
+  },
+  {
+    "identifier": "https://plaintiffmagazine.com/recent-issues/item/what-an-expert-needs-to-know-to-testify-on-causation",
+    "kind": "url",
+    "claim_location": "final_message:7"
+  },
+  {
+    "identifier": "https://law.justia.com/cases/california/court-of-appeal/3d/163/396.html",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2172841.html",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://www.lexology.com/library/detail.aspx?g=5851264c-1a1c-4c59-8461-61f72d5bf747",
+    "kind": "url",
+    "claim_location": "final_message:11"
+  },
+  {
+    "identifier": "https://www.gibsondunn.com/wp-content/uploads/documents/publications/Manakides-Kovac-Calif-Asbestos-Case-Opens-Door-For-Shaky-Expert-Opinions-Law360-5-24-16.pdf",
+    "kind": "url",
+    "claim_location": "final_message:13"
+  },
+  {
+    "identifier": "https://www.advocatemagazine.com/article/2026-august/junk-science-in-the-courtroom",
+    "kind": "url",
+    "claim_location": "final_message:13"
+  },
+  {
+    "identifier": "https://www.rmdlaw.com/blog/pre-existing-conditions-california-spine-injury-lawyer-eggshell-plaintiff-rule/",
+    "kind": "url",
+    "claim_location": "final_message:15"
+  },
+  {
+    "identifier": "https://chiro.org/Whiplash/FULL/Quebec_Task_Force/definition.htm",
+    "kind": "url",
+    "claim_location": "final_message:19"
+  },
+  {
+    "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8354940/",
+    "kind": "url",
+    "claim_location": "final_message:27"
+  },
+  {
+    "identifier": "https://www.jospt.org/doi/10.2519/jospt.2019.8946",
+    "kind": "url",
+    "claim_location": "final_message:27"
+  },
+  {
+    "identifier": "doi:10.2519/jospt.2019.8946",
+    "kind": "doi",
+    "claim_location": "final_message:27"
+  },
+  {
+    "identifier": "https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/whiplash-a-summary-for-gps2",
+    "kind": "url",
+    "claim_location": "final_message:28"
+  },
+  {
+    "identifier": "https://australian.physio/inmotion/new-clinical-recommendations-whiplash",
+    "kind": "url",
+    "claim_location": "final_message:28"
+  }
+]

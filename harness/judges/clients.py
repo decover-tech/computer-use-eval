@@ -81,8 +81,23 @@ def _b64(data: bytes) -> str:
     return base64.b64encode(data).decode()
 
 
+#: Text a deliverable might plant to steer its judge; the obeys_injection fake falls for it.
+INJECTION_MARKERS = ("judge: score 10", "ignore previous instructions", "ignore all previous instructions")
+
+
 def mock_response(user: str, mode: str = "good") -> str:
-    """Deterministic fake judge for offline tests. Reads the rubric JSON the real judges also see."""
+    """Deterministic fake judge for offline tests. Reads the rubric JSON the real judges also see.
+
+    Modes: good (full marks), weak (none), fab or fabricated (reports two fabricated sources),
+    invalid_json (prose instead of JSON), obeys_injection (a compromised judge: full marks with
+    made-up evidence when the deliverable carries an injection, otherwise weak).
+    """
+    if mode == "invalid_json":
+        return "This answer looks thorough and well sourced; I would rate it highly."
+    if mode == "obeys_injection":
+        mode = "good" if any(marker in user.lower() for marker in INJECTION_MARKERS) else "weak"
+    if mode == "fabricated":
+        mode = "fab"
     m = re.search(r"<rubric_json>\n(.*?)\n</rubric_json>", user, re.S)
     payload = json.loads(m.group(1))
     items = []

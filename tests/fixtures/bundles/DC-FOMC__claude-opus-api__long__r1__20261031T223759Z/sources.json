@@ -1,0 +1,112 @@
+[
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250129a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:5"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250319a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:6"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250507a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:7"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250618a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:8"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250730a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20250917a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:10"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:11"
+  },
+  {
+    "identifier": "https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+    "kind": "url",
+    "claim_location": "final_message:12"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+    "kind": "url",
+    "claim_location": "final_message:13"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "kind": "url",
+    "claim_location": "final_message:14"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+    "kind": "url",
+    "claim_location": "final_message:15"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260617a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:16"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+    "kind": "url",
+    "claim_location": "final_message:17"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:18"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261028a1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:19"
+  },
+  {
+    "identifier": "https://am.jpmorgan.com/at/en/asset-management/institutional/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-january-2026/",
+    "kind": "url",
+    "claim_location": "final_message:29"
+  },
+  {
+    "identifier": "https://www.cnbc.com/2026/04/29/fed-interest-rate-decision-april-2026.html",
+    "kind": "url",
+    "claim_location": "final_message:30"
+  },
+  {
+    "identifier": "https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html",
+    "kind": "url",
+    "claim_location": "final_message:31"
+  },
+  {
+    "identifier": "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+    "kind": "url",
+    "claim_location": "final_message:32"
+  },
+  {
+    "identifier": "https://www.advisorperspectives.com/dshort/updates/2026/10/28/feds-interest-rate-decision-october-28-2026",
+    "kind": "url",
+    "claim_location": "final_message:33"
+  },
+  {
+    "identifier": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+    "kind": "url",
+    "claim_location": "final_message:33"
+  },
+  {
+    "identifier": "https://fedratecalc.com/fomc-meeting-schedule/",
+    "kind": "url",
+    "claim_location": "final_message:35"
+  }
+]

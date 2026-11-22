@@ -1,0 +1,32 @@
+[
+  {
+    "identifier": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "kind": "url",
+    "claim_location": "final_message:3"
+  },
+  {
+    "identifier": "https://law.justia.com/cases/california/court-of-appeal/2022/b302544.html?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:10"
+  },
+  {
+    "identifier": "https://law.justia.com/cases/california/court-of-appeal/2018/b279272.html?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:12"
+  },
+  {
+    "identifier": "https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/quick-reference-guide-for-the-management-of-whiplash-associated-disorders",
+    "kind": "url",
+    "claim_location": "final_message:27"
+  },
+  {
+    "identifier": "https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/classifying-injury-severity",
+    "kind": "url",
+    "claim_location": "final_message:34"
+  }
+]

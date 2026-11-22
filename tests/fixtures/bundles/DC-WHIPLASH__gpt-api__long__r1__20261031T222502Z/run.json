@@ -1,0 +1,53 @@
+{
+  "run_id": "DC-WHIPLASH__gpt-api__long__r1__20261031T222502Z",
+  "blind_id": "ac40de32bf00",
+  "task_id": "DC-WHIPLASH",
+  "system_id": "gpt-api",
+  "task_hash": "17c996c1e28754f4c97c7f3fe4c2a7a2bde67cd84ccef6b4920d4a5f471ba2bc",
+  "system_hash": "9a7ba18a5e9e540b7e45d3c6ceccaf15ee77aabb3b30a4df5d1a5a521b811f7e",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:25:02.228323Z",
+  "deadline_utc": "2026-10-31T22:55:02.228323Z",
+  "end_utc": "2026-10-31T22:26:13.832473Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "fbea77b84528599f93f4393dbf055030d7ae65bc18a840f01910b18fa405c2fa",
+    "sources.json": "1a7f56aaf015a98c7a10f82ac46cd396a3ccda4c2ceb4bb0d1a81bdf9004a830"
+  },
+  "raw_capture_hash": "9b77673b5c360ac13e32ac52ebf86fb7825434263a00b2dd856ed18c561479d8",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "API usage x OpenAI list price",
+    "cost_usd": 0.471,
+    "tokens": {
+      "prompt": 75789,
+      "completion": 3892,
+      "reasoning": 2795
+    },
+    "searches": 9,
+    "wall_seconds": 71.6,
+    "models": [
+      "gpt-5.6-sol"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

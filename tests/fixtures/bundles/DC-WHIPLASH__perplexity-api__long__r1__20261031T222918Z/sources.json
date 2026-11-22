@@ -1,0 +1,97 @@
+[
+  {
+    "identifier": "https://www.justia.com/trials-litigation/docs/caci/400/430/",
+    "kind": "url",
+    "claim_location": "final_message:222"
+  },
+  {
+    "identifier": "https://courts.ca.gov/system/files/itc/caci18-01.pdf",
+    "kind": "url",
+    "claim_location": "final_message:223"
+  },
+  {
+    "identifier": "https://www.mayoclinic.org/medical-professionals/physical-medicine-rehabilitation/news/update-on-medical-management-of-whiplash-associated-disorders/mac-20533159",
+    "kind": "url",
+    "claim_location": "final_message:224"
+  },
+  {
+    "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128336/",
+    "kind": "url",
+    "claim_location": "final_message:225"
+  },
+  {
+    "identifier": "https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9915453983406676/01NLM_INST:01NLM_INST",
+    "kind": "url",
+    "claim_location": "final_message:226"
+  },
+  {
+    "identifier": "https://courts.ca.gov/system/files?file=itc/caci20-02.pdf",
+    "kind": "url",
+    "claim_location": "final_message:227"
+  },
+  {
+    "identifier": "https://www.orthopt.org/uploads/content_files/files/Neck%20Pain%20CPG%20Revision%20-%202016%2009%2022%20version-Reviewers.pdf",
+    "kind": "url",
+    "claim_location": "final_message:228"
+  },
+  {
+    "identifier": "https://www.justia.com/trials-litigation/docs/caci/3900/3927/",
+    "kind": "url",
+    "claim_location": "final_message:229"
+  },
+  {
+    "identifier": "https://law.justia.com/cases/california/court-of-appeal/3d/75/250.html",
+    "kind": "url",
+    "claim_location": "final_message:230"
+  },
+  {
+    "identifier": "https://law.justia.com/cases/california/court-of-appeal/3d/163/396.html",
+    "kind": "url",
+    "claim_location": "final_message:231"
+  },
+  {
+    "identifier": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1841066.html",
+    "kind": "url",
+    "claim_location": "final_message:232"
+  },
+  {
+    "identifier": "https://courts.ca.gov/system/files/2024-08/Judicial_Council_of_California_Civil_Jury_Instructions_2020.pdf",
+    "kind": "url",
+    "claim_location": "final_message:233"
+  },
+  {
+    "identifier": "https://www.courtlistener.com/opinion/2774664/uriell-v-regents-of-university-of-california/",
+    "kind": "url",
+    "claim_location": "final_message:234"
+  },
+  {
+    "identifier": "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_652_umberg_sjud_analysis.pdf",
+    "kind": "url",
+    "claim_location": "final_message:235"
+  },
+  {
+    "identifier": "https://www.monash.edu/muarc/archive/our-publications/papers/whiplash",
+    "kind": "url",
+    "claim_location": "final_message:236"
+  },
+  {
+    "identifier": "https://link.springer.com/chapter/10.1007/978-88-470-5486-8_2?error=cookies_not_supported&code=adc09c34-1271-4b9c-bb6c-a3ff91ee3538",
+    "kind": "url",
+    "claim_location": "final_message:237"
+  },
+  {
+    "identifier": "doi:10.1007/978-88-470-5486-8_2?error=cookies_not_supported&code=adc09c34-1271-4b9c-bb6c-a3ff91ee3538",
+    "kind": "doi",
+    "claim_location": "final_message:237"
+  },
+  {
+    "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2786231/",
+    "kind": "url",
+    "claim_location": "final_message:238"
+  },
+  {
+    "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8713438/",
+    "kind": "url",
+    "claim_location": "final_message:239"
+  }
+]

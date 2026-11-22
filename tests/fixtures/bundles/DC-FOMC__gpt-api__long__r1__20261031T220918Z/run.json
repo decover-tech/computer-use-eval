@@ -1,0 +1,54 @@
+{
+  "run_id": "DC-FOMC__gpt-api__long__r1__20261031T220918Z",
+  "blind_id": "c8381b0aefdc",
+  "task_id": "DC-FOMC",
+  "system_id": "gpt-api",
+  "task_hash": "f987011ba24ff615a7c8b5c63de1d41664129961a8f8515dd045b6db6efdf48b",
+  "system_hash": "9f959ef862bb11a68c0ef7fb3df3f156d34adb91b80592a6a6346903e1fbe972",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:09:18.271771Z",
+  "deadline_utc": "2026-10-31T22:39:18.271771Z",
+  "end_utc": "2026-10-31T22:09:42.426310Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "de834f4956bbec71f704e27ef3aa3fa30ae583c5299126cb4eaa3e8a09466f99",
+    "sources.json": "a0216c3f6f5988ab0f57626bae79a85dc9f925dee1b5a05f6921d2cbad8616f8"
+  },
+  "raw_capture_hash": "d885e610611061f7e90c28bd8962a48f5823ffe2e1542001d01bdd5263337edf",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "API usage x OpenAI list price",
+    "cost_usd": 0.2362,
+    "tokens": {
+      "prompt": 38309,
+      "completion": 2150,
+      "reasoning": 1312
+    },
+    "searches": 4,
+    "wall_seconds": 24.2,
+    "models": [
+      "gpt-5.6-sol"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items",
+    "system gpt-api configuration is not verified (Phase 0)"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}
