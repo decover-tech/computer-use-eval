@@ -58,6 +58,7 @@ MODEL_SDKS = ("anthropic", "openai", "google.genai", "google.generativeai", "mis
 NETWORK_ALLOWED = {
     "harness/meter.py": "the model transport",
     "harness/adapters/decover_api.py": "the Decover product API (its spend is recorded as an external cost)",
+    "harness/adapters/decover_chat.py": "the Decover chat stream (its spend is recorded as an external cost)",
     "harness/citation_support.py": "re-fetches cited pages",
     "harness/sources.py": "resolves cited URLs and DOIs",
     "harness/targets.py": "Decover device sign-in and read-only target checks",

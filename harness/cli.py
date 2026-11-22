@@ -13,6 +13,7 @@ from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
 from .adapters.decover_api import DecoverApiAdapter
+from .adapters.decover_chat import DecoverChatAdapter
 from .adapters.api_reference import ClaudeApiAdapter, OpenAIResponsesAdapter, OpenRouterResearchAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
@@ -31,6 +32,7 @@ from .util import parse_iso, slug
 from .validators.artifacts import validate_bundle
 
 ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter,
+            "decover_chat": DecoverChatAdapter,
             "claude_api": ClaudeApiAdapter, "openrouter_research": OpenRouterResearchAdapter,
             "openai_responses": OpenAIResponsesAdapter}
 
