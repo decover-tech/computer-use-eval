@@ -21,6 +21,7 @@ tools: [shell, web_search, file_edit]
 permissions: "sandbox workspace-write; live web search; no user config, rules, memory or connectors"
 settings_expected:
   models: [gpt-6.2-sol]
+  writer_models: [gpt-6.2-sol]
   web_search: live
 adapter_args:
   global_args: []

@@ -56,8 +56,15 @@ def test_the_child_sees_only_codex_api_key_and_a_fresh_codex_home(fake, tmp_path
 def test_usage_is_priced_and_pins_are_recorded(fake, tmp_path, fake_keys):
     result = _run(fake, tmp_path)
     p = get_meter().prices.lookup("openai", "gpt-6.2-sol")
-    fresh = USAGE["input_tokens"] - USAGE["cached_input_tokens"]
-    expected = (fresh * p.input + USAGE["cached_input_tokens"] * p.cache_read + USAGE["output_tokens"] * p.output) / 1e6
+    cached, written = USAGE["cached_input_tokens"], USAGE["cache_write_input_tokens"]
+    fresh = USAGE["input_tokens"] - cached - written
+    assert fresh == 9  # every input token is priced once: cached, cache-written or fresh
+    events = [json.loads(line) for line in (tmp_path / "raw" / "events.jsonl").read_text().splitlines()]
+    searches = sum(1 for e in events if e["type"] == "item.completed" and e["item"]["type"] == "web_search")
+    assert searches >= 1  # the fake searches once, as a research run does
+    expected = (fresh * p.input + cached * p.cache_read + written * p.cache_write + USAGE["output_tokens"] * p.output) / 1e6 \
+        + searches * p.web_search
+    assert result.usage["web_searches"] == searches
     assert result.usage["cost_basis"] == "estimated" and result.usage["cost_usd"] == round(expected, 4)
     assert result.pins.cli_version == "codex-cli 0.171.0" and result.pins.model_routing == ["gpt-6.2-sol"]
 

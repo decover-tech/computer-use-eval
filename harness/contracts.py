@@ -443,6 +443,8 @@ class LedgerEntry(Strict):
     source: str = ""  # how usd was obtained, e.g. "openrouter usage.cost"
     credits: Optional[float] = Field(None, ge=0)  # basis "credits": the vendor's own units
     hold_id: Optional[str] = None  # the run budget this spend belongs to
+    run_id: Optional[str] = None  # the eval run this spend belongs to
+    corrects: Optional[str] = None  # entry_id this entry supersedes (the ledger is append-only; amounts never negative)
     request_hash: str = ""
 
 

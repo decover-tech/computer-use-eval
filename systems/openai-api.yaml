@@ -19,7 +19,7 @@ tier_plan: OpenAI API (dev key)
 model_family: [openai]
 tools: [web_search]
 permissions: "prompt and today's date only; no matter, no local files, no memory"
-settings_expected: {models: [gpt-6.2-astra], effort: high}
+settings_expected: {models: [gpt-6.2-astra], writer_models: [gpt-6.2-astra], effort: high}
 adapter_args:
   model: gpt-6.2-astra
   effort: high

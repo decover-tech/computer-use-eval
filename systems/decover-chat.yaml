@@ -17,6 +17,7 @@ settings_expected:
   effort: high
   web_search: true
   models: [anthropic/claude-opus-5.5]   # the org default model (common/settings.py DEFAULT_ORG_MODEL)
+  writer_models: [anthropic/claude-opus-5.5]
 adapter_args:
   target: stage
   effort: high

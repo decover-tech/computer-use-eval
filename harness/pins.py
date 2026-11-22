@@ -40,11 +40,16 @@ def data_class_problems(task: Task, system: SystemManifest) -> list[str]:
 
 
 def routing_as_expected(observed: list[str], system: SystemManifest) -> Optional[bool]:
-    """True when every model that ran is one the system expects; None when either side is unknown."""
-    expected = system.settings_expected.get("models")
-    if not expected or not observed:
+    """True when every model that ran is allowed (``settings_expected.models``) and at least one of the
+    system's writer models ran (``settings_expected.writer_models``); None when either side is unknown.
+
+    Both halves matter: a slot left on a cheap model still runs only allowed models (the triage model is
+    allowed), so only the writer requirement catches it; an unexpected model anywhere fails the first."""
+    allowed = system.settings_expected.get("models")
+    if not allowed or not observed:
         return None
-    return set(observed) <= set(expected)
+    writers = set(system.settings_expected.get("writer_models") or [])
+    return set(observed) <= set(allowed) and (not writers or bool(writers & set(observed)))
 
 
 def local_backend_commit(repo: Path) -> str:

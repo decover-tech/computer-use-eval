@@ -102,6 +102,12 @@ class Ledger:
                     raise RuntimeError(f"ledger line {n} is malformed: {str(e).splitlines()[0]}") from e
         return out
 
+    def effective(self) -> list[LedgerEntry]:
+        """The entries that count: an entry superseded by a later correction is left out."""
+        entries = self.entries()
+        superseded = {e.corrects for e in entries if e.corrects}
+        return [e for e in entries if e.entry_id not in superseded]
+
     def holds(self, include_stale: bool = False) -> list[Hold]:
         if not self.holds_dir.exists():
             return []
@@ -142,7 +148,7 @@ class Ledger:
     def reserve(self, usd: float, scope: Scope, *, purpose: str, system_id: Optional[str], expires_s: float) -> Hold:
         """Check every applicable cap and reserve ``usd`` atomically, or raise BudgetExceeded."""
         with self.locked():
-            entries, holds = self.entries(), self.holds()
+            entries, holds = self.effective(), self.holds()
             for cap, limit in scope.caps.items():
                 committed = self.committed(cap, scope, entries, holds)
                 if committed + usd > limit + 1e-12:

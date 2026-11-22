@@ -393,9 +393,20 @@ class Meter:
             tokens_cached=cost.tokens.cached, usd=cost.usd or 0.0, basis=cost.basis, source=cost.source,
             credits=cost.credits, hold_id=hold.hold_id if hold is not None else None, request_hash=request_hash)
 
+    def correct(self, entry_id: str, cost: Cost, reason: str) -> str:
+        """Supersede a recorded entry with a corrected cost (append-only: a new entry naming the old one)."""
+        old = next((e for e in self.ledger.entries() if e.entry_id == entry_id), None)
+        if old is None:
+            raise MeterError(f"no ledger entry {entry_id}")
+        new = old.model_copy(update={"utc": datetime.now(timezone.utc), "entry_id": new_entry_id(), "usd": cost.usd or 0.0,
+                                     "basis": cost.basis, "source": f"{cost.source} (correction: {reason})", "credits": cost.credits,
+                                     "corrects": entry_id})
+        self.ledger.append(LedgerEntry.model_validate(new.model_dump()))
+        return new.entry_id
+
     def status(self, by: str = "system") -> str:
         """What ``cueval budget status`` prints: caps in force now, spend grouped, holds."""
-        entries, holds = self.ledger.entries(), self.ledger.holds()
+        entries, holds = self.ledger.effective(), self.ledger.holds()
         stale = [h for h in self.ledger.holds(include_stale=True) if h not in holds]
         lines = [f"Budget: profile {self._ctx.profile}, phase {self.budgets.current_phase}, ledger {self.ledger.path}"]
         for key in [None, *self.budgets.key_week]:

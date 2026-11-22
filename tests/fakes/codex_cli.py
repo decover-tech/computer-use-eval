@@ -29,8 +29,9 @@ MODES = ("ok", "app", "slow", "error", "no_usage")
 MODE_ENV = "FAKE_CODEX_MODE"
 VERSION = "codex-cli 0.171.0"
 THREAD_ID = "0199a213-81c0-7800-8aa1-bbab2a035a53"  # the docs' example id
-USAGE = {"input_tokens": 24763, "cached_input_tokens": 24448, "cache_write_input_tokens": 0,
-         "output_tokens": 122, "reasoning_output_tokens": 64}
+# The shape of a live 0.171.0 run (2026-11-23): input_tokens includes the cached and the cache-written tokens.
+USAGE = {"input_tokens": 60329, "cached_input_tokens": 37110, "cache_write_input_tokens": 23210,
+         "output_tokens": 1266, "reasoning_output_tokens": 64}
 ERROR_MESSAGE = "unexpected status 500 Internal Server Error: fake upstream failure"
 SOURCE_URL = "https://example.org/fake-codex-source"  # only ever printed, never fetched
 APP_FILES = {

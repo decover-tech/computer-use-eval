@@ -318,3 +318,16 @@ def test_the_bound_covers_provider_side_prompt_tokens():
     bound = meter_mod.upper_bound("openrouter.chat", "x-ai/grok-test", body, price, 8000)
     billed = (1272 * price.input + 8925 * price.output) / 1e6  # what the live call was charged in tokens
     assert bound >= billed
+
+
+def test_a_correction_supersedes_an_entry_in_every_total(make):
+    m = make(day=1.0)
+    first = m.record_external(Cost(usd=0.12, basis="estimated", source="old formula"), purpose="system_run",
+                              provider="codex", model="gpt-6.2-sol")
+    second = m.correct(first, Cost(usd=0.23, basis="estimated", source="fixed formula"), "cache writes double-counted")
+    third = m.correct(second, Cost(usd=0.21, basis="estimated", source="fixed again"), "search price")
+    assert [e.entry_id for e in m.ledger.effective()] == [third]
+    assert sum(e.usd for e in m.ledger.effective()) == pytest.approx(0.21) and len(m.ledger.entries()) == 3
+    assert "correction: search price" in m.ledger.effective()[0].source
+    with pytest.raises(MeterError):
+        m.correct("missing", Cost(usd=1, basis="estimated", source="x"), "r")

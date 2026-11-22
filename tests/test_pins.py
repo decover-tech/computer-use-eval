@@ -6,7 +6,7 @@ import pytest
 
 from harness import pins as pinning
 from harness.adapters.mock import MockAdapter
-from harness.models import Pins, SystemManifest, load_task
+from harness.models import Pins, SystemManifest, load_system, load_task
 from harness.runner import find_rubric, run_live
 
 ROOT = pinning.Path(__file__).resolve().parents[1]
@@ -82,3 +82,14 @@ def test_local_backend_commit_reads_git_and_flags_uncommitted_changes(tmp_path):
     (tmp_path / "f.txt").write_text("2")
     assert pinning.local_backend_commit(tmp_path) == sha + "-dirty"
     assert pinning.local_backend_commit(tmp_path / "missing") == "unknown"
+
+
+@pytest.mark.parametrize("observed,expected", [
+    (["anthropic/claude-haiku-5.5", "anthropic/claude-opus-5.5", "openai/gpt-4.1-mini"], True),  # the live M2.2 runs
+    (["anthropic/claude-haiku-5.5", "openai/gpt-4.1-mini"], False),  # a slot left on Haiku: triage model only
+    (["anthropic/claude-opus-4.6", "anthropic/claude-haiku-5.5"], False),  # fact-check model as the writer
+    (["anthropic/claude-opus-5.5", "openai/gpt-6.2-astra"], False),  # a model nobody expects
+])
+def test_routing_against_the_real_decover_manifests(observed, expected):
+    for name in ("decover-computer-web", "decover-computer-desktop"):
+        assert pinning.routing_as_expected(observed, load_system(ROOT / f"systems/{name}.yaml")) is expected, name

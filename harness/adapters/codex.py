@@ -146,18 +146,22 @@ class CodexAdapter(Adapter):
 
     @staticmethod
     def _cost(system: SystemManifest, usage: dict) -> dict:
-        """Tokens of every turn.completed x the model's list price. Reasoning is part of output_tokens
-        (the documented example: 64 reasoning within 122 output tokens), as in OpenAI's usage."""
+        """Tokens of every turn.completed, plus each completed web search, x the model's list prices.
+
+        input_tokens includes the cached and the cache-written tokens (a live run: 60,329 = 37,110 cached
+        + 23,210 written + 9 fresh), so each part is priced once; reasoning is part of output_tokens (the
+        documented example: 64 reasoning within 122 output tokens), as in OpenAI's usage."""
         price = get_meter().prices.lookup("openai", system.model_routing)
         if price is None or "output_tokens" not in usage:
             return {"cost_basis": "unknown", "basis": f"codex usage {'missing' if price else 'unpriced model'}"}
         cached, written = int(usage.get("cached_input_tokens", 0)), int(usage.get("cache_write_input_tokens", 0))
-        fresh = max(0, int(usage.get("input_tokens", 0)) - cached)
+        fresh = max(0, int(usage.get("input_tokens", 0)) - cached - written)
+        searches = int(usage.get("web_searches", 0))
         usd = (fresh * price.input + cached * (price.cache_read if price.cache_read is not None else price.input)
                + written * (price.cache_write if price.cache_write is not None else price.input)
-               + int(usage["output_tokens"]) * price.output) / 1e6
+               + int(usage["output_tokens"]) * price.output) / 1e6 + searches * (price.web_search or 0.0)
         return {"cost_usd": round(usd, 4), "cost_basis": "estimated",
-                "basis": f"codex turn.completed usage x prices.yaml openai:{system.model_routing}"}
+                "basis": f"codex turn.completed usage + {searches} web searches x prices.yaml openai:{system.model_routing}"}
 
     @staticmethod
     def _parse_events(path: Path):
@@ -168,6 +172,8 @@ class CodexAdapter(Adapter):
             except ValueError:
                 continue
             events.append({"type": e.get("type") or (e.get("msg") or {}).get("type", "unknown")})
+            if e.get("type") == "item.completed" and (e.get("item") or {}).get("type") == "web_search":
+                usage["web_searches"] = usage.get("web_searches", 0) + 1
             for tok in json.dumps(e).replace("\\", "").split('"'):
                 if tok.startswith("http"):
                     host = urlparse(tok).netloc

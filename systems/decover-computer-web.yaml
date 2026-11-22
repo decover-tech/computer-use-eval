@@ -21,6 +21,7 @@ settings_expected:
   # pinned routing_as_expected: false and kept out of comparisons.
   models: [anthropic/claude-opus-5.5, anthropic/claude-haiku-5.5, anthropic/claude-opus-4.6,
            openai/gpt-4.1-mini, anthropic/claude-sonnet-4.6]
+  writer_models: [anthropic/claude-opus-5.5]   # must appear in every run: catches a slot left on a cheaper writer
 adapter_args:
   target: stage
   surface: web
