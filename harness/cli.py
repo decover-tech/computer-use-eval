@@ -216,9 +216,30 @@ def cmd_allocate(a):
 
 def cmd_systems(a):
     root, _, _ = paths(a)
+    if a.action == "preflight":
+        return _systems_preflight(a, root)
+    if a.action == "matrix":
+        from .capabilities import render
+        ids = a.systems.split(",") if a.systems else [load_system(p).id for p in sorted((root / "systems").glob("*.yaml"))
+                                                      if load_system(p).schema_version >= 3]
+        print(render(ids))
+        return
     for p in sorted((root / "systems").glob("*.yaml")):
         s = load_system(p)
         print(f"{s.id:22} {s.mode:8} verified={s.verified!s:5} model={s.model_routing} plan={s.tier_plan}")
+
+
+def _systems_preflight(a, root: Path) -> int:
+    """The adapter's checks for one system, and its capability-matrix row started if it has none."""
+    from .capabilities import load_row, save_row, start_row
+    s = get_system(root, a.system)
+    problems = ADAPTERS[s.adapter]().preflight(s) if s.mode == "adapter" else []
+    print("\n".join(f"- {p}" for p in problems) or "adapter checks: ready")
+    if load_row(s.id) is None:
+        reason = ("operator-run: the operator fills it from the dry run (CP1)" if s.mode == "operator"
+                  else "not yet checked: fill from a live run, the dry run or the M9 UI driver")
+        print(f"capability row started: {save_row(start_row(s.id, reason))}")
+    return 1 if problems else 0
 
 
 def cmd_preflight(a):
@@ -599,7 +620,9 @@ def main(argv=None):
     sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")
     sp = add("allocate", cmd_allocate, help="draw the held-out split with a recorded seed")
     sp.add_argument("--seed", type=int, required=True)
-    add("systems", cmd_systems)
+    sp = add("systems", cmd_systems, help="list systems; `systems preflight --system <id>`; `systems matrix`")
+    sp.add_argument("action", nargs="?", choices=["preflight", "matrix"]); sp.add_argument("--system")
+    sp.add_argument("--systems", help="matrix: comma-separated ids (default: every v2 system)")
     sp = add("preflight", cmd_preflight); sp.add_argument("--system", required=True); sp.add_argument("--live", action="store_true", help="browser adapter: open the page and check selectors")
     sp = add("browser-login", cmd_browser_login, help="sign in once in a visible browser and save the session"); sp.add_argument("--system", required=True)
     sp = add("run", cmd_run, help="run an adapter-driven system")

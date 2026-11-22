@@ -16,7 +16,7 @@ from typing import Callable
 from pydantic import ValidationError
 
 from .analysis import scoreboard as sb
-from .contracts import Budgets, Prices, Suite, Targets, load_model
+from .contracts import Budgets, CapabilityCatalog, Prices, Suite, Targets, load_model
 from .home import Home, home
 from .models import RunRecord, ScoreRecord, load_rubric, load_system, load_task
 from .runner import load_tasks
@@ -26,7 +26,8 @@ LEGACY_TASK_DIRS = ("tasks/catalog", "tasks/dev", "tasks/decover")
 V2_TASK_DIRS = ("tasks/suite-v1",)
 
 #: Config files and their schemas. A config file without a schema fails the check.
-CONFIG_SCHEMAS: dict[str, type] = {"budgets.yaml": Budgets, "prices.yaml": Prices, "targets.yaml": Targets}
+CONFIG_SCHEMAS: dict[str, type] = {"budgets.yaml": Budgets, "prices.yaml": Prices, "targets.yaml": Targets,
+                                   "ux_capabilities.yaml": CapabilityCatalog}
 
 #: Patterns .gitignore must contain: results, captures, sign-ins and tools never reach git.
 REQUIRED_IGNORES = ("runs/", "scores/", "judgments/", "reports/v2/", "operator/", ".venv/", ".tools/")

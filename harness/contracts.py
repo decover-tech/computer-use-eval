@@ -177,6 +177,43 @@ class UxRating(Strict):
     capabilities: dict[str, CapabilityCheck] = Field(default_factory=dict)
 
 
+class CatalogItem(Strict):
+    id: str
+    label: str
+
+
+class CapabilityCatalog(Strict):
+    """config/ux_capabilities.yaml: the preflight facts and the 12 UX capability checks."""
+    version: int = Field(ge=1)
+    facts: list[CatalogItem] = Field(min_length=1)
+    ux: list[CatalogItem] = Field(min_length=1)
+
+
+class Fact(Strict):
+    value: str
+    evidence: str = Field(min_length=1)
+
+
+class SystemCapabilities(Strict):
+    """One system's row of the capability matrix (``~/.cueval/data/matrix/<system>.yaml``). Every catalog
+    item is answered with evidence, or listed in ``unknown`` with the reason it is not known yet."""
+    system_id: str
+    checked_utc: datetime
+    checked_by: str
+    facts: dict[str, Fact] = Field(default_factory=dict)
+    ux: dict[str, CapabilityCheck] = Field(default_factory=dict)
+    unknown: dict[str, str] = Field(default_factory=dict)
+
+    @model_validator(mode="after")
+    def _reasons(self) -> "SystemCapabilities":
+        if any(not r.strip() for r in self.unknown.values()):
+            raise ValueError("every unknown item needs a reason")
+        overlap = set(self.unknown) & (set(self.facts) | set(self.ux))
+        if overlap:
+            raise ValueError(f"items both answered and unknown: {sorted(overlap)}")
+        return self
+
+
 # --- Gaps (section 8) -------------------------------------------------------------------
 
 GapType = Literal["skill", "harness", "connector", "ux", "eval_defect", "none"]

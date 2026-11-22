@@ -1,0 +1,26 @@
+# The capability matrix (decover-eval reference/SCORING.md section 9, SYSTEMS.md section 4). Every system
+# answers each item yes / no / n/a with evidence (a screenshot path, run id, test or doc); coverage is
+# yes / applicable. Preflight facts are measured per campaign; a system that cannot take a task's core
+# inputs at all is an access limitation for that slice, reported, not a scored zero.
+version: 1
+facts:
+  - {id: upload_max_mb, label: "Largest upload accepted (MB, measured)"}
+  - {id: file_inputs, label: "File types it takes as input"}
+  - {id: file_outputs, label: "File types it returns"}
+  - {id: live_web, label: "Searches and reads the live web"}
+  - {id: cancellation, label: "A run can be stopped and what was done is kept"}
+  - {id: source_export, label: "Sources can be exported with the answer"}
+  - {id: connectors, label: "Connectors available for the sandbox accounts"}
+ux:
+  - {id: plan_visible, label: "Shows its plan"}
+  - {id: live_progress, label: "Shows live progress"}
+  - {id: sources_clickable_during_run, label: "Sources clickable while the answer is still loading"}
+  - {id: queue_question, label: "Queue a second question while one runs"}
+  - {id: stop, label: "Stop a run"}
+  - {id: resume_after_stop, label: "Resume after stopping, without losing work"}
+  - {id: in_place_revision, label: "Revise a deliverable in place"}
+  - {id: artifact_preview, label: "Preview an artifact"}
+  - {id: artifact_edit_in_app, label: "Edit an artifact in the app"}
+  - {id: export_office_pdf, label: "Export to docx / pptx / xlsx / pdf"}
+  - {id: deploy_or_share_link, label: "Deploy or share a live link"}
+  - {id: connector_inline, label: "Connect a connector inline, mid-run"}
