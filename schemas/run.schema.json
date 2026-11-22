@@ -41,6 +41,61 @@
       "title": "ArtifactRecord",
       "type": "object"
     },
+    "Cost": {
+      "additionalProperties": false,
+      "description": "What one run or call cost, and how we know (CONTRACTS.md section 5.2).",
+      "properties": {
+        "usd": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Usd"
+        },
+        "basis": {
+          "enum": [
+            "measured",
+            "estimated",
+            "credits",
+            "unknown"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "tokens": {
+          "$ref": "#/$defs/TokenCounts"
+        },
+        "credits": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credits"
+        }
+      },
+      "required": [
+        "basis",
+        "source"
+      ],
+      "title": "Cost",
+      "type": "object"
+    },
     "Intervention": {
       "additionalProperties": false,
       "properties": {
@@ -75,6 +130,215 @@
         "kind"
       ],
       "title": "Intervention",
+      "type": "object"
+    },
+    "Pins": {
+      "additionalProperties": false,
+      "description": "Versions in force for one run (CONTRACTS.md section 5.1). Unknown or not applicable stays None.",
+      "properties": {
+        "origin": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Origin"
+        },
+        "backend_commit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Backend Commit"
+        },
+        "skills_catalog_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Skills Catalog Version"
+        },
+        "computer_skills_catalogue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Computer Skills Catalogue"
+        },
+        "index_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Index Type"
+        },
+        "effort": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effort"
+        },
+        "effort_observed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effort Observed"
+        },
+        "skill_used": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Skill Used"
+        },
+        "client_features": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Client Features",
+          "type": "array"
+        },
+        "model_routing": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Model Routing",
+          "type": "array"
+        },
+        "routing_as_expected": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Routing As Expected"
+        },
+        "adapter_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Adapter Version"
+        },
+        "app_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "App Version"
+        },
+        "cli_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cli Version"
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Plan"
+        }
+      },
+      "title": "Pins",
+      "type": "object"
+    },
+    "TokenCounts": {
+      "additionalProperties": false,
+      "properties": {
+        "input": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Input",
+          "type": "integer"
+        },
+        "output": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Output",
+          "type": "integer"
+        },
+        "cached": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Cached",
+          "type": "integer"
+        },
+        "reasoning": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Reasoning",
+          "type": "integer"
+        }
+      },
+      "title": "TokenCounts",
       "type": "object"
     }
   },
@@ -247,6 +511,123 @@
       ],
       "default": null,
       "title": "Replaces"
+    },
+    "schema_version": {
+      "default": 1,
+      "description": "1 = legacy record, 3 = eval v2 record; readers accept 1-3",
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "campaign_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Campaign Id"
+    },
+    "block_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Block Id"
+    },
+    "target": {
+      "anyOf": [
+        {
+          "enum": [
+            "local",
+            "stage",
+            "prod",
+            "vendor"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target"
+    },
+    "profile": {
+      "anyOf": [
+        {
+          "enum": [
+            "lean",
+            "standard"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Profile"
+    },
+    "pins": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Pins"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "settings_observed": {
+      "additionalProperties": true,
+      "title": "Settings Observed",
+      "type": "object"
+    },
+    "cost": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Cost"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "ux_ref": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ux Ref"
+    },
+    "trace_ref": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Trace Ref"
     }
   },
   "required": [

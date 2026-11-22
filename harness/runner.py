@@ -86,7 +86,8 @@ def finalize(task: Task, system: SystemManifest, tier: str, repeat: int, raw: Ra
 
     rec = RunRecord(
         run_id=run_id, blind_id=secrets.token_hex(6), task_id=task.id, system_id=system.id,
-        task_hash=sha256_json(task.model_dump(mode="json")), system_hash=sha256_json(system.model_dump(mode="json")),
+        task_hash=sha256_json(task.model_dump(mode="json", exclude=task.v3_defaults())),
+        system_hash=sha256_json(system.model_dump(mode="json", exclude=system.v3_defaults())),
         repeat=repeat, tier=tier, condition_id=condition_id, cap_min=cap_min,
         submit_utc=iso(raw.submit_utc), deadline_utc=iso(deadline), end_utc=iso(raw.end_utc),
         setup_seconds=raw.setup_seconds, terminal_state=state, terminal_reason=reason,
@@ -97,7 +98,7 @@ def finalize(task: Task, system: SystemManifest, tier: str, repeat: int, raw: Ra
     )
     if state == "evaluator_invalid":
         rec.invalidation_reason = reason or "evaluator failure (evidence required)"
-    text = rec.model_dump_json(indent=2)
+    text = rec.model_dump_json(indent=2, exclude=rec.v3_defaults())
     (run_dir / "run.json").write_text(text)
     (run_dir / "bundle" / "run.json").write_text(text)
     return rec

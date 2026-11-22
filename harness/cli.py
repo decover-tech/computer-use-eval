@@ -49,6 +49,12 @@ def cmd_paths(a):
         print(f"{name:<14} {path}  [{state}]")
 
 
+def cmd_contracts(a):
+    """Schemas, layout, ignore rules, staged files and the legacy golden check (quality gate)."""
+    from .contracts_check import run_all
+    return 0 if run_all(a.only.split(",") if a.only else None) else 1
+
+
 def get_system(root: Path, sid: str):
     p = root / "systems" / f"{sid}.yaml"
     if not p.exists():
@@ -442,6 +448,8 @@ def main(argv=None):
         return sp
 
     add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
+    sp = add("contracts", cmd_contracts, help="check contracts, layout and safety rules (quality gate)")
+    sp.add_argument("action", choices=["check"]); sp.add_argument("--only", help="comma-separated check names")
     add("catalog", cmd_catalog, help="generate draft task manifests from DESIGN.md")
     sp = add("status", cmd_status, help="admission gates per task")
     sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")

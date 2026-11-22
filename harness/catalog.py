@@ -224,6 +224,7 @@ def generate(design_md: Path, out_dir: Path, include_pi: bool = True) -> list[Ta
     if include_pi:
         tasks += [make_task(r, track="pi") for r in parse_pi(design_md)]
     for t in tasks:
-        dump_yaml(t.model_dump(exclude_none=False, mode="json"), out_dir / f"{t.id}.yaml")
-        dump_yaml(make_rubric(t).model_dump(mode="json"), out_dir / f"{t.id}.rubric.yaml")
+        dump_yaml(t.model_dump(exclude_none=False, mode="json", exclude=t.v3_defaults()), out_dir / f"{t.id}.yaml")
+        rubric = make_rubric(t)
+        dump_yaml(rubric.model_dump(mode="json", exclude=rubric.v3_defaults()), out_dir / f"{t.id}.rubric.yaml")
     return tasks
