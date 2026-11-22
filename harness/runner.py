@@ -103,7 +103,11 @@ def finalize(task: Task, system: SystemManifest, tier: str, repeat: int, raw: Ra
     if pinning.is_v2(task, system):
         rec.schema_version, rec.target = 3, system.target
         rec.pins = pinning.complete(raw.pins, system)
+        rec.settings_observed = dict(raw.settings_observed)
         (run_dir / "bundle" / "pins.json").write_text(rec.pins.model_dump_json(indent=2))
+        if raw.ux is not None:
+            (run_dir / "bundle" / "ux.json").write_text(raw.ux.model_dump_json(indent=2))
+            rec.ux_ref = "bundle/ux.json"
     text = rec.model_dump_json(indent=2, exclude=rec.v3_defaults())
     (run_dir / "run.json").write_text(text)
     (run_dir / "bundle" / "run.json").write_text(text)

@@ -1,37 +1,27 @@
+# Perplexity Computer on the plan that includes Computer: run by a person from an operator pack
+# (decision D-05; decover-eval PLAN section 3.1). Converted to a v2 manifest 2026-11-23 (M2.7); it had
+# no stored runs. The earlier Playwright configuration (all selectors unset) stays in git history; an
+# agent driver for this app is refused unless vendors/permissions.yaml records written permission.
+# The official Computer MCP server is probed separately as perplexity-computer-mcp (M2.5b).
 id: perplexity-computer
 display_name: Perplexity Computer
-surface: Perplexity Computer in its supported UI
-mode: adapter
-adapter: browser
-build_version: unknown
-model_routing: unknown        # record the mode/model the UI shows; preflight fails while unknown
-tier_plan: unknown
-model_family: []              # set once routing is known; unknown means no judge family is excluded
+surface: Perplexity Computer in the Perplexity app
+mode: operator
+adapter: operator
+schema_version: 3
+label: App (operator)
+target: vendor
+surface_kind: app
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+build_version: unknown        # the operator records the app version on every run
+model_routing: unknown        # multi-model routing; the operator records the mode/model shown
+tier_plan: Perplexity Max (the plan with Computer; verify at purchase)
+model_family: []              # routes between families: judges' sensitivity rule (LC-13)
 tools: []
-permissions: "dedicated eval account; personal memory off; private connectors off"
-budget_usd_per_run: null
+permissions: "dedicated eval account; memory off; no personal connectors"
+settings_expected: {plan: Perplexity Max, mode: Computer, memory: off, connectors: none}
+budget_usd_per_run: null      # subscription credits, not metered
+adapter_version: "2.0.0"
 verified: false
-verification_evidence: ""     # Phase 0: tier, file handling, downloads, stop behavior, and that scripted use is permitted by the vendor
-notes: |
-  Browser-driven (Playwright). Every SET_ value below must be filled by inspecting the live UI, then
-  `cueval preflight --system perplexity-computer --live` reports selectors that match nothing.
-  Sign in once with `cueval browser-login --system perplexity-computer` (a person completes MFA).
-  Fallback: operator-run with `cueval operator-pack`, which still works for this system.
-adapter_args:
-  browser:
-    start_url: SET_ME
-    headless: false
-    storage_state: ~/.cueval/auth/perplexity-computer.json   # outside the repo
-    selectors:
-      prompt_input: SET_ME
-      submit: SET_ME
-      final_message: SET_ME
-      busy: SET_ME
-      stop: SET_ME
-      file_input: SET_ME
-      new_session: SET_ME
-      sources_toggle: SET_ME
-      sources_panel: SET_ME
-      download_links: []
-    limit_patterns: []
-    error_patterns: []
+verification_evidence: "M2.7: one operator dry run from a pack, imported (CP1)"

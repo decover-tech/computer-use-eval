@@ -131,6 +131,41 @@ def cmd_targets(a):
         return 1
 
 
+def cmd_operator(a):
+    """Operator v2: packs for apps a person runs, their import, and the six qualification packs."""
+    import yaml as _yaml
+    from . import operator_pack as op
+    root, cust, dirs = paths(a)
+    out_base = home().data / "operator"
+    try:
+        if a.action == "qualify":
+            system = get_system(root, a.system)
+            packs = op.make_qualification(system, out_base / "qualify" / system.id)
+            print(f"{len(packs)} practice packs -> {packs[0].parent}")
+        elif a.action == "pack":
+            tasks = load_tasks(dirs + [root / "tasks/suite-v1"])
+            task, system = tasks[a.task], get_system(root, a.system)
+            tier = a.tier or task.run.eligible_tiers[-1]
+            pack = op.make_pack(task, system, out_base / (a.campaign or "adhoc"), tasks_dir=root / "tasks", tier=tier,
+                                repeat=a.repeat, campaign_id=a.campaign)
+            print(f"operator pack -> {pack}")
+        elif a.action == "import":
+            pack = Path(a.pack)
+            run = _yaml.safe_load((pack / "RUN.yaml").read_text())
+            practice = {t.id: t for t in op.practice_tasks()}
+            task = practice.get(run["task_id"]) or load_tasks(dirs + [root / "tasks/suite-v1"])[run["task_id"]]
+            system = get_system(root, run["system_id"])
+            raw = op.import_pack(pack, task, system)
+            rec = finalize(task, system, run["tier"], int(run.get("repeat", 1)), raw, home().data / "runs")
+            print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} "
+                  f"artifacts={len(rec.artifacts)} deviations={len(rec.deviations)}")
+    except op.OperatorError as e:
+        print("not imported; fix these and run it again:" if a.action == "import" else "no pack made:")
+        for problem in e.problems:
+            print(f"  - {problem}")
+        return 1
+
+
 def get_system(root: Path, sid: str):
     p = root / "systems" / f"{sid}.yaml"
     if not p.exists():
@@ -545,6 +580,10 @@ def main(argv=None):
     add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
     sp = add("contracts", cmd_contracts, help="check contracts, layout and safety rules (quality gate)")
     sp.add_argument("action", choices=["check"]); sp.add_argument("--only", help="comma-separated check names")
+    sp = add("operator", cmd_operator, help="operator v2: pack, import, qualify (apps a person runs)")
+    sp.add_argument("action", choices=["pack", "import", "qualify"]); sp.add_argument("pack", nargs="?", help="import: the pack folder")
+    sp.add_argument("--task"); sp.add_argument("--system"); sp.add_argument("--tier"); sp.add_argument("--repeat", type=int, default=1)
+    sp.add_argument("--campaign")
     sp = add("decover", cmd_decover, help="sign in to a remote Decover target (a person approves in the browser)")
     sp.add_argument("action", choices=["login"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
     sp = add("targets", cmd_targets, help="read-only check of a Decover target: account, skills version, Computer features")

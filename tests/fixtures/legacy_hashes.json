@@ -1,4 +1,8 @@
 {
+ "_changed_after_branch_point": {
+  "systems/claude-cowork.yaml": "M2.7: converted to a v2 operator manifest (no stored runs used it)",
+  "systems/perplexity-computer.yaml": "M2.7: converted to a v2 operator manifest; the unverified Playwright config left (no stored runs used it)"
+ },
  "_source": "branch point 1476495 harness (git archive), sha256_json(model_dump(mode=\"json\"))",
  "rubrics": {
   "tasks/catalog/C1.rubric.yaml": "088173f63b101e954f590dae5dcb82c24b5824e4342f03def51dabd2c5d396b8",
@@ -111,7 +115,7 @@
   "tasks/decover/DC-WHIPLASH.rubric.yaml": "e04fb60a221cd92341ebc34a97cc8483673927b64d95e5a2f13d667a2904dbf0"
  },
  "systems": {
-  "systems/claude-cowork.yaml": "4eecce00ed156bef79016d256de18989ec564a77b60a80cdd0ac8a61a345ce00",
+  "systems/claude-cowork.yaml": "4e492a6133c33bd4f51257d807193a8debe1c02e67869c978dfae4ebb8c60773",
   "systems/claude-opus-api.yaml": "d818d298596518c8635e466d7538620ad46ec9e833f7685c324ca76b4ad1ce7d",
   "systems/codex.yaml": "2d05c5350290673533c2a5ff49325c29c3724333ee3afcd77902599a728b7f8a",
   "systems/decover-computer-local-cheap.yaml": "589d089fa6f7f85fee4927c549d610f11301d778cbd0e4843cc91c750c96c40e",
@@ -122,7 +126,7 @@
   "systems/gpt-api.yaml": "369a878030db491339e0de47463fdf6ed367f40a0f745f4b0d81c3a0bfc93ea0",
   "systems/mock.yaml": "2ead2b08fd209b7a7e72a42fec90cc89eeb102963b07cd705397f9fa1a288545",
   "systems/perplexity-api.yaml": "e591faad3d5ae6c7f0a252a252dda3d4d3ed0e8d9eda3fb27fbc79b69e502022",
-  "systems/perplexity-computer.yaml": "efce26b37fc603df0ac8e1f9786cfccbb0d0b28618e7927f34b8fe1db7ca37ad"
+  "systems/perplexity-computer.yaml": "4b18129ac91453553ac671be46dd46291fc52b34189fd325b82cc61e0bad5111"
  },
  "tasks": {
   "tasks/catalog/C1.yaml": "959cc359eb9aa6e1cc2a0b42138136e5b943315bec40e4eb86b5f8ac35c9dcdd",

@@ -1,22 +1,26 @@
+# Claude desktop app, Cowork, on the Max plan: run by a person from an operator pack (decision D-05;
+# decover-eval PLAN section 3.1, reference/SYSTEMS.md section 2). Converted to a v2 manifest 2026-11-23
+# (M2.7); it had no stored runs. DESIGN.md section 4 names Cowork as the Claude surface and forbids
+# silently substituting Claude Code or claude.ai Research.
 id: claude-cowork
 display_name: Claude (Cowork)
-surface: Claude Cowork desktop
+surface: Claude desktop app, Cowork
 mode: operator
 adapter: operator
-build_version: unknown
-model_routing: unknown
-tier_plan: unknown
+schema_version: 3
+label: App (operator)
+target: vendor
+surface_kind: app
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+build_version: unknown        # the operator records the app version on every run
+model_routing: unknown        # the operator records the model the app shows
+tier_plan: Claude Max
 model_family: [anthropic]
-tools: []                     # record shipped tools/skills; add none
-permissions: "personal memory off; private connectors off"
-budget_usd_per_run: null
+tools: []
+permissions: "dedicated eval account; personal memory off; custom instructions empty; personal connectors off"
+settings_expected: {plan: Claude Max, surface: Cowork, memory: off, connectors: none}
+budget_usd_per_run: null      # subscription, not metered
+adapter_version: "2.0.0"
 verified: false
-verification_evidence: ""     # Phase 0: web research, file inputs/outputs, session reset, deadline capture. Do not substitute Claude Code or claude.ai Research.
-notes: |
-  Operator-run by decision (2026-10-28). DESIGN.md section 4 names Cowork as the Claude surface and
-  forbids silently substituting Claude Code or claude.ai Research, so there is no `claude -p` adapter.
-  Phase 0 checks before any scored run: web research works, supplied files upload, produced files
-  download, a fresh session resets cleanly, sources shown only in the UI can be captured at the cutoff,
-  cancellation works. Record the plan, app version and model shown in the UI in verification_evidence.
-  A Claude Code system, if ever wanted, must be a separate system id labeled as a different configuration.
-  See `cueval operator-pack`.
+verification_evidence: "M2.7: one operator dry run from a pack, imported (CP1)"

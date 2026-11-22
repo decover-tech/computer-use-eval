@@ -3,8 +3,12 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
+from typing import TYPE_CHECKING, Any
 
 from ..models import Intervention, Pins, SystemManifest, Task
+
+if TYPE_CHECKING:
+    from ..contracts import UxTelemetry
 
 
 @dataclass
@@ -25,6 +29,8 @@ class RawResult:
     deviations: list[str] = field(default_factory=list)
     operator: str | None = None
     pins: Pins | None = None  # what was in force for the run, as the adapter observed it (eval v2)
+    settings_observed: dict[str, Any] = field(default_factory=dict)  # what the product showed (eval v2)
+    ux: "UxTelemetry | None" = None  # timings for ux.json (eval v2)
 
 
 class Adapter:
