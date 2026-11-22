@@ -252,8 +252,9 @@ def _git(repo: Path, *args: str) -> None:
 def test_staged_check_blocks_results_and_secrets(tmp_path):
     _git(tmp_path, "init", "-q")
     (tmp_path / "ok.py").write_text("x = 1\n")
-    _git(tmp_path, "add", "ok.py")
-    assert cc.check_staged(tmp_path)[0]
+    (tmp_path / "a brief with spaces.docx").write_text("fine")
+    _git(tmp_path, "add", "ok.py", "a brief with spaces.docx")
+    assert cc.check_staged(tmp_path) == (True, ["staged: 2 files, clean"])
     (tmp_path / "runs").mkdir()
     (tmp_path / "runs" / "r.json").write_text("{}")
     (tmp_path / "leak.py").write_text("k = '" + "sk-or-v1-" + "c" * 40 + "'\n")

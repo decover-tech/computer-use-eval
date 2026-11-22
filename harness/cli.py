@@ -90,6 +90,45 @@ def cmd_custodian(a):
         return 2
 
 
+def cmd_decover(a):
+    """Device login to a remote Decover target: a person approves the code in the browser."""
+    from .targets import AuthError, RemoteAuth, get_target
+    try:
+        cfg = get_target(a.target)
+        if cfg.auth != "device_login":
+            print(f"{a.target} uses the local dev identity: nothing to sign in")
+            return 0
+        auth = RemoteAuth(a.target, cfg)
+        who = auth.login(lambda code, url: print(f"Open {url} in a browser signed in as the eval account and approve "
+                                                 f"code {code}. Waiting up to 10 minutes.", flush=True))
+        print(f"signed in to {a.target} as {who.get('email')} (org {who.get('org_id')}); tokens in {auth.store.path} (mode 600)")
+    except AuthError as e:
+        print(f"sign-in failed: {e}")
+        return 1
+
+
+def cmd_targets(a):
+    """Read-only facts about a target: who the eval is signed in as, skills version, Computer capabilities."""
+    from .adapters.decover_api import Session
+    from .targets import WEB_FEATURES, AuthError, RemoteAuth, check, get_target
+    try:
+        cfg = get_target(a.target)
+        if cfg.auth == "dev_identity":
+            s = Session(cfg.origin)
+            s.sign_in()
+            skills = s.call("GET", f"{s.origin}/master/api/v1/skills")
+            boot = s.call("GET", "/bootstrap?protocol=1&features=" + ",".join(WEB_FEATURES))
+            facts = {"target": a.target, "origin": cfg.origin, "account": "dev identity (local only)",
+                     "skills_version": skills.get("version"), "skills_offered": len(skills.get("skills", [])),
+                     "computer_capabilities": boot.get("capabilities"), "computer_skills": boot.get("skills")}
+        else:
+            facts = check(a.target, RemoteAuth(a.target, cfg))
+        print(json.dumps(facts, indent=1, default=str))
+    except (AuthError, RuntimeError, OSError) as e:
+        print(f"check failed: {e}")
+        return 1
+
+
 def get_system(root: Path, sid: str):
     p = root / "systems" / f"{sid}.yaml"
     if not p.exists():
@@ -504,6 +543,10 @@ def main(argv=None):
     add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
     sp = add("contracts", cmd_contracts, help="check contracts, layout and safety rules (quality gate)")
     sp.add_argument("action", choices=["check"]); sp.add_argument("--only", help="comma-separated check names")
+    sp = add("decover", cmd_decover, help="sign in to a remote Decover target (a person approves in the browser)")
+    sp.add_argument("action", choices=["login"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
+    sp = add("targets", cmd_targets, help="read-only check of a Decover target: account, skills version, Computer features")
+    sp.add_argument("action", choices=["check"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
     sp = add("custodian", cmd_custodian, help="held-out custody (custodian role only)")
     sp.add_argument("action", choices=["keygen", "init", "seal", "verify", "counts"])
     sp.add_argument("--out", help="keygen: where to write the passphrase-protected identity")

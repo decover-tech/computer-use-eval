@@ -60,6 +60,7 @@ NETWORK_ALLOWED = {
     "harness/adapters/decover_api.py": "the Decover product API (its spend is recorded as an external cost)",
     "harness/citation_support.py": "re-fetches cited pages",
     "harness/sources.py": "resolves cited URLs and DOIs",
+    "harness/targets.py": "Decover device sign-in and read-only target checks",
 }
 NETWORK_MODULES = ("urllib.request", "http.client", "socket", "httpx", "requests", "aiohttp", "websockets")
 #: Browser automation can reach any site, including competitor apps (vendor terms): listed modules only.
@@ -181,8 +182,9 @@ def scan_secrets(text: str) -> list[str]:
 
 
 def check_staged(repo: Path = REPO) -> Result:
-    out = subprocess.run(["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR"], cwd=repo,
-                         capture_output=True, text=True, check=True).stdout.split()
+    # NUL-separated: file names may contain spaces (exported artifacts often do).
+    out = [p for p in subprocess.run(["git", "diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR"], cwd=repo,
+                                     capture_output=True, text=True, check=True).stdout.split("\0") if p]
     problems = [f"forbidden path staged: {p}" for p in out if FORBIDDEN_STAGED.search(p)]
     for p in out:
         blob = subprocess.run(["git", "show", f":{p}"], cwd=repo, capture_output=True, check=True).stdout

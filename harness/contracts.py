@@ -445,6 +445,7 @@ class TargetConfig(Strict):
     auth: Literal["dev_identity", "device_login"]
     org: Optional[str] = None
     matters: dict[str, str] = Field(default_factory=dict)  # bundle name (and "web") -> matter id
+    index_type: Optional[str] = None  # the search index the target runs (pinned on every run)
     enabled: bool = True
 
     @model_validator(mode="after")
