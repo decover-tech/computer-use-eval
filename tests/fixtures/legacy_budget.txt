@@ -1,0 +1,6 @@
+Pilot at 30 minutes        88 runs   44.00 h
+Pilot at 10 minutes        88 runs   14.67 h
+Held-out campaign         264 runs  132.00 h
+Core total                440 runs  190.67 h
+Smoke pass 2.75 h/system, Standard pass 3.67 h/system
+Not included: memory screen, judging, evaluator-invalid replacements, extra robustness conditions, PI extension, operator and expert time

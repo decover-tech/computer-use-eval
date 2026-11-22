@@ -22,6 +22,7 @@ from .analysis.aggregate import load_rows
 from .budget import core_budget
 from .extract import extract_text, normalized_view
 from .home import describe as describe_home, home
+from .meter import BudgetExceeded
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
 from .runner import find_rubric, finalize, load_tasks, run_live
@@ -271,6 +272,8 @@ def cmd_run_batch(a):
                                allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
                 mins = (parse_iso(rec.end_utc) - parse_iso(rec.submit_utc)).total_seconds() / 60
                 print(f"{rec.run_id}  {rec.terminal_state}  {mins:.1f} min  artifacts={len(rec.artifacts)}", flush=True)
+            except BudgetExceeded:
+                raise
             except Exception as e:
                 print(f"{tid}: not run ({type(e).__name__}: {str(e)[:200]})", flush=True)
 
@@ -402,6 +405,23 @@ def cmd_tier_corr(a):
 
 
 def cmd_budget(a):
+    if a.action == "status":
+        from .meter import get_meter
+        print(get_meter().status(a.by))
+        return
+    if a.action == "selftest":
+        import json as _json
+        from . import budget_selftest
+        from .meter import get_meter
+        meter = get_meter()
+        p = budget_selftest.plan(meter, a.model, a.cap)
+        print(f"selftest: {budget_selftest.THREADS} threads on openrouter:{a.model} under a ${a.cap:.2f} campaign cap; "
+              f"upper bound ${p['bound']:.4f} per call; spends up to ${a.cap:.2f} (real money, real ledger)")
+        if a.dry_run:
+            return
+        result = budget_selftest.run(meter, a.model, a.cap)
+        print(_json.dumps(result, indent=1))
+        return 0 if result["passed"] else 1
     b = core_budget(a.systems, a.repeats)
     for r in b["rows"]:
         print(f"{r['stage']:24} {r['runs']:4} runs {r['agent_hours']:7.2f} h")
@@ -493,7 +513,13 @@ def main(argv=None):
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
     sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")
     add("tier-correlation", cmd_tier_corr, help="10 vs 30 minute rank correlation gate")
-    sp = add("budget", cmd_budget); sp.add_argument("--systems", type=int, default=4); sp.add_argument("--repeats", type=int, default=3)
+    sp = add("budget", cmd_budget, help="run-count budget (DESIGN section 9); `budget status`: spend against the caps")
+    sp.add_argument("action", nargs="?", choices=["status", "selftest"]); sp.add_argument("--by", default="system",
+                    choices=["system", "phase", "month", "purpose", "key", "model", "campaign"])
+    sp.add_argument("--systems", type=int, default=4); sp.add_argument("--repeats", type=int, default=3)
+    sp.add_argument("--cap", type=float, default=1.0, help="selftest: campaign cap in USD")
+    sp.add_argument("--model", default="x-ai/grok-4.7", help="selftest: an OpenRouter model listed in config/prices.yaml")
+    sp.add_argument("--dry-run", action="store_true")
     add("schemas", cmd_schemas, help="export JSON Schema for the four contracts")
     sp = add("plan", cmd_plan, help="randomized paired run blocks")
     sp.add_argument("--systems", default="codex,claude-cowork,perplexity-computer,decover-computer"); sp.add_argument("--tasks"); sp.add_argument("--split", default="dev")

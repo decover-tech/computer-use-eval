@@ -1,0 +1,43 @@
+# Model prices for the meter (harness/meter.py). USD per million tokens; web_search per call.
+# A call to a model not listed here is refused: its cost could not be bounded before sending.
+# OpenRouter responses carry their own cost (basis: measured); these rates give the pre-call
+# upper bound, and the cost of direct-API calls (basis: estimated).
+checked: "2026-11-23"
+providers:
+  openrouter:
+    source: "https://openrouter.ai/api/v1/models (public listing, fetched 2026-11-23)"
+    models:
+      x-ai/grok-4.7: {input: 2.0, output: 6.0, cache_read: 0.5, web_search: 0.005}
+      google/gemini-3.1-pro-preview: {input: 2.0, output: 12.0, cache_read: 0.2, cache_write: 0.375, web_search: 0.014}
+      google/gemini-4-argon: {input: 2.0, output: 10.0, cache_read: 0.1, cache_write: 0.1875, web_search: 0.014}
+      google/gemini-4-carbon: {input: 2.0, output: 10.0, cache_read: 0.1, cache_write: 0.1875, web_search: 0.014}
+      google/gemini-4-hydrogen: {input: 1.5, output: 7.5, cache_read: 0.075, cache_write: 0.0833, web_search: 0.014}
+      anthropic/claude-opus-5.5: {input: 4.0, output: 20.0, cache_read: 0.2, cache_write: 5.0, web_search: 0.01}
+      anthropic/claude-sonnet-5.5: {input: 2.0, output: 10.0, cache_read: 0.1, cache_write: 2.5, web_search: 0.01}
+      anthropic/claude-haiku-5.5: {input: 0.1, output: 0.5, cache_read: 0.01, cache_write: 0.125, web_search: 0.01}
+      anthropic/claude-opus-4.6: {input: 5.0, output: 25.0, cache_read: 0.5, cache_write: 6.25, web_search: 0.01}
+      anthropic/claude-fable-5.2: {input: 8.0, output: 40.0, cache_read: 0.2, cache_write: 10.0, web_search: 0.01}
+      openai/gpt-4.1-mini: {input: 0.4, output: 1.6, cache_read: 0.1, web_search: 0.01}
+      openai/gpt-5.6-sol: {input: 4.0, output: 20.0, cache_read: 0.4, cache_write: 5.0, web_search: 0.01}
+      openai/gpt-6.2-sol: {input: 2.0, output: 10.0, cache_read: 0.1, cache_write: 2.5, web_search: 0.01}
+      openai/gpt-6.2-astra: {input: 8.0, output: 40.0, cache_read: 0.4, cache_write: 10.0, web_search: 0.01}
+      perplexity/sonar-deep-research: {input: 2.0, output: 8.0, web_search: 0.005}
+      mistralai/mistral-large-4-0: {input: 0.7, output: 2.1, cache_read: 0.07}
+      deepseek/deepseek-v4.1-flash-1017: {input: 0.15, output: 0.6, cache_read: 0.003}
+  anthropic:
+    source: "OpenRouter's pass-through of Anthropic list prices (fetched 2026-11-23); verify on the vendor's pricing page when M2.6 re-pins"
+    models:
+      claude-opus-5-5: {input: 4.0, output: 20.0, cache_read: 0.2, cache_write: 5.0, web_search: 0.01}
+      claude-fable-5-2: {input: 8.0, output: 40.0, cache_read: 0.2, cache_write: 10.0, web_search: 0.01}
+  openai:
+    source: "OpenRouter's pass-through of OpenAI list prices (fetched 2026-11-23); verify on the vendor's pricing page when M2.6 re-pins"
+    models:
+      gpt-5.6-sol: {input: 4.0, output: 20.0, cache_read: 0.4, web_search: 0.01}
+      gpt-6.2-astra: {input: 8.0, output: 40.0, cache_read: 0.4, web_search: 0.01}
+      gpt-6.2-sol: {input: 2.0, output: 10.0, cache_read: 0.1, web_search: 0.01}
+  google:
+    source: "OpenRouter's pass-through of Google list prices (fetched 2026-11-23); verify on the vendor's pricing page when M4.3 picks the judge"
+    models:
+      gemini-3.1-pro-preview: {input: 2.0, output: 12.0, cache_read: 0.2}
+external:
+  parallel_search: 0.005  # Decover web search (Parallel), USD per search, upper end of $0.001-0.005

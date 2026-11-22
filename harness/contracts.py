@@ -361,9 +361,14 @@ class BudgetProfile(Strict):
     judging_per_output: float = Field(gt=0)
 
 
+Phase = Literal["phase1", "phase2", "monthly"]
+
+
 class Budgets(Strict):
     profiles: dict[Profile, BudgetProfile]
     default_profile: Profile = "lean"
+    #: phase1/phase2: the phase cap applies; monthly (after Phase 2): the month cap applies.
+    current_phase: Phase = "phase1"
     scale_down_order: list[ScaleDown] = Field(default_factory=list)
     never_drop: list[NeverDrop] = Field(default_factory=list)
     key_week: dict[str, float] = Field(default_factory=dict)  # weekly cap per shared API key (USD)
@@ -386,7 +391,7 @@ class LedgerEntry(Strict):
     utc: datetime
     entry_id: str
     campaign_id: Optional[str] = None
-    phase: Literal["phase1", "phase2", "monthly"]
+    phase: Phase
     profile: Profile
     purpose: Purpose
     system_id: Optional[str] = None
@@ -398,7 +403,36 @@ class LedgerEntry(Strict):
     tokens_cached: int = Field(0, ge=0)
     usd: float = Field(ge=0)
     basis: CostBasis
+    source: str = ""  # how usd was obtained, e.g. "openrouter usage.cost"
+    credits: Optional[float] = Field(None, ge=0)  # basis "credits": the vendor's own units
+    hold_id: Optional[str] = None  # the run budget this spend belongs to
     request_hash: str = ""
+
+
+# --- Prices (config/prices.yaml) -----------------------------------------------------------
+
+class ModelPrice(Strict):
+    """USD per million tokens, and per call for web search. Unlisted rates are not charged."""
+    input: float = Field(ge=0)
+    output: float = Field(ge=0)
+    cache_read: Optional[float] = Field(None, ge=0)
+    cache_write: Optional[float] = Field(None, ge=0)
+    web_search: Optional[float] = Field(None, ge=0)
+
+
+class ProviderPrices(Strict):
+    source: str  # where and when the prices were read
+    models: dict[str, ModelPrice]
+
+
+class Prices(Strict):
+    checked: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+    providers: dict[str, ProviderPrices]
+    external: dict[str, float] = Field(default_factory=dict)  # e.g. parallel_search: USD per search
+
+    def lookup(self, provider: str, model: str) -> Optional[ModelPrice]:
+        p = self.providers.get(provider)
+        return p.models.get(model) if p else None
 
 
 # --- Targets (section 11) ---------------------------------------------------------------

@@ -28,6 +28,16 @@ class RawResult:
 
 class Adapter:
     name = "base"
+    #: The per-run cap that governs this adapter's spend (a key of budgets.yaml ``per_run``);
+    #: None for adapters that spend no metered money (operator, browser, mock).
+    spend: str | None = None
+    #: True when the money is spent outside the meter's transport (inside Decover, by the Codex
+    #: CLI): the run's own usage report is recorded as an external cost after the run.
+    external_cost: bool = False
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        """The shared API key this system's runs are paid with, for the weekly per-key cap."""
+        return None
 
     def preflight(self, system: SystemManifest) -> list[str]:
         """Return a list of problems. Empty means ready."""

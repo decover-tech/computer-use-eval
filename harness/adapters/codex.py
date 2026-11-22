@@ -24,6 +24,11 @@ from .base import Adapter, RawResult
 
 class CodexAdapter(Adapter):
     name = "codex"
+    spend = "codex"
+    external_cost = True
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        return "OPENAI_API_KEY"
 
     def preflight(self, system: SystemManifest) -> list[str]:
         problems = []

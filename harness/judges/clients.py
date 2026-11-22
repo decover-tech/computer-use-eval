@@ -1,29 +1,27 @@
-"""Judge clients over each vendor's REST API (stdlib only). Keys come from environment variables."""
+"""Judge clients over each vendor's REST API. Every call goes through the meter (harness/meter.py),
+which prices it, enforces the budget caps and records it; keys come from environment variables."""
 from __future__ import annotations
 
 import base64
 import json
 import os
 import re
-import urllib.error
-import urllib.request
 from dataclasses import dataclass, field
 from typing import Any
+
+from ..meter import MeterError, ProviderError, get_meter
 
 
 class JudgeError(RuntimeError):
     pass
 
 
-def _post(url: str, headers: dict, body: dict, timeout: int = 600) -> dict:
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"content-type": "application/json", **headers}, method="POST")
+def metered_call(api: str, model: str, body: dict, key_env: str) -> dict:
+    """One judge call through the meter. A budget stop (BudgetExceeded) propagates unchanged."""
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise JudgeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from e
-    except Exception as e:
-        raise JudgeError(f"{type(e).__name__}: {e}") from e
+        return get_meter().call(api, model, body, purpose="judge", key_env=key_env or None).response
+    except (MeterError, ProviderError) as e:
+        raise JudgeError(str(e)) from e
 
 
 @dataclass
@@ -57,7 +55,7 @@ class JudgeClient:
                     "messages": [{"role": "user", "content": content}]}
             if "temperature" in self.params:
                 body["temperature"] = self.params["temperature"]
-            r = _post("https://api.anthropic.com/v1/messages", {"x-api-key": self.key(), "anthropic-version": "2023-06-01"}, body)
+            r = metered_call("anthropic.messages", self.model, body, self.api_key_env)
             return "".join(b.get("text", "") for b in r.get("content", []))
         if self.provider in ("openai", "openrouter"):
             content = user if not images else [*({"type": "image_url", "image_url": {"url": f"data:image/png;base64,{_b64(i)}"}} for i in images),
@@ -66,14 +64,13 @@ class JudgeClient:
                     "response_format": {"type": "json_object"}}
             if "temperature" in self.params:
                 body["temperature"] = self.params["temperature"]
-            url = "https://api.openai.com/v1/chat/completions" if self.provider == "openai" else "https://openrouter.ai/api/v1/chat/completions"
-            r = _post(url, {"authorization": f"Bearer {self.key()}"}, body)
+            r = metered_call(f"{self.provider}.chat", self.model, body, self.api_key_env)
             return r["choices"][0]["message"]["content"]
         if self.provider == "google":
             parts = [*({"inline_data": {"mime_type": "image/png", "data": _b64(i)}} for i in images or []), {"text": user}]
             body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": parts}],
                     "generationConfig": {"responseMimeType": "application/json", **({"temperature": self.params["temperature"]} if "temperature" in self.params else {})}}
-            r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent?key={self.key()}", {}, body)
+            r = metered_call("google.generate", self.model, body, self.api_key_env)
             return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
         if self.provider == "mock":
             return mock_response(user, self.params.get("mode", "good"))

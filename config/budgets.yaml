@@ -1,0 +1,27 @@
+# Decover Eval budget profiles (decover-eval PLAN section 3.8, decision D-04). USD.
+# Enforced by harness/meter.py before every model call and every metered run.
+# Owner, 2026-11-23: these caps govern the eval build (not the ~$10 Decover Computer rule).
+current_phase: phase1        # phase1 / phase2: the phase cap applies; monthly: the month cap applies
+default_profile: lean
+profiles:
+  lean:
+    phase1: 1200
+    phase2: 3500
+    month: 1500
+    day: 1000
+    per_run: {decover_computer: 20, decover_chat: 5, codex: 15, api_reference: 15}
+    judging_per_output: 3
+  standard:
+    phase1: 2500
+    phase2: 6000
+    month: 3500
+    day: 1500
+    per_run: {decover_computer: 20, decover_chat: 5, codex: 15, api_reference: 15}
+    judging_per_output: 3
+scale_down_order: [api_references, second_repeats, rotate_catalog]
+never_drop: [calibration, verification, heldout_min_15, launch_tasks]
+# Weekly cap per shared API key (named by its environment variable). The dev OpenRouter key
+# had a ~$250/week provider limit (hit 2026-10-14) and also pays for the local Computer
+# slot, so the eval keeps its share below that until the owner provides dedicated eval keys.
+key_week:
+  OPENROUTER_API_KEY: 150

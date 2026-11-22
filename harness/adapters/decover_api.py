@@ -249,6 +249,12 @@ class Follower:
 
 class DecoverApiAdapter(Adapter):
     name = "decover_api"
+    spend = "decover_computer"
+    external_cost = True
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        # A local slot calls models with the dev OpenRouter key the eval's judges also use.
+        return "OPENROUTER_API_KEY" if is_local_origin(system.adapter_args.get("api_origin", "")) else None
 
     def __init__(self):
         self.session: Session | None = None

@@ -18,7 +18,7 @@ import tempfile
 from pathlib import Path
 from typing import Any, Callable
 
-from .clients import JudgeClient, JudgeError, _post
+from .clients import JudgeClient, JudgeError, metered_call
 
 AGENT_VERSION = "1.0"
 MAX_STEPS = 30
@@ -117,7 +117,6 @@ def run_agent(judge: JudgeClient, task_prompt: str, answer: str, answer_key: str
     """A bounded tool loop on an OpenAI-compatible judge. Returns the parsed result plus a transcript summary."""
     if judge.provider not in ("openai", "openrouter"):
         raise JudgeError(f"agent judge needs an OpenAI-compatible provider (got {judge.provider})")
-    url = "https://api.openai.com/v1/chat/completions" if judge.provider == "openai" else "https://openrouter.ai/api/v1/chat/completions"
     schema = [{"type": "function", "function": {"name": n, "description": n.replace("_", " "), "parameters": p}} for n, (p, _) in tools.items()]
     messages: list[dict[str, Any]] = [
         {"role": "system", "content": SYSTEM},
@@ -129,7 +128,8 @@ def run_agent(judge: JudgeClient, task_prompt: str, answer: str, answer_key: str
     extra = {"reasoning_effort": "none"} if judge.provider == "openai" else {}
     calls = 0
     for _ in range(MAX_STEPS):
-        r = _post(url, {"authorization": f"Bearer {judge.key()}"}, {"model": judge.model, "messages": messages, "tools": schema, **extra})
+        r = metered_call(f"{judge.provider}.chat", judge.model, {"model": judge.model, "messages": messages, "tools": schema, **extra},
+                         judge.api_key_env)
         msg = r["choices"][0]["message"]
         messages.append({k: v for k, v in msg.items() if k in ("role", "content", "tool_calls")})
         if not msg.get("tool_calls"):

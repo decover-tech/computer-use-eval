@@ -291,3 +291,22 @@ def test_legacy_check_skips_without_a_snapshot_and_catches_a_changed_scoreboard(
     (h.legacy_golden / "SHA256SUMS").write_text(f"{'0' * 64}  scoreboard-mock.txt\n")
     ok, lines = cc.check_legacy(h)
     assert not ok and any("differs: scoreboard-mock.txt" in x for x in lines)
+
+
+def test_unmetered_scan_catches_a_planted_direct_call(tmp_path):
+    (tmp_path / "harness" / "adapters").mkdir(parents=True)
+    (tmp_path / "harness" / "rogue.py").write_text(
+        "import subprocess\nimport urllib.request\nimport anthropic\nURL = 'https://' + 'x'\nHOST = 'https://api.openai.com/v1/responses'\n")
+    (tmp_path / "harness" / "sources.py").write_text("import urllib.request\n")  # allow-listed page fetch
+    (tmp_path / "harness" / "meter.py").write_text("URL = 'https://openrouter.ai/api/v1'\nimport urllib.request\n")
+    problems = cc.scan_unmetered(tmp_path)
+    assert problems == sorted([
+        "harness/rogue.py:1: starts processes (subprocess) outside the allow-list",
+        "harness/rogue.py:2: opens network connections (urllib.request) outside the allow-list",
+        "harness/rogue.py:3: imports the vendor SDK anthropic",
+        "harness/rogue.py:5: names the model host api.openai.com outside harness/meter.py",
+    ])
+
+
+def test_the_real_harness_has_no_unmetered_call():
+    assert cc.scan_unmetered() == []

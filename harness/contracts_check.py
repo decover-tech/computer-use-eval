@@ -6,6 +6,7 @@ the kind of secret only.
 """
 from __future__ import annotations
 
+import ast
 import hashlib
 import re
 import subprocess
@@ -15,7 +16,7 @@ from typing import Callable
 from pydantic import ValidationError
 
 from .analysis import scoreboard as sb
-from .contracts import Budgets, Suite, Targets, load_model
+from .contracts import Budgets, Prices, Suite, Targets, load_model
 from .home import Home, home
 from .models import RunRecord, ScoreRecord, load_rubric, load_system, load_task
 from .runner import load_tasks
@@ -25,7 +26,7 @@ LEGACY_TASK_DIRS = ("tasks/catalog", "tasks/dev", "tasks/decover")
 V2_TASK_DIRS = ("tasks/suite-v1",)
 
 #: Config files and their schemas. A config file without a schema fails the check.
-CONFIG_SCHEMAS: dict[str, type] = {"budgets.yaml": Budgets, "targets.yaml": Targets}
+CONFIG_SCHEMAS: dict[str, type] = {"budgets.yaml": Budgets, "prices.yaml": Prices, "targets.yaml": Targets}
 
 #: Patterns .gitignore must contain: results, captures, sign-ins and tools never reach git.
 REQUIRED_IGNORES = ("runs/", "scores/", "judgments/", "reports/v2/", "operator/", ".venv/", ".tools/")
@@ -46,6 +47,67 @@ SECRET_PATTERNS = {
 }
 
 Result = tuple[bool, list[str]]
+
+# --- unmetered-call scan ------------------------------------------------------------------
+#: Model hosts may appear only in the meter: every model call goes through it.
+MODEL_HOSTS = ("api.anthropic.com", "api.openai.com", "generativelanguage.googleapis.com", "openrouter.ai",
+               "api.perplexity.ai", "api.x.ai", "api.mistral.ai", "api.deepseek.com", "api.groq.com", "api.cohere")
+#: Vendor SDKs would bypass the meter's pricing and caps: never imported.
+MODEL_SDKS = ("anthropic", "openai", "google.genai", "google.generativeai", "mistralai", "cohere", "groq", "xai", "litellm")
+#: Modules that may open network connections, and why (none of them calls a model).
+NETWORK_ALLOWED = {
+    "harness/meter.py": "the model transport",
+    "harness/adapters/decover_api.py": "the Decover product API (its spend is recorded as an external cost)",
+    "harness/citation_support.py": "re-fetches cited pages",
+    "harness/sources.py": "resolves cited URLs and DOIs",
+}
+NETWORK_MODULES = ("urllib.request", "http.client", "socket", "httpx", "requests", "aiohttp", "websockets")
+#: Browser automation can reach any site, including competitor apps (vendor terms): listed modules only.
+BROWSER_ALLOWED = {"harness/adapters/browser.py": "Decover web UI and permitted drivers", "harness/citation_support.py": "renders cited pages"}
+#: Processes that may spend money (the Codex CLI) or touch the system: listed modules only.
+SUBPROCESS_ALLOWED = {
+    "harness/adapters/codex.py": "the Codex CLI (usage recorded as an external cost)",
+    "harness/adapters/decover_api.py": "the desktop app's run manager (local runs)",
+    "harness/validators/artifacts.py": "LibreOffice conversion", "harness/validators/visual.py": "pdftoppm rendering",
+    "harness/judges/agent_judge.py": "builds local fixture folders", "harness/contracts_check.py": "git",
+}
+
+
+def _imported(node: ast.AST) -> list[str]:
+    if isinstance(node, ast.Import):
+        return [a.name for a in node.names]
+    if isinstance(node, ast.ImportFrom) and node.module and node.level == 0:
+        return [node.module] + [f"{node.module}.{a.name}" for a in node.names]
+    return []
+
+
+def scan_unmetered(repo: Path = REPO) -> list[str]:
+    """Every place a module could call a model, or spend money, outside the meter."""
+    problems = []
+    for path in sorted((repo / "harness").rglob("*.py")):
+        rel = path.relative_to(repo).as_posix()
+        for node in ast.walk(ast.parse(path.read_text(), rel)):
+            for name in _imported(node):
+                if any(name == s or name.startswith(s + ".") for s in MODEL_SDKS):
+                    problems.append(f"{rel}:{node.lineno}: imports the vendor SDK {name}")
+                elif any(name == s or name.startswith(s + ".") for s in NETWORK_MODULES) and rel not in NETWORK_ALLOWED:
+                    problems.append(f"{rel}:{node.lineno}: opens network connections ({name}) outside the allow-list")
+                elif name.split(".")[0] == "playwright" and rel not in BROWSER_ALLOWED:
+                    problems.append(f"{rel}:{node.lineno}: drives a browser ({name}) outside the allow-list")
+                elif name.split(".")[0] == "subprocess" and rel not in SUBPROCESS_ALLOWED:
+                    problems.append(f"{rel}:{node.lineno}: starts processes ({name}) outside the allow-list")
+            # The scanner itself names the hosts only to look for them.
+            if isinstance(node, ast.Constant) and isinstance(node.value, str) and rel not in ("harness/meter.py", "harness/contracts_check.py"):
+                hit = next((h for h in MODEL_HOSTS if h in node.value), None)
+                if hit:
+                    problems.append(f"{rel}:{node.lineno}: names the model host {hit} outside harness/meter.py")
+    return sorted(set(problems))
+
+
+def check_unmetered(repo: Path = REPO) -> Result:
+    problems = scan_unmetered(repo)
+    head = "unmetered calls: none (models only through harness/meter.py)" if not problems else f"unmetered calls: {len(problems)}"
+    return not problems, [head] + [f"  {x}" for x in problems]
 
 
 def _load_all(paths: list[Path], loader: Callable) -> tuple[int, list[str]]:
@@ -163,7 +225,7 @@ def check_legacy(h: Home | None = None) -> Result:
 
 CHECKS: dict[str, Callable[[], Result]] = {
     "tasks": check_tasks, "systems": check_systems, "suites": check_suites, "config": check_config,
-    "gitignore": check_gitignore, "staged": check_staged, "legacy": check_legacy,
+    "gitignore": check_gitignore, "staged": check_staged, "unmetered": check_unmetered, "legacy": check_legacy,
 }
 
 

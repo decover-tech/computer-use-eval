@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from harness import admission
+from harness import admission, meter
 from harness.adapters import decover_api
 from harness.adapters.decover_api import DecoverApiAdapter, render_final_message
 from harness.analysis import scoreboard as sb
@@ -365,7 +365,8 @@ class Scripted:
     """A judge stand-in that answers each call from a function of the prompt."""
 
     def __init__(self, fn, provider="openai"):
-        self.fn, self.provider, self.model, self.id = fn, provider, "scripted", "scripted"
+        self.fn, self.provider, self.model, self.id = fn, provider, "gpt-5.6-sol", "scripted"
+        self.api_key_env = "OPENAI_API_KEY"  # the agent judge's tool loop goes through the meter
 
     def complete(self, system, user, images=None):
         return self.fn(user)
@@ -435,7 +436,7 @@ def test_citation_support_rates_pairs_against_fetched_pages(tmp_path, monkeypatc
     assert citation_support.fetch_page(f"{base}/refused", tmp_path / "pages")["status"] == "blocked"
 
 
-def test_agent_judge_reads_the_folder_and_scores_claims(tmp_path, monkeypatch):
+def test_agent_judge_reads_the_folder_and_scores_claims(tmp_path, monkeypatch, fake_keys):
     (tmp_path / "invoice.txt").write_text("Invoice 4417: $84,500.00")
     steps = iter([
         {"choices": [{"message": {"role": "assistant", "content": None, "tool_calls": [
@@ -446,10 +447,10 @@ def test_agent_judge_reads_the_folder_and_scores_claims(tmp_path, monkeypatch):
     ])
     seen = []
 
-    def fake_post(url, headers, body):
+    def fake_post(url, headers, body, timeout, secret):
         seen.append(body["messages"][-1])
         return next(steps)
-    monkeypatch.setattr(agent_judge, "_post", fake_post)
+    monkeypatch.setattr(meter, "_post", fake_post)
     out = agent_judge.run_agent(Scripted(None), "Total the invoices", "84,500 paid in May", "84,500", agent_judge.FolderTools(tmp_path).specs())
     assert out["correct"] == 1 and out["incorrect"] == 1 and out["accuracy"] == 0.5 and out["tool_calls"] == 1
     assert "Invoice 4417" in seen[1]["content"]  # the tool result reached the judge
