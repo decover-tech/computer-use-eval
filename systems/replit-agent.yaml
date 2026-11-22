@@ -1,0 +1,36 @@
+# Replit Agent as a Pro user drives it, through Replit's official MCP server (decover-eval PLAN M2.5, LC-3).
+# A person signs in once (OAuth via replit.com/oidc, PKCE, loopback redirect); the token is kept in
+# ~/.cueval/auth/mcp-replit-agent.json (mode 600). MCP takes no uploads and returns no files: tasks with
+# inputs or file deliverables need the operator (M2.7). Agent spends account credits (basis: credits).
+id: replit-agent
+display_name: Replit Agent
+surface: Replit Agent through Replit's official MCP server
+mode: adapter
+adapter: replit_mcp
+schema_version: 3
+label: App (MCP + operator)
+target: vendor
+surface_kind: mcp
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+build_version: unknown
+model_routing: unknown        # Agent routes between model families (Auto); the server reports none
+tier_plan: "Replit Pro (account credits)"
+model_family: []              # multi-model routing: the judges' sensitivity rule applies (LC-13)
+tools: [create_app_from_prompt, ask_question, publish_app, get_publish_status]
+permissions: "dedicated eval account; official MCP server; no personal connectors"
+settings_expected:
+  plan: Replit Pro
+  agent_mode: account default   # record Free/Power/Max and Auto routing as observed (reference/SYSTEMS.md section 2)
+adapter_args:
+  server_url: https://mcp.replit.com/server/mcp   # used only by live runs; tests use the offline fake
+  completion_method: ask_question                 # LC-3: no documented build-status tool; prove it in the first live run
+  poll_interval_s: 30
+  max_polls: 120
+  call_timeout_s: 120
+  capture_timeout_s: 60
+  page_timeout_s: 30
+  page_max_bytes: 5000000
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.5: fake MCP tests pass; live runs (a site and a document) wait for the eval account and sign-in (STATUS B-2)"

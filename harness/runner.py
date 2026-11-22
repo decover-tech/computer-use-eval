@@ -151,9 +151,15 @@ def run_cap(adapter: Adapter, system: SystemManifest) -> float:
 
 def record_run_cost(adapter: Adapter, system: SystemManifest, raw: RawResult) -> None:
     """Record what an externally paid run reported it cost; no figure is recorded as an unknown cost."""
-    usd = (raw.usage or {}).get("cost_usd")
-    source = str((raw.usage or {}).get("basis") or adapter.name)
-    basis = (raw.usage or {}).get("cost_basis", "estimated")
-    cost = Cost(usd=float(usd), basis=basis, source=source) if usd is not None else Cost(basis="unknown", source=source)
+    usage = raw.usage or {}
+    usd, credits = usage.get("cost_usd"), usage.get("credits")
+    source = str(usage.get("basis") or adapter.name)
+    basis = usage.get("cost_basis", "estimated")
+    if basis == "credits" and credits is not None:
+        cost = Cost(basis="credits", credits=float(credits), source=source)
+    elif usd is not None and basis in ("measured", "estimated"):
+        cost = Cost(usd=float(usd), basis=basis, source=source)
+    else:  # a vendor that bills credits without reporting them, or no figure at all
+        cost = Cost(basis="unknown", source=source + ("; credits used but not reported" if basis == "credits" else ""))
     get_meter().record_external(cost, purpose="system_run", provider=adapter.name, model=system.model_routing,
                                 system_id=system.id, key=adapter.spend_key(system))

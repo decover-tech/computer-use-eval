@@ -14,6 +14,8 @@ from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
 from .adapters.decover_api import DecoverApiAdapter
 from .adapters.decover_chat import DecoverChatAdapter
+from .adapters.perplexity_mcp import PerplexityComputerMcpAdapter
+from .adapters.replit_mcp import ReplitMcpAdapter
 from .adapters.api_reference import ClaudeApiAdapter, OpenAIResponsesAdapter, OpenRouterResearchAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
@@ -32,7 +34,7 @@ from .util import parse_iso, slug
 from .validators.artifacts import validate_bundle
 
 ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter,
-            "decover_chat": DecoverChatAdapter,
+            "decover_chat": DecoverChatAdapter, "replit_mcp": ReplitMcpAdapter, "perplexity_mcp": PerplexityComputerMcpAdapter,
             "claude_api": ClaudeApiAdapter, "openrouter_research": OpenRouterResearchAdapter,
             "openai_responses": OpenAIResponsesAdapter}
 
@@ -90,6 +92,24 @@ def cmd_custodian(a):
     except cust.CustodianRefused as e:
         print(f"refused: {e}")
         return 2
+
+
+def cmd_mcp(a):
+    """A person signs in once to a system's MCP server (OAuth + PKCE in their browser); tokens stay in ~/.cueval/auth."""
+    from .mcp_oauth import McpAuth
+    from .targets import AuthError
+    root, _, _ = paths(a)
+    s = get_system(root, a.system)
+    if s.surface_kind != "mcp" or not s.adapter_args.get("server_url"):
+        sys.exit(f"{s.id} is not an MCP system")
+    auth = McpAuth(s.id, s.adapter_args["server_url"], client_id=s.adapter_args.get("oauth_client_id"))
+    try:
+        granted = auth.login(lambda url: print(f"Open this URL in a browser signed in as the eval account:\n{url}", flush=True))
+    except AuthError as e:
+        print(f"sign-in failed: {e}")
+        return 1
+    print(f"signed in to {granted['server']} via {granted['issuer']} (scope {granted['scope'] or 'default'}); "
+          f"tokens in {auth.store.path} (mode 600)")
 
 
 def cmd_decover(a):
@@ -605,6 +625,8 @@ def main(argv=None):
     sp.add_argument("action", choices=["pack", "import", "qualify"]); sp.add_argument("pack", nargs="?", help="import: the pack folder")
     sp.add_argument("--task"); sp.add_argument("--system"); sp.add_argument("--tier"); sp.add_argument("--repeat", type=int, default=1)
     sp.add_argument("--campaign")
+    sp = add("mcp", cmd_mcp, help="sign in once to a system's MCP server (a person approves in the browser)")
+    sp.add_argument("action", choices=["login"]); sp.add_argument("--system", required=True)
     sp = add("decover", cmd_decover, help="sign in to a remote Decover target (a person approves in the browser)")
     sp.add_argument("action", choices=["login"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
     sp = add("targets", cmd_targets, help="read-only check of a Decover target: account, skills version, Computer features")

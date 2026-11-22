@@ -63,6 +63,7 @@ NETWORK_ALLOWED = {
     "harness/citation_support.py": "re-fetches cited pages",
     "harness/sources.py": "resolves cited URLs and DOIs",
     "harness/targets.py": "Decover device sign-in and read-only target checks",
+    "harness/mcp_client.py": "vendor MCP servers (Replit, Perplexity Computer), their OAuth sign-in, and the published pages and asset downloads they return (credits recorded as an external cost)",
 }
 NETWORK_MODULES = ("urllib.request", "http.client", "socket", "httpx", "requests", "aiohttp", "websockets")
 #: Browser automation can reach any site, including competitor apps (vendor terms): listed modules only.
