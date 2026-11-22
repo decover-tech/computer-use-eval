@@ -21,6 +21,7 @@ from .analysis import scoreboard as sb
 from .analysis.aggregate import load_rows
 from .budget import core_budget
 from .extract import extract_text, normalized_view
+from .home import describe as describe_home, home
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
 from .runner import find_rubric, finalize, load_tasks, run_live
@@ -38,6 +39,14 @@ def paths(a):
     cust = Path(a.custodian_dir) if getattr(a, "custodian_dir", None) else None
     task_dirs = [root / "tasks/catalog", root / "tasks/dev", root / "tasks/decover"] + ([cust / "holdout"] if cust else [])
     return root, cust, task_dirs
+
+
+def cmd_paths(a):
+    """Where the code runs from and where every kind of eval data lives."""
+    print(f"{'code':<14} {Path(__file__).resolve().parent}")
+    print(f"{'legacy --root':<14} {Path(a.root).resolve()}")
+    for name, path, state in describe_home(home()):
+        print(f"{name:<14} {path}  [{state}]")
 
 
 def get_system(root: Path, sid: str):
@@ -432,6 +441,7 @@ def main(argv=None):
         sp.set_defaults(fn=fn)
         return sp
 
+    add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
     add("catalog", cmd_catalog, help="generate draft task manifests from DESIGN.md")
     sp = add("status", cmd_status, help="admission gates per task")
     sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")

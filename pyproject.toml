@@ -17,9 +17,13 @@ dev = ["pytest"]
 [project.scripts]
 cueval = "harness.cli:main"
 
-[tool.setuptools]
-packages = ["harness", "harness.adapters", "harness.validators", "harness.judges", "harness.analysis"]
+[tool.setuptools.packages.find]
+# Every subpackage of harness ships; an explicit list silently drops new ones.
+include = ["harness*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["browser: launches a real browser (slow, about 3 minutes); deselect with -m \"not browser\""]
+markers = [
+    "browser: launches a real browser (slow, about 3 minutes); deselect with -m \"not browser\"",
+    "live: calls a live service or spends money; never part of the fast suite (select with -m live)",
+]

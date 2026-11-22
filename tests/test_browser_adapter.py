@@ -32,6 +32,7 @@ def server():
     srv.shutdown()
 
 
+@functools.lru_cache(maxsize=1)
 def _find_channel():
     """Bundled Chromium if its build matches this Playwright, else the installed Chrome app."""
     errors = []
@@ -45,8 +46,16 @@ def _find_channel():
     return None, "; ".join(errors)
 
 
-CHANNEL, CHANNEL_ERROR = _find_channel()
-pytestmark = [pytest.mark.browser, pytest.mark.skipif(CHANNEL_ERROR is not None, reason=f"no launchable browser: {CHANNEL_ERROR}")]
+pytestmark = pytest.mark.browser
+
+
+@pytest.fixture(autouse=True)
+def _browser_available():
+    """Probe for a browser once, on first use: importing this module (as collection
+    does even when browser tests are deselected) must not launch a browser."""
+    _, error = _find_channel()
+    if error is not None:
+        pytest.skip(f"no launchable browser: {error}")
 
 
 def login_state(tmp_path, authed=True):
@@ -58,7 +67,7 @@ def login_state(tmp_path, authed=True):
 
 def system(server, tmp_path, query="", authed=True, **browser):
     cfg = {"start_url": f"{server}/chat.html?{query}", "storage_state": login_state(tmp_path, authed), "headless": True,
-           "channel": CHANNEL, "poll_s": 0.2, "settle_s": 0.6, "setup_timeout_s": 5, "cancel_wait_s": 3, "selectors": dict(SELECTORS),
+           "channel": _find_channel()[0], "poll_s": 0.2, "settle_s": 0.6, "setup_timeout_s": 5, "cancel_wait_s": 3, "selectors": dict(SELECTORS),
            "limit_patterns": ["usage limit"], **browser}
     return SystemManifest(id="fake", display_name="Fake", surface="fake", mode="adapter", adapter="browser", model_routing="fake-1",
                           verified=True, adapter_args={"browser": cfg})
