@@ -1,0 +1,30 @@
+# API reference (standard profile only): GPT on the OpenAI Responses API with its web_search tool at
+# high reasoning effort. Not ChatGPT (decover-eval PLAN section 3.1, M2.6). Re-pinned 2026-11-23 to
+# OpenAI's flagship gpt-6.2-astra ($8/$40 per M tokens; developers.openai.com models page and the
+# OpenRouter listing, 2026-11-23); gpt-5.6-sol is gone from OpenAI's models page.
+id: openai-api
+display_name: GPT API (6.2 Astra)
+surface: OpenAI Responses API, gpt-6.2-astra with the web_search tool at high reasoning effort; not ChatGPT
+mode: adapter
+adapter: openai_responses
+schema_version: 3
+label: API
+target: vendor
+surface_kind: api
+data_classes_allowed: [public, synthetic]
+profiles: [standard]
+build_version: gpt-6.2-astra
+model_routing: gpt-6.2-astra
+tier_plan: OpenAI API (dev key)
+model_family: [openai]
+tools: [web_search]
+permissions: "prompt and today's date only; no matter, no local files, no memory"
+settings_expected: {models: [gpt-6.2-astra], effort: high}
+adapter_args:
+  model: gpt-6.2-astra
+  effort: high
+  max_tokens: 32000
+  client_tz: UTC
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.6: live smoke recorded in decover-eval STATUS"

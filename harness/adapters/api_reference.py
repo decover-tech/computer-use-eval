@@ -36,11 +36,27 @@ SEARCH_PRICE = 0.01
 MAX_PAUSES = 12
 
 
-def _post(api: str, model: str, system: SystemManifest, body: dict, timeout: float, extra_headers: dict | None = None) -> dict:
+class _Spend:
+    """What this run's metered calls cost, so a v2 run record states the same figure as the ledger."""
+
+    def __init__(self) -> None:
+        self.usd, self.bases = 0.0, set()
+
+    def usage(self, system: SystemManifest) -> dict:
+        if system.schema_version < 3:
+            return {}
+        basis = "measured" if self.bases == {"measured"} else ("estimated" if self.bases else "unknown")
+        return {"cost_usd": round(self.usd, 4), "cost_basis": basis, "basis": "meter: provider usage x config/prices.yaml"}
+
+
+def _post(api: str, model: str, system: SystemManifest, body: dict, timeout: float, spend: _Spend,
+          extra_headers: dict | None = None) -> dict:
     """One metered call for this reference system. Runs inside the run's budget (``meter.run``):
     server-side search and fetch make a single call's cost unknowable in advance."""
-    return get_meter().call(api, model, body, purpose="system_run", timeout=timeout, extra_headers=extra_headers,
-                            system_id=system.id).response
+    m = get_meter().call(api, model, body, purpose="system_run", timeout=timeout, extra_headers=extra_headers, system_id=system.id)
+    spend.usd += m.cost.usd or 0.0
+    spend.bases.add(m.cost.basis)
+    return m.response
 
 
 def _budget_stop(e: BudgetExceeded) -> tuple[str, str]:
@@ -105,6 +121,7 @@ class ClaudeApiAdapter(Adapter):
                 "type": "input_tokens", "value": int(a.get("compact_at", 300_000))}}]},
         }
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         content: list = []
         usage = {"input": 0, "output": 0, "cache_read": 0, "searches": 0, "fetches": 0}
         state, reason, stop = "completed", "", ""
@@ -114,7 +131,7 @@ class ClaudeApiAdapter(Adapter):
                 if left <= 0:
                     state, reason = "timed_out", "the cap ran out between turns"
                     break
-                resp = _post("anthropic.messages", model, system, body, left, {"anthropic-beta": "compact-2026-01-12"})
+                resp = _post("anthropic.messages", model, system, body, left, spend, {"anthropic-beta": "compact-2026-01-12"})
                 (raw_dir / f"response_{len(list(raw_dir.glob('response_*.json')))}.json").write_text(json.dumps(resp))
                 content += resp.get("content") or []
                 u = resp.get("usage") or {}
@@ -167,7 +184,7 @@ class ClaudeApiAdapter(Adapter):
             usage={"basis": "API usage x Anthropic list price", "cost_usd": round(cost, 4),
                    "tokens": {"prompt": usage["input"] + usage["cache_read"], "completion": usage["output"], "reasoning": 0},
                    "searches": usage["searches"], "sources_read": usage["fetches"],
-                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )
 
 
@@ -196,9 +213,10 @@ class OpenRouterResearchAdapter(Adapter):
             **({"reasoning": {"effort": a["effort"]}} if a.get("effort") else {}),
         }
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         state, reason, resp = "completed", "", {}
         try:
-            resp = _post("openrouter.chat", model, system, body, cap_s)
+            resp = _post("openrouter.chat", model, system, body, cap_s, spend)
             (raw_dir / "response.json").write_text(json.dumps(resp))
         except BudgetExceeded as e:
             state, reason = _budget_stop(e)
@@ -221,7 +239,7 @@ class OpenRouterResearchAdapter(Adapter):
                    "tokens": {"prompt": int(u.get("prompt_tokens") or 0), "completion": int(u.get("completion_tokens") or 0),
                               "reasoning": int((u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0)},
                    "searches": int(u.get("num_search_queries") or 0) or None,
-                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )
 
 
@@ -252,9 +270,10 @@ class OpenAIResponsesAdapter(Adapter):
             "max_output_tokens": int(a.get("max_tokens", 32000)),
         }
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         state, reason, resp = "completed", "", {}
         try:
-            resp = _post("openai.responses", model, system, body, cap_s)
+            resp = _post("openai.responses", model, system, body, cap_s, spend)
             (raw_dir / "response.json").write_text(json.dumps(resp))
         except BudgetExceeded as e:
             state, reason = _budget_stop(e)
@@ -288,5 +307,5 @@ class OpenAIResponsesAdapter(Adapter):
             usage={"basis": "API usage x OpenAI list price", "cost_usd": round((tokens_in * p_in + tokens_out * p_out) / 1e6 + searches * SEARCH_PRICE, 4),
                    "tokens": {"prompt": tokens_in, "completion": tokens_out,
                               "reasoning": int((u.get("output_tokens_details") or {}).get("reasoning_tokens") or 0)},
-                   "searches": searches, "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "searches": searches, "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )
