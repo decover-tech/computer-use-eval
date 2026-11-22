@@ -7,7 +7,7 @@ from contextlib import ExitStack
 from datetime import timedelta
 from pathlib import Path
 
-from . import admission
+from . import admission, pins as pinning
 from .adapters.base import Adapter, RawResult
 from .bundle import build_bundle, raw_capture_hash
 from .meter import get_meter
@@ -100,6 +100,10 @@ def finalize(task: Task, system: SystemManifest, tier: str, repeat: int, raw: Ra
     )
     if state == "evaluator_invalid":
         rec.invalidation_reason = reason or "evaluator failure (evidence required)"
+    if pinning.is_v2(task, system):
+        rec.schema_version, rec.target = 3, system.target
+        rec.pins = pinning.complete(raw.pins, system)
+        (run_dir / "bundle" / "pins.json").write_text(rec.pins.model_dump_json(indent=2))
     text = rec.model_dump_json(indent=2, exclude=rec.v3_defaults())
     (run_dir / "run.json").write_text(text)
     (run_dir / "bundle" / "run.json").write_text(text)
@@ -109,6 +113,7 @@ def finalize(task: Task, system: SystemManifest, tier: str, repeat: int, raw: Ra
 def run_live(task: Task, rubric: Rubric, system: SystemManifest, adapter: Adapter, tier: str, repeat: int,
              runs_dir: Path, tasks_dir: Path, allow_draft: bool = False, allow_unverified: bool = False) -> RunRecord:
     block, dev = check_ready(task, rubric, system, tier, tasks_dir, allow_draft, allow_unverified)
+    block.extend(pinning.data_class_problems(task, system))  # never waived, not even by allow_unverified
     problems = adapter.preflight(system)
     (dev if allow_unverified else block).extend(f"preflight: {p}" for p in problems)
     if block:

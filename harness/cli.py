@@ -56,6 +56,40 @@ def cmd_contracts(a):
     return 0 if run_all(a.only.split(",") if a.only else None) else 1
 
 
+def cmd_custodian(a):
+    """Held-out custody: custodian role only (CUEVAL_ROLE=custodian); prints counts, never task text."""
+    import getpass as _getpass
+    from .custodian import store as cust
+    h = home()
+    try:
+        cust.require_role()  # before any prompt: never ask a non-custodian for a secret
+        needed = {"keygen": "out", "init": "recipient", "seal": "src", "verify": "identity"}.get(a.action)
+        if needed and not getattr(a, needed):
+            raise cust.CustodianRefused(f"`custodian {a.action}` needs --{needed}")
+        if a.action == "keygen":
+            phrase = _getpass.getpass("New passphrase for the identity: ")
+            if phrase != _getpass.getpass("Repeat it: "):
+                raise cust.CustodianRefused("the passphrases differ")
+            print(f"identity written to {a.out} (keep it off this machine when not in use); recipient: "
+                  f"{cust.keygen(Path(a.out), phrase)}")
+        elif a.action == "init":
+            print(f"store created: {cust.init(h, a.recipient)}")
+        elif a.action == "seal":
+            counts = cust.seal(h, Path(a.src))
+            print(f"sealed {sum(counts.values())} tasks: {dict(counts)}. Delete the plaintext in {a.src} once `verify` passes.")
+        elif a.action == "verify":
+            identity = cust.load_identity(Path(a.identity), _getpass.getpass("Passphrase: "))
+            opened = cust.open_all(h, identity)
+            intact, n = cust.verify_log(cust.require_store(h))
+            print(f"{len(opened)} tasks decrypt and match their seal; access log {'intact' if intact else 'BROKEN'} ({n} entries)")
+            return 0 if intact else 1
+        elif a.action == "counts":
+            print(dict(cust.counts(h)))
+    except cust.CustodianRefused as e:
+        print(f"refused: {e}")
+        return 2
+
+
 def get_system(root: Path, sid: str):
     p = root / "systems" / f"{sid}.yaml"
     if not p.exists():
@@ -470,6 +504,12 @@ def main(argv=None):
     add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
     sp = add("contracts", cmd_contracts, help="check contracts, layout and safety rules (quality gate)")
     sp.add_argument("action", choices=["check"]); sp.add_argument("--only", help="comma-separated check names")
+    sp = add("custodian", cmd_custodian, help="held-out custody (custodian role only)")
+    sp.add_argument("action", choices=["keygen", "init", "seal", "verify", "counts"])
+    sp.add_argument("--out", help="keygen: where to write the passphrase-protected identity")
+    sp.add_argument("--recipient", help="init: the custodian's public age recipient (age1…)")
+    sp.add_argument("--src", help="seal: folder of plaintext held-out task and rubric files")
+    sp.add_argument("--identity", help="verify: the custodian's identity file")
     add("catalog", cmd_catalog, help="generate draft task manifests from DESIGN.md")
     sp = add("status", cmd_status, help="admission gates per task")
     sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")

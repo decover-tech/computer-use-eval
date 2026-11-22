@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
-from ..models import Intervention, SystemManifest, Task
+from ..models import Intervention, Pins, SystemManifest, Task
 
 
 @dataclass
@@ -24,6 +24,7 @@ class RawResult:
     setup_seconds: float = 0.0
     deviations: list[str] = field(default_factory=list)
     operator: str | None = None
+    pins: Pins | None = None  # what was in force for the run, as the adapter observed it (eval v2)
 
 
 class Adapter:

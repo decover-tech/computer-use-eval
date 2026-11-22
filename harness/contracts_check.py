@@ -70,6 +70,7 @@ SUBPROCESS_ALLOWED = {
     "harness/adapters/decover_api.py": "the desktop app's run manager (local runs)",
     "harness/validators/artifacts.py": "LibreOffice conversion", "harness/validators/visual.py": "pdftoppm rendering",
     "harness/judges/agent_judge.py": "builds local fixture folders", "harness/contracts_check.py": "git",
+    "harness/pins.py": "reads the local backend's git commit (read-only)",
 }
 
 
