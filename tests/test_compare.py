@@ -1,9 +1,19 @@
 """Reference systems through their APIs, and the head-to-head report."""
 from pathlib import Path
 
+import pytest
+
+from harness import meter
 from harness.adapters import api_reference
 from harness.analysis import compare
 from harness.models import RunSpec, Scope, SystemManifest, Task
+
+
+@pytest.fixture(autouse=True)
+def _run_budget(fake_keys):
+    """Reference systems call models with server-side tools, so they only run inside a run budget."""
+    with meter.get_meter().run(15, system_id="ref"):
+        yield
 
 
 def _task(**kw):
@@ -28,11 +38,11 @@ def test_claude_resumes_a_paused_turn_and_lists_what_it_cited(tmp_path, monkeypa
     ]
     sent = []
 
-    def post(url, headers, body, timeout):
+    def post(url, headers, body, timeout, secret):
         sent.append(body)
         return replies[len(sent) - 1]
 
-    monkeypatch.setattr(api_reference, "_post", post)
+    monkeypatch.setattr(meter, "_post", post)
     result = api_reference.ClaudeApiAdapter().execute(_task(), _system("claude_api", model="claude-opus-5-5"), tmp_path, 60, tmp_path / "raw", "q")
     assert result.state == "completed"
     assert result.final_message.startswith("Six years. [1] Tolled for infancy. [2] [1]")
@@ -45,13 +55,13 @@ def test_claude_resumes_a_paused_turn_and_lists_what_it_cited(tmp_path, monkeypa
 def test_claude_lists_the_pages_it_read_when_its_text_carries_no_citations(tmp_path, monkeypatch):
     sent = []
 
-    def post(url, headers, body, timeout):
+    def post(url, headers, body, timeout, secret):
         sent.append(body)
         return {"stop_reason": "end_turn", "usage": {}, "content": [
             {"type": "web_fetch_tool_result", "content": {"type": "web_fetch_result", "url": "https://leg.example/1798"}},
             {"type": "text", "text": "The threshold is $26.6M."}]}
 
-    monkeypatch.setattr(api_reference, "_post", post)
+    monkeypatch.setattr(meter, "_post", post)
     result = api_reference.ClaudeApiAdapter().execute(_task(), _system("claude_api"), tmp_path, 60, tmp_path / "raw", "q")
     assert "- [1] https://leg.example/1798" in result.final_message
     assert "Cite the sources you rely on" in sent[0]["system"]
@@ -59,7 +69,7 @@ def test_claude_lists_the_pages_it_read_when_its_text_carries_no_citations(tmp_p
 
 
 def test_perplexity_drops_its_reasoning_and_numbers_its_sources(tmp_path, monkeypatch):
-    monkeypatch.setattr(api_reference, "_post", lambda *a, **k: {
+    monkeypatch.setattr(meter, "_post", lambda *a, **k: {
         "choices": [{"message": {"content": "<think>plan</think>The rate is 4% [1]."}}],
         "citations": ["https://fed.example/a"], "usage": {"cost": 0.42, "prompt_tokens": 50, "completion_tokens": 900}})
     result = api_reference.OpenRouterResearchAdapter().execute(_task(), _system("openrouter_research"), tmp_path, 60, tmp_path / "raw", "q")
@@ -68,7 +78,7 @@ def test_perplexity_drops_its_reasoning_and_numbers_its_sources(tmp_path, monkey
 
 
 def test_gpt_counts_its_searches_and_lists_the_pages_it_cited(tmp_path, monkeypatch):
-    monkeypatch.setattr(api_reference, "_post", lambda *a, **k: {
+    monkeypatch.setattr(meter, "_post", lambda *a, **k: {
         "output": [{"type": "web_search_call"}, {"type": "web_search_call"},
                    {"type": "message", "content": [{"type": "output_text", "text": "Rate held.",
                     "annotations": [{"type": "url_citation", "url": "https://fed.example/s"}]}]}],
@@ -79,7 +89,7 @@ def test_gpt_counts_its_searches_and_lists_the_pages_it_cited(tmp_path, monkeypa
 
 
 def test_private_tasks_are_never_sent_to_other_tools(tmp_path, monkeypatch):
-    monkeypatch.setattr(api_reference, "_post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("sent")))
+    monkeypatch.setattr(meter, "_post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("sent")))
     for task in (_task(scope=Scope(matter_id="m-1")), _task(scope=Scope(fixture_folder="invoices"))):
         for adapter in (api_reference.ClaudeApiAdapter(), api_reference.OpenRouterResearchAdapter(), api_reference.OpenAIResponsesAdapter()):
             assert adapter.execute(task, _system("x"), tmp_path, 60, tmp_path / "raw", "q").state == "unsupported_capability"

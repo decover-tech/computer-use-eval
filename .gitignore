@@ -9,3 +9,9 @@ judgments/
 reports/compare/
 reports/sourcing/
 reports/ui/
+# Decover Eval v2: data lives under CUEVAL_HOME (~/.cueval), never in git
+operator/
+reports/v2/
+adjudications/
+campaign.json
+.tools/

@@ -13,6 +13,9 @@ from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
 from .adapters.decover_api import DecoverApiAdapter
+from .adapters.decover_chat import DecoverChatAdapter
+from .adapters.perplexity_mcp import PerplexityComputerMcpAdapter
+from .adapters.replit_mcp import ReplitMcpAdapter
 from .adapters.api_reference import ClaudeApiAdapter, OpenAIResponsesAdapter, OpenRouterResearchAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
@@ -21,14 +24,18 @@ from .analysis import scoreboard as sb
 from .analysis.aggregate import load_rows
 from .budget import core_budget
 from .extract import extract_text, normalized_view
+from .home import describe as describe_home, home
+from .meter import BudgetExceeded
 from .judges.panel import judge_run, load_panel
 from .models import RunRecord, load_system
+from .pins import is_v2
 from .runner import find_rubric, finalize, load_tasks, run_live
 from .scoring import expectation_failures, score_run
 from .util import parse_iso, slug
 from .validators.artifacts import validate_bundle
 
 ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover_api": DecoverApiAdapter,
+            "decover_chat": DecoverChatAdapter, "replit_mcp": ReplitMcpAdapter, "perplexity_mcp": PerplexityComputerMcpAdapter,
             "claude_api": ClaudeApiAdapter, "openrouter_research": OpenRouterResearchAdapter,
             "openai_responses": OpenAIResponsesAdapter}
 
@@ -38,6 +45,148 @@ def paths(a):
     cust = Path(a.custodian_dir) if getattr(a, "custodian_dir", None) else None
     task_dirs = [root / "tasks/catalog", root / "tasks/dev", root / "tasks/decover"] + ([cust / "holdout"] if cust else [])
     return root, cust, task_dirs
+
+
+def cmd_paths(a):
+    """Where the code runs from and where every kind of eval data lives."""
+    print(f"{'code':<14} {Path(__file__).resolve().parent}")
+    print(f"{'legacy --root':<14} {Path(a.root).resolve()}")
+    for name, path, state in describe_home(home()):
+        print(f"{name:<14} {path}  [{state}]")
+
+
+def cmd_contracts(a):
+    """Schemas, layout, ignore rules, staged files and the legacy golden check (quality gate)."""
+    from .contracts_check import run_all
+    return 0 if run_all(a.only.split(",") if a.only else None) else 1
+
+
+def cmd_custodian(a):
+    """Held-out custody: custodian role only (CUEVAL_ROLE=custodian); prints counts, never task text."""
+    import getpass as _getpass
+    from .custodian import store as cust
+    h = home()
+    try:
+        cust.require_role()  # before any prompt: never ask a non-custodian for a secret
+        needed = {"keygen": "out", "init": "recipient", "seal": "src", "verify": "identity"}.get(a.action)
+        if needed and not getattr(a, needed):
+            raise cust.CustodianRefused(f"`custodian {a.action}` needs --{needed}")
+        if a.action == "keygen":
+            phrase = _getpass.getpass("New passphrase for the identity: ")
+            if phrase != _getpass.getpass("Repeat it: "):
+                raise cust.CustodianRefused("the passphrases differ")
+            print(f"identity written to {a.out} (keep it off this machine when not in use); recipient: "
+                  f"{cust.keygen(Path(a.out), phrase)}")
+        elif a.action == "init":
+            print(f"store created: {cust.init(h, a.recipient)}")
+        elif a.action == "seal":
+            counts = cust.seal(h, Path(a.src))
+            print(f"sealed {sum(counts.values())} tasks: {dict(counts)}. Delete the plaintext in {a.src} once `verify` passes.")
+        elif a.action == "verify":
+            identity = cust.load_identity(Path(a.identity), _getpass.getpass("Passphrase: "))
+            opened = cust.open_all(h, identity)
+            intact, n, head = cust.verify_log(cust.require_store(h))
+            print(f"{len(opened)} tasks decrypt and match their seal; access log {'intact' if intact else 'BROKEN'} ({n} entries)")
+            print(f"log head {head}: note it outside the store; next time it must be the same head or a later one "
+                  "(a cut tail or a rewritten log shows only that way)")
+            return 0 if intact else 1
+        elif a.action == "counts":
+            print(dict(cust.counts(h)))
+    except cust.CustodianRefused as e:
+        print(f"refused: {e}")
+        return 2
+
+
+def cmd_mcp(a):
+    """A person signs in once to a system's MCP server (OAuth + PKCE in their browser); tokens stay in ~/.cueval/auth."""
+    from .mcp_oauth import McpAuth
+    from .targets import AuthError
+    root, _, _ = paths(a)
+    s = get_system(root, a.system)
+    if s.surface_kind != "mcp" or not s.adapter_args.get("server_url"):
+        sys.exit(f"{s.id} is not an MCP system")
+    auth = McpAuth(s.id, s.adapter_args["server_url"], client_id=s.adapter_args.get("oauth_client_id"))
+    try:
+        granted = auth.login(lambda url: print(f"Open this URL in a browser signed in as the eval account:\n{url}", flush=True))
+    except AuthError as e:
+        print(f"sign-in failed: {e}")
+        return 1
+    print(f"signed in to {granted['server']} via {granted['issuer']} (scope {granted['scope'] or 'default'}); "
+          f"tokens in {auth.store.path} (mode 600)")
+
+
+def cmd_decover(a):
+    """Device login to a remote Decover target: a person approves the code in the browser."""
+    from .targets import AuthError, RemoteAuth, get_target
+    try:
+        cfg = get_target(a.target)
+        if cfg.auth != "device_login":
+            print(f"{a.target} uses the local dev identity: nothing to sign in")
+            return 0
+        auth = RemoteAuth(a.target, cfg)
+        who = auth.login(lambda code, url: print(f"Open {url} in a browser signed in as the eval account and approve "
+                                                 f"code {code}. Waiting up to 10 minutes.", flush=True))
+        print(f"signed in to {a.target} as {who.get('email')} (org {who.get('org_id')}); tokens in {auth.store.path} (mode 600)")
+    except AuthError as e:
+        print(f"sign-in failed: {e}")
+        return 1
+
+
+def cmd_targets(a):
+    """Read-only facts about a target: who the eval is signed in as, skills version, Computer capabilities."""
+    from .adapters.decover_api import Session
+    from .targets import WEB_FEATURES, AuthError, RemoteAuth, check, get_target
+    try:
+        cfg = get_target(a.target)
+        if cfg.auth == "dev_identity":
+            s = Session(cfg.origin)
+            s.sign_in()
+            skills = s.call("GET", f"{s.origin}/master/api/v1/skills")
+            boot = s.call("GET", "/bootstrap?protocol=1&features=" + ",".join(WEB_FEATURES))
+            facts = {"target": a.target, "origin": cfg.origin, "account": "dev identity (local only)",
+                     "skills_version": skills.get("version"), "skills_offered": len(skills.get("skills", [])),
+                     "computer_capabilities": boot.get("capabilities"), "computer_skills": boot.get("skills")}
+        else:
+            facts = check(a.target, RemoteAuth(a.target, cfg))
+        print(json.dumps(facts, indent=1, default=str))
+    except (AuthError, RuntimeError, OSError) as e:
+        print(f"check failed: {e}")
+        return 1
+
+
+def cmd_operator(a):
+    """Operator v2: packs for apps a person runs, their import, and the six qualification packs."""
+    import yaml as _yaml
+    from . import operator_pack as op
+    root, cust, dirs = paths(a)
+    out_base = home().data / "operator"
+    try:
+        if a.action == "qualify":
+            system = get_system(root, a.system)
+            packs = op.make_qualification(system, out_base / "qualify" / system.id)
+            print(f"{len(packs)} practice packs -> {packs[0].parent}")
+        elif a.action == "pack":
+            tasks = load_tasks(dirs + [root / "tasks/suite-v1"])
+            task, system = tasks[a.task], get_system(root, a.system)
+            tier = a.tier or task.run.eligible_tiers[-1]
+            pack = op.make_pack(task, system, out_base / (a.campaign or "adhoc"), tasks_dir=root / "tasks", tier=tier,
+                                repeat=a.repeat, campaign_id=a.campaign)
+            print(f"operator pack -> {pack}")
+        elif a.action == "import":
+            pack = Path(a.pack)
+            run = _yaml.safe_load((pack / "RUN.yaml").read_text())
+            practice = {t.id: t for t in op.practice_tasks()}
+            task = practice.get(run["task_id"]) or load_tasks(dirs + [root / "tasks/suite-v1"])[run["task_id"]]
+            system = get_system(root, run["system_id"])
+            raw = op.import_pack(pack, task, system)
+            rec = finalize(task, system, run["tier"], int(run.get("repeat", 1)), raw, home().data / "runs")
+            print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} "
+                  f"artifacts={len(rec.artifacts)} deviations={len(rec.deviations)}")
+    except op.OperatorError as e:
+        print("not imported; fix these and run it again:" if a.action == "import" else "no pack made:")
+        for problem in e.problems:
+            print(f"  - {problem}")
+        return 1
 
 
 def get_system(root: Path, sid: str):
@@ -90,9 +239,30 @@ def cmd_allocate(a):
 
 def cmd_systems(a):
     root, _, _ = paths(a)
+    if a.action == "preflight":
+        return _systems_preflight(a, root)
+    if a.action == "matrix":
+        from .capabilities import render
+        ids = a.systems.split(",") if a.systems else [load_system(p).id for p in sorted((root / "systems").glob("*.yaml"))
+                                                      if load_system(p).schema_version >= 3]
+        print(render(ids))
+        return
     for p in sorted((root / "systems").glob("*.yaml")):
         s = load_system(p)
         print(f"{s.id:22} {s.mode:8} verified={s.verified!s:5} model={s.model_routing} plan={s.tier_plan}")
+
+
+def _systems_preflight(a, root: Path) -> int:
+    """The adapter's checks for one system, and its capability-matrix row started if it has none."""
+    from .capabilities import load_row, save_row, start_row
+    s = get_system(root, a.system)
+    problems = ADAPTERS[s.adapter]().preflight(s) if s.mode == "adapter" else []
+    print("\n".join(f"- {p}" for p in problems) or "adapter checks: ready")
+    if load_row(s.id) is None:
+        reason = ("operator-run: the operator fills it from the dry run (CP1)" if s.mode == "operator"
+                  else "not yet checked: fill from a live run, the dry run or the M9 UI driver")
+        print(f"capability row started: {save_row(start_row(s.id, reason))}")
+    return 1 if problems else 0
 
 
 def cmd_preflight(a):
@@ -120,6 +290,11 @@ def cmd_browser_login(a):
     print(f"saved login state -> {browser_login(s)} (mode 600; keep it out of the repo)")
 
 
+def runs_dir_for(root: Path, task, system) -> Path:
+    """Eval v2 runs live in the data home (``~/.cueval/data/runs``); legacy runs stay under the repo root."""
+    return home().data / "runs" if is_v2(task, system) else root / "runs"
+
+
 def cmd_run(a):
     root, cust, dirs = paths(a)
     tasks = load_tasks(dirs)
@@ -134,7 +309,7 @@ def cmd_run(a):
     except RuntimeError as e:
         sys.exit(str(e))
     for rep in range(1, a.repeats + 1):
-        rec = run_live(t, rubric, s, adapter, a.tier, rep, root / "runs", root / "tasks",
+        rec = run_live(t, rubric, s, adapter, a.tier, rep, runs_dir_for(root, t, s), root / "tasks",
                        allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
         print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)}")
 
@@ -156,7 +331,7 @@ def cmd_import(a):
     cap, raw = load_capture(Path(a.capture))
     t = load_tasks(dirs)[cap["task_id"]]
     s = get_system(root, cap["system_id"])
-    rec = finalize(t, s, cap["tier"], int(cap.get("repeat", 1)), raw, root / "runs")
+    rec = finalize(t, s, cap["tier"], int(cap.get("repeat", 1)), raw, runs_dir_for(root, t, s))
     print(f"{rec.run_id}  {rec.terminal_state}  final_message={rec.final_message_available} artifacts={len(rec.artifacts)} late={sum(x.late for x in rec.artifacts)}")
 
 
@@ -252,10 +427,12 @@ def cmd_run_batch(a):
         tier = a.tier if a.tier in t.run.eligible_tiers else t.run.eligible_tiers[-1]
         for rep in range(1, a.repeats + 1):
             try:
-                rec = run_live(t, find_rubric(t, list(reversed(dirs))), s, adapter, tier, rep, root / "runs", root / "tasks",
+                rec = run_live(t, find_rubric(t, list(reversed(dirs))), s, adapter, tier, rep, runs_dir_for(root, t, s), root / "tasks",
                                allow_draft=a.allow_draft, allow_unverified=a.allow_unverified)
                 mins = (parse_iso(rec.end_utc) - parse_iso(rec.submit_utc)).total_seconds() / 60
                 print(f"{rec.run_id}  {rec.terminal_state}  {mins:.1f} min  artifacts={len(rec.artifacts)}", flush=True)
+            except BudgetExceeded:
+                raise
             except Exception as e:
                 print(f"{tid}: not run ({type(e).__name__}: {str(e)[:200]})", flush=True)
 
@@ -387,6 +564,23 @@ def cmd_tier_corr(a):
 
 
 def cmd_budget(a):
+    if a.action == "status":
+        from .meter import get_meter
+        print(get_meter().status(a.by))
+        return
+    if a.action == "selftest":
+        import json as _json
+        from . import budget_selftest
+        from .meter import get_meter
+        meter = get_meter()
+        p = budget_selftest.plan(meter, a.model, a.cap)
+        print(f"selftest: {budget_selftest.THREADS} threads on openrouter:{a.model} under a ${a.cap:.2f} campaign cap; "
+              f"upper bound ${p['bound']:.4f} per call; spends up to ${a.cap:.2f} (real money, real ledger)")
+        if a.dry_run:
+            return
+        result = budget_selftest.run(meter, a.model, a.cap)
+        print(_json.dumps(result, indent=1))
+        return 0 if result["passed"] else 1
     b = core_budget(a.systems, a.repeats)
     for r in b["rows"]:
         print(f"{r['stage']:24} {r['runs']:4} runs {r['agent_hours']:7.2f} h")
@@ -432,12 +626,33 @@ def main(argv=None):
         sp.set_defaults(fn=fn)
         return sp
 
+    add("paths", cmd_paths, help="where code and data live (CUEVAL_HOME, default ~/.cueval)")
+    sp = add("contracts", cmd_contracts, help="check contracts, layout and safety rules (quality gate)")
+    sp.add_argument("action", choices=["check"]); sp.add_argument("--only", help="comma-separated check names")
+    sp = add("operator", cmd_operator, help="operator v2: pack, import, qualify (apps a person runs)")
+    sp.add_argument("action", choices=["pack", "import", "qualify"]); sp.add_argument("pack", nargs="?", help="import: the pack folder")
+    sp.add_argument("--task"); sp.add_argument("--system"); sp.add_argument("--tier"); sp.add_argument("--repeat", type=int, default=1)
+    sp.add_argument("--campaign")
+    sp = add("mcp", cmd_mcp, help="sign in once to a system's MCP server (a person approves in the browser)")
+    sp.add_argument("action", choices=["login"]); sp.add_argument("--system", required=True)
+    sp = add("decover", cmd_decover, help="sign in to a remote Decover target (a person approves in the browser)")
+    sp.add_argument("action", choices=["login"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
+    sp = add("targets", cmd_targets, help="read-only check of a Decover target: account, skills version, Computer features")
+    sp.add_argument("action", choices=["check"]); sp.add_argument("--target", required=True, choices=["local", "stage", "prod"])
+    sp = add("custodian", cmd_custodian, help="held-out custody (custodian role only)")
+    sp.add_argument("action", choices=["keygen", "init", "seal", "verify", "counts"])
+    sp.add_argument("--out", help="keygen: where to write the passphrase-protected identity")
+    sp.add_argument("--recipient", help="init: the custodian's public age recipient (age1…)")
+    sp.add_argument("--src", help="seal: folder of plaintext held-out task and rubric files")
+    sp.add_argument("--identity", help="verify: the custodian's identity file")
     add("catalog", cmd_catalog, help="generate draft task manifests from DESIGN.md")
     sp = add("status", cmd_status, help="admission gates per task")
     sp.add_argument("--task"); sp.add_argument("--tier", default="long"); sp.add_argument("--track", default="core", choices=["core", "pi", "all"]); sp.add_argument("-v", "--verbose", action="store_true")
     sp = add("allocate", cmd_allocate, help="draw the held-out split with a recorded seed")
     sp.add_argument("--seed", type=int, required=True)
-    add("systems", cmd_systems)
+    sp = add("systems", cmd_systems, help="list systems; `systems preflight --system <id>`; `systems matrix`")
+    sp.add_argument("action", nargs="?", choices=["preflight", "matrix"]); sp.add_argument("--system")
+    sp.add_argument("--systems", help="matrix: comma-separated ids (default: every v2 system)")
     sp = add("preflight", cmd_preflight); sp.add_argument("--system", required=True); sp.add_argument("--live", action="store_true", help="browser adapter: open the page and check selectors")
     sp = add("browser-login", cmd_browser_login, help="sign in once in a visible browser and save the session"); sp.add_argument("--system", required=True)
     sp = add("run", cmd_run, help="run an adapter-driven system")
@@ -475,7 +690,13 @@ def main(argv=None):
     sp.add_argument("--reference", default="decover-computer"); sp.add_argument("--split"); sp.add_argument("--tier"); sp.add_argument("--resamples", type=int, default=10_000)
     sp.add_argument("--seed", type=int, default=20261027); sp.add_argument("--threshold", type=float, default=0.10); sp.add_argument("--name", default="report"); sp.add_argument("--title", default="Evaluation report")
     add("tier-correlation", cmd_tier_corr, help="10 vs 30 minute rank correlation gate")
-    sp = add("budget", cmd_budget); sp.add_argument("--systems", type=int, default=4); sp.add_argument("--repeats", type=int, default=3)
+    sp = add("budget", cmd_budget, help="run-count budget (DESIGN section 9); `budget status`: spend against the caps")
+    sp.add_argument("action", nargs="?", choices=["status", "selftest"]); sp.add_argument("--by", default="system",
+                    choices=["system", "phase", "month", "purpose", "key", "model", "campaign"])
+    sp.add_argument("--systems", type=int, default=4); sp.add_argument("--repeats", type=int, default=3)
+    sp.add_argument("--cap", type=float, default=1.0, help="selftest: campaign cap in USD")
+    sp.add_argument("--model", default="x-ai/grok-4.7", help="selftest: an OpenRouter model listed in config/prices.yaml")
+    sp.add_argument("--dry-run", action="store_true")
     add("schemas", cmd_schemas, help="export JSON Schema for the four contracts")
     sp = add("plan", cmd_plan, help="randomized paired run blocks")
     sp.add_argument("--systems", default="codex,claude-cowork,perplexity-computer,decover-computer"); sp.add_argument("--tasks"); sp.add_argument("--split", default="dev")

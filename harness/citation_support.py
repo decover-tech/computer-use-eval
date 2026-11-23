@@ -23,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .extract import _html_text
+from .meter import BudgetExceeded
 
 SUPPORT_VERSION = "1.0"
 MAX_BYTES = 4_000_000
@@ -204,6 +205,8 @@ def check_bundle(bundle: Path, deliverable: str, judge, cache_dir: Path, limit: 
             return {**p, "verdict": f"unreadable ({page['status']})"}
         try:
             return {**p, **rate(judge, p["claim"], p["url"], page["text"])}
+        except BudgetExceeded:
+            raise
         except Exception as e:
             return {**p, "verdict": f"unrated ({type(e).__name__})"}
 

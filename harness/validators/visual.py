@@ -16,6 +16,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+from ..meter import BudgetExceeded
 from .artifacts import _soffice_convert
 
 VISUAL_VERSION = "1.0"
@@ -193,6 +194,8 @@ def review_file(path: Path, expected_slides: int | None = None, judge=None) -> d
             try:
                 report["defects"] += vision_review(pngs, kind, report.get("warnings", []), judge)
                 report["vision"] = "run" if judge is not None else "not run: no visual judge configured"
+            except BudgetExceeded:
+                raise
             except Exception as e:
                 report["vision"] = f"failed: {type(e).__name__}: {e}"[:300]
     report["version"] = VISUAL_VERSION

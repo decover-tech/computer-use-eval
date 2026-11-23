@@ -1,0 +1,20 @@
+# Where Decover runs for the eval (decover-eval PLAN section 4.3, CONTRACTS section 11).
+# Sign-in tokens live in ~/.cueval/auth/<target>.json (mode 600), never here or in git.
+local:
+  # The Computer slot (~/desktop-app-workspace/backend). The eval never starts, stops or
+  # reconfigures it; at most one live run at a time.
+  origin: http://localhost:9080
+  auth: dev_identity
+  index_type: opensearch        # local slots use OpenSearch (common/settings.py INDEX_TYPE default)
+  matters: {}
+stage:
+  origin: https://staging.decover.ai
+  auth: device_login
+  index_type: turbopuffer       # stage/with-localdb-services/kustomization.yaml sets INDEX_TYPE for bach
+  org: null       # owner: the "Decover Eval" org id (shown by `cueval targets check --target stage`)
+  matters: {}     # owner: web: <id of an empty "Eval web" matter>; chat needs a matterId on every call
+prod:
+  origin: https://app.decover.ai
+  auth: device_login
+  enabled: false  # monthly runs move here only when the owner decides O-1
+  matters: {}

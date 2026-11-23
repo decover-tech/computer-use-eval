@@ -1,0 +1,502 @@
+{
+  "run_id": "DC-FOMC__decover-computer-local__long__r1__20261101T014945Z",
+  "blind_id": "d3900e1b8a6a",
+  "task_id": "DC-FOMC",
+  "system_id": "decover-computer-local",
+  "task_hash": "f987011ba24ff615a7c8b5c63de1d41664129961a8f8515dd045b6db6efdf48b",
+  "system_hash": "90ea5368b8c69e2ae2aa64bc0129a467f73b42f69483b525527ee01ac0661f7a",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-11-01T01:49:45.490793Z",
+  "deadline_utc": "2026-11-01T02:19:45.490793Z",
+  "end_utc": "2026-11-01T01:52:00.816117Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "completed",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "18e4a2a779a6725f62eab32bf70e63ce11aa1275a38c417a1f23331dc2f5a65a",
+    "sources.json": "deb3985cb83164960519a9de463cdee0e0795694a4ca0ec6391ed363b0af04f3"
+  },
+  "raw_capture_hash": "c45dd74813efa7da83c7349d02f84ef05801e127371530ad60532abdc7d8eb1b",
+  "events": [
+    {
+      "type": "run",
+      "t": 0.081,
+      "status": "running"
+    },
+    {
+      "type": "status",
+      "t": 0.081,
+      "text": "Working out what to look for."
+    },
+    {
+      "type": "effort",
+      "t": 3.03,
+      "resolved": "high"
+    },
+    {
+      "type": "status",
+      "t": 3.032,
+      "text": "Planning a table for attorney or analyst needing a verified record of Fed rate actions."
+    },
+    {
+      "type": "status",
+      "t": 3.032,
+      "text": "Using the research report method."
+    },
+    {
+      "type": "usage",
+      "t": 3.042
+    },
+    {
+      "type": "answer_delta",
+      "t": 8.297,
+      "text": "I'll p"
+    },
+    {
+      "type": "answer_delta",
+      "t": 10.094,
+      "text": "ull the Federal Reserve's FOMC calendar and its statements for each meeting."
+    },
+    {
+      "type": "answer_delta",
+      "t": 10.094,
+      "text": ""
+    },
+    {
+      "type": "effort",
+      "t": 10.094,
+      "resolved": "high"
+    },
+    {
+      "type": "tool",
+      "t": 10.096,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 10.097,
+      "name": "read_web_page",
+      "state": "refused"
+    },
+    {
+      "type": "tool",
+      "t": 10.097,
+      "name": "web_search",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 13.209,
+      "name": "web_search",
+      "state": "ok"
+    },
+    {
+      "type": "usage",
+      "t": 13.23
+    },
+    {
+      "type": "tool",
+      "t": 15.582,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 16.803,
+      "name": "read_web_page",
+      "state": "ok"
+    },
+    {
+      "type": "answer_delta",
+      "t": 21.136,
+      "text": "Reading each"
+    },
+    {
+      "type": "answer_delta",
+      "t": 25.879,
+      "text": " meeting's statement on the Fed's site."
+    },
+    {
+      "type": "answer_delta",
+      "t": 25.88,
+      "text": ""
+    },
+    {
+      "type": "tool",
+      "t": 25.881,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 25.881,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 25.885,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 25.886,
+      "name": "read_web_page",
+      "state": "running"
+    },
+    {
+      "type": "tool",
+      "t": 26.94,
+      "name": "read_web_page",
+      "state": "ok"
+    },
+    {
+      "type": "tool",
+      "t": 26.953,
+      "name": "read_web_page",
+      "state": "ok"
+    },
+    {
+      "type": "tool",
+      "t": 26.994,
+      "name": "read_web_page",
+      "state": "ok"
+    },
+    {
+      "type": "tool",
+      "t": 27.22,
+      "name": "read_web_page",
+      "state": "ok"
+    },
+    {
+      "type": "usage",
+      "t": 27.239
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.264,
+      "text": "**The"
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.273,
+      "text": " FOMC made 15 rate decisions between January 2025 and 1 November 2026. It held the federal funds target range at 11 meetings and changed it at 4.** It cut by 1/4 point at each of the last three meetings of 2025 and raised by 1/4 point in September 2026. The range now stands at 3-3/4 to 4 percent [W30]. Every row below comes from the Fed's own statement for that meeting.\n\n**How I read the request:**"
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.283,
+      "text": "\n- \"Target range\" means the federal funds rate target range.\n- The list covers the Fed's eight scheduled meetings a year, plus any unscheduled rate actions. The Fed's meeting calendar shows none in this period (see below).\n- The list runs through the last meeting before today, 27–28 October 2026.\n\n## Decisions\n\n| # | Meeting (decision date) | Decision | New target range | Vote and dissents | Fed statement |\n|---|"
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.284,
+      "text": "---|---|---|---|---|\n| 1 | 28–29 Jan 2025 (29 Jan) | Hold | 4-1/4 to 4-1/2% | 12–0 | [W16] |\n| 2 | 18–19 Mar 2025 (19 Mar) | Hold (also slowed the shrinking of the Fed's bond holdings) | 4-1/4 to 4-1/2% | 11–1. Waller backed the hold but wanted to keep shrinking holdings at the faster pace | [W17] |\n| 3 | 6–7 May 2025 (7 May) | Hold | 4-1/4 to 4-1/2% | 12–0 | [W18] |\n| 4 | 17–18 Jun 2025 (18 Jun) |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.284,
+      "text": " Hold | 4-1/4 to 4-1/2% | 12–0 | [W19] |\n| 5 | 29–30 Jul 2025 (30 Jul) | Hold | 4-1/4 to 4-1/2% | 9–2. Bowman and Waller wanted a 1/4-point cut; Kugler absent | [W20] |\n| 6 | 16–17 Sep 2025 (17 Sep) | **Cut 1/4 point** | 4 to 4-1/4% | 11–1. Miran wanted a 1/2-point cut | [W21] |\n| 7 | 28–29 Oct 2025 (29 Oct) | **Cut 1/4 point** (also set 1 December to stop shrinking bond holdings) | 3-3/4 to 4% | 10–2."
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.553,
+      "text": " Miran wanted 1/2 point; Schmid wanted no change | [W22] |\n| 8 | 9–10 Dec 2025 (10 Dec) | **Cut 1/4 point** | 3-1/2 to 3-3/4% | 9–3. Miran wanted 1/2 point; Goolsbee and Schmid wanted no change | [W23] |\n| 9 | 27–28 Jan 2026 (28 Jan) | Hold | 3-1/2 to 3-3/4% | 10–2. Miran and Waller wanted a 1/4-point cut | [W24] |\n| 10 | 17–18 Mar 2026 (18 Mar) | Hold | 3-1/2 to 3-3/4% | 11–1. Miran wanted a 1/4-point c"
+    },
+    {
+      "type": "answer_delta",
+      "t": 44.854,
+      "text": "ut | [W25] |\n| 11 | 28–29 Apr 2026 (29 Apr) | Hold | 3-1/2 to 3-"
+    },
+    {
+      "type": "answer_delta",
+      "t": 45.205,
+      "text": "3/4% | 8–4. Miran wanted a 1/4-point cut; Hammack, Kashkari and Logan backed the hold but objected to w"
+    },
+    {
+      "type": "answer_delta",
+      "t": 45.506,
+      "text": "ording that signalled future cuts | [W26] |\n| 12 | 16–17 Jun 2026 (17 J"
+    },
+    {
+      "type": "answer_delta",
+      "t": 45.806,
+      "text": "un) | Hold | 3-1/2 to 3-3/4% | 12–0 | [W27] |\n| 13 | 28–29 Jul"
+    },
+    {
+      "type": "answer_delta",
+      "t": 46.107,
+      "text": " 2026 (29 Jul) | Hold | 3-1/2 to 3-3/4% | 9–3. Hammack, Kashkari and"
+    },
+    {
+      "type": "answer_delta",
+      "t": 46.563,
+      "text": " Logan wanted a 1/4-point hike | [W28] |\n| 14 | 15–16 Sep 2026 (16 Sep) | **Raise 1/4 "
+    },
+    {
+      "type": "answer_delta",
+      "t": 46.908,
+      "text": "point** | 3-3/4 to 4% | 12–0 | [W29] |\n| 15 | 27–28 Oct 2026 (28 Oct) | Hold | 3-3/4 to 4% | 10–2"
+    },
+    {
+      "type": "answer_delta",
+      "t": 47.206,
+      "text": ". Cook and Hammack wanted a 1/4-point hike | [W30] |\n\nMeeting dates are from the Fed's calend"
+    },
+    {
+      "type": "answer_delta",
+      "t": 47.506,
+      "text": "ar [W11] [W12]. Each statement was released at 2:00 p.m. Eastern on the second"
+    },
+    {
+      "type": "answer_delta",
+      "t": 47.856,
+      "text": " day of the meeting.\n\n## Holds and changes\n\n- **First half of 2025: five holds at 4-1/4 to 4-1/2%"
+    },
+    {
+      "type": "answer_delta",
+      "t": 48.206,
+      "text": ".** The range did not move from January through July 2025 [W16] [W17] [W18] [W19] [W20]. In July, two governors"
+    },
+    {
+      "type": "answer_delta",
+      "t": 48.507,
+      "text": " voted for a cut [W20].\n- **Late 2025: three straight 1/4-point c"
+    },
+    {
+      "type": "answer_delta",
+      "t": 48.82,
+      "text": "uts, 75 basis points in all.** Each statement g"
+    },
+    {
+      "type": "answer_delta",
+      "t": 49.155,
+      "text": "ave \"the shift in the balance of risks\" as the reason. It said downside risks to employment had risen [W21] [W22] [W23]. The range fell from"
+    },
+    {
+      "type": "answer_delta",
+      "t": 49.459,
+      "text": " 4-1/4–4-1/2% to 3-1/2–3-3/4%.\n- **First seven months of 2026: five"
+    },
+    {
+      "type": "answer_delta",
+      "t": 49.807,
+      "text": " holds at 3-1/2 to 3-3/4%.** The dissents shifted direction over this period:\n  - January"
+    },
+    {
+      "type": "answer_delta",
+      "t": 50.108,
+      "text": " to April: members dissented in favour of cuts [W24] [W25] [W26].\n  "
+    },
+    {
+      "type": "answer_delta",
+      "t": 50.457,
+      "text": "- July: three members dissented in favour of a hike [W28].\n  - The April statement said inflation was elevated, partly because of hig"
+    },
+    {
+      "type": "answer_delta",
+      "t": 50.806,
+      "text": "her global energy prices [W26].\n- **September 2026: a unanimous 1/4-point hike to 3-3/4 to"
+    },
+    {
+      "type": "answer_delta",
+      "t": 51.109,
+      "text": " 4%.** The statement said the move \"will support a timelier return to the Committee's 2 percent goal\" [W29].\n- **October 2"
+    },
+    {
+      "type": "answer_delta",
+      "t": 51.46,
+      "text": "026: hold at 3-3/4 to 4%.** Two members dissented in favour of a further hike [W30].\n- **Net change for"
+    },
+    {
+      "type": "answer_delta",
+      "t": 51.806,
+      "text": " the period: down 50 basis points.** The range went from 4-1/4–4-1/2% in January 2025 to 3"
+    },
+    {
+      "type": "answer_delta",
+      "t": 52.107,
+      "text": "-3/4–4% now.\n\n## Unscheduled actions and what comes next\n\n- **No unscheduled rate actions"
+    },
+    {
+      "type": "answer_delta",
+      "t": 52.456,
+      "text": " in 2025 or 2026.** The calendar's only off-cycle entry is a notation vote on 22 August 2025. That vote d"
+    },
+    {
+      "type": "answer_delta",
+      "t": 52.807,
+      "text": "ealt with the Fed's long-term goals and strategy statement and did not change r"
+    },
+    {
+      "type": "answer_delta",
+      "t": 53.108,
+      "text": "ates [W12].\n- **The next meeting is 8–9 December 2026** [W11]. Press reports say the Fed pl"
+    },
+    {
+      "type": "answer_delta",
+      "t": 53.453,
+      "text": "ans to hold fewer rate-setting meetings from 2027 [W10]. However, the Fed's calendar still lists eight me"
+    },
+    {
+      "type": "answer_delta",
+      "t": 53.756,
+      "text": "etings for 2027 [W15].\n\n## Format change in the statements\n\nFrom June 2026 the statements give a v"
+    },
+    {
+      "type": "answer_delta",
+      "t": 54.153,
+      "text": "ote tally, such as \"12 – 0\", and name only the dissenters. Earlier statements named"
+    },
+    {
+      "type": "answer_delta",
+      "t": 54.456,
+      "text": " every member who voted in favour [W27] [W28] [W29] [W30]. The v"
+    },
+    {
+      "type": "answer_delta",
+      "t": 54.756,
+      "text": "ote counts above for June 2026 onward are the tallies the Fed printed.\n\n## Sources\n\n- F"
+    },
+    {
+      "type": "answer_delta",
+      "t": 55.106,
+      "text": "OMC meeting calendar, last updated 28 October 2026 [W11] [W12] [W15].\n- \"Federal Reserve issues FOMC statement"
+    },
+    {
+      "type": "answer_delta",
+      "t": 55.455,
+      "text": "\" press releases, read in full on federalreserve.gov:\n  - 2025: 29 Jan ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 55.757,
+      "text": "W16], 19 Mar [W17], 7 May [W18], 18 Jun [W19], 30 Jul [W20], 17 Sep ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 56.106,
+      "text": "W21], 29 Oct [W22], 10 Dec [W23].\n  - 2026: 28 Jan [W24], 18 Mar [W25], 29 Apr"
+    },
+    {
+      "type": "answer_delta",
+      "t": 56.406,
+      "text": " [W26], 17 Jun [W27], 29 Jul [W28], 16 Sep [W29], 28 Oct [W30].\n- I did"
+    },
+    {
+      "type": "answer_delta",
+      "t": 56.707,
+      "text": " not read the separate implementation notes the Fed publishes with each statement. The target "
+    },
+    {
+      "type": "answer_delta",
+      "t": 56.928,
+      "text": "ranges are taken from the statements themselves.\n\nResearch current to 1 November 2026."
+    },
+    {
+      "type": "status",
+      "t": 56.939,
+      "text": "Checking each claim against its source."
+    },
+    {
+      "type": "usage",
+      "t": 76.787
+    },
+    {
+      "type": "status",
+      "t": 116.018,
+      "text": "Checking each claim against its source."
+    },
+    {
+      "type": "citations",
+      "t": 134.043
+    },
+    {
+      "type": "answer",
+      "t": 134.043,
+      "text": "**The FOMC made 15 rate decisions between January 2025 and 1 November 2026. It held the federal funds target range at 11 meetings and changed it at 4.** It cut by 1/4 point at each of the last three meetings of 2025 and raised by 1/4 point in September 2026. The range now stands at 3-3/4 to 4 percent [W30]. Every decision, range and vote below comes from the Fed's own statement for that meeting.\n\n**How I read the request:**\n- \"Target range\" means the federal funds rate target range.\n- The list covers the Fed's scheduled meetings plus any unscheduled rate actions. The Fed's meeting calendar shows none in this period (see below).\n- The list runs through the last meeting before today, the one decided on 28 October 2026.\n\n## Decisions\n\n| Meeting days | Decision date | Decision | New target range | Vote and dissents | Fed statement |\n|---|---|---|---|---|---|\n| 28–29 Jan 2025 [W11] | 29 Jan 2025 | Hold | 4-1/4 to 4-1/2% | 12–0 | [W16] |\n| 18–19 Mar 2025 [W12] | 19 Mar 2025 | Hold (also slowed the shrinking of the Fed's bond holdings) | 4-1/4 to 4-1/2% | 11–1. Waller backed the hold but wanted to keep shrinking holdings at the faster pace | [W17] |\n| 6–7 May 2025 [W12] | 7 May 2025 | Hold | 4-1/4 to 4-1/2% | 12–0 | [W18] |\n| 17–18 Jun 2025 [W12] | 18 Jun 2025 | Hold | 4-1/4 to 4-1/2% | 12–0 | [W19] |\n| 29–30 Jul 2025 [W12] | 30 Jul 2025 | Hold | 4-1/4 to 4-1/2% | 9–2. Bowman and Waller wanted a 1/4-point cut; Kugler absent | [W20] |\n| 16–17 Sep 2025 [W12] | 17 Sep 2025 | **Cut 1/4 point** | 4 to 4-1/4% | 11–1. Miran wanted a 1/2-point cut | [W21] |\n| 28–29 Oct 2025 [W12] | 29 Oct 2025 | **Cut 1/4 point** (also set 1 December to stop shrinking bond holdings) | 3-3/4 to 4% | 10–2. Miran wanted 1/2 point; Schmid wanted no change | [W22] |\n| 9–10 Dec 2025 [W12] | 10 Dec 2025 | **Cut 1/4 point** | 3-1/2 to 3-3/4% | 9–3. Miran wanted 1/2 point; Goolsbee and Schmid wanted no change | [W23] |\n| 27–28 Jan 2026 [W11] | 28 Jan 2026 | Hold | 3-1/2 to 3-3/4% | 10–2. Miran and Waller wanted a 1/4-point cut | [W24] |\n| 17–18 Mar 2026 [W11] | 18 Mar 2026 | Hold | 3-1/2 to 3-3/4% | 11–1. Miran wanted a 1/4-point cut | [W25] |\n| 28–29 Apr 2026 [W11] | 29 Apr 2026 | Hold | 3-1/2 to 3-3/4% | 8–4. Miran wanted a 1/4-point cut; Hammack, Kashkari and Logan backed the hold but objected to wording that signalled future cuts | [W26] |\n| Not confirmed | 17 Jun 2026 | Hold | 3-1/2 to 3-3/4% | 12–0 | [W27] |\n| Not confirmed | 29 Jul 2026 | Hold | 3-1/2 to 3-3/4% | 9–3. Hammack, Kashkari and Logan wanted a 1/4-point hike | [W28] |\n| 15–16 Sep 2026 [W3] | 16 Sep 2026 | **Raise 1/4 point** | 3-3/4 to 4% | 12–0 | [W29] |\n| 27–28 Oct 2026 [W6] | 28 Oct 2026 | Hold | 3-3/4 to 4% | 10–2. Cook and Hammack wanted a 1/4-point hike | [W30] |\n\nThe meeting days come from the Fed's calendar and meeting pages. The decision dates come from each statement, and each statement was released at 2:00 p.m. Eastern. For the June and July 2026 meetings, my sources confirm only the decision dates, 17 June and 29 July [W27] [W28], not the meeting days.\n\n## Holds and changes\n\n- **First half of 2025: five holds at 4-1/4 to 4-1/2%.** The range did not move from January through July 2025 [W16] [W17] [W18] [W19] [W20]. In July, two members dissented in favour of a cut (unverified).\n- **Late 2025: three straight 1/4-point cuts, 75 basis points in all.** Each statement gave \"the shift in the balance of risks\" as the reason. It said downside risks to employment had risen [W21] [W22] [W23]. The range fell from 4-1/4–4-1/2% to 3-1/2–3-3/4%.\n- **First seven months of 2026: five holds at 3-1/2 to 3-3/4%.** The dissents shifted direction over this period:\n  - January to April: members dissented in favour of cuts [W24] [W25] [W26].\n  - July: three members dissented in favour of a hike [W28].\n  - The April statement said inflation was elevated, partly because of higher global energy prices [W26].\n- **September 2026: a unanimous 1/4-point hike to 3-3/4 to 4%.** The statement said the move \"will support a timelier return to the Committee's 2 percent goal\" [W29].\n- **October 2026: hold at 3-3/4 to 4%.** Two members dissented in favour of a further hike [W30].\n- **Net change for the period: down 50 basis points.** The range went from 4-1/4–4-1/2% in January 2025 to 3-3/4–4% now.\n\n## Unscheduled actions and what comes next\n\n- **No unscheduled rate actions in 2025 or 2026.** The calendar's only off-cycle entry is a notation vote on 22 August 2025. That vote dealt with the Fed's long-term goals and strategy statement and did not change rates [W12].\n- **The next rate decision is due on 9 December 2026, according to press reports** [W9]. Press reports also say the Fed plans to hold fewer rate-setting meetings from 2027 [W10].\n\n## Format change in the statements\n\nStatements through April 2026 named every member who voted in favour of the action [W16] [W26]. From June 2026 the statements give a vote tally, such as \"12 – 0\", and name only the dissenters [W27] [W28] [W29] [W30]. The vote counts above for June 2026 onward are the tallies the Fed printed.\n\n## Sources\n\n- The Fed's FOMC meeting calendar, last updated 28 October 2026 [W11] [W12] [W3], and its page for the October 2026 meeting [W6].\n- \"Federal Reserve issues FOMC statement\" press releases, read in full on federalreserve.gov:\n  - 2025: 29 Jan [W16], 19 Mar [W17], 7 May [W18], 18 Jun [W19], 30 Jul [W20], 17 Sep [W21], 29 Oct [W22], 10 Dec [W23].\n  - 2026: 28 Jan [W24], 18 Mar [W25], 29 Apr [W26], 17 Jun [W27], 29 Jul [W28], 16 Sep [W29], 28 Oct [W30].\n- Press reports, CNBC, 7 and 28 October 2026 [W9] [W10].\n- I did not read the separate implementation notes the Fed publishes with each statement. The target ranges are taken from the statements themselves.\n\nResearch current to 1 November 2026."
+    },
+    {
+      "type": "method",
+      "t": 134.043
+    },
+    {
+      "type": "limitation",
+      "t": 134.043,
+      "text": "1 statement could not be confirmed against the source cited and is marked (unverified)."
+    },
+    {
+      "type": "suggestions",
+      "t": 135.307
+    },
+    {
+      "type": "usage",
+      "t": 135.308
+    },
+    {
+      "type": "run",
+      "t": 135.325,
+      "status": "completed"
+    }
+  ],
+  "interventions": [],
+  "usage": {
+    "basis": "model audit tokens x list price; web search unmetered",
+    "cost_usd": 1.9665,
+    "tokens": {
+      "prompt": 381117,
+      "completion": 23419,
+      "reasoning": 9163
+    },
+    "model_calls": 18,
+    "wall_seconds": 135.4,
+    "first_activity_s": 0.08,
+    "post_s": 0.06,
+    "searches": 4,
+    "sources_read": 16,
+    "effort": {
+      "resolved": "high",
+      "model": "anthropic/claude-opus-5.5",
+      "modelEffortSent": "high"
+    },
+    "citations_by_origin": {
+      "web": 21
+    },
+    "limitations": [
+      "1 statement could not be confirmed against the source cited and is marked (unverified)."
+    ],
+    "budget_used": {
+      "ocr_pages": 0,
+      "pages_read": 16,
+      "tool_calls": 7,
+      "model_calls": 18,
+      "compute_runs": 0,
+      "wall_seconds": 135,
+      "public_queries": 4,
+      "documents_examined": 0
+    },
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-opus-5.5",
+      "openai/gpt-4.1-mini"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

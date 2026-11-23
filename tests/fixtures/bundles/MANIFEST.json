@@ -1,0 +1,139 @@
+{
+ "source": "legacy snapshot ~/.cueval/data/legacy (main checkout runs at 1476495); public-web DC dev tasks only; held-out, Pinnacle and private-reference tasks excluded",
+ "bundles": [
+  {
+   "run_id": "DC-FOMC__decover-computer-local__long__r1__20261101T014945Z",
+   "task_id": "DC-FOMC",
+   "system_id": "decover-computer-local",
+   "bytes": 33450,
+   "files": {
+    "final_message.md": "18e4a2a779a6725f62eab32bf70e63ce11aa1275a38c417a1f23331dc2f5a65a",
+    "run.json": "e9356510c9f4407145249b23c53afc7702c16cfca5366bc10b1da57892f87c35",
+    "sources.json": "deb3985cb83164960519a9de463cdee0e0795694a4ca0ec6391ed363b0af04f3"
+   }
+  },
+  {
+   "run_id": "DC-FOMC__claude-opus-api__long__r1__20261031T223759Z",
+   "task_id": "DC-FOMC",
+   "system_id": "claude-opus-api",
+   "bytes": 10454,
+   "files": {
+    "final_message.md": "195dec6f5acf739e0de6a942ab3f74bcd14c3d4ec593047d4e950b64757589e3",
+    "run.json": "a4ac37aef24c02559e57ce01c1ab333dc9afe7191aedfaa45c7e5979001548a0",
+    "sources.json": "578e1ebd03bc801ac7f99321e5df5f23ab642af8d3679d95d28eb6564d10be7b"
+   }
+  },
+  {
+   "run_id": "DC-FOMC__gpt-api__long__r1__20261031T220918Z",
+   "task_id": "DC-FOMC",
+   "system_id": "gpt-api",
+   "bytes": 8864,
+   "files": {
+    "final_message.md": "de834f4956bbec71f704e27ef3aa3fa30ae583c5299126cb4eaa3e8a09466f99",
+    "run.json": "8d58fc00f59ae28e425087521891d5a53173f453adc2464435253a981b60e691",
+    "sources.json": "a0216c3f6f5988ab0f57626bae79a85dc9f925dee1b5a05f6921d2cbad8616f8"
+   }
+  },
+  {
+   "run_id": "DC-FOMC__perplexity-api__long__r1__20261031T215736Z",
+   "task_id": "DC-FOMC",
+   "system_id": "perplexity-api",
+   "bytes": 82135,
+   "files": {
+    "final_message.md": "fc6d1360755adcd11398b322bcf760a80b329fb4cf782ee4da7c9a0726e9d0a2",
+    "run.json": "48b63ce6e165f0247cab296006aa3b49be0fb58edad2e15fe47c8f1652629df2",
+    "sources.json": "7f522e979c506cf64a822ffdf8a3932922ca1bd09166e26075d332211efc9339"
+   }
+  },
+  {
+   "run_id": "DC-RUBRIK__decover-computer-local__long__r1__20261101T022357Z",
+   "task_id": "DC-RUBRIK",
+   "system_id": "decover-computer-local",
+   "bytes": 113681,
+   "files": {
+    "artifacts/Discovery-call brief- Rubrik, Inc. (NYSE- RBRK).docx": "bd9507625a8d9661771869a504a7dcb5e6c8d73f21ff717100f8d87b487d915c",
+    "final_message.md": "8f82c86b69dc9c6a6b3fbd9bdae82a02922a509a15212cf249fe8488e8d1a8cc",
+    "run.json": "d83f7e737c8d183717406e05dc777fdbb468b9476da8b95739ad9ec5cf88f7af",
+    "sources.json": "f1147001f15def45a732bf9a1b617f5297b3a8a671aab49acc47d7835dc78219"
+   }
+  },
+  {
+   "run_id": "DC-RUBRIK__claude-opus-api__long__r1__20261031T224318Z",
+   "task_id": "DC-RUBRIK",
+   "system_id": "claude-opus-api",
+   "bytes": 23115,
+   "files": {
+    "final_message.md": "010b1bca8f81d892a30b282380fde7407f5ed86a15a8e30113d2fcabf822fd78",
+    "run.json": "fc4698fc18477592eb5950bf14ddff78dfe3212b642863373e87aa8d018f7427",
+    "sources.json": "871c32a4407791f921ff34b71f8d867c770596796c29726c6bfd9598b4fe92c6"
+   }
+  },
+  {
+   "run_id": "DC-RUBRIK__gpt-api__long__r1__20261031T221939Z",
+   "task_id": "DC-RUBRIK",
+   "system_id": "gpt-api",
+   "bytes": 27258,
+   "files": {
+    "final_message.md": "3b1f84dfd80cf418e0d174618a3f86e906c722bfb5501c6685be7248238d1cd2",
+    "run.json": "736c852cc565df5d5edc79e8434c7ef053ec492a6332d2fca256369eb30ae485",
+    "sources.json": "2a1c0d4d61bdd7ce22c415df4a8d027ea6ef928f916314850af232a56bad7919"
+   }
+  },
+  {
+   "run_id": "DC-RUBRIK__perplexity-api__long__r1__20261031T221917Z",
+   "task_id": "DC-RUBRIK",
+   "system_id": "perplexity-api",
+   "bytes": 80356,
+   "files": {
+    "final_message.md": "c9fe5ee4426008b598534e6cb4bbc9262d91e946c7e14f013fdc9d0e4db0b682",
+    "run.json": "20fa6548556bd6a3d9e1b49157b7547c6fa0c439262c903086db39c2104e4d79",
+    "sources.json": "8803a184f0da08ae10e55d3bc5780a2deefef3b0919425aebf562d764b3865db"
+   }
+  },
+  {
+   "run_id": "DC-WHIPLASH__decover-computer-local__long__r1__20261101T021027Z",
+   "task_id": "DC-WHIPLASH",
+   "system_id": "decover-computer-local",
+   "bytes": 79901,
+   "files": {
+    "artifacts/Legal research- Under California law, what must a personal injury negligence plaintiff prove on causation,.docx": "4108e0e5aab11336cf1030d9c6f1d8ccb6e8e0e79c198220355d2d10273713dc",
+    "final_message.md": "a04cc92e8edbeadc583b1729c85514b40285f340ce7cb1fc7a04804659cdb6ea",
+    "run.json": "ad2f4f15ed84f2e6de9568343d2d15458885e5939f13af2db5c39bc301800465",
+    "sources.json": "3a64420da31d5b11ef923ad9dd53c009d66f97e9051a6cc83f30fbe0c4539fc5"
+   }
+  },
+  {
+   "run_id": "DC-WHIPLASH__claude-opus-api__long__r1__20261031T225016Z",
+   "task_id": "DC-WHIPLASH",
+   "system_id": "claude-opus-api",
+   "bytes": 11183,
+   "files": {
+    "final_message.md": "7818cd4e2c7298156410a9924da214fee417569d93d443352a185539ae274f6b",
+    "run.json": "afe58d28eb9413901731dc747c7dcfabcb29fbb6e868045c4a5208d5e83a16a0",
+    "sources.json": "9061dc933c1c4f4985682249447a322fb35145842863c6aa8dc80670437a2eb3"
+   }
+  },
+  {
+   "run_id": "DC-WHIPLASH__gpt-api__long__r1__20261031T222502Z",
+   "task_id": "DC-WHIPLASH",
+   "system_id": "gpt-api",
+   "bytes": 10042,
+   "files": {
+    "final_message.md": "fbea77b84528599f93f4393dbf055030d7ae65bc18a840f01910b18fa405c2fa",
+    "run.json": "b28fd013c2d72cbd480ac67bd52db2883fbe3047b0aa8f2d4d5b0dcc0cae0698",
+    "sources.json": "1a7f56aaf015a98c7a10f82ac46cd396a3ccda4c2ceb4bb0d1a81bdf9004a830"
+   }
+  },
+  {
+   "run_id": "DC-WHIPLASH__perplexity-api__long__r1__20261031T222918Z",
+   "task_id": "DC-WHIPLASH",
+   "system_id": "perplexity-api",
+   "bytes": 76078,
+   "files": {
+    "final_message.md": "40d69f0f2f6190f204550d86fe135de7566f78beb2f92ca2d56e836ce0073f53",
+    "run.json": "347b4f60426e9f08ffe242d4ebd5e9cd46d90fc12cd471a3889b18106b30f53b",
+    "sources.json": "5bd02dca3059f729886140611bb00a81906525393e8abb094582ec3bb9800d9d"
+   }
+  }
+ ]
+}

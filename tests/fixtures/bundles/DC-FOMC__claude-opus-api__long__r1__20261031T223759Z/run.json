@@ -1,0 +1,54 @@
+{
+  "run_id": "DC-FOMC__claude-opus-api__long__r1__20261031T223759Z",
+  "blind_id": "9dd5dd3688a0",
+  "task_id": "DC-FOMC",
+  "system_id": "claude-opus-api",
+  "task_hash": "f987011ba24ff615a7c8b5c63de1d41664129961a8f8515dd045b6db6efdf48b",
+  "system_hash": "b1e71e2f65334fbdb449da602733a22bb175ee8bb867785104e657d6fc89b909",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:37:59.809426Z",
+  "deadline_utc": "2026-10-31T23:07:59.809426Z",
+  "end_utc": "2026-10-31T22:39:28.530719Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "195dec6f5acf739e0de6a942ab3f74bcd14c3d4ec593047d4e950b64757589e3",
+    "sources.json": "578e1ebd03bc801ac7f99321e5df5f23ab642af8d3679d95d28eb6564d10be7b"
+  },
+  "raw_capture_hash": "7051f6cbf9a6d2121c4a91f923943abff366a26e4924662d7795d729f965fff8",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "API usage x Anthropic list price",
+    "cost_usd": 1.0805,
+    "tokens": {
+      "prompt": 190325,
+      "completion": 6961,
+      "reasoning": 0
+    },
+    "searches": 18,
+    "sources_read": 16,
+    "wall_seconds": 88.7,
+    "models": [
+      "claude-opus-5-5"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

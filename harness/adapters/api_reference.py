@@ -19,18 +19,15 @@ import os
 import re
 import time
 import urllib.error
-import urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from ..meter import BudgetExceeded, get_meter
 from ..models import SystemManifest, Task
 from ..util import utcnow
 from .base import Adapter, RawResult
 
-ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-OPENAI_URL = "https://api.openai.com/v1/responses"
 #: OpenAI list prices, USD per million tokens in and out.
 OPENAI_PRICES = {"gpt-5.6-sol": (4.0, 20.0)}
 #: Anthropic list prices, USD: per million tokens in and out, per web search.
@@ -39,17 +36,31 @@ SEARCH_PRICE = 0.01
 MAX_PAUSES = 12
 
 
-def _post(url: str, headers: dict, body: dict, timeout: float) -> dict:
-    req = urllib.request.Request(
-        url, data=json.dumps(body).encode(),
-        headers={"content-type": "application/json", **headers}, method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        # The provider's own words, so a failed run says why.
-        raise OSError(f"HTTP {e.code}: {e.read()[:500].decode('utf-8', 'replace')}") from e
+class _Spend:
+    """What this run's metered calls cost, so a v2 run record states the same figure as the ledger."""
+
+    def __init__(self) -> None:
+        self.usd, self.bases = 0.0, set()
+
+    def usage(self, system: SystemManifest) -> dict:
+        if system.schema_version < 3:
+            return {}
+        basis = "measured" if self.bases == {"measured"} else ("estimated" if self.bases else "unknown")
+        return {"cost_usd": round(self.usd, 4), "cost_basis": basis, "basis": "meter: provider usage x config/prices.yaml"}
+
+
+def _post(api: str, model: str, system: SystemManifest, body: dict, timeout: float, spend: _Spend,
+          extra_headers: dict | None = None) -> dict:
+    """One metered call for this reference system. Runs inside the run's budget (``meter.run``):
+    server-side search and fetch make a single call's cost unknowable in advance."""
+    m = get_meter().call(api, model, body, purpose="system_run", timeout=timeout, extra_headers=extra_headers, system_id=system.id)
+    spend.usd += m.cost.usd or 0.0
+    spend.bases.add(m.cost.basis)
+    return m.response
+
+
+def _budget_stop(e: BudgetExceeded) -> tuple[str, str]:
+    return "budget_exhausted", str(e)[:300]
 
 
 def _today(system: SystemManifest) -> str:
@@ -80,6 +91,10 @@ class ClaudeApiAdapter(Adapter):
     """Opus 5.5 with web search and web fetch, resuming each paused server-tool turn."""
 
     name = "claude_api"
+    spend = "api_reference"
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        return "ANTHROPIC_API_KEY"
 
     def preflight(self, system: SystemManifest) -> list[str]:
         return [] if os.environ.get("ANTHROPIC_API_KEY") else ["ANTHROPIC_API_KEY is not set"]
@@ -105,9 +120,8 @@ class ClaudeApiAdapter(Adapter):
             "context_management": {"edits": [{"type": "compact_20260112", "trigger": {
                 "type": "input_tokens", "value": int(a.get("compact_at", 300_000))}}]},
         }
-        headers = {"x-api-key": os.environ.get("ANTHROPIC_API_KEY", ""), "anthropic-version": "2023-06-01",
-                   "anthropic-beta": "compact-2026-01-12"}
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         content: list = []
         usage = {"input": 0, "output": 0, "cache_read": 0, "searches": 0, "fetches": 0}
         state, reason, stop = "completed", "", ""
@@ -117,7 +131,7 @@ class ClaudeApiAdapter(Adapter):
                 if left <= 0:
                     state, reason = "timed_out", "the cap ran out between turns"
                     break
-                resp = _post(ANTHROPIC_URL, headers, body, timeout=left)
+                resp = _post("anthropic.messages", model, system, body, left, spend, {"anthropic-beta": "compact-2026-01-12"})
                 (raw_dir / f"response_{len(list(raw_dir.glob('response_*.json')))}.json").write_text(json.dumps(resp))
                 content += resp.get("content") or []
                 u = resp.get("usage") or {}
@@ -134,6 +148,8 @@ class ClaudeApiAdapter(Adapter):
                 body["messages"] = [body["messages"][0], {"role": "assistant", "content": content}]
             if stop == "refusal":
                 state, reason = "product_error", "the model declined"
+        except BudgetExceeded as e:
+            state, reason = _budget_stop(e)
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
         urls: list[str] = []
@@ -168,7 +184,7 @@ class ClaudeApiAdapter(Adapter):
             usage={"basis": "API usage x Anthropic list price", "cost_usd": round(cost, 4),
                    "tokens": {"prompt": usage["input"] + usage["cache_read"], "completion": usage["output"], "reasoning": 0},
                    "searches": usage["searches"], "sources_read": usage["fetches"],
-                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )
 
 
@@ -176,6 +192,10 @@ class OpenRouterResearchAdapter(Adapter):
     """A search-native research model through OpenRouter (Perplexity Sonar Deep Research)."""
 
     name = "openrouter_research"
+    spend = "api_reference"
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        return "OPENROUTER_API_KEY"
 
     def preflight(self, system: SystemManifest) -> list[str]:
         return [] if os.environ.get("OPENROUTER_API_KEY") else ["OPENROUTER_API_KEY is not set"]
@@ -192,12 +212,14 @@ class OpenRouterResearchAdapter(Adapter):
             "usage": {"include": True},
             **({"reasoning": {"effort": a["effort"]}} if a.get("effort") else {}),
         }
-        headers = {"Authorization": f"Bearer {os.environ.get('OPENROUTER_API_KEY', '')}"}
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         state, reason, resp = "completed", "", {}
         try:
-            resp = _post(OPENROUTER_URL, headers, body, timeout=cap_s)
+            resp = _post("openrouter.chat", model, system, body, cap_s, spend)
             (raw_dir / "response.json").write_text(json.dumps(resp))
+        except BudgetExceeded as e:
+            state, reason = _budget_stop(e)
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
         message = ((resp.get("choices") or [{}])[0].get("message") or {})
@@ -217,7 +239,7 @@ class OpenRouterResearchAdapter(Adapter):
                    "tokens": {"prompt": int(u.get("prompt_tokens") or 0), "completion": int(u.get("completion_tokens") or 0),
                               "reasoning": int((u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0)},
                    "searches": int(u.get("num_search_queries") or 0) or None,
-                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )
 
 
@@ -225,6 +247,10 @@ class OpenAIResponsesAdapter(Adapter):
     """GPT on the Responses API with its web search tool, at high reasoning effort."""
 
     name = "openai_responses"
+    spend = "api_reference"
+
+    def spend_key(self, system: SystemManifest) -> str | None:
+        return "OPENAI_API_KEY"
 
     def preflight(self, system: SystemManifest) -> list[str]:
         return [] if os.environ.get("OPENAI_API_KEY") else ["OPENAI_API_KEY is not set"]
@@ -243,12 +269,14 @@ class OpenAIResponsesAdapter(Adapter):
             "reasoning": {"effort": a.get("effort", "high")},
             "max_output_tokens": int(a.get("max_tokens", 32000)),
         }
-        headers = {"Authorization": f"Bearer {os.environ.get('OPENAI_API_KEY', '')}"}
         submit, started = utcnow(), time.monotonic()
+        spend = _Spend()
         state, reason, resp = "completed", "", {}
         try:
-            resp = _post(OPENAI_URL, headers, body, timeout=cap_s)
+            resp = _post("openai.responses", model, system, body, cap_s, spend)
             (raw_dir / "response.json").write_text(json.dumps(resp))
+        except BudgetExceeded as e:
+            state, reason = _budget_stop(e)
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             state, reason = ("timed_out" if isinstance(e, TimeoutError) else "product_error"), str(e)[:300]
         urls: list[str] = []
@@ -279,5 +307,5 @@ class OpenAIResponsesAdapter(Adapter):
             usage={"basis": "API usage x OpenAI list price", "cost_usd": round((tokens_in * p_in + tokens_out * p_out) / 1e6 + searches * SEARCH_PRICE, 4),
                    "tokens": {"prompt": tokens_in, "completion": tokens_out,
                               "reasoning": int((u.get("output_tokens_details") or {}).get("reasoning_tokens") or 0)},
-                   "searches": searches, "wall_seconds": round(time.monotonic() - started, 1), "models": [model]},
+                   "searches": searches, "wall_seconds": round(time.monotonic() - started, 1), "models": [model], **spend.usage(system)},
         )

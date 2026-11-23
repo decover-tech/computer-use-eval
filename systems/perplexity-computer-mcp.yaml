@@ -1,0 +1,35 @@
+# Perplexity Computer through Perplexity's official Computer MCP server: the M2.5b probe (owner decision
+# 2026-11-23). One capped run beside an operator run of the same task records parity (mode, model, sources,
+# files) for the owner's decision at CP1; until then D-05 stands and `perplexity-computer` stays operator-run,
+# so this manifest is in no campaign profile. A person signs in once (OAuth with the eval account); the token
+# is kept in ~/.cueval/auth/mcp-perplexity-computer-mcp.json (mode 600). Credits are the account's.
+id: perplexity-computer-mcp
+display_name: Perplexity Computer (MCP probe)
+surface: Perplexity Computer through Perplexity's official Computer MCP server
+mode: adapter
+adapter: perplexity_mcp
+schema_version: 3
+label: App (MCP)
+target: vendor
+surface_kind: mcp
+data_classes_allowed: [public, synthetic]
+build_version: unknown
+model_routing: unknown        # the mode routes to a model; models_list reports which, recorded per run
+tier_plan: "Perplexity plan with Computer (account credits)"
+model_family: []              # multi-model routing: the judges' sensitivity rule applies (LC-13)
+tools: [call_perplexity_computer, read_thread, list_thread_assets, create_asset_download, models_list, cancel_task]
+permissions: "dedicated eval account; official MCP server; memory off; no personal connectors"
+settings_expected:
+  mode: standard
+adapter_args:
+  server_url: https://www.perplexity.ai/rest/computer/mcp   # used only by live runs; tests use the offline fake
+  mode: standard                # light | standard | high | ultra; never combined with a model
+  call_timeout_s: 180           # the call waits about two minutes before it answers with a timeout event
+  poll_interval_s: 15
+  max_polls: 240
+  capture_timeout_s: 60
+  download_timeout_s: 60
+  asset_max_bytes: 50000000
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.5b: fake MCP tests pass; the terms check and the capped live run beside an operator run wait for the eval account and sign-in (STATUS B-2)"

@@ -1,0 +1,97 @@
+[
+  {
+    "identifier": "https://www.rubrik.com/solutions/cloud-solutions",
+    "kind": "url",
+    "claim_location": "final_message:240"
+  },
+  {
+    "identifier": "https://www.rubrik.com/insights/what-is-cloud-backup",
+    "kind": "url",
+    "claim_location": "final_message:241"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-reports-fourth-quarter-and-fiscal-year-2025-financial-results",
+    "kind": "url",
+    "claim_location": "final_message:242"
+  },
+  {
+    "identifier": "https://www.rubrik.com/",
+    "kind": "url",
+    "claim_location": "final_message:243"
+  },
+  {
+    "identifier": "https://www.rubrik.com/products/data-protection",
+    "kind": "url",
+    "claim_location": "final_message:244"
+  },
+  {
+    "identifier": "https://www.rubrik.com/solutions/nas",
+    "kind": "url",
+    "claim_location": "final_message:245"
+  },
+  {
+    "identifier": "https://www.rubrik.com/content/dam/rubrik/en/resources/data-sheet/ds-rubrik-for-cloud-data-protection.pdf",
+    "kind": "url",
+    "claim_location": "final_message:246"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-first-quarter-fiscal-year-2027-financial-results",
+    "kind": "url",
+    "claim_location": "final_message:247"
+  },
+  {
+    "identifier": "https://www.rubrik.com/insights/enterprise-cloud-backup-solutions",
+    "kind": "url",
+    "claim_location": "final_message:248"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/about/leadership",
+    "kind": "url",
+    "claim_location": "final_message:249"
+  },
+  {
+    "identifier": "https://www.rubrik.com/trust",
+    "kind": "url",
+    "claim_location": "final_message:250"
+  },
+  {
+    "identifier": "https://www.sec.gov/Archives/edgar/data/1943896/000000000023001105/filename1.pdf",
+    "kind": "url",
+    "claim_location": "final_message:251"
+  },
+  {
+    "identifier": "https://www.rubrik.com/solutions/data-archival",
+    "kind": "url",
+    "claim_location": "final_message:252"
+  },
+  {
+    "identifier": "https://www.rubrik.com/content/dam/rubrik/en/resources/data-sheet/DATA-SHEET-Rubrik-for-Data-Archival.pdf",
+    "kind": "url",
+    "claim_location": "final_message:253"
+  },
+  {
+    "identifier": "https://www.rubrik.com/content/dam/rubrik/en/resources/data-sheet/DATA-SHEET-Rubrik-for-Legal.pdf",
+    "kind": "url",
+    "claim_location": "final_message:254"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/careers/departments/job.8046527?gh_jid=8046527",
+    "kind": "url",
+    "claim_location": "final_message:255"
+  },
+  {
+    "identifier": "https://www.rubrik.com/blog/customers/20/10/hoge-fenton-law-firm-audits-compliance",
+    "kind": "url",
+    "claim_location": "final_message:256"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/news-events/press-releases/default.aspx",
+    "kind": "url",
+    "claim_location": "final_message:257"
+  },
+  {
+    "identifier": "https://www.linkedin.com/in/anne-kathrin-kroemer",
+    "kind": "url",
+    "claim_location": "final_message:258"
+  }
+]

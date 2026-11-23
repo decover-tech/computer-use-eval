@@ -1,0 +1,82 @@
+[
+  {
+    "identifier": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "kind": "url",
+    "claim_location": "final_message:1"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+    "kind": "url",
+    "claim_location": "final_message:7"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+    "kind": "url",
+    "claim_location": "final_message:8"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+    "kind": "url",
+    "claim_location": "final_message:10"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+    "kind": "url",
+    "claim_location": "final_message:11"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+    "kind": "url",
+    "claim_location": "final_message:12"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+    "kind": "url",
+    "claim_location": "final_message:13"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+    "kind": "url",
+    "claim_location": "final_message:14"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+    "kind": "url",
+    "claim_location": "final_message:20"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "kind": "url",
+    "claim_location": "final_message:21"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+    "kind": "url",
+    "claim_location": "final_message:22"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+    "kind": "url",
+    "claim_location": "final_message:23"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+    "kind": "url",
+    "claim_location": "final_message:24"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "kind": "url",
+    "claim_location": "final_message:25"
+  },
+  {
+    "identifier": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "kind": "url",
+    "claim_location": "final_message:26"
+  }
+]

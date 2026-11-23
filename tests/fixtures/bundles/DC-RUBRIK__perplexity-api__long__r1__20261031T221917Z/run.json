@@ -1,0 +1,53 @@
+{
+  "run_id": "DC-RUBRIK__perplexity-api__long__r1__20261031T221917Z",
+  "blind_id": "4c280249ce14",
+  "task_id": "DC-RUBRIK",
+  "system_id": "perplexity-api",
+  "task_hash": "2f7a198dedaf053377f7615080b495b39edfbb64a40445b20613c53718dd207e",
+  "system_hash": "f7c2437c8fca4f26a582c4a0f64ce59d8d64100cbacec597dedc96c41f9943f1",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:19:17.824406Z",
+  "deadline_utc": "2026-10-31T22:49:17.824406Z",
+  "end_utc": "2026-10-31T22:22:20.970034Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "c9fe5ee4426008b598534e6cb4bbc9262d91e946c7e14f013fdc9d0e4db0b682",
+    "sources.json": "8803a184f0da08ae10e55d3bc5780a2deefef3b0919425aebf562d764b3865db"
+  },
+  "raw_capture_hash": "b517e97035e21e9956a4132478c9575cd86e41f88be65e23428dff3f00ddb519",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "OpenRouter reported cost",
+    "cost_usd": 0.8725,
+    "tokens": {
+      "prompt": 111,
+      "completion": 13825,
+      "reasoning": 0
+    },
+    "searches": null,
+    "wall_seconds": 183.1,
+    "models": [
+      "perplexity/sonar-deep-research"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

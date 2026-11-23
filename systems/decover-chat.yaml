@@ -1,0 +1,27 @@
+# Decover chat in Search mode, as the web app's composer sends it: effort high, web search on
+# (decover-eval PLAN section 3.1). Runs on the stage eval org; a task without its own matter runs
+# in the target's empty "Eval web" matter. Cost basis unknown until R-2.
+id: decover-chat
+display_name: Decover chat (Search)
+surface: chat
+mode: adapter
+adapter: decover_chat
+schema_version: 3
+label: Decover
+target: stage
+surface_kind: chat
+data_classes_allowed: [public, synthetic]
+profiles: [lean, standard]
+model_family: [anthropic]
+settings_expected:
+  effort: high
+  web_search: true
+  models: [anthropic/claude-opus-5.5]   # the org default model (common/settings.py DEFAULT_ORG_MODEL)
+  writer_models: [anthropic/claude-opus-5.5]
+adapter_args:
+  target: stage
+  effort: high
+  web_search: true
+adapter_version: "2.0.0"
+verified: false
+verification_evidence: "M2.3: fake tests pass; live stage turns wait for the owner's sign-in and the Eval web matter (STATUS B-1)"

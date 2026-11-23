@@ -42,6 +42,7 @@ from statistics import mean
 from typing import Any, Optional
 from urllib.parse import urlparse
 
+from ..meter import BudgetExceeded
 from ..models import RunRecord, ScoreRecord, Task
 from ..util import parse_iso
 from .compare import USE_CASES, use_case
@@ -221,6 +222,8 @@ def build(root: Path, tasks: dict[str, Task], systems: list[str], judge, after: 
         run, score = pair
         try:
             labels = judge_run(root, run, score, tasks[run.task_id], judge)
+        except BudgetExceeded:
+            raise
         except Exception as error:  # noqa: BLE001 — one failed judgement leaves the run out, loudly
             print(f"{run.run_id}: not judged ({type(error).__name__}: {str(error)[:160]})")
             return None

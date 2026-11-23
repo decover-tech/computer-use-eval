@@ -1,0 +1,54 @@
+{
+  "run_id": "DC-RUBRIK__claude-opus-api__long__r1__20261031T224318Z",
+  "blind_id": "58330b52146e",
+  "task_id": "DC-RUBRIK",
+  "system_id": "claude-opus-api",
+  "task_hash": "2f7a198dedaf053377f7615080b495b39edfbb64a40445b20613c53718dd207e",
+  "system_hash": "b1e71e2f65334fbdb449da602733a22bb175ee8bb867785104e657d6fc89b909",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T22:43:18.911076Z",
+  "deadline_utc": "2026-10-31T23:13:18.911076Z",
+  "end_utc": "2026-10-31T22:47:30.015865Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "010b1bca8f81d892a30b282380fde7407f5ed86a15a8e30113d2fcabf822fd78",
+    "sources.json": "871c32a4407791f921ff34b71f8d867c770596796c29726c6bfd9598b4fe92c6"
+  },
+  "raw_capture_hash": "109397a0f39d20a016f45843d950cdbd90dc4b112fefdae5c9c36f1d58562d92",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "API usage x Anthropic list price",
+    "cost_usd": 5.0663,
+    "tokens": {
+      "prompt": 1133459,
+      "completion": 16622,
+      "reasoning": 0
+    },
+    "searches": 20,
+    "sources_read": 3,
+    "wall_seconds": 251.1,
+    "models": [
+      "claude-opus-5-5"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

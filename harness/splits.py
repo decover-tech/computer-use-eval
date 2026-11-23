@@ -78,7 +78,7 @@ def write_split(tasks_dir: Path, catalog_dir: Path, custodian_dir: Path, alloc: 
         is_held = t.id in held
         t.split = "held_out" if is_held else "dev"
         dest = hold_dir if is_held else dev_dir
-        dump_yaml(t.model_dump(mode="json"), dest / f"{t.id}.yaml")
+        dump_yaml(t.model_dump(mode="json", exclude=t.v3_defaults()), dest / f"{t.id}.yaml")
         rub = catalog_dir / f"{t.id}.rubric.yaml"
         dump_yaml(load_yaml(rub), dest / f"{t.id}.rubric.yaml")
     (custodian_dir / "allocation.json").write_text(json.dumps(alloc, indent=2))

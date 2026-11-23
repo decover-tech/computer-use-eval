@@ -12,14 +12,20 @@ dependencies = ["pydantic>=2.5", "pyyaml>=6"]
 [project.optional-dependencies]
 office = ["python-docx", "python-pptx", "openpyxl", "pypdf"]
 browser = ["playwright"]
-dev = ["pytest"]
+# custodian: held-out encryption at rest (age format); dev includes it so its tests run
+custodian = ["pyrage==1.4.0"]
+dev = ["pytest", "pyrage==1.4.0"]
 
 [project.scripts]
 cueval = "harness.cli:main"
 
-[tool.setuptools]
-packages = ["harness", "harness.adapters", "harness.validators", "harness.judges", "harness.analysis"]
+[tool.setuptools.packages.find]
+# Every subpackage of harness ships; an explicit list silently drops new ones.
+include = ["harness*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["browser: launches a real browser (slow, about 3 minutes); deselect with -m \"not browser\""]
+markers = [
+    "browser: launches a real browser (slow, about 3 minutes); deselect with -m \"not browser\"",
+    "live: calls a live service or spends money; never part of the fast suite (select with -m live)",
+]

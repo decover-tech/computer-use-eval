@@ -1,0 +1,1083 @@
+{
+  "run_id": "DC-RUBRIK__decover-computer-local__long__r1__20261101T022357Z",
+  "blind_id": "7a454a14eb66",
+  "task_id": "DC-RUBRIK",
+  "system_id": "decover-computer-local",
+  "task_hash": "2f7a198dedaf053377f7615080b495b39edfbb64a40445b20613c53718dd207e",
+  "system_hash": "90ea5368b8c69e2ae2aa64bc0129a467f73b42f69483b525527ee01ac0661f7a",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-11-01T02:23:57.401800Z",
+  "deadline_utc": "2026-11-01T02:53:57.401800Z",
+  "end_utc": "2026-11-01T02:32:08.280671Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "completed",
+  "final_message_available": true,
+  "artifacts": [
+    {
+      "path": "bundle/artifacts/Discovery-call brief- Rubrik, Inc. (NYSE- RBRK).docx",
+      "sha256": "bd9507625a8d9661771869a504a7dcb5e6c8d73f21ff717100f8d87b487d915c",
+      "available_utc": "2026-11-01T02:32:07.064586Z",
+      "graded": true,
+      "late": false
+    }
+  ],
+  "bundle_hashes": {
+    "artifacts/Discovery-call brief- Rubrik, Inc. (NYSE- RBRK).docx": "bd9507625a8d9661771869a504a7dcb5e6c8d73f21ff717100f8d87b487d915c",
+    "final_message.md": "8f82c86b69dc9c6a6b3fbd9bdae82a02922a509a15212cf249fe8488e8d1a8cc",
+    "sources.json": "f1147001f15def45a732bf9a1b617f5297b3a8a671aab49acc47d7835dc78219"
+  },
+  "raw_capture_hash": "3676d54e1823f28623127c996426bcc9ae1fe4057fd9e63d3208e34884b54c52",
+  "events": [
+    {
+      "type": "answer_delta",
+      "t": 172.486,
+      "text": " for Corporate runs securities, M&A, compliance and the legal side of incident response [W86]."
+    },
+    {
+      "type": "answer_delta",
+      "t": 172.838,
+      "text": "\n\n---\n\n## Company background and latest financials: Rubrik is scaling fast and has nearly turned profitable on a non-GAAP bas"
+    },
+    {
+      "type": "answer_delta",
+      "t": 173.192,
+      "text": "is\n\n### Company card\n\n| Item | Detail |\n|---|---|\n| Legal entity | Rubrik, Inc., a Delaware company"
+    },
+    {
+      "type": "answer_delta",
+      "t": 173.495,
+      "text": ". It was incorporated in December 2013 as ScaleData, Inc. and renamed in October 2014 [W79]"
+    },
+    {
+      "type": "answer_delta",
+      "t": 173.868,
+      "text": ". |\n| Headquarters | 3495 Deer Creek Road, Palo Alto, CA [W26"
+    },
+    {
+      "type": "answer_delta",
+      "t": 174.189,
+      "text": "] |\n| Founders | Bipul Sinha (CEO), Arvind Nithrakashyap (CTO), Arvind Jain and Soham Mazumdar [W61] |\n| CEO |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 174.488,
+      "text": " Bipul Sinha, who is also Chairman and co-founder [W104] |\n| CFO | Kiran Choudary [W104] |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 174.837,
+      "text": "\n| Employees | About 3,797 full-time at 31 January 2026 [W57] |\n| Customers | 6,100+ in total and"
+    },
+    {
+      "type": "answer_delta",
+      "t": 175.187,
+      "text": " 22 global offices, per Rubrik's About page [W19]. 3,084 customers each pay $100K"
+    },
+    {
+      "type": "answer_delta",
+      "t": 175.488,
+      "text": "+ in subscription ARR [W104]. |\n| IPO | Priced 24 April 2024 at $32 "
+    },
+    {
+      "type": "answer_delta",
+      "t": 175.789,
+      "text": "per share for 23.5M shares [W83]. It raised $752M at a $5.6"
+    },
+    {
+      "type": "answer_delta",
+      "t": 176.136,
+      "text": "B valuation [W84]. |\n| Positioning | \"The Security and AI Operations Company.\" Its Security Cloud product secures and"
+    },
+    {
+      "type": "answer_delta",
+      "t": 176.436,
+      "text": " recovers data, identities and workloads. Its Agent Cloud product monitors and governs AI agents [W107]. |\n\n### Q2"
+    },
+    {
+      "type": "answer_delta",
+      "t": 176.736,
+      "text": " FY2027 results (quarter ended 31 July 2026, reported 27 August 2026)\n\n| Metric | Q"
+    },
+    {
+      "type": "answer_delta",
+      "t": 177.088,
+      "text": "2 FY27 | Q2 FY26 | Source |\n|---|---|---|---|\n| Total revenue | $427.3M (+38%) | $309"
+    },
+    {
+      "type": "answer_delta",
+      "t": 177.403,
+      "text": ".9M | [W104] |\n| Subscription revenue | $407.2M (+37%) | $297.0M | [W104] |\n| Subscription "
+    },
+    {
+      "type": "answer_delta",
+      "t": 177.739,
+      "text": "ARR | $1.66B (+33%) | — | [W104] |\n| Cloud ARR | $1.48B (+39%) | — | [W104] |\n| GAAP"
+    },
+    {
+      "type": "answer_delta",
+      "t": 178.085,
+      "text": " net loss | $(61.8)M; $(0.30) per share | $(95.9)M; $(0.49) per share | [W107] |\n| Non-GAAP"
+    },
+    {
+      "type": "answer_delta",
+      "t": 178.388,
+      "text": " net income | $44.7M; $0.20 per diluted share | $(6.5)M | [W108] |\n| Free cash flow | $65.7M ("
+    },
+    {
+      "type": "answer_delta",
+      "t": 178.689,
+      "text": "15% margin) | $57.5M (19% margin) | [W108] |\n| Cash and short-term investments | $1.75B | — | [W104] |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 179.041,
+      "text": "\n| Convertible notes (0%, due 2030) | $1.15B principal | — | [W159] |\n| Net revenue retention"
+    },
+    {
+      "type": "answer_delta",
+      "t": 179.387,
+      "text": " | Over 119% (said on the earnings call) | — | [W37] |\n\n**Full f"
+    },
+    {
+      "type": "answer_delta",
+      "t": 179.735,
+      "text": "iscal 2026 (year ended 31 January 2026):**\n- Subscription revenue was $1.26B, up 53% [W56].\n- Subscription ARR was $1"
+    },
+    {
+      "type": "answer_delta",
+      "t": 180.036,
+      "text": ".46B [W56].\n- The net loss was $(348.8)M [W59]. This figure comes from a second"
+    },
+    {
+      "type": "answer_delta",
+      "t": 180.336,
+      "text": "ary summary of the 10-K.\n\n**Guidance (27 August 2026):**\n- Q3 FY27 revenue of $429–"
+    },
+    {
+      "type": "answer_delta",
+      "t": 180.639,
+      "text": "431M [W105].\n- Full-year FY27 revenue of $1.685–1.693B, subscription ARR of $1.880–1.885B"
+    },
+    {
+      "type": "answer_delta",
+      "t": 180.94,
+      "text": " and free cash flow of $323–333M [W105].\n\n**Next results:** Third-party calendars estimate 3 December 2026, but R"
+    },
+    {
+      "type": "answer_delta",
+      "t": 181.29,
+      "text": "ubrik has not confirmed the date [W225].\n\n**Budget signal:** General and administrative expense, where legal spend sits, fell 16"
+    },
+    {
+      "type": "answer_delta",
+      "t": 181.637,
+      "text": "% year on year to $55.7M. Rubrik attributes the drop partly to \"a release related to a previously dis"
+    },
+    {
+      "type": "answer_delta",
+      "t": 181.939,
+      "text": "closed legal matter\" [W168]. In other words, the company is growing but watching overhead costs.\n\n---"
+    },
+    {
+      "type": "answer_delta",
+      "t": 182.288,
+      "text": "\n\n## Recent developments: an open DOJ matter, active litigation, M&A and AI contracting create"
+    },
+    {
+      "type": "answer_delta",
+      "t": 182.59,
+      "text": " review work\n\n| Date | Development | Status | Why it matters to us | Source |\n|---|---"
+    },
+    {
+      "type": "answer_delta",
+      "t": 182.939,
+      "text": "|---|---|---|\n| Oct 2023 to present | DOJ (District of Maryland) grand jury subpoena about compan"
+    },
+    {
+      "type": "answer_delta",
+      "t": 183.238,
+      "text": "ies tied to a former sales employee. Rubrik's own internal investigation found communications on one"
+    },
+    {
+      "type": "answer_delta",
+      "t": 183.587,
+      "text": " sales team about potential federal-law violations in government contracts. | Ongoing as of 1 Sep 2026, with no end date. Possible fines, penalties and"
+    },
+    {
+      "type": "answer_delta",
+      "t": 183.888,
+      "text": " exclusion from federal contracting. | Investigation document review and productions to the government | [W190] |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 184.236,
+      "text": "\n| 16 Oct 2024 | The former employee was indicted on 13 counts. DOJ alleges a scheme that took"
+    },
+    {
+      "type": "answer_delta",
+      "t": 184.598,
+      "text": " over $7M from his employer and the U.S. government. | Case open. Its current"
+    },
+    {
+      "type": "answer_delta",
+      "t": 184.935,
+      "text": " status was not confirmed. | Possible witness or document demands | [W211] |\n| Q2 FY27 10"
+    },
+    {
+      "type": "answer_delta",
+      "t": 185.235,
+      "text": "-Q | The DOJ disclosure moved from Item 1, Legal Proceedings (where it s"
+    },
+    {
+      "type": "answer_delta",
+      "t": 185.539,
+      "text": "at in the April 2026 10-Q) into a risk factor. A G&A \"release\" relates to a previously disclos"
+    },
+    {
+      "type": "answer_delta",
+      "t": 185.888,
+      "text": "ed legal matter. | The meaning of the change is unclear | Possible change in the matter's posture; do not assume | ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 186.187,
+      "text": "W8], [W190], [W168] |\n| 2025 to present | *Bryant v. Rubrik*"
+    },
+    {
+      "type": "answer_delta",
+      "t": 186.489,
+      "text": ", N.D. Cal., an employment discrimination case. Fact discovery closes 13 Nov 2026. Dep"
+    },
+    {
+      "type": "answer_delta",
+      "t": 186.836,
+      "text": "ositions of a Mayo Clinic Rule 30(b)(6) witness and one individual non"
+    },
+    {
+      "type": "answer_delta",
+      "t": 187.137,
+      "text": "-party are extended to 21 Dec 2026. Outside counsel is Maynard Nexsen. | Active"
+    },
+    {
+      "type": "answer_delta",
+      "t": 187.438,
+      "text": " discovery; ADR deadline 11 Feb 2027 | Live document production"
+    },
+    {
+      "type": "answer_delta",
+      "t": 187.785,
+      "text": "; shows litigation goes to outside counsel | [W223], [W217], [W218] |\n| Mar 2026 | A pro se complaint naming"
+    },
+    {
+      "type": "answer_delta",
+      "t": 188.086,
+      "text": " Rubrik among several defendants was found deficient on screening | Minor | Ordinary n"
+    },
+    {
+      "type": "answer_delta",
+      "t": 188.389,
+      "text": "uisance-suit volume | [W219] |\n| Jul 2025 | Acquired Predibase, a plat"
+    },
+    {
+      "type": "answer_delta",
+      "t": 188.74,
+      "text": "form for customizing AI models | Closed | M&A diligence and integration | [W12"
+    },
+    {
+      "type": "answer_delta",
+      "t": 189.095,
+      "text": "], [W230] |\n| 9 Jun 2026 | Acquired Strata.io, an identity company | Completed "
+    },
+    {
+      "type": "answer_delta",
+      "t": 189.44,
+      "text": "9 Jun 2026 per S&P Capital IQ | M&A diligence; contract migration | [W228], [W"
+    },
+    {
+      "type": "answer_delta",
+      "t": 189.786,
+      "text": "226] |\n| Jun–Aug 2026 | Hiring a Director, Corporate Legal & M&A to cover securities, M&A"
+    },
+    {
+      "type": "answer_delta",
+      "t": 190.088,
+      "text": ", compliance, incident-response legal work and export controls and sanctions | Posting removed 26 A"
+    },
+    {
+      "type": "answer_delta",
+      "t": 190.438,
+      "text": "ug 2026 | Investigation, incident and M&A workload is growing | [W86], [W135] |\n|"
+    },
+    {
+      "type": "answer_delta",
+      "t": 190.738,
+      "text": " Jul 2026 | Corporate Counsel posting: \"Implement new corporate legal"
+    },
+    {
+      "type": "answer_delta",
+      "t": 191.086,
+      "text": " workflows and processes using AI technology\" | Posted 13 Jul 2026 | **Direct buying signal** | [W132], ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 191.387,
+      "text": "W93] |\n| Jul 2026 | Senior Counsel, Commercial Legal posting covers SaaS and AI agreements:"
+    },
+    {
+      "type": "answer_delta",
+      "t": 191.688,
+      "text": " data-training limits, liability for model output, AI governance | Remov"
+    },
+    {
+      "type": "answer_delta",
+      "t": 191.989,
+      "text": "ed 29 Jul 2026 | Demand for AI legal research and contract work | [W88], [W137] |\n| 9 Jul 2026"
+    },
+    {
+      "type": "answer_delta",
+      "t": 192.291,
+      "text": " | £375M UK investment; London named EMEA headquarters | Announced | More cross-border data"
+    },
+    {
+      "type": "answer_delta",
+      "t": 192.636,
+      "text": " and privacy work | [W139], [W105] |\n| Ongoing | The 10-Q cites past cyber incidents and poss"
+    },
+    {
+      "type": "answer_delta",
+      "t": 192.946,
+      "text": "ible regulatory investigations, class claims and indemnity claims after any security incident | Ris"
+    },
+    {
+      "type": "answer_delta",
+      "t": 193.287,
+      "text": "k factor | Readiness for incident-driven review | [W175], [W177] |\n|"
+    },
+    {
+      "type": "answer_delta",
+      "t": 193.588,
+      "text": " Mar 2023 (background) | Fortra GoAnywhere zero-day exposed internal sales data in a non"
+    },
+    {
+      "type": "answer_delta",
+      "t": 193.945,
+      "text": "-production environment | Historical | Explains why security review will be strict | [W77] |\n\nRubrik's lat"
+    },
+    {
+      "type": "answer_delta",
+      "t": 194.286,
+      "text": "est 10-Q says the company is not party to any litigation it considers material [W171]. Present the op"
+    },
+    {
+      "type": "answer_delta",
+      "t": 194.587,
+      "text": "portunity as a way to run routine and investigation volume more ef"
+    },
+    {
+      "type": "answer_delta",
+      "t": 194.935,
+      "text": "ficiently, not as crisis response.\n\n**Do not raise the DOJ matter or the Bryant case in cold outreach."
+    },
+    {
+      "type": "answer_delta",
+      "t": 195.236,
+      "text": "** Discuss them only if the prospect brings them up.\n\n---\n\n## Decision-makers: the CLO is the buyer; the Deputy"
+    },
+    {
+      "type": "answer_delta",
+      "t": 195.538,
+      "text": " GC for Corporate is the likely champion\n\n| Person | Title | Likely role in the"
+    },
+    {
+      "type": "answer_delta",
+      "t": 195.887,
+      "text": " deal | How well verified | Source |\n|---|---|---|---|---|\n| Peter McGoff | Chief Leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 196.187,
+      "text": "al Officer. Some sources add Corporate Secretary. | **Economic buyer"
+    },
+    {
+      "type": "answer_delta",
+      "t": 196.488,
+      "text": ".** Formerly CLO at Box and GC at Informatica. Rubrik's public spokesperson on the DOJ"
+    },
+    {
+      "type": "answer_delta",
+      "t": 196.916,
+      "text": " matter. | **High.** On Rubrik's site"
+    },
+    {
+      "type": "answer_delta",
+      "t": 197.237,
+      "text": " (June 2026); named in an SEC power of attorney dated 25 Aug 2026. The Secretary title is medium. | [W19], [W25], [W207], [W9], [W69] |\n| Anne-Kathrin Lalendran |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 197.587,
+      "text": " Deputy General Counsel, Corporate Law, and Assistant Corporate Secretary | **Champion.** Reportedly"
+    },
+    {
+      "type": "answer_delta",
+      "t": 197.889,
+      "text": " Rubrik's first in-house lawyer (2017). Reportedly covers corporate, employment, IP, product and"
+    },
+    {
+      "type": "answer_delta",
+      "t": 198.236,
+      "text": " privacy. | **Medium.** Her senior role is confirmed by SEC filings from March and August 2026. The title and scope come from an"
+    },
+    {
+      "type": "answer_delta",
+      "t": 198.537,
+      "text": " unverified org-chart site. | [W207], [W209], [W23] |\n| Larry Guo | Senior Director, Corporate Leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 198.888,
+      "text": "al | **Influencer and user.** The Corporate Counsel role that mentions AI workflows re"
+    },
+    {
+      "type": "answer_delta",
+      "t": 199.188,
+      "text": "ports to this position. | **Low.** Unverified org-chart site. The position itself is confirmed by the job posting. | [W27],"
+    },
+    {
+      "type": "answer_delta",
+      "t": 199.489,
+      "text": " [W132] |\n| Nina Juntwait, Ginger Dolgow, Donna Degraff | Senior"
+    },
+    {
+      "type": "answer_delta",
+      "t": 199.837,
+      "text": " Director and Director roles, Commercial Legal | **Users** of AI research and contract review | **Low.** Unverified org-chart site;"
+    },
+    {
+      "type": "answer_delta",
+      "t": 200.138,
+      "text": " may be stale. | [W27] |\n| Michael Mestrovich | Chief Information Security Officer (former CIA C"
+    },
+    {
+      "type": "answer_delta",
+      "t": 200.485,
+      "text": "ISO) | **Security evaluator and possible blocker** | **High.** Rubrik's site, June 2026. | [W19], [W43] |\n| Ajay"
+    },
+    {
+      "type": "answer_delta",
+      "t": 200.789,
+      "text": " Sabhlok | CIO and Chief Data Officer | **IT and data evaluator** | **Low to medium.** Yaho"
+    },
+    {
+      "type": "answer_delta",
+      "t": 201.138,
+      "text": "o Finance only. | [W69] |\n| Kiran Choudary | Chief Financial Officer | Final budget approval for G"
+    },
+    {
+      "type": "answer_delta",
+      "t": 201.485,
+      "text": "&A spend | **High** | [W104] |\n\n**Not found:** any named head of litigation, eDiscovery, legal"
+    },
+    {
+      "type": "answer_delta",
+      "t": 201.791,
+      "text": " operations, privacy or compliance.\n\n**Outside counsel seen in public filings:** Cooley ("
+    },
+    {
+      "type": "answer_delta",
+      "t": 202.139,
+      "text": "corporate and securities) [W209] and Maynard Nexsen (the Bryant case) [W223].\n\n---\n\n## ICP fit:"
+    },
+    {
+      "type": "answer_delta",
+      "t": 202.485,
+      "text": " good fit for investigations, M&A and AI-assisted workflows; weaker for high-volume litigation\n\n|"
+    },
+    {
+      "type": "answer_delta",
+      "t": 202.787,
+      "text": " ICP criterion | Evidence | Fit |\n|---|---|---|\n| In-house legal team"
+    },
+    {
+      "type": "answer_delta",
+      "t": 203.089,
+      "text": " at a public, well-funded company | CLO-led team, $"
+    },
+    {
+      "type": "answer_delta",
+      "t": 203.394,
+      "text": "1.75B in cash, raising guidance [W104] |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 203.746,
+      "text": " Strong |\n| Volume of document review and eDiscovery | Open DOJ investigation with an internal investigation [W190]; employment case in discovery [W223];"
+    },
+    {
+      "type": "answer_delta",
+      "t": 204.088,
+      "text": " acquisitions [W226], [W12] | Moderate to strong |\n| Need for AI legal research | A"
+    },
+    {
+      "type": "answer_delta",
+      "t": 204.388,
+      "text": "I terms, AI governance and multiple j"
+    },
+    {
+      "type": "answer_delta",
+      "t": 204.737,
+      "text": "urisdictions in commercial contracting [W88]; UK/EMEA expansion [W139] | Strong |\n| Appetite for leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 205.037,
+      "text": "al AI | Job posting asks counsel to build \"work"
+    },
+    {
+      "type": "answer_delta",
+      "t": 205.338,
+      "text": "flows and processes using AI technology\" [W132]; the company itself sells AI [W104] | Strong |"
+    },
+    {
+      "type": "answer_delta",
+      "t": 205.688,
+      "text": "\n| Team size | About 10 people listed under corporate legal (unverified) [W24]. Total legal headcount un"
+    },
+    {
+      "type": "answer_delta",
+      "t": 206.038,
+      "text": "known. | Mid-market legal team |\n| Litigation handled in-house | Litigation appears to go to outside counsel [W223]; no material litigation ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 206.338,
+      "text": "W171] | Weak. Pitch control and cost of"
+    },
+    {
+      "type": "answer_delta",
+      "t": 206.688,
+      "text": " outside counsel's review work. |\n| Security bar | A data-security vendor with past incidents that war"
+    },
+    {
+      "type": "answer_delta",
+      "t": 206.989,
+      "text": "ns about supply-chain risk [W175] | Long"
+    },
+    {
+      "type": "answer_delta",
+      "t": 207.335,
+      "text": ", strict review. Involve the CISO early. |\n\n**Recommended angle:**\n1. Fast, defensible first"
+    },
+    {
+      "type": "answer_delta",
+      "t": 207.638,
+      "text": "-pass review for investigations, incident response and M&A diligence.\n2. AI research for the"
+    },
+    {
+      "type": "answer_delta",
+      "t": 207.988,
+      "text": " commercial and corporate teams.\n3. Bringing review back from outside counsel to redu"
+    },
+    {
+      "type": "answer_delta",
+      "t": 208.288,
+      "text": "ce spend.\n\n---\n\n## Discovery questions tailored to Rubrik\n\n**Current workload and triggers**\n1."
+    },
+    {
+      "type": "answer_delta",
+      "t": 208.637,
+      "text": " Which matters drive the most document review today: government inquiries, employment matters, M&A diligence or incident"
+    },
+    {
+      "type": "answer_delta",
+      "t": 208.985,
+      "text": " response?\n2. When a subpoena or internal investigation arrives, who runs collection and first"
+    },
+    {
+      "type": "answer_delta",
+      "t": 209.288,
+      "text": "-pass review? In-house, outside counsel or an alternative legal service provider (ALS"
+    },
+    {
+      "type": "answer_delta",
+      "t": 209.587,
+      "text": "P)?\n3. How did diligence and contract migration go on the Strata and Predib"
+    },
+    {
+      "type": "answer_delta",
+      "t": 209.887,
+      "text": "ase deals? What would you change for the next acquisition?"
+    },
+    {
+      "type": "answer_delta",
+      "t": 210.189,
+      "text": "\n4. With London as your EMEA headquarters, how is cross-border research and privac"
+    },
+    {
+      "type": "answer_delta",
+      "t": 210.536,
+      "text": "y work handled?\n\n**AI adoption**\n5. You hired for AI-en"
+    },
+    {
+      "type": "answer_delta",
+      "t": 210.838,
+      "text": "abled legal workflows this year. What has the team built or bought so far, and where has"
+    },
+    {
+      "type": "answer_delta",
+      "t": 211.188,
+      "text": " it fallen short?\n6. How does the commercial team research new AI terms and regulations today, such as data-training limits and liability for model output?\n7."
+    },
+    {
+      "type": "answer_delta",
+      "t": 211.538,
+      "text": " Is there a legal-AI policy, and who approves new leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 211.938,
+      "text": "al tools: the CLO, IT or the CISO?\n\n**Tools, cost and process**\n8. Which eDiscovery,"
+    },
+    {
+      "type": "answer_delta",
+      "t": 212.239,
+      "text": " review and research platforms are under contract, and when do they renew?\n9. Roughly what share of out"
+    },
+    {
+      "type": "answer_delta",
+      "t": 212.588,
+      "text": "side counsel spend goes to document review and research? Is there a target to cut it?\n10. Who handles legal operations work"
+    },
+    {
+      "type": "answer_delta",
+      "t": 212.937,
+      "text": " (budgets, vendors, matter management) without a dedicated leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 213.287,
+      "text": "al ops role?\n\n**Security and buying process**\n11. What will the CISO's office require from"
+    },
+    {
+      "type": "answer_delta",
+      "t": 213.598,
+      "text": " a legal-AI vendor? For example: data residency, no training on your data, audit log"
+    },
+    {
+      "type": "answer_delta",
+      "t": 213.937,
+      "text": "s, certifications.\n12. Should Rubrik's own data-security or data-governance tools integrate with leg"
+    },
+    {
+      "type": "answer_delta",
+      "t": 214.237,
+      "text": "al review workflows?\n13. Who besides the CLO signs off? What"
+    },
+    {
+      "type": "answer_delta",
+      "t": 214.588,
+      "text": " is the budget cycle for a fiscal year starting 1 February?\n14. What would a successful "
+    },
+    {
+      "type": "answer_delta",
+      "t": 214.89,
+      "text": "90-day pilot look like, and on what kind of matter?\n\n---\n\n## Outreach emails\n\nBoth em"
+    },
+    {
+      "type": "answer_delta",
+      "t": 215.235,
+      "text": "ails rely only on verified public triggers. Before sending, add the sender's identity, postal address and an opt-out line, as required by"
+    },
+    {
+      "type": "answer_delta",
+      "t": 215.545,
+      "text": " CAN-SPAM and similar rules. Get each recipient's business email from your approved data t"
+    },
+    {
+      "type": "answer_delta",
+      "t": 215.884,
+      "text": "ools; do not guess addresses.\n\n**Email 1: to Peter McGoff, Chief Legal Officer**\n\n> **"
+    },
+    {
+      "type": "answer_delta",
+      "t": 216.186,
+      "text": "Subject:** Legal AI at Rubrik's pace\n>\n> Peter,\n>\n> Rub"
+    },
+    {
+      "type": "answer_delta",
+      "t": 216.487,
+      "text": "rik is moving fast: two acquisitions in a year, a new London EMEA HQ, and a product"
+    },
+    {
+      "type": "answer_delta",
+      "t": 216.838,
+      "text": " line built around agentic AI. Legal teams supporting that pace t"
+    },
+    {
+      "type": "answer_delta",
+      "t": 217.187,
+      "text": "end to feel it first in document review and research.\n>\n> DecoverAI g"
+    },
+    {
+      "type": "answer_delta",
+      "t": 217.492,
+      "text": "ives in-house teams AI legal research, document review and eDiscovery in one platform, so more first"
+    },
+    {
+      "type": "answer_delta",
+      "t": 217.791,
+      "text": "-pass work stays in-house instead of with outside counsel.\n>\n> Would 20 minutes be worth it to"
+    },
+    {
+      "type": "answer_delta",
+      "t": 218.088,
+      "text": " see whether it fits how your team handles diligence and investigations? Happy to work"
+    },
+    {
+      "type": "answer_delta",
+      "t": 218.438,
+      "text": " around your calendar.\n>\n> [Name], DecoverAI\n> [Opt-out line]\n\n**Email 2:"
+    },
+    {
+      "type": "answer_delta",
+      "t": 218.788,
+      "text": " to Anne-Kathrin Lalendran, Deputy General Counsel, Corporate**\n\n> **Subject:** Your AI-en"
+    },
+    {
+      "type": "answer_delta",
+      "t": 219.136,
+      "text": "abled legal workflows\n>\n> Anne-Kathrin,\n>\n> I noticed Rubrik's corporate legal team was hiring this"
+    },
+    {
+      "type": "answer_delta",
+      "t": 219.487,
+      "text": " summer to \"implement new corporate legal workflows and processes using AI technology.\" Your team also covers M&A, compliance and incident response"
+    },
+    {
+      "type": "answer_delta",
+      "t": 219.851,
+      "text": ", which makes for a lot of documents.\n>\n> DecoverAI helps in-house teams run AI-"
+    },
+    {
+      "type": "answer_delta",
+      "t": 220.185,
+      "text": "assisted document review, eDiscovery and legal research with the controls a security-first"
+    },
+    {
+      "type": "answer_delta",
+      "t": 220.537,
+      "text": " company would expect.\n>\n> Open to a short call to compare notes on what you've built and where the gaps are"
+    },
+    {
+      "type": "answer_delta",
+      "t": 220.837,
+      "text": "?\n>\n> [Name], DecoverAI\n> [Opt-out line]\n\nThe quote in Email 2 comes from"
+    },
+    {
+      "type": "answer_delta",
+      "t": 221.186,
+      "text": " Rubrik's Corporate Counsel posting [W132]. That posting says the role reports to the Senior Director, Corporate"
+    },
+    {
+      "type": "answer_delta",
+      "t": 221.487,
+      "text": " Legal, not directly to her, so the email refers to \"the cor"
+    },
+    {
+      "type": "answer_delta",
+      "t": 222.062,
+      "text": "porate legal team.\" Do not add product claims beyond what D"
+    },
+    {
+      "type": "answer_delta",
+      "t": 222.387,
+      "text": "ecoverAI has approved.\n\n---\n\n## What is not settled\n\n- **Q3 FY27 earnings date:** not confirmed by Rubrik; estimated 3 December 2026 [W225]. Refresh the financials if"
+    },
+    {
+      "type": "answer_delta",
+      "t": 222.687,
+      "text": " the call falls after results.\n- **DOJ matter:** the meaning of mo"
+    },
+    {
+      "type": "answer_delta",
+      "t": 222.987,
+      "text": "ving the disclosure out of Item 1 [W8], [W190], and which matter the G&A \"release\" relates to [W168], are"
+    },
+    {
+      "type": "answer_delta",
+      "t": 223.338,
+      "text": " not known.\n- **Indictment status:** the status of the former employee's case after the indictment was not established.\n- **Legal team:** titles for"
+    },
+    {
+      "type": "answer_delta",
+      "t": 223.689,
+      "text": " Lalendran, Guo and the commercial counsel come from an unverified org-chart site [W27"
+    },
+    {
+      "type": "answer_delta",
+      "t": 223.995,
+      "text": "]. Headcount, the head of litigation, eDiscovery and legal ops, and the tools"
+    },
+    {
+      "type": "answer_delta",
+      "t": 224.336,
+      "text": " Rubrik uses today were not found.\n- **Primary-source reading:** the full f"
+    },
+    {
+      "type": "answer_delta",
+      "t": 224.638,
+      "text": "iscal 2026 10-K and the 2026 proxy executive-officer list were not read in full. The financials r"
+    },
+    {
+      "type": "answer_delta",
+      "t": 224.988,
+      "text": "est on Rubrik's Q2 FY27 release [W104] and the 10-Q excerpts.\n\n---\n\n## Sources"
+    },
+    {
+      "type": "answer_delta",
+      "t": 225.287,
+      "text": "\n\n**Rubrik and SEC filings**\n- [W104], [W105], [W107], [W108], [W109]"
+    },
+    {
+      "type": "answer_delta",
+      "t": 225.635,
+      "text": ": Rubrik Q2 FY27 results release (ir.rubrik.com, 27 Aug 2026)\n- [W11]:"
+    },
+    {
+      "type": "answer_delta",
+      "t": 225.936,
+      "text": " Q2 FY27 release, 8-K Exhibit 99.1 (sec.gov)\n- [W30]:"
+    },
+    {
+      "type": "answer_delta",
+      "t": 226.237,
+      "text": " Q2 FY27 release (Business Wire, 27 Aug 2026)\n- [W56]: Q4/FY2"
+    },
+    {
+      "type": "answer_delta",
+      "t": 226.587,
+      "text": "026 results, 8-K Exhibit 99.1 (sec.gov, 12 Mar 2026)\n- [W57], [W58]: Form 10-K, fisc"
+    },
+    {
+      "type": "answer_delta",
+      "t": 226.934,
+      "text": "al 2026 (filed 19 Mar 2026)\n- [W2], [W8]: Form 10-Q for the quarter ended 30 "
+    },
+    {
+      "type": "answer_delta",
+      "t": 227.236,
+      "text": "Apr 2026\n- [W159], [W168], [W171], [W175], [W177], [W190]: Form 10-Q for the quarter ended "
+    },
+    {
+      "type": "answer_delta",
+      "t": 227.585,
+      "text": "31 Jul 2026 (sec.gov, 1 Sep 2026)\n- [W12], [W26]: 2026 proxy statement (15"
+    },
+    {
+      "type": "answer_delta",
+      "t": 227.887,
+      "text": " Apr 2026)\n- [W70], [W208], [W209]: Form S-8 and regist"
+    },
+    {
+      "type": "answer_delta",
+      "t": 228.234,
+      "text": "ration-statement cover pages (sec.gov)\n- [W207]: Section 16 power of attorney (sec.gov, 28 Aug"
+    },
+    {
+      "type": "answer_delta",
+      "t": 228.537,
+      "text": " 2026)\n- [W79], [W80], [W81], [W82]: IPO prospectus and 2024 filings\n- ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 228.837,
+      "text": "W83], [W85]: IPO pricing release (24 Apr 2024)\n- [W139]: Rubrik IR press-"
+    },
+    {
+      "type": "answer_delta",
+      "t": 229.138,
+      "text": "release list (2026)\n- [W19], [W45], [W43], [W25]: Rubrik About and Leadership pages\n-"
+    },
+    {
+      "type": "answer_delta",
+      "t": 229.494,
+      "text": " [W49]: Rubrik press release on the CLO appointment (10 Jul 2018)\n- [W86], [W88], [W131], [W132]: R"
+    },
+    {
+      "type": "answer_delta",
+      "t": 229.838,
+      "text": "ubrik job postings (2026)\n- [W228]: Strata acquisition release (Business Wire, 9 Jun 2026)\n\n**Courts and government"
+    },
+    {
+      "type": "answer_delta",
+      "t": 230.186,
+      "text": "**\n- [W217], [W218], [W223]: *Bryant v. Rubrik*, N.D. Cal. filings (govinfo.gov,"
+    },
+    {
+      "type": "answer_delta",
+      "t": 230.556,
+      "text": " Oct 2026)\n- [W219]: Pro se complaint screening order, N.D. Cal. (9"
+    },
+    {
+      "type": "answer_delta",
+      "t": 230.964,
+      "text": " Mar 2026)\n- [W211]: DOJ case page, *U.S. v. Madison*\n\n**News and secondary sources**\n- ["
+    },
+    {
+      "type": "answer_delta",
+      "t": 231.285,
+      "text": "W7]: Reuters (Feb 2024)\n- [W10], [W84]: CNBC\n- [W9], [W55]: Nextgov"
+    },
+    {
+      "type": "answer_delta",
+      "t": 231.588,
+      "text": "\n- [W77], [W230]: TechCrunch\n- [W37]: Motley Fool earnings-call transcript"
+    },
+    {
+      "type": "answer_delta",
+      "t": 231.939,
+      "text": "\n- [W41]: Quartr earnings summary\n- [W66]: Yahoo Finance earnings-call highlights\n- [W69]"
+    },
+    {
+      "type": "answer_delta",
+      "t": 232.288,
+      "text": ": Yahoo Finance company profile\n- [W59]: StockTitan 10-K summary\n- [W61]: Lightspeed (Series"
+    },
+    {
+      "type": "answer_delta",
+      "t": 232.636,
+      "text": " A investor)\n- [W224]: Public.com earnings calendar\n- [W225]: MarketBeat earnings calendar"
+    },
+    {
+      "type": "answer_delta",
+      "t": 232.938,
+      "text": "\n- [W226]: MarketScreener / S&P Capital IQ deal record\n- [W21]: Comparably\n- [W23"
+    },
+    {
+      "type": "answer_delta",
+      "t": 233.287,
+      "text": "], [W24], [W27]: TheOrg (unverified)\n- [W89], [W91], [W93], [W135], [W137]: job bo"
+    },
+    {
+      "type": "answer_delta",
+      "t": 233.516,
+      "text": "ards\n\n**Research current to:** 1 November 2026."
+    },
+    {
+      "type": "status",
+      "t": 233.518,
+      "text": "Checking every figure against the sources."
+    },
+    {
+      "type": "usage",
+      "t": 233.529
+    },
+    {
+      "type": "status",
+      "t": 298.352,
+      "text": "Checking each claim against its source."
+    },
+    {
+      "type": "usage",
+      "t": 350.226
+    },
+    {
+      "type": "status",
+      "t": 451.97,
+      "text": "Checking each claim against its source."
+    },
+    {
+      "type": "citations",
+      "t": 489.639
+    },
+    {
+      "type": "answer",
+      "t": 489.642,
+      "text": "# Discovery-call brief: Rubrik, Inc. (NYSE: RBRK)\n\n**For:** DecoverAI sales team, first call next week\n\n**Assumptions:**\n- \"Rubrik\" means Rubrik, Inc., the Palo Alto data-security company listed on the NYSE as RBRK.\n- Figures are as of 1 November 2026. The latest reported quarter is Q2 of fiscal 2027, which ended 31 July 2026.\n- Roles and likely deal roles come from public sources and our own assessment. Check each one before outreach.\n\n---\n\n## Summary\n\nRubrik is a good mid-market prospect for us, but nothing makes the deal urgent. It is a fast-growing public software company with about 3,800 employees. Its legal team handles several kinds of work that create documents to review:\n- an open DOJ investigation, with Rubrik's own internal investigation running alongside it\n- an employment lawsuit in third-party discovery\n- two acquisitions in about a year\n- a commercial contracts team negotiating AI terms\n\nA 2026 Corporate Counsel posting lists this duty: \"Implement new corporate legal workflows and processes using AI technology\" [W132]. That is a direct opening for us.\n\nThe main limits:\n- Management's opinion is that liabilities from current claims \"will not have a material adverse effect\" [W159].\n- In the one active case we found, Rubrik uses outside counsel [W223].\n- We found no in-house head of eDiscovery or legal operations.\n\nLead with document review for investigations and M&A, plus AI research and contract support. Expect a strict security review from a company whose business is data security.\n\n**Key findings**\n- **Q2 FY2027 results:** revenue of $427.3 million (up 38%), subscription ARR of $1.66 billion (up 33%) and free cash flow of $65.7 million [W104]. Rubrik announced it was \"Raising guidance for all guided metrics for fiscal year 2027\" [W11].\n- **The DOJ investigation into its federal sales is still open.** The 1 September 2026 10-Q says Rubrik does not know when the investigations will end. It warns that a bad outcome could bring \"substantial fines, penalties, or other financial exposure\" and \"exclusion from future contracting with the federal government\" [W190].\n- **The employment case is in third-party discovery.** In *Bryant v. Rubrik* (N.D. Cal. No. 5:25-cv-07989), the parties agreed to extend two third-party depositions to 21 December 2026 [W223]. The court signed an order on that stipulation on 14 October 2026 [W218]. The parties have also asked to move the deadline for mediation or other settlement process (ADR) to 11 February 2027 [W217].\n- **Legal leadership:** Peter McGoff is Chief Legal Officer [W19] and was appointed to the role in 2018 [W49]. A Director, Corporate Legal & M&A role reports to the \"Deputy General Counsel, Corporate\" [W86]. We assess the CLO as the economic buyer and the Deputy GC for Corporate as a likely champion.\n\n---\n\n## Rubrik is growing fast and now earns a non-GAAP profit\n\n### Company card\n\n| Item | Detail |\n|---|---|\n| Legal entity | Rubrik, Inc., a Delaware corporation. Incorporated in December 2013 as ScaleData, Inc.; renamed in October 2014 [W79]. |\n| Headquarters | 3495 Deer Creek Road, Palo Alto, CA [W26] |\n| Founders | Bipul Sinha (CEO), Arvind Nithrakashyap (CTO), Arvind Jain and Soham Mazumdar [W61] |\n| CEO | Bipul Sinha, Chief Executive Officer, Chairman and Co-Founder [W104] |\n| CFO | Kiran Choudary [W104] |\n| Employees | About 3,797 full-time as of 31 January 2026 [W57] |\n| Customers | 6,100+ customers and 22 global offices, per Rubrik's About page [W19]. 3,084 customers had $100,000 or more in subscription ARR as of 31 July 2026 [W104]. |\n| IPO | Priced 24 April 2024: 23,500,000 shares at $32.00 [W83]. CNBC reported it raised $752 million at a $5.6 billion valuation [W84]. |\n| Positioning | Calls itself \"the Security and AI Operations Company.\" Rubrik Security Cloud secures, monitors and recovers data, identities and workloads. Rubrik Agent Cloud monitors and governs AI agents [W107]. |\n\n### Q2 FY2027 results (quarter ended 31 July 2026, reported 27 August 2026)\n\n| Metric | Q2 FY27 | Q2 FY26 | Source |\n|---|---|---|---|\n| Total revenue | $427.3 million (+38%) | $309.9 million | [W104] |\n| Subscription revenue | $407.2 million (+37%) | $297.0 million | [W104] |\n| Subscription ARR | $1.66 billion (+33%) | — | [W104] |\n| Cloud ARR | $1.48 billion (+39%) | — | [W104] |\n| GAAP net loss | $(61,777) thousand | $(95,929) thousand | [W107] |\n| GAAP net loss per share | $(0.30) | $(0.49) | [W104] |\n| Non-GAAP net income (loss) | $44,722 thousand | $(6,466) thousand | [W108] |\n| Non-GAAP net income per share, diluted | $0.20 | $(0.03) | [W104] |\n| Free cash flow | $65.7 million | $57.5 million | [W104] |\n| Free cash flow margin | 15% | about 18.6% (calculated: $57.5M ÷ $309.9M) | [W104] |\n| Cash, cash equivalents and short-term investments | $1.75 billion | — | [W104] |\n| Convertible senior notes (0.00%, due 2030) | $1.15 billion principal | — | [W159] |\n| Subscription net retention rate | \"Over 119%\" (said on the earnings call) | — | [W37] |\n\n**Fiscal 2026 (year ended 31 January 2026):**\n- Subscription revenue was $1.26 billion, up 53% [W56].\n- Subscription ARR was $1.46 billion [W56].\n- Net loss was $(348.8) million, according to a secondary summary of the 10-K [W59].\n\n**Latest outlook, given with Q2 results on 27 August 2026:**\n- Q3 FY27 revenue of $429 million to $431 million [W105]\n- Full-year FY27 revenue of $1,685 million to $1,693 million [W105]\n- Full-year subscription ARR of $1,880 million to $1,885 million [W105]\n- Full-year free cash flow of $323 million to $333 million [W105]\n\nRubrik described this outlook as raised for all guided metrics [W11].\n\n**Next results:** Third-party calendars estimate 3 December 2026. Rubrik has not confirmed the date [W225].\n\n**Budget signal:** Legal spend usually sits in general and administrative (G&A) expense.\n- Q2 FY27 G&A was $55,709 thousand, against $66,672 thousand in Q2 FY26 (unverified).\n- That is a decline of $10,963 thousand, about 16.4% (calculated: 66,672 − 55,709 = 10,963; 10,963 ÷ 66,672 = 16.4%).\n- The 10-Q attributes the decline partly to lower stock-based compensation and partly to \"a release related to a previously disclosed legal matter\" [W168].\n\nThe company is growing, but it is watching overhead.\n\n---\n\n## Recent developments: an open DOJ matter, a live lawsuit, acquisitions and AI contracting all create review work\n\nThe last column is our own assessment, not something the sources say.\n\n| Date | Development | Status | Our assessment for DecoverAI | Source |\n|---|---|---|---|---|\n| Oct 2023 to now | DOJ grand jury subpoena (District of Maryland) seeking information on two companies tied to a former sales employee. Rubrik's internal investigation found communications on one sales team about potential violations of federal law in government contracts. | \"These investigations are ongoing.\" Possible fines, penalties and exclusion from federal contracting. | Likely source of investigation document review | [W190] |\n| 16 Oct 2024 | The former employee was indicted on 13 counts. DOJ alleges a scheme to defraud his employer and the United States of over $7 million. | Indicted; current status not confirmed | Possible demands for witnesses or documents | [W211] |\n| Q2 FY27 10-Q | G&A fell partly because of \"a release related to a previously disclosed legal matter\" | The filing does not say which matter | The status of a legal matter may have changed; do not assume which one | (unverified) |\n| Pending (Oct 2026 filings) | *Bryant v. Rubrik*, N.D. Cal., an employment discrimination case. Fact discovery closes 13 Nov 2026. Depositions of a Mayo Clinic Rule 30(b)(6) witness and one individual non-party are extended to 21 Dec 2026. Rubrik's counsel is Maynard Nexsen LLP. | In discovery. The parties have asked to move the ADR deadline to 11 Feb 2027. | Live document production in a matter handled by outside counsel | [W223], [W218], [W217] |\n| Mar 2026 | A pro se complaint naming Rubrik among other defendants was found deficient at screening | Minor | Ordinary nuisance-suit volume | [W219] |\n| Jul 2025 | Acquired Predibase, an AI model customization platform | Closed | M&A diligence and integration | [W12], [W230] |\n| 9 Jun 2026 | Acquired Strata.io, an identity company | Completed 9 Jun 2026, per S&P Capital IQ | M&A diligence; migrating Strata's contracts | [W228], [W226] |\n| 2026 | Director, Corporate Legal & M&A posting covering securities, M&A, corporate compliance, the legal side of incident response, and export controls and sanctions | Posted by June 2026 [W89]; since taken down from one job board [W135] | Investigation, incident and M&A workload | [W86], [W89], [W135] |\n| Jul 2026 | Corporate Counsel posting: \"Implement new corporate legal workflows and processes using AI technology\" | Posted 13 Jul 2026 [W93] | **Direct buying signal** | [W132], [W93] |\n| Jul 2026 | Senior Counsel, Commercial Legal posting covers SaaS and AI agreements, including data training restrictions, model output liability and AI governance | Posted 10 Jul 2026 [W131] | Need for AI legal research and contract work | [W88], [W131] |\n| 9 Jul 2026 | £375 million ($500 million) UK investment; London named EMEA headquarters | Announced | More cross-border data and privacy work | [W139], [W105] |\n| Ongoing | The 10-Q cites past cyber incidents. It warns a security incident could bring investigations, class claims and indemnification obligations. | Risk factor | Readiness for review work driven by a security incident | [W175], [W177] |\n| Mar 2023 (background) | Attackers used the Fortra GoAnywhere zero-day to access internal sales data in non-production environments | Historical | Explains why the security review will be strict | [W77] |\n\nIn its April 2026 10-Q, Rubrik said it is \"not presently a party to any litigation the outcome of which, we believe, if determined adversely to us, would individually or taken together have a material adverse effect\" [W8]. Pitch DecoverAI as a way to handle routine and investigation volume more efficiently, not as a crisis response.\n\n**Do not raise the DOJ matter or the Bryant case in cold outreach.** Discuss them only if the prospect brings them up.\n\n---\n\n## Decision-makers: we assess the CLO as the buyer and the Deputy GC for Corporate as the likely champion\n\nThe \"deal role\" column is our assessment; no source states these roles.\n\n| Person | Title | Our assessment of deal role | What the sources show | Source |\n|---|---|---|---|---|\n| Peter McGoff | Chief Legal Officer. One source lists him as \"Chief Legal Officer & Secretary.\" | **Economic buyer** | Listed as CLO on Rubrik's site (June 2026) [W19]. Formerly CLO and Corporate Secretary at Box and GC at Informatica [W25]. Named in an SEC Section 16 power of attorney executed 25 Aug 2026 [W207]. Commented publicly on the DOJ subpoena [W9]. Title with \"Secretary\" per Yahoo Finance [W69]. | [W19], [W25], [W207], [W9], [W69] |\n| Anne-Kathrin Lalendran | Deputy General Counsel, Corporate Law, and Assistant Corporate Secretary, per an org-chart site marked unverified | **Likely champion** | That site says she has been at Rubrik since June 2017 as its first in-house lawyer, covering corporate, employment, IP, product, privacy and stock administration [W23]. She is named with McGoff in the August 2026 power of attorney [W207] and on a registration statement's \"copies to\" line [W209]. Neither filing states her title. | [W23], [W207], [W209] |\n| Larry Guo | Senior Director of Corporate Legal, per an org-chart site marked unverified | **Influencer and user** | The Corporate Counsel role with the AI-workflow duty reports to \"Rubrik's Senior Director, Corporate Legal\" [W132]. Mr. Guo's name in that role comes only from the unverified site [W27]. | [W27], [W132] |\n| Nina Juntwait, Ginger Dolgow, Donna Degraff | Senior Director, Americas Lead Legal Counsel, Commercial Transactions; Senior Director, Commercial Legal; Director, Commercial Legal (per an org-chart page marked unverified) | **Users** of research and contract review | Unverified; may be out of date | [W27] |\n| Michael Mestrovich | Chief Information Security Officer (formerly CISO of the CIA) | **Security evaluator; possible blocker** | Listed on Rubrik's site | [W19], [W43] |\n| Ajay Sabhlok | Chief Information Officer and Chief Data Officer | **IT and data evaluator** | Yahoo Finance profile only | [W69] |\n| Kiran Choudary | Chief Financial Officer | **Likely budget stakeholder** | Title confirmed; no source addresses his role in legal purchases | [W104] |\n\n**Not found:** any named head of litigation, eDiscovery, legal operations, privacy or compliance.\n\n**Outside firms seen in public records:**\n- Cooley LLP appears on the \"copies to\" line of a Rubrik registration statement [W209].\n- Maynard Nexsen LLP represents Rubrik in *Bryant* [W223].\n\n---\n\n## ICP fit: strong for investigations, M&A and AI-assisted workflows; weaker for high-volume litigation\n\n| ICP criterion | Evidence | Fit (our assessment) |\n|---|---|---|\n| In-house legal team at a well-funded public company | Chief Legal Officer among listed executives [W19]. $1.75 billion in cash, cash equivalents and short-term investments [W104]. \"Raising guidance for all guided metrics\" [W11]. | Strong |\n| Volume of document review and eDiscovery | Open DOJ investigation and internal investigation [W190]; employment case in discovery [W223]; acquisitions [W226], [W12] | Moderate to strong |\n| Need for AI legal research | Commercial contracting covers AI terms and AI governance [W88]; UK/EMEA expansion [W139] | Strong |\n| Appetite for legal AI | Posting duty: \"Implement new corporate legal workflows and processes using AI technology\" [W132]. The company sells AI products [W104]. | Strong |\n| Team size | Org-chart site (unverified) lists 10 people under \"Corporate Legal Affairs\" [W24]. Total legal headcount unknown. | Mid-market legal team |\n| Litigation handled in-house | Outside counsel represents Rubrik in the one active case found [W223]. Management expects no material adverse effect from current claims [W159]. | Weak. Pitch control and cost of review work done by outside counsel. |\n| Security bar | A data-security vendor with past incidents that warns about supply-chain risk [W175] | Long, strict review. Bring in the CISO early. |\n\n**Recommended angle (our assessment):**\n1. Fast, defensible first-pass review for investigations, incident response and M&A diligence.\n2. AI research for the commercial and corporate teams.\n3. Bringing review work back in-house to cut outside-counsel spend.\n\n---\n\n## Discovery questions tailored to Rubrik\n\n**Current workload and triggers**\n1. Which matters drive the most document review today: government inquiries, employment matters, M&A diligence or incident response?\n2. When a subpoena or internal investigation arrives, who runs collection and first-pass review: in-house, outside counsel or an outsourced legal services provider?\n3. How did diligence and contract migration go on the Strata and Predibase deals? What would you change for the next acquisition?\n4. With London as your EMEA headquarters, how is cross-border research and privacy work handled?\n\n**AI adoption**\n5. Your corporate legal team posted a role to build AI-enabled workflows. What has the team built or bought so far, and where has it fallen short?\n6. How does the commercial team research new AI terms and regulations, such as data-training restrictions and model output liability?\n7. Is there a policy on AI in legal work? Who approves new legal tools: the CLO, IT or the CISO?\n\n**Tools, cost and process**\n8. Which eDiscovery, review and research platforms are under contract, and when do they renew?\n9. Roughly what share of outside-counsel spend goes to review and research? Is there a target to cut it?\n10. Who does legal operations work without a dedicated legal ops role?\n\n**Security and buying process**\n11. What will the CISO's office require from a legal-AI vendor? For example: data residency, no training on your data, audit logs, certifications.\n12. Should Rubrik's own data-security or governance tools integrate with legal review workflows?\n13. Who besides the CLO signs off? What is the budget cycle for a fiscal year that starts 1 February?\n14. What would a successful 90-day pilot look like, and on what kind of matter?\n\n---\n\n## Outreach emails\n\nBoth emails use only verified public triggers. Before sending, add the sender's identity, postal address and an opt-out line, as CAN-SPAM and similar rules require. Get business email addresses from approved data tools; do not guess them.\n\n**Email 1: to Peter McGoff, Chief Legal Officer**\n\n> **Subject:** Legal AI at Rubrik's pace\n>\n> Peter,\n>\n> Rubrik is moving fast: two acquisitions in about a year, a new London EMEA HQ, and a product line built around agentic AI. Legal teams supporting that pace tend to feel it first in document review and research.\n>\n> DecoverAI gives in-house teams AI legal research, document review and eDiscovery in one platform, so more first-pass work stays in-house rather than with outside counsel.\n>\n> Would 20 minutes be worth it to see whether it fits how your team handles diligence and investigations? Happy to work around your calendar.\n>\n> [Name], DecoverAI\n> [Opt-out line]\n\n**Email 2: to Anne-Kathrin Lalendran, Deputy General Counsel, Corporate (confirm title first)**\n\n> **Subject:** AI-enabled legal workflows at Rubrik\n>\n> Anne-Kathrin,\n>\n> I noticed a recent Rubrik corporate legal posting that lists this duty: \"Implement new corporate legal workflows and processes using AI technology.\" With M&A, compliance and incident response landing on corporate legal, that's a lot of documents.\n>\n> DecoverAI helps in-house teams run AI-assisted document review, eDiscovery and legal research with the controls a security-first company expects.\n>\n> Open to a short call to compare notes on what you've built and where the gaps are?\n>\n> [Name], DecoverAI\n> [Opt-out line]\n\nThe quote in Email 2 comes from Rubrik's Corporate Counsel posting [W132]. That role reports to the Senior Director, Corporate Legal [W132], so the email does not say it reports to her. Do not add product claims beyond what DecoverAI has approved.\n\n---\n\n## What is not settled\n\n- **Q3 FY27 results date:** not confirmed by Rubrik. Third-party calendars estimate 3 December 2026 [W225]. Refresh the financials if the call falls after results.\n- **Which legal matter:** the Q2 FY27 10-Q does not identify the \"previously disclosed legal matter\" behind the G&A release [W168]. We found no settlement or accrual for the DOJ matter.\n- **Indictment status:** the status of the former employee's case after the October 2024 indictment [W211] was not established.\n- **ADR deadline in *Bryant*:** the extension to 11 February 2027 was found only as the parties' stipulation [W217]. No court order approving it was seen.\n- **Legal team:** titles for Lalendran, Guo and the commercial counsel come from an org-chart site marked unverified [W23], [W27]. Legal headcount, a head of litigation, eDiscovery or legal ops, and the tools in use today were not found.\n- **Primary sources:** the fiscal 2026 10-K and the 2026 proxy statement's list of executive officers were not read in full. The financials rest on Rubrik's Q2 FY27 release [W104], its financial tables [W107], [W108] and excerpts of the 10-Q.\n\n---\n\n## Sources\n\n**Rubrik and SEC filings**\n- [W104], [W105], [W107], [W108]: Rubrik Q2 FY27 results release (ir.rubrik.com, 27 Aug 2026)\n- [W11]: Q2 FY27 release, 8-K Exhibit 99.1 (sec.gov)\n- [W56]: Q4/FY2026 results, 8-K Exhibit 99.1 (sec.gov, 12 Mar 2026)\n- [W57]: Form 10-K, fiscal 2026 (filed 19 Mar 2026)\n- [W8]: Form 10-Q, quarter ended 30 Apr 2026\n- [W159], [W168], [W175], [W177], [W190]: Form 10-Q, quarter ended 31 Jul 2026 (sec.gov, 1 Sep 2026)\n- [W12], [W26]: 2026 proxy statement (15 Apr 2026)\n- [W209]: Registration statement cover page (sec.gov)\n- [W207]: Section 16 power of attorney (sec.gov, filed 28 Aug 2026)\n- [W79]: IPO prospectus\n- [W83]: IPO pricing release (24 Apr 2024)\n- [W139]: Rubrik IR press-release list (2026)\n- [W19], [W43], [W25]: Rubrik About and Leadership pages\n- [W49]: Rubrik press release on the CLO appointment (10 Jul 2018)\n- [W86], [W88], [W131], [W132]: Rubrik job postings (2026)\n- [W228]: Strata acquisition release (Business Wire, 9 Jun 2026)\n\n**Court and government records**\n- [W217], [W218], [W223]: *Bryant v. Rubrik*, N.D. Cal. filings (govinfo.gov, Sep–Oct 2026)\n- [W219]: Pro se screening order, N.D. Cal. (9 Mar 2026)\n- [W211]: DOJ case page, *U.S. v. Madison*\n\n**News and secondary sources**\n- [W84]: CNBC (25 Apr 2024)\n- [W9]: Nextgov (1 Oct 2024)\n- [W77]: TechCrunch (14 Mar 2023)\n- [W230]: TechCrunch (25 Jun 2025)\n- [W37]: Motley Fool earnings-call transcript (31 Aug 2026)\n- [W69]: Yahoo Finance company profile\n- [W59]: StockTitan 10-K summary\n- [W61]: Lightspeed Venture Partners\n- [W225]: MarketBeat earnings calendar\n- [W226]: MarketScreener / S&P Capital IQ\n- [W23], [W24], [W27]: TheOrg (marked unverified)\n- [W89], [W93], [W135]: Job boards\n\n**Research current to:** 1 November 2026."
+    },
+    {
+      "type": "method",
+      "t": 489.642
+    },
+    {
+      "type": "limitation",
+      "t": 489.642,
+      "text": "2 statements could not be confirmed against the sources cited and are marked (unverified)."
+    },
+    {
+      "type": "artifact",
+      "t": 489.665
+    },
+    {
+      "type": "suggestions",
+      "t": 490.85
+    },
+    {
+      "type": "usage",
+      "t": 490.851
+    },
+    {
+      "type": "run",
+      "t": 490.881,
+      "status": "completed"
+    }
+  ],
+  "interventions": [],
+  "usage": {
+    "basis": "model audit tokens x list price; web search unmetered",
+    "cost_usd": 9.8632,
+    "tokens": {
+      "prompt": 2025154,
+      "completion": 89743,
+      "reasoning": 26246
+    },
+    "model_calls": 77,
+    "wall_seconds": 491.0,
+    "first_activity_s": 0.07,
+    "post_s": 0.05,
+    "searches": 83,
+    "sources_read": 7,
+    "effort": {
+      "resolved": "high",
+      "model": "anthropic/claude-opus-5.5",
+      "modelEffortSent": "high"
+    },
+    "citations_by_origin": {
+      "web": 50
+    },
+    "limitations": [
+      "2 statements could not be confirmed against the sources cited and are marked (unverified)."
+    ],
+    "budget_used": {
+      "ocr_pages": 0,
+      "pages_read": 7,
+      "tool_calls": 40,
+      "model_calls": 77,
+      "compute_runs": 0,
+      "wall_seconds": 490,
+      "public_queries": 83,
+      "documents_examined": 0
+    },
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-opus-5.5",
+      "openai/gpt-4.1-mini"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}

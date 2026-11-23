@@ -64,7 +64,9 @@ class BrowserAdapter(Adapter):
 
     # ---------- preflight ----------
     def preflight(self, system: SystemManifest) -> list[str]:
-        problems = []
+        from ..operator_pack import driving_allowed
+        allowed, why = driving_allowed(system)
+        problems = [] if allowed else [why]
         try:
             import playwright  # noqa: F401
         except ImportError:
@@ -141,6 +143,10 @@ class BrowserAdapter(Adapter):
 
     # ---------- run ----------
     def execute(self, task: Task, system: SystemManifest, workdir: Path, cap_s: int, raw_dir: Path, prompt: str) -> RawResult:
+        from ..operator_pack import driving_allowed
+        allowed, why = driving_allowed(system)
+        if not allowed:  # never waived: allow_unverified only demotes preflight problems to deviations
+            raise PermissionError(why)
         from playwright.sync_api import sync_playwright
         cfg = merged(system)
         sel = cfg["selectors"]

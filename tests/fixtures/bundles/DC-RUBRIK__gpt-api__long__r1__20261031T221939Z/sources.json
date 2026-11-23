@@ -1,0 +1,82 @@
+[
+  {
+    "identifier": "https://www.rubrik.com/company?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:9"
+  },
+  {
+    "identifier": "https://www.legalsupportnetwork.co.uk/case-study/rubrik-closes-deals-faster-with-ai-legal-knowledge-agent-developed-with-harbor/?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:11"
+  },
+  {
+    "identifier": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:27"
+  },
+  {
+    "identifier": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000013/rbrk-20260131.htm?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:32"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+    "kind": "url",
+    "claim_location": "final_message:33"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/financials/quarterly-results/?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:55"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results/default.aspx",
+    "kind": "url",
+    "claim_location": "final_message:66"
+  },
+  {
+    "identifier": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm",
+    "kind": "url",
+    "claim_location": "final_message:85"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-rolls-out-industrys-first-semantic-ai-governance-engine?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:93"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Advances-Identity-Resilience-Through-Strata-Acquisition-and-Identity-Roll-Forward-Innovation/default.aspx?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:101"
+  },
+  {
+    "identifier": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Announces-375-Million-UK-Investment-and-Names-London-as-EMEA-Headquarters/default.aspx?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:107"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/careers/departments/legal?trk=test&utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:113"
+  },
+  {
+    "identifier": "https://www.rubrik.com/company/about/leadership?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:127"
+  },
+  {
+    "identifier": "https://theorg.com/org/rubrik/teams/corporate-legal-affairs?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:128"
+  },
+  {
+    "identifier": "https://chipsnetwork.org/global-summit-2024-breakout-ai-for-good-developing-guard-rails-in-ai/?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:130"
+  },
+  {
+    "identifier": "https://www.linkedin.com/in/jlblaw?utm_source=openai",
+    "kind": "url",
+    "claim_location": "final_message:131"
+  }
+]

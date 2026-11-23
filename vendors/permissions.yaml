@@ -1,0 +1,10 @@
+# Written permissions from vendors to drive their apps with an agent (decision D-05). Until a vendor's
+# reply is recorded here, a person runs that app from an operator pack and the agent driver refuses.
+# Add an entry only from a reply recorded in decover-eval STATUS.md -> Vendor-permission log:
+#   - vendor: Perplexity
+#     system_ids: [perplexity-computer]
+#     scope: "automated UI control, one eval account, <= 100 tasks a month, aggregate results internal"
+#     granted_by: "<name, role>"
+#     date: "YYYY-MM-DD"
+#     evidence: "<where the e-mail is kept>"
+permissions: []

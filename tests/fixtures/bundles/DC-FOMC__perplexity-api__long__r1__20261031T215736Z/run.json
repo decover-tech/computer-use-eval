@@ -1,0 +1,54 @@
+{
+  "run_id": "DC-FOMC__perplexity-api__long__r1__20261031T215736Z",
+  "blind_id": "286ee2e956e2",
+  "task_id": "DC-FOMC",
+  "system_id": "perplexity-api",
+  "task_hash": "f987011ba24ff615a7c8b5c63de1d41664129961a8f8515dd045b6db6efdf48b",
+  "system_hash": "edb2e2daaa258b73a547a5809f81a3003ca9a36027ba4303035ce2eaeba9d844",
+  "repeat": 1,
+  "tier": "long",
+  "condition_id": "primary",
+  "cap_min": 30,
+  "submit_utc": "2026-10-31T21:57:36.929126Z",
+  "deadline_utc": "2026-10-31T22:27:36.929126Z",
+  "end_utc": "2026-10-31T22:01:20.471730Z",
+  "setup_seconds": 0.0,
+  "terminal_state": "completed",
+  "terminal_reason": "",
+  "final_message_available": true,
+  "artifacts": [],
+  "bundle_hashes": {
+    "final_message.md": "fc6d1360755adcd11398b322bcf760a80b329fb4cf782ee4da7c9a0726e9d0a2",
+    "sources.json": "7f522e979c506cf64a822ffdf8a3932922ca1bd09166e26075d332211efc9339"
+  },
+  "raw_capture_hash": "0aabaa06056e1b12a5e9aeed0c2f5b145138d9d173958e97b2afc75bf54d6692",
+  "events": [],
+  "interventions": [],
+  "usage": {
+    "basis": "OpenRouter reported cost",
+    "cost_usd": 0.6798,
+    "tokens": {
+      "prompt": 49,
+      "completion": 16154,
+      "reasoning": 0
+    },
+    "searches": null,
+    "wall_seconds": 223.5,
+    "models": [
+      "perplexity/sonar-deep-research"
+    ]
+  },
+  "deviations": [
+    "admission: prompt not expert-reviewed",
+    "admission: no expert sign-off on the task",
+    "admission: solvability with open sources not verified",
+    "admission: memory screen: pending",
+    "admission: expert solve time must be recorded and within 45-180 min",
+    "admission: rubric: no expert sign-off",
+    "admission: rubric: no second review of critical items",
+    "system perplexity-api configuration is not verified (Phase 0)"
+  ],
+  "operator": null,
+  "invalidation_reason": null,
+  "replaces": null
+}
