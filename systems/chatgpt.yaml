@@ -31,9 +31,9 @@ adapter_args:
     selectors:
       prompt_input: "textarea[aria-label='Chat with ChatGPT']"
       submit: enter
-      final_message: SET_ME     # the last answer block; needs a signed-in session to inspect
-      busy: SET_ME              # the stop button or spinner shown while it works
-      stop: SET_ME
+      final_message: "[data-assistant-markdown-root]"   # signed-out page, full task prompt run end to end on 2026-11-28; recheck signed in
+      busy: "button[aria-label='Stop generating']"
+      stop: "button[aria-label='Stop generating']"
       new_session: ""
     limit_patterns: []
     error_patterns: []
