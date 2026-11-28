@@ -1,8 +1,8 @@
 id: decover-computer
 display_name: Decover Computer
-surface: Deployed Decover Computer product
-mode: operator
-adapter: operator
+surface: Deployed Decover Computer product, through its own run API (the route the web app uses)
+mode: adapter
+adapter: decover
 build_version: unknown        # pin the deployment commit
 model_routing: unknown
 tier_plan: unknown
@@ -10,6 +10,10 @@ model_family: []              # set from verified model routing; unknown means n
 tools: []
 permissions: "personal memory off; private connectors off"
 budget_usd_per_run: null
+adapter_args:
+  effort: auto                # what a user gets without touching the effort control
+  web: auto
+  poll_s: 5
 verified: false
 verification_evidence: ""     # Phase 0: pin commit, prompts, tools, retries, quotas, feature flags. If an API adapter is added, validate it against the same product.
-notes: Operator-run. Replace with an adapter after validating an API route against the deployed product.
+notes: Needs DECOVER_BASE_URL and DECOVER_TOKEN in the environment (see harness/adapters/decover.py). Not yet run against a deployment.

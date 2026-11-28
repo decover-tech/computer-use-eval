@@ -1,0 +1,46 @@
+# Judge panel through OpenRouter: one key, three model families.
+# Set OPENROUTER_API_KEY in the environment. Model ids were read from openrouter.ai/api/v1/models on 2026-11-28.
+# `cueval compare` uses the first judge (the cheapest that passed the self-test) unless --judge names another.
+panel:
+  # self-test 2026-11-28 (after the mid-sentence link fix): 20/20 caught, 0.4% false alarms, $0.05 for 6 reports
+  - id: or-luna
+    family: openai
+    provider: openrouter
+    model: openai/gpt-6-luna
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}
+  # self-test 2026-11-28: 19/19 caught, 2.7% false alarms, $0.14
+  - id: or-haiku
+    family: anthropic
+    provider: openrouter
+    model: anthropic/claude-haiku-5.5
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}
+  # self-test 2026-11-28: 19/19 caught, 4.3% false alarms, $1.20
+  - id: or-openai
+    family: openai
+    provider: openrouter
+    model: openai/gpt-6.2-sol
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}
+  # not self-tested yet
+  - id: or-anthropic
+    family: anthropic
+    provider: openrouter
+    model: anthropic/claude-sonnet-5.5
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}
+  # not self-tested yet
+  - id: or-google
+    family: google
+    provider: openrouter
+    model: google/gemini-4-carbon
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}
+  # self-test 2026-11-28: 19/19 caught, 2.9% false alarms, $0.33; hosted outside the US
+  - id: or-deepseek
+    family: deepseek
+    provider: openrouter
+    model: deepseek/deepseek-v4.1-flash
+    api_key_env: OPENROUTER_API_KEY
+    params: {temperature: 0}

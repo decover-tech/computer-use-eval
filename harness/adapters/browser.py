@@ -39,7 +39,11 @@ DEFAULTS = {
     "cancel_wait_s": 10.0,
     "strict_prompt": True,      # a prompt that does not read back byte-exact is an evaluator failure
     "login_timeout_s": 300,     # how long to wait for a person to sign in
-    "final_message_mode": "inner_text",  # or "copy_button" (needs selectors.copy_button)
+    "final_message_mode": "inner_text",  # "copy_button" (needs selectors.copy_button), or "markdown": the answer's
+                                         # HTML converted to markdown, so headings, tables and citation links survive
+    "pre_steps": [],            # selectors clicked in order before the prompt is typed, e.g. to pick a research mode
+    "short_reply_words": 0,     # if the first answer is shorter than this, treat it as a question and send the scripted reply once
+    "launch_args": [],          # extra browser flags, e.g. ["--no-sandbox"] in a container
     "viewport": {"width": 1440, "height": 900},
 }
 
@@ -51,7 +55,8 @@ def storage_path(system: SystemManifest) -> Path:
 
 def merged(system: SystemManifest) -> dict:
     cfg = {**DEFAULTS, **(system.adapter_args.get("browser") or {})}
-    cfg["selectors"] = dict(cfg.get("selectors") or {})
+    # an optional selector still at its SET_ placeholder is the same as not configured
+    cfg["selectors"] = {k: v for k, v in (cfg.get("selectors") or {}).items() if k in REQUIRED_SELECTORS or not _unset(v)}
     return cfg
 
 
@@ -91,7 +96,7 @@ class BrowserAdapter(Adapter):
         if not sp.exists():
             return False
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"))
+            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"), args=cfg["launch_args"])
             try:
                 ctx = browser.new_context(storage_state=str(sp), viewport=cfg["viewport"])
                 page = ctx.new_page()
@@ -124,7 +129,7 @@ class BrowserAdapter(Adapter):
         cfg = merged(system)
         problems = []
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"))
+            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"), args=cfg["launch_args"])
             ctx = browser.new_context(storage_state=str(storage_path(system)) if storage_path(system).exists() else None, viewport=cfg["viewport"])
             page = ctx.new_page()
             page.goto(cfg["start_url"], wait_until="domcontentloaded")
@@ -163,7 +168,7 @@ class BrowserAdapter(Adapter):
                              setup_seconds=round(time.monotonic() - t_setup, 2), deviations=deviations)
 
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"))
+            browser = pw.chromium.launch(headless=cfg["headless"], channel=cfg.get("channel"), args=cfg["launch_args"])
             perms = ["clipboard-read", "clipboard-write"] if cfg["final_message_mode"] == "copy_button" else []
             sp = storage_path(system)
             ctx = browser.new_context(storage_state=str(sp) if sp.exists() else None, accept_downloads=True,
@@ -181,6 +186,11 @@ class BrowserAdapter(Adapter):
                     return invalid("prompt input not found: session expired or selector stale (screenshot saved)", page)
                 if page.locator(sel["final_message"]).count() != 0:
                     return invalid("session is not empty at the start", page)
+                for step in cfg["pre_steps"]:
+                    try:
+                        page.click(step, timeout=cfg["setup_timeout_s"] * 1000)
+                    except Exception:
+                        return invalid(f"mode step matched nothing: {step}", page)
 
                 if task.data_sources.files:
                     if _unset(sel.get("file_input")):
@@ -248,6 +258,13 @@ class BrowserAdapter(Adapter):
                     if not busy and text.strip():
                         settle += cfg["poll_s"]
                         if settle >= cfg["settle_s"]:
+                            if not default_used and len(text.split()) < cfg["short_reply_words"]:
+                                default_used = True  # a short first answer with no "waiting" marker: a clarifying question
+                                page.fill(sel["prompt_input"], DEFAULT_REPLY)
+                                self._submit(page, sel)
+                                interventions.append(Intervention(utc=iso(utcnow()), kind="clarification_reply", text=DEFAULT_REPLY, delay_s=cfg["settle_s"]))
+                                settle = 0.0
+                                continue
                             break
                     else:
                         settle = 0.0
@@ -266,7 +283,8 @@ class BrowserAdapter(Adapter):
                 for key, href, name, locator_sel, idx in self._links(page, sel):
                     if key not in first_seen:  # appeared between the last poll and the capture
                         first_seen[key] = (utcnow(), href, name, locator_sel, idx)
-                usage = {"wall_seconds": wall, "basis": system.tier_plan, "ui": "playwright", "headless": cfg["headless"]}
+                usage = {"wall_seconds": wall, "basis": system.tier_plan, "ui": "playwright", "headless": cfg["headless"],
+                         "pre_steps": cfg["pre_steps"], "final_message_mode": cfg["final_message_mode"]}
                 if state == "timed_out":
                     interventions.append(Intervention(utc=iso(utcnow()), kind="cancel_requested", text="stop at cap"))
                     self._cancel(page, sel, cfg, usage)
@@ -349,6 +367,19 @@ class BrowserAdapter(Adapter):
         return None if default_used else DEFAULT_REPLY  # optional preferences: reply once
 
     def _final_message(self, page, sel, cfg) -> str:
+        if cfg["final_message_mode"] == "markdown":
+            try:
+                from markdownify import markdownify
+                # links made absolute in a copy of the answer; buttons and icons are interface, not content
+                html = page.locator(sel["final_message"]).last.evaluate(
+                    """e => { const c = e.cloneNode(true); const all = [...e.querySelectorAll('a[href]')];
+                              c.querySelectorAll('a[href]').forEach((a, i) => a.setAttribute('href', all[i].href));
+                              c.querySelectorAll('button, svg, style, script').forEach(x => x.remove()); return c.outerHTML; }""")
+                md = markdownify(html, heading_style="ATX", bullets="-").strip()
+                if md:
+                    return md
+            except Exception:
+                pass
         if cfg["final_message_mode"] == "copy_button" and sel.get("copy_button"):
             try:
                 page.locator(sel["copy_button"]).last.click()
@@ -443,7 +474,7 @@ def login(system: SystemManifest, wait=input, on_page=None, headless: bool = Fal
     sp = storage_path(system)
     sp.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(headless=headless, channel=cfg.get("channel"))
+        browser = pw.chromium.launch(headless=headless, channel=cfg.get("channel"), args=cfg["launch_args"])
         try:
             ctx = browser.new_context(viewport=cfg["viewport"])
             page = ctx.new_page()

@@ -223,3 +223,19 @@ def test_prepare_refuses_an_unconfigured_system(tmp_path):
                        adapter_args={"browser": {"start_url": "SET_ME", "selectors": {}}})
     with pytest.raises(RuntimeError, match="not configured"):
         BrowserAdapter().prepare(s)
+
+
+def test_markdown_capture_keeps_citation_links_and_mode_steps_are_clicked_first(tasks, tmp_path, server):
+    r = run(tasks["L1"], system(server, tmp_path, "total=600", final_message_mode="markdown", pre_steps=["#mode"]), tmp_path)
+    assert r.state == "completed" and "Mode: research" in r.final_message
+    assert "](https://example.org/inline-cite)" in r.final_message and r.usage["pre_steps"] == ["#mode"]
+    bad = run(tasks["L1"], system(server, tmp_path, "total=600", pre_steps=["#no-such-mode"], setup_timeout_s=1), tmp_path)
+    assert bad.state == "evaluator_invalid" and "mode step" in bad.reason
+
+
+def test_short_first_answer_without_a_waiting_marker_gets_the_scripted_reply_once(tasks, tmp_path, server):
+    s = system(server, tmp_path, "ask=1&total=600", short_reply_words=8)
+    s.adapter_args["browser"]["selectors"]["awaiting_input"] = "SET_ME"  # placeholder: same as not configured
+    r = run(tasks["L1"], s, tmp_path)
+    assert r.state == "completed" and "Answer to:" in r.final_message
+    assert [i.kind for i in r.interventions] == ["clarification_reply"]

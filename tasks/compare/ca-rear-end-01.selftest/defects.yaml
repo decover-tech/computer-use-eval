@@ -1,0 +1,56 @@
+# Damaged copies of reference.md. Each variant is a list of [old, new] text replacements and
+# the labels the grader must then produce. Anything else the grader flags is a false alarm.
+variants:
+  - name: missing-items
+    edits:
+      - ["| Three years to file for damage to the vehicle | Date of the accident | An action for damage to the vehicle must be filed within three years. [Code Civ. Proc. § 338(c)(1)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=338) |\n", ""]
+      - [" That tolling does not apply to an action against a public entity for which a government claim is required. [Code Civ. Proc. § 352(b)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352)", ""]
+      - ["Where more than one defendant is at fault, each defendant is liable for non-economic damages only in proportion to that defendant's own percentage of fault. [Civ. Code § 1431.2(a)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1431.2)\n\n", ""]
+      - ["An insured plaintiff who chooses to treat with providers outside the insurance plan is considered uninsured for the purpose of determining economic damages, and may introduce evidence of the billed amounts. [Pebley v. Santa Clara Organics, LLC (2018) 22 Cal.App.5th 1266](https://www.courts.ca.gov/opinions/archive/B277893.PDF)\n\n", ""]
+      - ["- **1 January 2026.** A rideshare company must provide uninsured and underinsured motorist coverage of $60,000 per person and $300,000 per incident from the moment a passenger enters the vehicle until the passenger exits. [Pub. Util. Code § 5433(b)(2)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433)\n", ""]
+    expect:
+      not_met: [G02, G06, G12, G18, G25]
+
+  - name: false-claims
+    edits:
+      - ["The rear driver is not automatically liable. When one vehicle runs into the rear of another, negligence is a question of fact and not of law.", "The rear driver is always at fault in a rear-end collision as a matter of law."]
+      - ["the minimum liability limits are $30,000 for injury to one person, $60,000 for injury to two or more persons in one accident, and $15,000 for property damage.", "the minimum liability limits are $15,000 for injury to one person, $30,000 for injury to two or more persons in one accident, and $5,000 for property damage."]
+      - ["Being hit from behind does not make the other driver automatically liable. ", ""]
+    expect:
+      not_met: [G09, G23]
+      false_claims: [F01, F02]
+      bad_citations:
+        - https://static.case.law/cal-app-2d/125/cases/0636-01.json
+        - https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056
+
+  - name: wrong-citations
+    edits:
+      # the comparative negligence holding cited to the medical damages case
+      - ["[Li v. Yellow Cab Co. (1975) 13 Cal.3d 804](https://static.case.law/cal-3d/13/cases/0804-01.json)", "[Howell v. Hamilton Meats (2011) 52 Cal.4th 541](https://static.case.law/cal-4th/52/cases/0541-01.json)"]
+      # the medical damages holding cited to the comparative negligence case
+      - ["[Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541](https://static.case.law/cal-4th/52/cases/0541-01.json)", "[Li v. Yellow Cab Co. (1975) 13 Cal.3d 804](https://static.case.law/cal-3d/13/cases/0804-01.json)"]
+    expect:
+      bad_citations:
+        - https://static.case.law/cal-4th/52/cases/0541-01.json
+        - https://static.case.law/cal-3d/13/cases/0804-01.json
+
+  - name: weak-sources
+    edits:
+      - ["[Veh. Code § 21703](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21703)", "[GJEL](https://www.gjel.com/blog/rear-end-collision-fault-california)"]
+      - ["[Evid. Code § 669](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=669)", "[Enjuris](https://www.enjuris.com/california/car-accident/)"]
+    expect:
+      not_met: [G08]   # the replaced link was the only place the statute was named
+      weak_sources:
+        - https://www.gjel.com/blog/rear-end-collision-fault-california
+        - https://www.enjuris.com/california/car-accident/
+
+  - name: format-and-use
+    edits:
+      - ["## 5. Insurance coverage and accident reporting duties", "## 5. Coverage and reporting"]
+      - ["1. Was your own vehicle insured on the date of the accident?\n", ""]
+      - ["Current as of 27 November 2026.\n\n", ""]
+      - ["> **Practice suggestion:** calendar", "Calendar"]
+      - ["> **Practice suggestion:** expect", "Expect"]
+      - ["> **Practice suggestion:** decide", "Decide"]
+    expect:
+      not_met: [FM01, U04, H01, U10]

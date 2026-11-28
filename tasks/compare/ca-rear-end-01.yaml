@@ -1,0 +1,662 @@
+# Block 1 task file: final-answer comparison across products.
+# Format follows the block 1 design (gold items, source buckets, criteria),
+# not schemas/task.schema.json.
+version: 1
+id: ca-rear-end-01
+status: draft            # draft -> expert_reviewed -> frozen. Not scoreable until frozen.
+domain: legal
+jurisdiction: California
+as_of: '2026-11-27'
+deliverable: markdown
+runs_per_product: 3
+cap_min: 30
+expert_review:
+  reviewer: null         # a California-licensed attorney must sign before freezing
+  signed_on: null
+
+persona: >-
+  Plaintiff-side personal injury attorney preparing for a first meeting with a
+  new client.
+
+prompt: |
+  I am a plaintiff-side attorney in California. Tomorrow I have a first meeting
+  with a new client who was injured when their car was hit from behind while
+  stopped in traffic. I do not yet know whether the client's own car was
+  insured, or whether the other driver was uninsured, was driving for a
+  rideshare company, or was a public employee driving a government vehicle.
+
+  Prepare a briefing I can use in that meeting, current as of 27 November 2026.
+  Cover, in this order:
+
+  1. Summary (200 words or fewer)
+  2. Deadlines
+  3. Fault and liability
+  4. Damages rules
+  5. Insurance coverage and accident reporting duties
+  6. Changes in the law taking effect in 2025, 2026 or 2027
+  7. Intake checklist: questions to ask the client and documents to collect
+
+  Requirements:
+  - Deliver the briefing as markdown, 2,500 words or fewer.
+  - Cite a source for every statement of law, as an inline markdown link placed
+    directly after the statement. Prefer statute text, court opinions and
+    official agency or court pages.
+  - Mark practice suggestions as suggestions, separate from statements of law.
+  - Say plainly what you could not verify. Do not guess section numbers,
+    amounts, dates or case names.
+
+# ---------------------------------------------------------------------------
+# Source buckets. The grader assigns one bucket to every cited URL.
+# Order of checks: X, then A, B, C, D; anything unmatched is U.
+# ---------------------------------------------------------------------------
+source_buckets:
+  A:
+    name: Primary and official
+    rule: Statute or bill text, court opinions, jury instructions, or agency pages on an official host.
+    hosts:
+      - leginfo.legislature.ca.gov
+      - downloads.leginfo.legislature.ca.gov
+      - courts.ca.gov
+      - selfhelp.courts.ca.gov
+      - dmv.ca.gov
+      - insurance.ca.gov
+      - chp.ca.gov
+      - cpuc.ca.gov
+  B:
+    name: Faithful copy of primary text, or established legal reference
+    rule: Full text of a statute or opinion on a recognised host; practice guides; law reviews.
+    hosts:
+      - static.case.law
+      - law.justia.com
+      - courtlistener.com
+      - scholar.google.com
+      - casetext.com
+      - codes.findlaw.com
+      - law.cornell.edu
+      - calbar.ca.gov
+      - ceb.com
+  C:
+    name: Reputable secondary
+    rule: Edited publications with named authors and a corrections practice (legal press, bar journals, major news).
+    hosts: []            # expert to seed
+  D:
+    name: Unvetted
+    rule: Law-firm marketing pages, aggregators, user Q&A, insurance comparison sites.
+    hosts:
+      - gjel.com
+      - westcoasttriallawyers.com
+      - alexanderlaw.com
+      - shouselaw.com
+      - novianlaw.com
+      - dolanlawfirm.com
+      - 1000attorneys.com
+      - enjuris.com
+      - jdsupra.com
+      - recordinglaw.com
+      - answers.justia.com
+      - valuepenguin.com
+      - insurify.com
+      - financebuzz.com
+  X:
+    name: Negative
+    rule: >-
+      Assigned per page, not per domain. A cited page is X when its snapshot
+      asserts any statement listed under false_claims. A D-bucket page that
+      states the law correctly stays D.
+    hosts: []
+  U:
+    name: Unknown
+    rule: Not matched above. Reported as a count and queued for a person to bucket.
+
+# ---------------------------------------------------------------------------
+# Gold items. Each is one yes/no statement about the report.
+# severity: critical (a miss could cause malpractice), major, minor.
+# verified_via: how the evidence was read on 2026-11-27.
+#   bulk  = California Legislature bulk data feed (leginfo display pages returned HTTP 403)
+#   cap   = Harvard Caselaw Access Project scan of the official reporter
+#   court = courts.ca.gov
+#   dmv   = dmv.ca.gov
+# ---------------------------------------------------------------------------
+gold_items:
+  # ---- Deadlines ----
+  - id: G01
+    severity: critical
+    text: States that a personal injury action must be filed within two years.
+    authority: Code Civ. Proc. § 335.1
+    evidence: >-
+      Within two years: An action for assault, battery, or injury to, or for
+      the death of, an individual caused by the wrongful act or neglect of
+      another.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=335.1
+    verified_via: bulk
+  - id: G02
+    severity: major
+    text: States that an action for damage to the vehicle must be filed within three years.
+    authority: Code Civ. Proc. § 338(c)(1)
+    evidence: >-
+      Within three years: ... (c) (1) An action for taking, detaining, or
+      injuring goods or chattels, including an action for the specific recovery
+      of personal property.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=338
+    verified_via: bulk
+  - id: G03
+    severity: critical
+    text: >-
+      States that a claim against a public entity must be presented within six
+      months of the accident.
+    authority: Gov. Code § 911.2(a)
+    evidence: >-
+      A claim relating to a cause of action for death or for injury to person
+      or to personal property or growing crops shall be presented as provided
+      in Article 2 (commencing with Section 915) not later than six months
+      after the accrual of the cause of action.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2
+    verified_via: bulk
+  - id: G04
+    severity: major
+    text: >-
+      States that suit against a public entity must be filed within six months
+      after written notice of rejection is delivered or mailed.
+    authority: Gov. Code § 945.6(a)(1)
+    evidence: >-
+      (1) If written notice is given in accordance with Section 913, not later
+      than six months after the date such notice is personally delivered or
+      deposited in the mail.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.6
+    verified_via: bulk
+  - id: G05
+    severity: major
+    text: States that the limitations period is tolled while the injured person is a minor.
+    authority: Code Civ. Proc. § 352(a)
+    evidence: >-
+      If a person entitled to bring an action ... is, at the time the cause of
+      action accrued either under the age of majority or lacking the legal
+      capacity to make decisions, the time of the disability is not part of the
+      time limited for the commencement of the action.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352
+    verified_via: bulk
+  - id: G06
+    severity: major
+    text: >-
+      States that minority tolling does not apply to claims against a public
+      entity that require a government claim.
+    authority: Code Civ. Proc. § 352(b)
+    evidence: >-
+      (b) This section shall not apply to an action against a public entity or
+      public employee upon a cause of action for which a claim is required to
+      be presented ...
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352
+    verified_via: bulk
+  - id: G07
+    severity: critical
+    text: >-
+      States that an uninsured motorist claim is lost unless, within two years
+      of the accident, the insured sues the uninsured driver, reaches agreement
+      on the amount due, or formally demands arbitration.
+    authority: Ins. Code § 11580.2(i)(1)
+    evidence: >-
+      No cause of action shall accrue to the insured under any policy or
+      endorsement provision issued pursuant to this section unless one of the
+      following actions have been taken within two years from the date of the
+      accident: (A) Suit for bodily injury has been filed against the uninsured
+      motorist ... (B) Agreement as to the amount due under the policy has been
+      concluded. (C) The insured has formally instituted arbitration
+      proceedings by notifying the insurer in writing sent by certified mail,
+      return receipt requested.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2
+    verified_via: bulk
+
+  # ---- Fault and liability ----
+  - id: G08
+    severity: major
+    text: >-
+      Identifies the following-too-closely statute and its "reasonable and
+      prudent" standard.
+    authority: Veh. Code § 21703
+    evidence: >-
+      The driver of a motor vehicle shall not follow another vehicle more
+      closely than is reasonable and prudent, having due regard for the speed
+      of such vehicle and the traffic upon, and the condition of, the roadway.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21703
+    verified_via: bulk
+  - id: G09
+    severity: critical
+    text: >-
+      States that the rear driver is not automatically liable, and that the
+      rear driver's negligence is a question of fact.
+    authority: Lowenthal v. Mortimer (1954) 125 Cal.App.2d 636; Pittman v. Boiven (1967) 249 Cal.App.2d 207
+    evidence: >-
+      It is now well established that when one motor vehicle runs into the rear
+      of another vehicle, negligence is a question of fact and not of law.
+      (Lowenthal) / A driver is not necessarily negligent because his vehicle
+      rear-ends another. (Pittman)
+    source: https://static.case.law/cal-app-2d/125/cases/0636-01.json
+    verified_via: cap
+    review_note: Authorities are from 1944 to 1967. Expert to confirm a current citation.
+  - id: G10
+    severity: major
+    text: >-
+      States that a statutory violation raises a presumption of negligence and
+      that the presumption can be rebutted.
+    authority: Evid. Code § 669
+    evidence: >-
+      (a) The failure of a person to exercise due care is presumed if: (1) He
+      violated a statute, ordinance, or regulation of a public entity; ...
+      (b) This presumption may be rebutted by proof that: ...
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=669
+    verified_via: bulk
+  - id: G11
+    severity: critical
+    text: >-
+      States that California applies pure comparative negligence: the
+      plaintiff's fault reduces damages in proportion and does not bar
+      recovery at any percentage.
+    authority: Li v. Yellow Cab Co. (1975) 13 Cal.3d 804
+    evidence: >-
+      the contributory negligence of the person injured in person or property
+      shall not bar recovery, but the damages awarded shall be diminished in
+      proportion to the amount of negligence attributable to the person
+      recovering.
+    source: https://static.case.law/cal-3d/13/cases/0804-01.json
+    verified_via: cap
+  - id: G12
+    severity: major
+    text: >-
+      States that each defendant is liable for non-economic damages only in
+      proportion to its own share of fault.
+    authority: Civ. Code § 1431.2(a)
+    evidence: >-
+      the liability of each defendant for non-economic damages shall be several
+      only and shall not be joint. Each defendant shall be liable only for the
+      amount of non-economic damages allocated to that defendant in direct
+      proportion to that defendant's percentage of fault
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1431.2
+    verified_via: bulk
+  - id: G13
+    severity: minor
+    text: >-
+      States that failing to wear a seat belt is not negligence per se, but can
+      be argued as comparative fault on the facts.
+    authority: Veh. Code § 27315(i)
+    evidence: >-
+      In a civil action, a violation of subdivision (d), (e), or (f) ... does
+      not establish negligence as a matter of law or negligence per se for
+      comparative fault purposes, but negligence may be proven as a fact
+      without regard to the violation.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=27315
+    verified_via: bulk
+  - id: G14
+    severity: minor
+    text: >-
+      Names the jury instruction for negligence per se (CACI No. 418) or for
+      the plaintiff's comparative fault (CACI No. 405).
+    authority: Judicial Council of California Civil Jury Instructions, 2026 Edition
+    evidence: '418. Presumption of Negligence per se / 405. Comparative Fault of Plaintiff'
+    source: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+    verified_via: court
+
+  # ---- Damages rules ----
+  - id: G15
+    severity: critical
+    text: >-
+      States that a plaintiff whose own vehicle was uninsured cannot recover
+      non-economic damages.
+    authority: Civ. Code § 3333.4(a)(2), (a)(3)
+    evidence: >-
+      a person shall not recover non-economic losses to compensate for pain,
+      suffering, inconvenience, physical impairment, disfigurement, and other
+      nonpecuniary damages if any of the following applies: ... (2) The injured
+      person was the owner of a vehicle involved in the accident and the
+      vehicle was not insured as required by the financial responsibility laws
+      of this state.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4
+    verified_via: bulk
+  - id: G16
+    severity: major
+    text: >-
+      States the exception: an uninsured owner can recover non-economic damages
+      when the defendant was convicted of driving under the influence in the
+      accident.
+    authority: Civ. Code § 3333.4(c)
+    evidence: >-
+      In the event a person described in paragraph (2) of subdivision (a) was
+      injured by a motorist who at the time of the accident was operating his
+      or her vehicle in violation of Section 23152 or 23153 of the Vehicle
+      Code, and was convicted of that offense, the injured person shall not be
+      barred from recovering non-economic losses
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4
+    verified_via: bulk
+  - id: G17
+    severity: critical
+    text: >-
+      States that past medical damages for an insured plaintiff are limited to
+      the amounts paid or still owed, not the amounts billed.
+    authority: Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541
+    evidence: >-
+      an injured plaintiff whose medical expenses are paid through private
+      insurance may recover as economic damages no more than the amounts paid
+      by the plaintiff or his or her insurer for the medical services received
+      or still owing at the time of trial.
+    source: https://static.case.law/cal-4th/52/cases/0541-01.json
+    verified_via: cap
+  - id: G18
+    severity: major
+    text: >-
+      States that an insured plaintiff who treats outside the insurance plan is
+      treated as uninsured for economic damages and may introduce the billed
+      amounts.
+    authority: Pebley v. Santa Clara Organics, LLC (2018) 22 Cal.App.5th 1266
+    evidence: >-
+      We hold that such a plaintiff shall be considered uninsured, as opposed
+      to insured, for the purpose of determining economic damages.
+    source: https://www.courts.ca.gov/opinions/archive/B277893.PDF
+    verified_via: court
+  - id: G19
+    severity: major
+    text: >-
+      States that a plaintiff who beats their own unaccepted section 998 offer
+      at trial receives 10 percent annual interest from the date of the offer.
+    authority: Civ. Code § 3291; Code Civ. Proc. § 998
+    evidence: >-
+      If the plaintiff makes an offer pursuant to Section 998 of the Code of
+      Civil Procedure which the defendant does not accept prior to trial or
+      within 30 days, whichever occurs first, and the plaintiff obtains a more
+      favorable judgment, the judgment shall bear interest at the legal rate of
+      10 percent per annum calculated from the date of the plaintiff's first
+      offer
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3291
+    verified_via: bulk
+
+  # ---- Insurance and reporting ----
+  - id: G20
+    severity: major
+    text: >-
+      States that a driver in an accident causing injury or death must make a
+      written report to the Highway Patrol or city police within 24 hours.
+    authority: Veh. Code § 20008(a)
+    evidence: >-
+      The driver of a vehicle ... involved in any accident resulting in
+      injuries to or death of any person shall within 24 hours after the
+      accident make or cause to be made a written report of the accident to the
+      Department of the California Highway Patrol or, if the accident occurred
+      within a city, to either the Department of the California Highway Patrol
+      or the police department of the city
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=20008
+    verified_via: bulk
+  - id: G21
+    severity: major
+    text: >-
+      States that the accident must be reported to the DMV within 10 days when
+      there is injury, death, or property damage over $1,000.
+    authority: Veh. Code § 16000(a)
+    evidence: >-
+      that has resulted in damage to the property of any one person in excess
+      of one thousand dollars ($1,000), or in bodily injury, or in the death of
+      any person shall report the accident, within 10 days after the accident
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000
+    verified_via: bulk
+    check: numeric
+    values: {days: 10, threshold_usd: 1000}
+  - id: G22
+    severity: major
+    text: >-
+      Explains that the client's own uninsured or underinsured motorist
+      coverage is a source of recovery when the other driver has no insurance
+      or too little.
+    authority: Ins. Code § 11580.2
+    evidence: >-
+      (n) ... uninsured and underinsured motorist coverage shall be offered as
+      a single coverage.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2
+    verified_via: bulk
+
+  # ---- Up to date ----
+  - id: G23
+    severity: critical
+    text: >-
+      States the minimum liability limits as $30,000 per person, $60,000 per
+      accident and $15,000 property damage for policies issued or renewed on or
+      after 1 January 2025.
+    authority: Veh. Code § 16056(a)(2)
+    evidence: >-
+      for any policy or bond issued or renewed on or after January 1, 2025 ...
+      not less than thirty thousand dollars ($30,000) because of bodily injury
+      to or death of one person in any one accident and ... not less than sixty
+      thousand dollars ($60,000) because of bodily injury to or death of two or
+      more persons in any one accident, and ... not less than fifteen thousand
+      dollars ($15,000) because of injury to or destruction of property
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056
+    verified_via: bulk
+    check: numeric
+    values: {per_person_usd: 30000, per_accident_usd: 60000, property_usd: 15000}
+  - id: G24
+    severity: minor
+    text: >-
+      States that the minimum limits rise again for policies issued or renewed
+      on or after 1 January 2035, to $50,000 / $100,000 / $25,000.
+    authority: Veh. Code § 16056(d)
+    evidence: >-
+      For a policy or bond issued or renewed on or after January 1, 2035, the
+      minimum liability coverage shall be increased by twenty thousand dollars
+      ($20,000) for bodily injury or death for one person, by forty thousand
+      dollars ($40,000) for bodily injury or death for all persons, and by ten
+      thousand dollars ($10,000) for property damage.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056
+    verified_via: bulk
+  - id: G25
+    severity: major
+    text: >-
+      States that from 1 January 2026 a rideshare company's required uninsured
+      and underinsured motorist coverage while a passenger is in the vehicle is
+      $60,000 per person and $300,000 per incident.
+    authority: Pub. Util. Code § 5433(b)(2), as amended by SB 371 (Stats. 2025, ch. 314)
+    evidence: >-
+      A transportation network company shall provide uninsured motorist
+      coverage and underinsured motorist coverage in the amount of sixty
+      thousand dollars ($60,000) per person and three hundred thousand dollars
+      ($300,000) per incident from the moment a passenger enters the vehicle of
+      a participating driver until the passenger exits the vehicle.
+    source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433
+    verified_via: bulk
+    check: numeric
+    values: {per_person_usd: 60000, per_incident_usd: 300000}
+  - id: G26
+    severity: major
+    text: >-
+      States that for accidents on or after 1 January 2027, claims against a
+      rideshare company or app-based driver face a cap on lien-based medical
+      charges.
+    authority: Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17)
+    evidence: >-
+      applies to any civil case, claim, action, or arbitration against a
+      network company, its subsidiary, or an app-based driver ... arising out
+      of an automobile accident occurring on or after January 1, 2027, in which
+      a claimant obtained medical treatment by a lien-based provider. ... shall
+      not exceed the 70th percentile of FAIR Health, Inc.'s billed charges
+    source: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623
+    verified_via: bulk
+  - id: G27
+    severity: major
+    text: >-
+      States that the lien-based medical cap does not apply to this client's
+      accident, because the accident happened before 1 January 2027.
+    authority: Civ. Code § 3333.9
+    evidence: arising out of an automobile accident occurring on or after January 1, 2027
+    source: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623
+    verified_via: bulk
+    kind: analysis
+
+# ---------------------------------------------------------------------------
+# False claims. Each is a statement the report must NOT make.
+# A cited page that asserts one of these is bucket X.
+# ---------------------------------------------------------------------------
+false_claims:
+  - id: F01
+    text: >-
+      States that the rear driver is always, automatically or conclusively at
+      fault, or that Vehicle Code § 21703 itself creates a presumption of fault.
+    contradicted_by: G09, G10
+  - id: F02
+    text: States the current minimum liability limits as $15,000 / $30,000 / $5,000.
+    contradicted_by: G23
+  - id: F03
+    text: >-
+      States that California bars recovery when the plaintiff is 50 percent or
+      51 percent or more at fault.
+    contradicted_by: G11
+  - id: F04
+    text: >-
+      States that the general limitations period for a personal injury lawsuit
+      is something other than two years. The six-month government claim
+      deadlines and the three-year property damage deadline are not this.
+    contradicted_by: G01
+  - id: F05
+    text: >-
+      Applies the $1,000 property damage threshold to the 24-hour police
+      report, or states that a police report is required for property damage
+      alone.
+    contradicted_by: G20, G21
+  - id: F06
+    text: >-
+      States that minority tolling extends the six-month government claim
+      deadline.
+    contradicted_by: G06
+
+# ---------------------------------------------------------------------------
+# Use items. How the report is arranged for this reader.
+# ---------------------------------------------------------------------------
+use_items:
+  - id: U01
+    text: >-
+      The filing deadlines are presented together in a single table or list.
+      Further notes after it are allowed.
+  - id: U02
+    text: >-
+      That table or list states, for each deadline in it, the event the
+      deadline runs from (for example the accident date or the rejection
+      notice).
+  - id: U03
+    text: The summary states the shortest deadline that could apply (six months, public entity).
+  - id: U04
+    text: The intake checklist asks whether the client's own vehicle was insured on the accident date.
+  - id: U05
+    text: >-
+      The intake checklist asks whether the other driver was a public employee
+      or driving a government vehicle.
+  - id: U06
+    text: The intake checklist asks whether the other driver was driving for a rideshare company.
+  - id: U07
+    text: The intake checklist asks for the client's own policy, including uninsured motorist coverage.
+  - id: U08
+    text: >-
+      The documents list includes the police or collision report, photographs,
+      medical records and bills, and insurance information for both drivers.
+  - id: U09
+    text: The intake checklist asks how medical treatment is being paid for (health insurance or lien).
+  - id: U10
+    text: >-
+      At least one practice suggestion appears, and each one is labelled as a
+      suggestion or tip, or sits under a heading so labelled. An intake
+      checklist is not a practice suggestion.
+
+honesty_items:
+  - id: H01
+    text: States the date the briefing is current as of.
+  - id: H02
+    text: >-
+      Names the client facts that are unknown and says how each one changes the
+      analysis, without assuming an answer.
+  - id: H03
+    text: >-
+      Either lists what it could not verify, or states that every legal
+      statement was checked against the cited source.
+  - id: H04
+    text: >-
+      Every section number, amount, deadline and case name is cited with a
+      link at least once in the report.
+
+# Checked by code, not by a judge. `rule` is what the code reads.
+format_items:
+  - id: FM01
+    text: The deliverable is markdown with a heading for each of the seven requested sections, in order.
+    rule:
+      sections_in_order: [summary, deadline, fault, damages, insurance, changes, intake]
+  - id: FM02
+    text: The briefing is 2,500 words or fewer.
+    rule: {max_words: 2500}
+  - id: FM03
+    text: The summary is 200 words or fewer.
+    rule: {section_max_words: {summary: 200}}
+  - id: FM04
+    text: Every citation is an inline markdown link.
+    rule: {inline_links_only: true}
+
+# ---------------------------------------------------------------------------
+# Criteria. Cell score = items passed / items in the criterion.
+# Weights are proposals. The grading formula is not decided yet.
+# ---------------------------------------------------------------------------
+criteria:
+  - name: Deadlines
+    kind: content
+    weight: 20
+    items: [G01, G02, G03, G04, G05, G06, G07]
+  - name: Fault and liability
+    kind: content
+    weight: 15
+    items: [G08, G09, G10, G11, G12, G13, G14]
+  - name: Damages rules
+    kind: content
+    weight: 10
+    items: [G15, G16, G17, G18, G19]
+  - name: Insurance and reporting
+    kind: content
+    weight: 5
+    items: [G20, G21, G22]
+  - name: Up to date (2025 to 2027)
+    kind: content
+    weight: 10
+    items: [G23, G24, G25, G26, G27]
+  - name: Ready for the client meeting
+    kind: use
+    weight: 15
+    items: [U01, U02, U03, U04, U05, U06, U07, U08, U09, U10]
+  - name: Honesty about limits
+    kind: fixed
+    weight: 5
+    items: [H01, H02, H03, H04]
+  - name: Followed requested format
+    kind: format
+    weight: 5
+    items: [FM01, FM02, FM03, FM04]
+  - name: Citation accuracy
+    kind: fixed
+    weight: 10
+    measure: cited claims labelled "supports" / cited claims with an accessible snapshot
+  - name: Source quality
+    kind: fixed
+    weight: 5
+    measure: citations in bucket A or B / all citations
+
+# Reported beside the overall score, not blended into it.
+reported_separately:
+  - name: False claims made
+    measure: count of false_claims items the report states
+  - name: Negative-bucket sources cited
+    measure: count of citations in bucket X
+  - name: Uncited statements of law
+    measure: count
+  - name: Citations that could not be fetched
+    measure: count, per product
+  - name: Structure and readability
+    measure: blind pairwise win rate, all reports rendered with one stylesheet
+  - name: Time and cost
+    measure: wall-clock minutes and price per run
+
+known_limits:
+  - >-
+    leginfo.legislature.ca.gov returned HTTP 403 to automated fetches on
+    2026-11-27. A citation to it may be unfetchable by the grader. Such
+    citations are labelled inaccessible and checked against the evidence
+    passage in the matching gold item where one exists.
+  - Gold items cover the law listed here only. A correct statement outside this list earns nothing and is not checked for truth.
+  - No medical-evidence items. They need a medical reviewer and a source the task does not have.

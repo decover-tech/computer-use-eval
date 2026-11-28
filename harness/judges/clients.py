@@ -33,6 +33,7 @@ class JudgeClient:
     model: str
     api_key_env: str = ""
     params: dict[str, Any] = field(default_factory=dict)
+    usage: list[dict] = field(default_factory=list)  # one entry per call, where the provider reports it
 
     def key(self) -> str:
         k = os.environ.get(self.api_key_env, "")
@@ -53,12 +54,20 @@ class JudgeClient:
                 body["temperature"] = self.params["temperature"]
             r = _post("https://api.anthropic.com/v1/messages", {"x-api-key": self.key(), "anthropic-version": "2023-06-01"}, body)
             return "".join(b.get("text", "") for b in r.get("content", []))
-        if self.provider == "openai":
+        if self.provider in ("openai", "openrouter"):
             body = {"model": self.model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
                     "response_format": {"type": "json_object"}}
             if "temperature" in self.params:
                 body["temperature"] = self.params["temperature"]
-            r = _post("https://api.openai.com/v1/chat/completions", {"authorization": f"Bearer {self.key()}"}, body)
+            if self.provider == "openrouter":
+                body["usage"] = {"include": True}  # ask for the billed cost of this call
+                if "provider" in self.params:
+                    body["provider"] = self.params["provider"]  # pin the upstream host so reruns hit the same deployment
+            host = "openrouter.ai/api" if self.provider == "openrouter" else "api.openai.com"
+            r = _post(f"https://{host}/v1/chat/completions", {"authorization": f"Bearer {self.key()}"}, body)
+            if "choices" not in r:  # OpenRouter reports upstream failures in a 200 body
+                raise JudgeError(f"{self.id}: {json.dumps(r.get('error', r))[:300]}")
+            self.usage.append(r.get("usage") or {})
             return r["choices"][0]["message"]["content"]
         if self.provider == "google":
             body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],

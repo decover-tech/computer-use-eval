@@ -1,0 +1,39 @@
+id: chatgpt
+display_name: ChatGPT
+surface: chatgpt.com in Chrome
+mode: adapter
+adapter: browser
+build_version: unknown
+model_routing: unknown        # the mode and model the UI shows, e.g. "Deep research"; preflight fails while unknown
+tier_plan: unknown
+model_family: [openai]
+tools: []
+permissions: "dedicated eval account; memory and personalisation off; no connectors"
+budget_usd_per_run: null
+verified: false
+verification_evidence: ""
+notes: |
+  Browser-driven (Playwright) for block 1, `cueval compare run`. The prompt box selector was seen on the signed-out page on 2026-11-28; the signed-in page may differ.
+  Fill each SET_ME from the live page after signing in, then run
+  `cueval preflight --system chatgpt --live`, which lists selectors that match nothing.
+  Sign in once with `cueval browser-login --system chatgpt` on the machine that will run it.
+adapter_args:
+  browser:
+    start_url: https://chatgpt.com/
+    channel: chrome             # the regular Chrome app. A headless browser gets HTTP 403 from this site (checked 2026-11-28)
+    headless: false             # needs a display: a desktop session or a virtual screen on the VM
+    storage_state: ~/.cueval/auth/chatgpt.json   # outside the repo; made by `cueval browser-login`
+    final_message_mode: markdown   # keeps headings, tables and citation links
+    strict_prompt: false        # rich text boxes re-flow line breaks; a mismatch is recorded as a deviation with the read-back saved
+    settle_s: 45                # research modes pause for long stretches; set selectors.busy too, or a pause can end the run early
+    short_reply_words: 150      # a short first answer is a clarifying question: the scripted reply is sent once
+    pre_steps: []               # selectors to click before typing, to choose the mode named in model_routing
+    selectors:
+      prompt_input: "textarea[aria-label='Chat with ChatGPT']"
+      submit: enter
+      final_message: SET_ME     # the last answer block; needs a signed-in session to inspect
+      busy: SET_ME              # the stop button or spinner shown while it works
+      stop: SET_ME
+      new_session: ""
+    limit_patterns: []
+    error_patterns: []

@@ -11,14 +11,14 @@ dependencies = ["pydantic>=2.5", "pyyaml>=6"]
 
 [project.optional-dependencies]
 office = ["python-docx", "python-pptx", "openpyxl", "pypdf"]
-browser = ["playwright"]
+browser = ["playwright", "markdownify"]
 dev = ["pytest"]
 
 [project.scripts]
 cueval = "harness.cli:main"
 
 [tool.setuptools]
-packages = ["harness", "harness.adapters", "harness.validators", "harness.judges", "harness.analysis"]
+packages = ["harness", "harness.adapters", "harness.validators", "harness.judges", "harness.analysis", "harness.compare"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

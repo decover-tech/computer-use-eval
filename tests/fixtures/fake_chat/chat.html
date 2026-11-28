@@ -7,6 +7,7 @@
   <textarea id="prompt"></textarea>
   <input type="file" id="file" multiple>
   <div id="uploaded" hidden>uploaded</div>
+  <button id="mode" onclick="window.mode = 'research'">Research</button>
   <button id="send">Send</button>
   <button id="stop" hidden>Stop</button>
   <div class="busy" hidden>Working</div>
@@ -36,7 +37,7 @@ $("send").onclick = () => {
   if (limit) { const e = document.querySelector(".error"); e.hidden = false; e.textContent = "You have reached your usage limit for today"; return; }
   if (ask && sendCount === 1) { msg.textContent = "Which region do you prefer?"; document.querySelector(".awaiting").hidden = false; return; }
   const up = [...$("file").files].map(f => f.name).join(",");
-  const words = ("Answer to: " + sent.slice(0, 20) + " . Files: " + (up || "none") + " . Finding one is supported by https://example.org/s1 and finding two by https://example.org/s2 . Done .").split(" ");
+  const words = ("Answer to: " + sent.slice(0, 20) + " . Files: " + (up || "none") + " . Mode: " + (window.mode || "default") + " . Finding one is supported by https://example.org/s1 and finding two by https://example.org/s2 . Done .").split(" ");
   let i = 0; document.querySelector(".busy").hidden = false; $("stop").hidden = false;
   const steps = Math.max(1, Math.floor(total / tick));
   timer = setInterval(() => {

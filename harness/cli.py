@@ -12,6 +12,7 @@ import yaml
 from . import admission, catalog, splits
 from .adapters.browser import BrowserAdapter, login as browser_login
 from .adapters.codex import CodexAdapter
+from .adapters.decover import DecoverAdapter
 from .adapters.mock import MockAdapter
 from .adapters.operator import load_capture, operator_sheet
 from .analysis import report as rpt
@@ -25,7 +26,7 @@ from .scoring import score_run
 from .util import slug
 from .validators.artifacts import validate_bundle
 
-ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter}
+ADAPTERS = {"codex": CodexAdapter, "browser": BrowserAdapter, "mock": MockAdapter, "decover": DecoverAdapter}
 
 
 def paths(a):
@@ -241,6 +242,62 @@ def cmd_plan(a):
     print(f"{len(plan)} paired blocks -> {out}. Run each block within 24 h; finish the campaign within 48 h; record deviations.")
 
 
+def cmd_compare(a):
+    """Block 1: grade final reports against a tasks/compare task file and write the scorecard."""
+    from .compare import run as crun
+    from .compare.task import load_compare_task
+    root = Path(a.root).resolve()
+    task = load_compare_task(root / "tasks/compare" / f"{a.task}.yaml")
+    problems = task.problems()
+    if a.action == "check" or problems:
+        print("\n".join(problems) or f"{task.id}: ok ({len(task.gold_items)} gold items, {len(task.criteria)} criteria, status {task.status})")
+        return 1 if problems else 0
+    task_dir = root / "runs/compare" / task.id
+    if a.action in ("run", "all"):
+        ready = []
+        for sid in (a.system or sys.exit(f"compare {a.action} needs --system (one id, or several separated by commas)")).split(","):
+            s = get_system(root, sid.strip())
+            if s.mode != "adapter":
+                sys.exit(f"{s.id} is operator-run: save its report as {task_dir.relative_to(root)}/{s.id}/<run>/report.md, then `cueval compare grade`")
+            adapter = ADAPTERS[s.adapter]()
+            problems = [p for p in adapter.preflight(s) if "browser-login" not in p]  # a missing login is handled by prepare
+            if problems:
+                sys.exit(f"{s.id} is not ready:\n  - " + "\n  - ".join(problems))
+            try:
+                adapter.prepare(s, interactive=not a.no_login_prompt)  # browser: a person signs in, off the clock
+            except RuntimeError as e:
+                sys.exit(str(e))
+            ready.append((s, adapter))
+        for _ in range(a.repeats or task.runs_per_product):
+            random.shuffle(ready)  # a different product order each round, so none always runs first
+            for s, adapter in ready:
+                r = crun.run_product(task, s, adapter, task_dir)
+                print(f"{s.id}/{r['run']}: {r['state']}, {r['seconds'] / 60:.1f} min, report {'from ' + r['report_from'] if r['report'] else 'MISSING'}"
+                      + (f" ({r['reason']})" if r["reason"] else ""), flush=True)
+        if a.action == "run":
+            return 0
+    if a.action != "scorecard":
+        panel, _ = load_panel(root / a.judges)
+        judge = next((j for j in panel if j.id == a.judge), None) if a.judge else panel[0]
+        if judge is None:
+            raise SystemExit(f"no judge {a.judge!r} in {a.judges}")
+    if a.action == "selftest":
+        work = task_dir / "_selftest" / judge.id  # one folder per judge, so several judges can run at once
+        work.mkdir(parents=True, exist_ok=True)
+        text, ok = crun.selftest(task, root / "tasks/compare" / f"{task.id}.selftest", judge, work, task_dir / "_selftest/_snapshots")
+        (work / "selftest.md").write_text(text)
+        print(text)
+        return 0 if ok else 1
+    if a.action in ("grade", "all"):
+        for g in crun.grade_folder(task, task_dir, judge, a.force):
+            c = json.loads(g.read_text())["cost"]
+            print(f"graded {g.relative_to(root)}: {c['judge_calls']} judge calls, " + (f"${c['usd']:.2f}" if c["usd"] is not None else "cost not reported"))
+    text = crun.scorecard(task, task_dir)
+    task_dir.mkdir(parents=True, exist_ok=True)
+    (task_dir / "scorecard.md").write_text(text)
+    print(text)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="cueval", description=__doc__)
     p.add_argument("--root", default=".")
@@ -278,6 +335,11 @@ def main(argv=None):
     sp = add("plan", cmd_plan, help="randomized paired run blocks")
     sp.add_argument("--systems", default="codex,claude-cowork,perplexity-computer,decover-computer"); sp.add_argument("--tasks"); sp.add_argument("--split", default="dev")
     sp.add_argument("--tier", default="long"); sp.add_argument("--repeats", type=int, default=1); sp.add_argument("--seed", type=int, default=1); sp.add_argument("--out", default="campaign.json")
+
+    sp = add("compare", cmd_compare, help="block 1: grade final reports against a tasks/compare task file")
+    sp.add_argument("action", choices=["check", "run", "grade", "scorecard", "all", "selftest"]); sp.add_argument("--task", required=True)
+    sp.add_argument("--system", help="run/all: system ids from systems/, separated by commas"); sp.add_argument("--repeats", type=int, help="run: default is the task's runs_per_product"); sp.add_argument("--no-login-prompt", action="store_true")
+    sp.add_argument("--judges", default="judges.openrouter.yaml"); sp.add_argument("--judge", help="judge id from the judges file; default is the first"); sp.add_argument("--force", action="store_true")
 
     a = p.parse_args(argv)
     return a.fn(a) or 0
