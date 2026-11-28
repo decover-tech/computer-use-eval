@@ -6,3 +6,5 @@ runs/
 scores/
 judgments/
 .venv/
+*.pdf
+*.html
