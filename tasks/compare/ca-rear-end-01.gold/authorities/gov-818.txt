@@ -1,0 +1,10 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=818
+Read from the California Legislature's official bulk data feed (pubinfo_2025.zip, archive last modified 23 Nov 2026) because leginfo display pages return HTTP 403 to automated fetches.
+Source rows: LAW_SECTION_TBL.dat + section .lob file.
+Government Code section 818
+Feed row: GOV 818. | stats=1963 ch=1681 sec=NULL | eff=NULL | active=Y | upd=2026-10-03 01:02:19
+HISTORY: Added by Stats. 1963, Ch. 1681.
+
+Notwithstanding any other provision of law, a public entity is not liable for damages awarded under Section 3294 of the Civil Code or other damages imposed primarily for the sake of example and by way of punishing the defendant.

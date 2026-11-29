@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/39/cases/1596-01.json
+2026-11-29
+Scruton v. Korean Air Lines Co. | 39 Cal. App. 4th 1596 | decided 1995-11-08 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=ALDRICH, J.]
+
+Opinion
+
+ALDRICH, J.
+
+[...]
+
+Plaintiff Terry Van Ryn, as guardian ad litem of two minor children, has appealed from the trial court rulings granting the motion of defendant Korean Air Lines Co., Ltd. (KAL) to enforce a compromise of the minors’ claims against KAL and approving the settlement. In 1983, Rebecca Scruton, the sole parent of the minors, was a passenger on KAL flight 007 and died when the plane was shot down by Soviet fighter jets. As the minors’ guardian ad litem and administrator of the decedent’s estate, Van Ryn brought this action for wrongful death and personal injury against KAL and others. The parties agreed to settle the minors’ claims for a total of $500,000. Pursuant to Code of Civil Procedure section 372, Van Ryn filed petitions for approval of the compromise. However, before the hearing on her petitions, new information was revealed which Van Ryn felt affected the settlement. Van Ryn withdrew the petitions, causing KAL to file a motion to enforce the settlement agreement. The trial court granted KAL’s motion and approved the compromise.
+
+In her appeal, Van Ryn contends under the California statutory scheme for settlements of minors’ claims, the guardian ad litem may repudiate compromises at any time before trial court approval. Van Ryn also contends, once she repudiated the tentative settlement, neither the trial court nor KAL had the power to enforce it. We hold, pursuant to section 372, a guardian ad litem may repudiate a tentative compromise of a minor’s claim before trial court endorsement. Once repudiated, the trial court may only unilaterally enforce the compromise after finding the guardian acted contrary to the minor’s best interests. Because the trial court failed to make such a finding, the judgment with respect to settlement of the minors’ claims is reversed.
+
+[[]]

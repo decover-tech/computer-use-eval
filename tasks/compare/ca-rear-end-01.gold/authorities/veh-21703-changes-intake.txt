@@ -1,0 +1,11 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Veh. Code § 21703 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21703
+
+VEH § 21703.
+HISTORY: Enacted by Stats. 1959, Ch. 3.
+EFFECTIVE: NULL  ACTIVE: Y  ID: VEH21703.19593
+
+The driver of a motor vehicle shall not follow another vehicle more closely than is reasonable and prudent, having due regard for the speed of such vehicle and the traffic upon, and the condition of, the roadway.
+

@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/188/cases/0650-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/188/cases/0650-01.json
+Authority: Christian v. Goodwin (1961) 188 Cal.App.2d 650
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+WARREN GLENN CHRISTIAN, a Minor, etc., et al., Respondents, v. JAMES H. GOODWIN, Appellant
+
+188 Cal. App. 2d 650
+
+1961-01-30
+
+
+[...]
+
+However, in opposition to the view set forth by the Supreme Court in Gonzales v. Davis, 197 Cal. 256 [240 P. 16], is a Fourth District Court of Appeal case decided in 1948 (Smith v. Harger, 84 Cal.App.2d 361 [191 P.2d 25]), wherein it was argued that as a matter of law the 5-year-old appellant could not be found guilty of contributory negligence; in support thereof appellant cited Conroy v. Perez, 64 Cal.App.2d 217 [148 P.2d 680] and Gonzales v. Davis, 197 Cal. 256 [240 P. 16]. Without any discussion the court dismissed the issue by merely commenting at page 370: " This contention cannot be sustained, ’ ’ citing therefor authorities all involving older children.
+
+California cases dealing with children over 5 and under 6 are fairly numerous (Mecchi v. Lyon Van & Storage Co., 38 Cal.App.2d 674 [102 P.2d 422]; McKay v. Hedger, 139 Cal.App. 266 [34 P.2d 221] ; Carrillo v. Helms Bakeries, Ltd., 6 Cal.App.2d 299 [44 P.2d 604]; Jones v. Wray, 169 Cal.App.2d 372 [337 P.2d 226] ; Courtell v. McEachen, 51 Cal.2d 448 [334 P.2d 870]), and it is clear that our courts have rejected the theory that a child between 5 and 6 is incapable of contributory negligence as a matter of law. (Courtell v. McEachen, 51 Cal.2d 448 [334 P.2d 870].) In the Courtell case, supra, the child was 5 years and 9 months and the court held that whether a child of that age is capable of exercising care to avoid the particular damage encountered, and if so whether the child failed to exercise due care, are normally questions of fact.
+
+In other jurisdictions, it is apparent that the rule holding a child incapable of contributory negligence as a matter of law has been applied to children between 4 and 5 years (Anthony v. Dutton, 73 Ga.App. 389 [36 S.E.2d 836] [4 yrs., 3 mo.] ; Crawford v. Southern Railway Co., 106 Ga. 870 [33 S.E. 826] [4½ yrs.] ; Powell v. Weiner, 325 Ill.App. 697 [60 N.E.2d 646] [4 yrs., 10 mo.]; Quattrochi v. Pittsburgh R. Co., 309 Pa. 377 [164 A. 59] [between 4 and 5 yrs.] ; Nagy v. Balogh, 337 Mich. 691 [61 N.W.2d 47] [4 yrs., 9 mo.]; Oviatt v. Camarra, 210 Ore. 445 [311 P.2d 746] [under 5 yrs.]). And in an extensive annotation reviewing earlier eases outside of California relating to the contributory negligence of children, in 107 American Law Eeports, page 102, et seq., is the following observation: “In a majority of the eases it seems that the courts have regarded a child between the ages of four and five as incapable of personal negligence, the rule of conclusive presumption of incapacity applying to a child of such an age. ’ ’

@@ -1,0 +1,21 @@
+https://static.case.law/cal-3d/21/cases/0880-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-3d/21/cases/0880-01.json
+Authority: Brummett v. County of Sacramento (1978) 21 Cal.3d 880
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+KENNETH L. BRUMMETT et al., Plaintiffs and Appellants, v. COUNTY OF SACRAMENTO et al., Defendants and Respondents
+
+21 Cal. 3d 880
+
+1978-08-24
+
+
+[...]
+
+Section 17004 of the Vehicle Code provides: “A public employee is not liable for civil damages on account of personal injury to . . . any person or damage to property resulting from the operation, in the line of duty, of an authorized emergency vehicle while responding to an emergency call or when in the immediate pursuit of an actual or suspected violator of the law, . . .” (Italics added.) Since at the time of the accident, Deputies Boyd and Erwin were in their patrol cars in active pursuit of a suspected bank robber, under this section of the Vehicle Code they were immunized from liability, and the complaint was properly dismissed against them.
+
+Defendant County argues that since the individual defendants were immune, being peace officers lawfully pursuing a suspect, it cannot be liable because Government Code section 815.2, subdivision (b), provides derivative immunity for the public entity employer of an immune employee. Defendant County’s assertion of nonliability is in error. Government Code section 815.2, subdivision (b), states: “Except as otherwise provided by statute, a public entity is not liable for an injury resulting from an act or omission of an employee of the public entity where the employee is immune from liability.” (Italics added.) The question, therefore, is whether liability is “otherwise provided by statute.” It must be answered in the affirmative. Vehicle Code section 17001 makes a public entity liable for its employee’s negligence in the operation of a motor vehicle. That section provides: “A public entity is liable for death or injury to person or property proximately caused by a negligent or wrongful act or omission in the operation of any motor vehicle by an employee of the public entity acting within the scope of his employment.”
+
+The Law Revision Commission comments to sections 17001 and 17004 indicate that these sections in article 1 of chapter 1 of the Civil Liability Division of the Vehicle Code, are in their present alignment as a result of the commission’s recommendations made while that body was studying government tort liability. (See Cal. Law Revision Com. coms. to Veh. Code, §§ 17001 to 17004, 66A West's Ann. Veh. Code (1971 ed.) pp. 91, 101, 103; Deering's Ann. Veh. Code (1972 ed.) pp. 137, 147, 148.) Unquestionably, the Legislature understood the interrelationship between the liability of the public entity contained in section 17001, and the exemption of the employee from liability contained in section 17004, when it drafted Government Code section 815.2. (Cf. Hohreiter v. Garrison (1947) 81 Cal.App.2d 384, 397 [184 P.2d 323].)

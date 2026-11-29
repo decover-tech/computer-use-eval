@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-4th/9/cases/0070-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-4th/9/cases/0070-01.json
+Authority: Miller v. Stouffer (1992) 9 Cal.App.4th 70
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+ESTHER MILLER, Plaintiff and Respondent, v. CECILIA P. STOUFFER, Defendant and Appellant; MARIA BARRIENTOS, Defendant and Respondent
+
+9 Cal. App. 4th 70
+
+1992-08-31
+
+
+[...]
+
+We uphold the jury’s determination Stouffer is vicariously liable because we cannot say as a matter of law Barrientos was not serving her employer at the time of the accident.
+
+Further, because the basis of Stouffer’s liability is the doctrine of respondeat superior, which imputes the employee’s negligence to the employer, Stouffer’s reliance on Proposition 51 is misplaced. Proposition 51 modified the doctrine of joint and several liability but did not abrogate the doctrine of respondeat superior, which imposes vicarious liability on the employer by virtue of the employer’s status. The judgment therefore is affirmed.
+
+Factual and Procedural Background

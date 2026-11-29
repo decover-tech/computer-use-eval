@@ -1,0 +1,44 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI No. 401
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 311-311 (text extracted with pypdf; line breaks as extracted)
+
+401. Basic Standard of Care
+Negligence is the failure to use reasonable care to prevent harm to
+oneself or to others.
+A person can be negligent by acting or by failing to act. A person is
+negligent if that person does something that a reasonably careful person
+would not do in the same situation or fails to do something that a
+reasonably careful person would do in the same situation.
+You must decide how a reasonably careful person would have acted in
+[name of plaintiff/defendant]’s situation.
+New September 2003; Revised May 2020
+Sources and Authority
+• “The formulation of the standard of care is a question of law for the court. Once
+the court has formulated the standard, its application to the facts of the case is a
+task for the trier of fact if reasonable minds might differ as to whether a party’s
+conduct has conformed to the standard.” (Ramirez v. Plough, Inc (1993) 6
+Cal.4th 539, 546 [25 Cal.Rptr.2d 97, 863 P.2d 167], internal citations omitted.)
+• Restatement Second of Torts, section 282, deﬁnes negligence as “conduct which
+falls below the standard established by law for the protection of others against
+unreasonable risk of harm.”
+• Restatement Second of Torts, section 283, provides: “Unless the actor is a child,
+the standard of conduct to which he must conform to avoid being negligent is
+that of a reasonable man under like circumstances.”
+• The California Supreme Court has stated: “Because application of [due care] is
+inherently situational, the amount of care deemed reasonable in any particular
+case will vary, while at the same time the standard of conduct itself remains
+constant, i.e., due care commensurate with the risk posed by the conduct taking
+into consideration all relevant circumstances. [Citations].” (Flowers v. Torrance
+Memorial Hospital Medical Center (1994) 8 Cal.4th 992, 997 [35 Cal.Rptr.2d
+685, 884 P.2d 142]; see also Tucker v. Lombardo (1956) 47 Cal.2d 457, 464 [303
+P.2d 1041].)
+• The proper conduct of a reasonable person in a particular situation may become
+settled by judicial decision or may be established by statute or administrative
+regulation. (Ramirez, supra, 6 Cal.4th at p. 547.) (See CACI Nos. 418 to 421 on
+negligence per se.)
+• Negligence can be found in the doing of an act, as well as in the failure to do an
+act. (Rest.2d Torts, § 284.)
+237

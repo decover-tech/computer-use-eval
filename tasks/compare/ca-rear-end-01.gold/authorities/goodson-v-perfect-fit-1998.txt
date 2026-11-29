@@ -1,0 +1,15 @@
+https://static.case.law/cal-app-4th/67/cases/0508-01.json
+2026-11-29
+Goodson v. Perfect Fit Enterprises, Inc. | 67 Cal. App. 4th 508 | decided 1998-10-27 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=FUKUTO, J.]
+
+Opinion
+
+FUKUTO, J.
+
+This appeal concerns the application of Civil Code section 3333.4 (section 3333.4), which precludes recovery of nonpecuniary damages on account of motor vehicle accidents with respect to which the injured person was an uninsured or intoxicated driver, or the owner of an uninsured vehicle involved in the accident. The trial court ruled that this limitation applied to a wrongful death case brought by a widower whose spouse had been killed in an accident involving their vehicle, for which they did not carry insurance, but which was being driven by their daughter-in-law, who was insured. Applying the relevant provisions of California’s Financial Responsibility Laws (Veh. Code, § 16000 et seq.) which define uninsured vehicles for purposes of section 3333.4, we conclude that on these facts plaintiff is not subject to the restrictions of that statute. We therefore reverse the judgment, insofar as it was rendered without allowing evidence of plaintiff’s claimed nonpecuniary damages.
+
+Facts

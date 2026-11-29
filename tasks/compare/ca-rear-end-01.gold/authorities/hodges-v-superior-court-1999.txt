@@ -1,0 +1,17 @@
+https://static.case.law/cal-4th/21/cases/0109-01.json
+2026-11-29
+Hodges v. Superior Court | 21 Cal. 4th 109 | decided 1999-08-02 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=MOSK, J.]
+
+Opinion
+
+MOSK, J.
+
+Petitioner Benjamin Hodges, an uninsured motorist, suffered injuries as the result of a rear-end collision that caused the gas tank of the Ford Mustang he was driving to mpture. He brought a products liability action against real party in interest Ford Motor Company (hereafter Ford), the manufacturer of the car, seeking compensatory and punitive damages.
+
+Civil Code section 3333.4, enacted by the voters in the 1996 General Election as part of Proposition 213, precludes recovery of “non-economic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement, and other nonpecuniary damages” by an uninsured motorist “in any action to recover damages arising out of the operation or use of a motor vehicle.” We granted review to address the question whether any award against Ford in this matter for noneconomic losses would be barred by the provision. As we shall explain, the answer is no; the limit on damages under Civil Code section 3333.4 does not apply to a products liability action brought by an uninsured motorist for injuries caused by a design defect.
+
+I

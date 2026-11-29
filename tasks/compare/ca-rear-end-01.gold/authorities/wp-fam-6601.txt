@@ -1,0 +1,9 @@
+https://california.public.law/codes/family_code_section_6601
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6601
+public.law: updated Jan. 1, 1994; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row FAM6601.199216210, feed file dated 2026-11-22) history note: "Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994." | text identical to the text below ignoring whitespace: YES
+
+Family Code section 6601
+
+A minor may enforce the minor’s rights by civil action or other legal proceedings in the same manner as an adult, except that a guardian must conduct the action or proceedings.

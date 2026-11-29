@@ -1,0 +1,19 @@
+https://static.case.law/cal-3d/48/cases/0644-01.json
+2026-11-29
+Thing v. La Chusa | 48 Cal. 3d 644 | decided 1989-04-27 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=EAGLESON, J.]
+
+Opinion
+
+EAGLESON, J.
+
+[...]
+
+The elements which justify and simultaneously limit an award of damages for emotional distress caused by awareness of the negligent infliction of injury to a close relative are those noted in Ochoa—the traumatic emotional effect on the plaintiff who contemporaneously observes both the event or conduct that causes serious injury to a close relative and the injury itself. Even if it is “foreseeable” that persons other than closely related percipient witnesses may suffer emotional distress, this fact does not justify the imposition of what threatens to become unlimited liability for emotional distress on a defendant whose conduct is simply negligent. Nor does such abstract “foreseeability” warrant continued reliance on the assumption that the limits of liability will become any clearer if lower courts are permitted to continue approaching the issue on a “case-to-case” basis some 20 years after Dillon.
+
+(P) We conclude, therefore, that a plaintiff may recover damages for emotional distress caused by observing the negligently inflicted injury of a third person if, but only if, said plaintiff: (1) is closely related to the injury victim; (2) is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim; and (3) as a result suffers serious emotional distress—a reaction beyond that which would be anticipated in a disinterested witness and which is not an abnormal response to the circumstances. These factors were present in Ochoa and each of this court’s prior decisions upholding recovery for NIED.
+
+The dictum in Ochoa suggesting that the factors noted in the Dillon guidelines are not essential in determining whether a plaintiff is a foreseeable victim of defendant’s negligence should not be relied on. The merely negligent actor does not owe a duty the law will recognize to make monetary amends to all persons who may have suffered emotional distress on viewing or learning about the injurious consequences of his conduct. To the extent they are inconsistent with this conclusion, Nazaroff v. Superior Court, supra, 80 Cal.App.3d 553, and Archibald v. Braverman, supra, 275 Cal.App.2d 253, are disapproved. Experience has shown that, contrary to the expectation of the Dillon majority, and with apology to Bernard Witkin, there are clear judicial days on which a court can foresee forever and thus determine liability but none on which that foresight alone provides a socially and judicially acceptable limit on recovery of damages for that injury.

@@ -1,0 +1,21 @@
+https://static.case.law/cal-2d/49/cases/0652-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-2d/49/cases/0652-01.json
+Authority: Butigan v. Yellow Cab Co. (1958) 49 Cal.2d 652
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+GEORGE BUTIGAN et al., Appellants, v. YELLOW CAB COMPANY (a Corporation) et al., Respondents
+
+49 Cal. 2d 652
+
+1958-01-28
+
+
+[...]
+
+There are situations where it may be necessary to explain the meaning of the words “unavoidable accident,” for example, where a defendant is charged with a violation of section 602 of the Vehicle Code. That statute makes it a misdemeanor for a person to drive certain vehicles for more than a limited number of hours but provides that the “section does not apply in any case'of casualty or unavoidable accident or an act of God. ” It is clear that the Legislature intended to provide an exception to the statutory time limitations in the event of an emergency, and in an appropriate case involving a violation of the statute it would be proper to explain to the jury the meaning of the terms contained in the exception. The definition of the words “unavoidable accident” as used in section 602 would not involve any of the problems which arise in connection with the challenged instruction.
+
+The giving of a confusing or misleading instruction is, of course, error, and we are of the view that, in the absence of a special situation of the type discussed above, the use of an unavoidable accident instruction should be disapproved. Parker v. Womack, 37 Cal.2d 116 [230 P.2d 823], is overruled insofar as it is inconsistent with the views expressed herein.
+
+The determination whether, in a specific instance, the probable effect of the instruction has been to mislead the jury and whether the error has been prejudicial so as to require reversal depends on all the circumstances of the case, including the evidence and the other instructions given. No precise formula can be drawn. In the case before us there is strong evidence that Yellow Cab Company and Bland failed to exercise the utmost care in maintaining and driving the cab, and there is also evidence that Wurm exceeded the speed limit. With the possible exception of the conflicting testimony with respect to the stalling of the taxi engine, there is no affirmative evidence that the accident resulted from any cause other than the negligence of the defendants, and it is highly probable that the negligence of at least one of the defendants caused plaintiff’s injuries. The verdict of the jury in favor of all defendants notwithstanding this state of the record is in itself an indication that the jury was misled to plaintiff’s prejudice. In addition, the giving of the instruction obviously overemphasized defendants’ case, and, as we have said, the instruction suggested to the jury that they should consider unavoidability as an issue or ground of defense separate and apart from the questions of negligence and proximate causation. An attempt by the jurors to carry out such a direction could be expected to result in confusing and misleading them. In this connection, for example, we should keep in mind the tendency which such an instruction would have to induce the jury to believe that the stalling of the taxi engine, if a fact, was an unavoidable occurrence, that it caused the accident and that, accordingly, no one should be held liable. The jury may thus have been led to disregard the permissible inferences that the company was negligent in not properly maintaining the taxi and that its driver was negligent in that he did not take proper precautions in view of his knowledge that the engine had previously stalled. Under all the circumstances, the record indicates that the error of the court in giving the instruction was prejudicial.

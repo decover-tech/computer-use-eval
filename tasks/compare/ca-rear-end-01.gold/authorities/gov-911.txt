@@ -1,0 +1,13 @@
+https://california.public.law/codes/government_code_section_911
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911
+Heading on page: Government Code section 911
+public.law note: source updated Sep. 6, 2005; public.law accessed leginfo Nov. 23, 2026
+
+Any defense as to the sufficiency of the claim based upon a defect or omission in the claim as presented is waived by failure to give notice of insufficiency with respect to the defect or omission as provided in Section 910.8, except that no notice need be given and no waiver shall result when the claim as presented fails to state either an address to which the person presenting the claim desires notices to be sent or an address of the claimant.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_77025.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 2005, Ch. 184, Sec. 3.   Effective September 6, 2005.
+Matches public.law text (whitespace-insensitive): True
+
+Any defense as to the sufficiency of the claim based upon a defect or omission in the claim as presented is waived by failure to give notice of insufficiency with respect to the defect or omission as provided in Section 910.8, except that no notice need be given and no waiver shall result when the claim as presented fails to state either an address to which the person presenting the claim desires notices to be sent or an address of the claimant.

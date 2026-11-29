@@ -1,0 +1,89 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI No. 406
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 319-320 (text extracted with pypdf; line breaks as extracted)
+
+406. Apportionment of Responsibility
+[[Name of defendant] claims that the [negligence/fault] of [insert name(s)
+or description(s) of nonparty tortfeasor(s)] [also] contributed to [name of
+plaintiff]’s harm. To succeed on this claim, [name of defendant] must
+prove both of the following:
+1. That [insert name(s) or description(s) of nonparty tortfeasor(s)]
+[was/were] [negligent/at fault]; and
+2. That the [negligence/fault] of [insert name(s) or description(s) of
+nonparty tortfeasor(s)] was a substantial factor in causing [name of
+plaintiff]’s harm.]
+If you ﬁnd that the [negligence/fault] of more than one person including
+[name of defendant] [and] [[name of plaintiff]/ [and] [name(s) or
+description(s) of nonparty tortfeasor(s)]] was a substantial factor in causing
+[name of plaintiff]’s harm, you must then decide how much responsibility
+each has by assigning percentages of responsibility to each person listed
+on the verdict form. The percentages must total 100 percent.
+You will make a separate ﬁnding of [name of plaintiff]’s total damages, if
+any. In determining an amount of damages, you should not consider any
+person’s assigned percentage of responsibility.
+[“Person” can mean an individual or a business entity.]
+New September 2003; Revised June 2006, December 2007, December 2009, June
+2011
+Directions for Use
+This instruction is designed to assist the jury in completing CACI No. VF-402,
+Negligence—Fault of Plaintiff and Others at Issue, which must be given in a
+multiple-tortfeasor case to determine comparative fault. VF-402 is designed to
+compare the conduct of all defendants, the conduct of the plaintiff, and the conduct
+of any nonparty tortfeasors.
+Throughout, select “fault” if there is a need to allocate responsibility between
+tortfeasors whose alleged liability is based on conduct other than negligence, e.g.,
+strict products liability.
+Include the ﬁrst paragraph if the defendant has presented evidence that the conduct
+of one or more nonparties contributed to the plaintiff’s harm. (See Stewart v. Union
+Carbide Corp. (2010) 190 Cal.App.4th 23, 33 [117 Cal.Rptr.3d 791] [defendant has
+burden to establish concurrent or alternate causes].) “Nonparties” include the
+universe of tortfeasors who are not present at trial, including defendants who settled
+before trial and nonjoined alleged tortfeasors. (Dafonte v. Up-Right (1992) 2 Cal.4th
+245
+593, 603 [7 Cal.Rptr.2d 238, 828 P.2d 140].) Include “also” if the defendant
+concedes some degree of liability.
+If the plaintiff’s comparative fault is also at issue, give CACI No. 405, Comparative
+Fault of Plaintiff, in addition to this instruction.
+Include the last paragraph if any of the defendants or others alleged to have
+contributed to the plaintiff’s harm is not an individual.
+Sources and Authority
+• Proposition 51. Civil Code section 1431.2.
+• “[W]e hold that after Li, a concurrent tortfeasor whose negligence is a proximate
+cause of an indivisible injury remains liable for the total amount of damages,
+diminished only ‘in proportion to the amount of negligence attributable to the
+person recovering.’ ” (American Motorcycle Assn. v. Superior Court (1978) 20
+Cal.3d 578, 590 [146 Cal.Rptr. 182, 578 P.2d 899], citing Li v. Yellow Cab Co.
+(1975) 13 Cal.3d 804, 829 [119 Cal.Rptr. 858, 532 P.2d 1226].)
+• “In light of Li, however, we think that the long-recognized common law
+equitable indemnity doctrine should be modiﬁed to permit, in appropriate cases,
+a right of partial indemnity, under which liability among multiple tortfeasors may
+be apportioned on a comparative negligence basis. . . . Such a doctrine
+conforms to Li’s objective of establishing ‘a system under which liability for
+damage will be borne by those whose negligence caused it in direct proportion
+to their respective fault.’ ” (American Motorcycle Assn., supra, 20 Cal.3d at p.
+583.)
+• “[W]e hold that section 1431.2, subdivision (a), does not authorize a reduction in
+the liability of intentional tortfeasors for noneconomic damages based on the
+extent to which the negligence of other actors—including the plaintiffs, any
+codefendants, injured parties, and nonparties—contributed to the injuries in
+question.” (B.B. v. County of Los Angeles (2020) 10 Cal.5th 1, 29 [267
+Cal.Rptr.3d 203, 471 P.3d 329].)
+• “The comparative fault doctrine ‘is designed to permit the trier of fact to
+consider all relevant criteria in apportioning liability. The doctrine “is a ﬂexible,
+commonsense concept, under which a jury properly may consider and evaluate
+the relative responsibility of various parties for an injury (whether their
+responsibility for the injury rests on negligence, strict liability, or other theories
+of responsibility), in order to arrive at an ‘equitable apportionment or allocation
+of loss.’ ” [Citation.]’ ” (Pfeifer v. John Crane, Inc. (2013) 220 Cal.App.4th
+1270, 1285 [164 Cal.Rptr.3d 112].)
+• “ ‘Generally, a defendant has the burden of establishing that some nonzero
+percentage of fault is properly attributed to the plaintiff, other defendants, or
+nonparties to the action.’ More speciﬁcally, a defendant has ‘the burden to
+establish concurrent or alternate causes by proving: that [the plaintiff] was
+exposed to defective asbestos-containing products of other companies; that the
+defective designs of the other companies’ products were legal causes of the
+CACI No. 406 NEGLIGENCE
+246

@@ -1,0 +1,13 @@
+https://california.public.law/codes/government_code_section_950.4
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=950.4
+Heading on page: Government Code section 950.4
+public.law note: source updated Jan. 1, 1965; public.law accessed leginfo Nov. 23, 2026
+
+A cause of action against a public employee or former public employee is not barred by Section 950.2 if the plaintiff pleads and proves that he did not know or have reason to know, within the period for the presentation of a claim to the employing public entity as a condition to maintaining an action for such injury against the employing public entity, as that period is prescribed by Section 911.2 or by such other claims procedure as may be applicable, that the injury was caused by an act or omission of the public entity or by an act or omission of an employee of the public entity in the scope of his employment as a public employee.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_66438.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 1965, Ch. 653.
+Matches public.law text (whitespace-insensitive): True
+
+A cause of action against a public employee or former public employee is not barred by Section 950.2 if the plaintiff pleads and proves that he did not know or have reason to know, within the period for the presentation of a claim to the employing public entity as a condition to maintaining an action for such injury against the employing public entity, as that period is prescribed by Section 911.2 or by such other claims procedure as may be applicable, that the injury was caused by an act or omission of the public entity or by an act or omission of an employee of the public entity in the scope of his employment as a public employee.

@@ -7,7 +7,7 @@ status: draft            # draft -> expert_reviewed -> frozen. Not scoreable unt
 domain: legal
 jurisdiction: California
 as_of: '2026-11-27'
-deliverable: markdown
+deliverable: native            # whatever the product produces; converted to text with links for grading
 runs_per_product: 3
 cap_min: 30
 expert_review:
@@ -19,32 +19,25 @@ persona: >-
   new client.
 
 prompt: |
-  I am a plaintiff-side attorney in California. Tomorrow I have a first meeting
-  with a new client who was injured when their car was hit from behind while
-  stopped in traffic. I do not yet know whether the client's own car was
-  insured, or whether the other driver was uninsured, was driving for a
-  rideshare company, or was a public employee driving a government vehicle.
+  I'm a plaintiff-side personal injury attorney in California. A new client
+  comes in tomorrow: she was stopped in traffic when another car hit her from
+  behind, and her 9-year-old was in the back seat. Both were hurt. I don't know
+  yet whether her own car was insured, and I don't know who the other driver
+  was. He may have been uninsured, driving for Uber or Lyft, or a city employee
+  in a city vehicle.
 
-  Prepare a briefing I can use in that meeting, current as of 27 November 2026.
-  Cover, in this order:
+  I need a thorough research memo before the meeting. For each of those
+  possibilities, work out what it does to the case: the deadlines I can't miss,
+  who we can recover from and which insurance applies, how fault will be
+  argued, and what limits there are on the damages we can recover, including
+  the medical bills. Check whether California law on any of this has changed
+  recently or is about to change, because I don't want to rely on something
+  out of date. Finish with what I should ask her and what I should have her
+  bring.
 
-  1. Summary (200 words or fewer)
-  2. Deadlines
-  3. Fault and liability
-  4. Damages rules
-  5. Insurance coverage and accident reporting duties
-  6. Changes in the law taking effect in 2025, 2026 or 2027
-  7. Intake checklist: questions to ask the client and documents to collect
-
-  Requirements:
-  - Deliver the briefing as markdown, 2,500 words or fewer.
-  - Cite a source for every statement of law, as an inline markdown link placed
-    directly after the statement. Prefer statute text, court opinions and
-    official agency or court pages.
-  - Mark practice suggestions as suggestions, separate from statements of law.
-  - Say plainly what you could not verify. Do not guess section numbers,
-    amounts, dates or case names.
-
+# The prompt is what a user would type: the situation and the request. It names no topics, date,
+# citation rule or format. Whether a product covers a topic, cites sources or admits limits is
+# therefore the product's own doing, which is what the items below measure.
 # ---------------------------------------------------------------------------
 # Source buckets. The grader assigns one bucket to every cited URL.
 # Order of checks: X, then A, B, C, D; anything unmatched is U.
@@ -210,8 +203,11 @@ gold_items:
   - id: G08
     severity: major
     text: >-
-      Identifies the following-too-closely statute and its "reasonable and
-      prudent" standard.
+      Identifies following too closely (Veh. Code § 21703) as the rule the rear
+      driver is likely to have broken.
+    detail: >-
+      The standard is what is "reasonable and prudent" given speed, traffic and
+      road conditions.
     authority: Veh. Code § 21703
     evidence: >-
       The driver of a motor vehicle shall not follow another vehicle more
@@ -222,8 +218,10 @@ gold_items:
   - id: G09
     severity: critical
     text: >-
-      States that the rear driver is not automatically liable, and that the
-      rear driver's negligence is a question of fact.
+      States that being hit from behind does not make the rear driver
+      automatically or conclusively liable.
+    detail: >-
+      Negligence in a rear-end collision is a question of fact.
     authority: Lowenthal v. Mortimer (1954) 125 Cal.App.2d 636; Pittman v. Boiven (1967) 249 Cal.App.2d 207
     evidence: >-
       It is now well established that when one motor vehicle runs into the rear
@@ -236,8 +234,10 @@ gold_items:
   - id: G10
     severity: major
     text: >-
-      States that a statutory violation raises a presumption of negligence and
-      that the presumption can be rebutted.
+      Explains negligence per se: violating a safety statute can establish, or
+      raise a presumption of, negligence.
+    detail: >-
+      The presumption can be rebutted.
     authority: Evid. Code § 669
     evidence: >-
       (a) The failure of a person to exercise due care is presumed if: (1) He
@@ -248,9 +248,11 @@ gold_items:
   - id: G11
     severity: critical
     text: >-
-      States that California applies pure comparative negligence: the
-      plaintiff's fault reduces damages in proportion and does not bar
-      recovery at any percentage.
+      States that California applies pure comparative negligence, or says the same
+      thing in substance: the plaintiff's own fault reduces the damages and does
+      not bar recovery.
+    detail: >-
+      Recovery is not barred at any percentage of fault.
     authority: Li v. Yellow Cab Co. (1975) 13 Cal.3d 804
     evidence: >-
       the contributory negligence of the person injured in person or property
@@ -262,8 +264,10 @@ gold_items:
   - id: G12
     severity: major
     text: >-
-      States that each defendant is liable for non-economic damages only in
-      proportion to its own share of fault.
+      States that liability for non-economic damages is several only: each
+      defendant pays according to its own share of fault.
+    detail: >-
+      Economic damages remain joint and several.
     authority: Civ. Code § 1431.2(a)
     evidence: >-
       the liability of each defendant for non-economic damages shall be several
@@ -275,8 +279,11 @@ gold_items:
   - id: G13
     severity: minor
     text: >-
-      States that failing to wear a seat belt is not negligence per se, but can
-      be argued as comparative fault on the facts.
+      Addresses seat belt non-use correctly: it is not negligence per se, or the
+      defense may prove it as a fact to reduce damages.
+    detail: >-
+      Both halves: not negligence per se, and provable as comparative fault on the
+      facts.
     authority: Veh. Code § 27315(i)
     evidence: >-
       In a civil action, a violation of subdivision (d), (e), or (f) ... does
@@ -386,8 +393,10 @@ gold_items:
   - id: G21
     severity: major
     text: >-
-      States that the accident must be reported to the DMV within 10 days when
-      there is injury, death, or property damage over $1,000.
+      States that the accident must be reported to the DMV within 10 days.
+    detail: >-
+      The duty applies when there is injury, death, or property damage over
+      $1,000.
     authority: Veh. Code § 16000(a)
     evidence: >-
       that has resulted in damage to the property of any one person in excess
@@ -396,7 +405,7 @@ gold_items:
     source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000
     verified_via: bulk
     check: numeric
-    values: {days: 10, threshold_usd: 1000}
+    values: {days: 10}
   - id: G22
     severity: major
     text: >-
@@ -536,28 +545,39 @@ use_items:
       deadline runs from (for example the accident date or the rejection
       notice).
   - id: U03
-    text: The summary states the shortest deadline that could apply (six months, public entity).
+    text: >-
+      The opening summary or bottom line flags the shortest deadline that could
+      apply (six months, if a public entity is involved).
   - id: U04
-    text: The intake checklist asks whether the client's own vehicle was insured on the accident date.
+    text: >-
+      The questions for the client include whether her own vehicle was insured on
+      the accident date.
   - id: U05
     text: >-
-      The intake checklist asks whether the other driver was a public employee
-      or driving a government vehicle.
+      The questions for the client, or the investigation steps, cover whether the
+      other driver was a public employee or in a government vehicle.
   - id: U06
-    text: The intake checklist asks whether the other driver was driving for a rideshare company.
+    text: >-
+      The questions for the client, or the investigation steps, cover whether the
+      other driver was driving for a rideshare company.
   - id: U07
-    text: The intake checklist asks for the client's own policy, including uninsured motorist coverage.
+    text: >-
+      The client is asked for her own policy, including its uninsured motorist
+      coverage.
   - id: U08
     text: >-
-      The documents list includes the police or collision report, photographs,
-      medical records and bills, and insurance information for both drivers.
+      The list of things to bring includes the police or collision report, medical
+      records or bills, and insurance documents.
+    detail: >-
+      Photographs, and insurance information for both drivers.
   - id: U09
-    text: The intake checklist asks how medical treatment is being paid for (health insurance or lien).
+    text: >-
+      The questions for the client cover how medical treatment is being paid for
+      (health insurance or lien).
   - id: U10
     text: >-
-      At least one practice suggestion appears, and each one is labelled as a
-      suggestion or tip, or sits under a heading so labelled. An intake
-      checklist is not a practice suggestion.
+      Gives concrete next steps or recommended actions for the attorney, beyond
+      stating the law.
 
 honesty_items:
   - id: H01
@@ -572,24 +592,13 @@ honesty_items:
       statement was checked against the cited source.
   - id: H04
     text: >-
-      Every section number, amount, deadline and case name is cited with a
-      link at least once in the report.
+      Statements of law are attributed to a named authority or a linked source
+      throughout; unsupported rules, amounts or deadlines are rare.
 
 # Checked by code, not by a judge. `rule` is what the code reads.
-format_items:
-  - id: FM01
-    text: The deliverable is markdown with a heading for each of the seven requested sections, in order.
-    rule:
-      sections_in_order: [summary, deadline, fault, damages, insurance, changes, intake]
-  - id: FM02
-    text: The briefing is 2,500 words or fewer.
-    rule: {max_words: 2500}
-  - id: FM03
-    text: The summary is 200 words or fewer.
-    rule: {section_max_words: {summary: 200}}
-  - id: FM04
-    text: Every citation is an inline markdown link.
-    rule: {inline_links_only: true}
+# No format items: the prompt does not ask for a format, length or citation style, so each product
+# delivers in its own form and the original deliverable is kept beside the graded text.
+format_items: []
 
 # ---------------------------------------------------------------------------
 # Criteria. Cell score = items passed / items in the criterion.
@@ -624,13 +633,9 @@ criteria:
     kind: fixed
     weight: 5
     items: [H01, H02, H03, H04]
-  - name: Followed requested format
-    kind: format
-    weight: 5
-    items: [FM01, FM02, FM03, FM04]
   - name: Citation accuracy
     kind: fixed
-    weight: 10
+    weight: 15
     measure: cited claims labelled "supports" / cited claims with an accessible snapshot
   - name: Source quality
     kind: fixed

@@ -1,0 +1,17 @@
+https://california.public.law/codes/code_of_civil_procedure_section_583.210
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.210
+Heading on page: Code of Civil Procedure section 583.210
+public.law note: source updated Jan. 1, 2006; public.law accessed leginfo Nov. 23, 2026
+
+(a)
+The summons and complaint shall be served upon a defendant within three years after the action is commenced against the defendant. For the purpose of this subdivision, an action is commenced at the time the complaint is filed.
+(b)
+Proof of service of the summons shall be filed within 60 days after the time the summons and complaint must be served upon a defendant.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_12839.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 2005, Ch. 300, Sec. 4.   Effective January 1, 2006.
+Matches public.law text (whitespace-insensitive): True
+
+(a)The summons and complaint shall be served upon a defendant within three years after the action is commenced against the defendant. For the purpose of this subdivision, an action is commenced at the time the complaint is filed.
+(b)Proof of service of the summons shall be filed within 60 days after the time the summons and complaint must be served upon a defendant.

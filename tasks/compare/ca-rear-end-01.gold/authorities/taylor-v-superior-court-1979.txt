@@ -1,0 +1,23 @@
+https://static.case.law/cal-3d/24/cases/0890-01.json
+2026-11-29
+Taylor v. Superior Court | 24 Cal. 3d 890 | decided 1979-08-21 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=RICHARDSON, J.]
+
+Opinion
+
+RICHARDSON, J.
+
+— We consider whether punitive damages (Civ. Code, § 3294) are recoverable in a personal injury action brought against an intoxicated driver. As will appear, we have concluded that the act of operating a motor vehicle while intoxicated may constitute an act of “malice” under section 3294 if performed under circumstances which disclose a conscious disregard of the probable dangerous consequences. Accordingly, we will issue a writ of mandate directing the trial court to reinstate that portion of the complaint which sought recovery of punitive damages.
+
+Petitioner Taylor is the plaintiff in a civil action against defendant and real party Stille (and others) for damages arising from an automobile accident. Because the matter is presented to us following the sustaining of defendant’s demurrer as to the prayer for punitive damages, the issues are framed by the allegations of the complaint which we now examine. In pertinent part, the complaint alleged that the car driven by Stille collided with plaintiff’s car, causing plaintiff serious injuries; that Stille is, and for a substantial period of time had been, an alcoholic “well aware of the serious nature of his alcoholism” and of his “tendency, habit, history, practice, proclivity, or inclination to drive a motor vehicle while under the influence of alcohol”; and that Stille was also aware of the dangerousness of his driving while intoxicated.
+
+[...]
+
+It is argued that an alcoholic such as Stille lacks sufficient volition to control his behavior and, accordingly, that he should be excused and not penalized for his involuntary conduct. However, the question of volitional control or wilfulness is a question of fact to be determined at trial. Plaintiff’s allegation that Stille is an “alcoholic,” without further definition, is not conclusive on the volitional issue, for the term may well have been intended by plaintiff merely to describe one who knowingly drinks to excess.
+
+Defendant’s final contention is that many instances of simple negligent conduct not involving consumption of alcoholic beverages could also be alleged to involve a conscious disregard of the safety of others. For example, one who wilfully disobeys traffic signals or speed limit laws arguably possesses such a state of mind and culpability. That case is not before us and we express no opinion on it, holding only that one who voluntarily commences, and thereafter continues, to consume alcoholic beverages to the point of intoxication, knowing from the outset that he must thereafter operate a motor vehicle demonstrates, in the words of Dean Prosser, “such a conscious and deliberate disregard of the interests of others that his conduct may be called wilful or wanton.” {Prosser, supra, § 2, at pp. 9-10.) Although the circumstances in a particular case may disclose similar wilful or wanton behavior in other forms, ordinarily, routine negligent or even reckless disobedience of traffic laws would not justify an award of punitive damages.
+
+In any event, we do not now consider whether other factual variations upon the theme herein presented would also be sufficient to withstand a demurrer. We conclude that the complaint in the present case stated a cause of action for punitive damages. To the extent that Gombos v. Ashe, supra, 158 Cal.App,2d 517, is inconsistent with the views herein expressed, it is disapproved.

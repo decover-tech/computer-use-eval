@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_17153
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17153
+public.law: updated Jan. 1, 1967; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row VEH17153.1967702, feed file dated 2026-11-22) history note: "Amended by Stats. 1967, Ch. 702." | text identical to the text below ignoring whitespace: YES
+
+Vehicle Code section 17153
+
+If there is recovery under this chapter against an owner, bailee of an owner, or personal representative of a decedent, the owner, bailee of an owner, or personal representative of a decedent is subrogated to all the rights of the person injured or whose property has been injured and may recover from the operator the total amount of any judgment and costs recovered against the owner, bailee of an owner, or personal representative of a decedent.

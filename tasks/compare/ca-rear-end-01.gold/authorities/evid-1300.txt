@@ -1,0 +1,9 @@
+https://california.public.law/codes/evidence_code_section_1300
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1300
+Authority: Evid. Code § 1300
+[fault-area file]
+public.law note: source updated Jan. 1, 1982; public.law accessed leginfo Nov. 23, 2026
+
+Evidence Code section 1300
+Evidence of a final judgment adjudging a person guilty of a crime punishable as a felony is not made inadmissible by the hearsay rule when offered in a civil action to prove any fact essential to the judgment whether or not the judgment was based on a plea of nolo contendere.

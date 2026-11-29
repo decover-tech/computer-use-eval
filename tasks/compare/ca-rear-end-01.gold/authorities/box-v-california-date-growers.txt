@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-3d/57/cases/0266-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-3d/57/cases/0266-01.json
+Authority: Box v. California Date Growers Assn. (1976) 57 Cal.App.3d 266
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+FRED L. BOX, JR., a Minor, etc., Plaintiff and Respondent, v. CALIFORNIA DATE GROWERS ASSOCIATION et al., Defendants and Appellants
+
+57 Cal. App. 3d 266
+
+1976-04-13
+
+
+[...]
+
+Defendants initially contend that the trial court erroneously refused to admit into evidence a traffic accident report prepared by a California Highway Patrol officer and used at trial to refresh his recollection. They argue that since the witness was examined and cross-examined as to the content of the report, it should have been received in evidence.
+
+In support of this contention, defendants primarily rely on section 771 of the Evidence Code. Their reliance is misplaced. While section 771 allows an adverse party to inspect any writing utilized for the purpose of refreshing a witness’ recollection and to introduce it in evidence, such rights are not unlimited. Indeed, it is well established that traffic accident reports are not admissible in evidence. (Veh. Code, § 20013; Robinson v. Cable, 55 Cal.2d 425, 429 [11 Cal.Rptr. 377, 359 P.2d 929]; Kramer v. Barnes, 212 Cal.App.2d 440, 446 [27 Cal.Rptr. 895]; Summers v. Burdick, 191 Cal.App.2d 464, 470 [13 Cal.Rptr. 68]; Fernandez v. Di Salvo Appliance Co., 179 Cal.App.2d 240, 244-245 [3 Cal.Rptr. 609]; Morales v. Thompson, 171 Cal.App.2d 405, 407 [340 P.2d 700]; MacLean v. City & County of S.F., 151 Cal.App.2d 133, 143 [311 P.2d 158]; Zollars v. Barber, 140 Cal.App.2d 502, 508 [295 P.2d 561]; Hoel v. City of Los Angeles, 136 Cal.App.2d 295, 309-310 [288 P.2d 989]; Title, Police Accident Reports, 43 State Bar J. 711, 718-719; 19 Cal.Jur.2d frev. ed. 1969) Evidence, § 623, p. 439.)
+
+Inextricably intertwined with this issue is defendants’ argument that at least the diagram portion of the accident report was admissible. As defendants correctly note, the court in Robinson v. Cable, supra, 55 Cal.2d 425, allowed a diagram made by officers at the scene of the accident and a photograph thereof to be admitted into evidence solely for the purpose of illustrating their testimony. (Id., at p. 429.) However, several major distinctions between Robinson and the instant controversy become apparent upon analysis. In that case, the diagram was used only to explain the officers’ testimony. whereas in the case under review, defendants apparently wished to use it for impeachment purposes. Secondly, and unlike this case, it is improbable that the diagram in Robinson was a part of the accident report inasmuch as the court criticized defense counsel for attempting to introduce such report into evidence. Furthermore, defendants elicited testimony from the officer who drew the original diagram that another exhibit depicting the scene, which was introduced into evidence, showed the same point of impact—the specific item in controversy—as was indicated in the original. Thus, the trial judge did not err in refusing admission into evidence of either the entire police report or the diagram contained therein.

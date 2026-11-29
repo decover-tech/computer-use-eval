@@ -1,0 +1,21 @@
+https://static.case.law/cal-3d/3/cases/0914-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-3d/3/cases/0914-01.json
+Authority: Gibson v. Gibson (1971) 3 Cal.3d 914
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+JAMES A. GIBSON, a Minor, etc., Plaintiff and Appellant, v. ROBERT GIBSON, Defendant and Respondent
+
+3 Cal. 3d 914
+
+1971-01-25
+
+
+[...]
+
+By our decision today we join 10 other states which have already abolished parental tort immunity. We think it is significant that since 1963, when the Wisconsin Supreme Court drove the first wedge (Goller v. White, supra, 20 Wis.2d 402), other jurisdictions have steadily hacked away at this legal deadwood. Of particular interest from our viewpoint is Hebel v. Hebel (Alaska 1967) 435 P.2d 8, where the Alaska Supreme Court relied in part on our decisions in Self and Klein. Other states which now allow children to sue their parents in tort include Kentucky (Rigdon v. Rigdon (Ky. Dec. 18, 1970) 39 U.S.L. Week 2350); New Jersey (France v. A.P.A. Transport Corp. (1970) 56 N.J. 500 [267 A.2d 490]); Arizona (Streenz v. Streenz (1970) 106 Ariz. 86 [461 P.2d 186]); New York (Gelbman v. Gelbman (1969) 23 N.Y.2d 434 [297 N.Y.S.2d 529, 245 N.E.2d 192]); Illinois (Schenk v. Schenk (1968) 100 Dl.App.2d 199 [241 N.E.2d 12]); Minnesota (Silesky v. Kelman (1968) 281 Minn. 431 [161 N.W.2d 631]); North Dakota (Nuelle v. Wells (N.D. 1967) 154 N.W.2d 364); and New Hampshire (Briere v. Briere (1966) 107 N.H. 432 [224 A.2d 588]).
+
+Applying what we have said above to the case at bench, we hold that the trial court erred in sustaining the defendant’s demurrer in reliance on Trudell v. Leatherby. We overrule Trudell, and hold that an unemancipated minor child may maintain an action for negligence against his parent. Consequently, plaintiff’s complaint stated a cause of action and was not vulnerable to demurrer.
+
+The judgment is reversed and the cause is remanded to the trial court with directions to overrule the demurrer and to allow the defendant a reasonable time within which to answer.

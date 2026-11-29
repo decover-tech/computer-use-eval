@@ -1,0 +1,20 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Bill status and history rows from the California Legislature bulk data feed (pubinfo_2025.zip; BILL_TBL, BILL_HISTORY_TBL, BILL_VERSION_TBL). The first three lines are assembled from table fields; the history lines are the feed's action text verbatim.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB614
+
+AB 614 (2025-2026 Regular Session) -- California Legislature bulk data, BILL_TBL / BILL_HISTORY_TBL / BILL_VERSION_TBL
+BILL_TBL: latest version = Amended Assembly; chapter year = NULL; chapter number = NULL; current house = Assembly; current status = Died; status updated 2026-02-02 16:40:39
+Versions: 2025-02-13 Introduced (Claims against public entities.); 2025-03-27 Amended Assembly (Claims against public entities.)
+Bill history:
+2025-02-13  Read first time. To print.
+2025-02-14  From printer. May be heard in committee March 16.
+2025-03-03  Referred to Com. on JUD.
+2025-03-26  From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 11. Noes 0.) (March 25).
+2025-03-27  Read second time and amended.
+2025-03-28  Re-referred to Com. on APPR.
+2025-05-07  In committee: Set, first hearing. Referred to APPR. suspense file.
+2025-05-23  In committee: Held under submission.
+2026-01-31  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.
+2026-02-02  From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.
+

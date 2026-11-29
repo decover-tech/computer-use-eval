@@ -1,0 +1,9 @@
+https://california.public.law/codes/public_utilities_code_section_5442
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5442
+public.law: updated Jan. 1, 2015; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row PUC5442.20143891, feed file dated 2026-11-22) history note: "Added by Stats. 2014, Ch. 389, Sec. 1.   (AB 2293)   Effective January 1, 2015." | text identical to the text below ignoring whitespace: YES
+
+Public Utilities Code section 5442
+
+A participating driver of a transportation network company shall carry proof of transportation network company insurance coverage with him or her at all times during his or her use of a vehicle in connection with a transportation network company’s online-enabled application or platform. In the event of an accident, a participating driver shall provide this insurance coverage information to any other party involved in the accident, and to a police officer, upon request.

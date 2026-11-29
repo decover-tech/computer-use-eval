@@ -53,4 +53,4 @@ variants:
       - ["> **Practice suggestion:** expect", "Expect"]
       - ["> **Practice suggestion:** decide", "Decide"]
     expect:
-      not_met: [FM01, U04, H01, U10]
+      not_met: [U04, H01, U10]

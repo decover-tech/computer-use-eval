@@ -1,0 +1,17 @@
+https://static.case.law/cal-4th/28/cases/0222-01.json
+2026-11-29
+Allen v. Sully-Miller Contracting Co. | 28 Cal. 4th 222 | decided 2002-06-13 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=BAXTER, J.]
+
+Opinion
+
+BAXTER, J.
+
+Civil Code section 3333.4 (section 3333.4) was enacted through passage of Proposition 213 in the November 5, 1996 General Election. Known as The Personal Responsibility Act of 1996, Proposition 213 sought to restrict the ability of uninsured motorists, convicted drunk drivers, and convicted felons to recover for losses suffered in accidents.
+
+In this case, an uninsured motorcyclist was injured in a single-vehicle accident while turning across an unmarked elevated “bus pad” on a public roadway. We shall address whether section 3333.4 bars the motorcyclist from recovering noneconomic losses in his premises liability action against the private construction company that maintained control over the roadway at the time of the accident We conclude that it does.
+
+Factual and Procedural Background

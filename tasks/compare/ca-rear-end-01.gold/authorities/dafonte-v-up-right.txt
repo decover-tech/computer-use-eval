@@ -1,0 +1,27 @@
+https://static.case.law/cal-4th/2/cases/0593-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-4th/2/cases/0593-01.json
+Authority: DaFonte v. Up-Right, Inc. (1992) 2 Cal.4th 593
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+MARK DaFONTE, a Minor, etc., Plaintiff and Appellant, v. UP-RIGHT, INC., Defendant and Appellant
+
+2 Cal. 4th 593
+
+1992-05-04
+
+
+[...]
+
+To determine the intent of legislation, we first consult the words themselves, giving them their usual and ordinary meaning. (Kimmel v. Goland (1990) 51 Cal.3d 202, 208 [271 Cal.Rptr. 191, 793 P.2d 524]; Brown v. Kelly Broadcasting Co. (1989) 48 Cal.3d 711, 725 [257 Cal.Rptr. 708, 771 P.2d 406].) When “ ‘statutory language is . . . clear and unambiguous there is no need for construction, and courts should not indulge in it.’ ” (Rojo v. Kliger (1990) 52 Cal.3d 65, 73 [276 Cal.Rptr. 130, 801 P.2d 373], quoting Solberg v. Superior Court (1977) 19 Cal.3d 182, 198 [137 Cal.Rptr. 460, 561 P.2d 1148].) The plain meaning of words in a statute may be disregarded only when that meaning is “ ‘repugnant to the general purview of the act,’ or for some other compelling reason . . . .” (Tiernan v. Trustees of Cal. State University & Colleges (1982) 33 Cal.3d 211, 219 [188 Cal.Rptr. 115, 655 P.2d 317], quoting 2A Sutherland, Statutory Construction (4th ed. 1973) § 46.01, p. 49.) These principles apply as much to initiative statutes as to those enacted by the Legislature. (See, e.g., In re Lance W. (1985) 37 Cal.3d 873, 886 [210 Cal.Rptr. 631, 694 P.2d 744].)
+
+Section 1431.2 declares plainly and clearly that in tort suits for personal harm or property damage, no “defendant” shall have “joint” liability for “non-economic” damages, and “[e]ach defendant” shall be liable “only” for those “non-economic” damages directly attributable to his or her own “percentage of fault.” The statute neither states nor implies an exception for damages attributable to the fault of persons who are immune from liability or have no mutual joint obligation to pay missing shares. On the contrary, section 1431.2 expressly affords relief to every tortfeasor who is a liable “defendant,” and who formerly would have had fiill joint liability.
+
+The Court of Appeal’s contrary reasoning proceeded as follows: Proposition 51 only amended that portion of the Civil Code dealing with “Joint or Several Obligations” (see div. 3, pt. 1, tit. 2, ch. 2, §§ 1431-1432), while leaving intact the maxim that “[e]very one is responsible ... for an injury occasioned to another by his want of ordinary care or skill. . . .” (§ 1714.) Moreover, official ballot descriptions of the proposed initiative described the joint-and-several-liability rule as involving damage awards against “multiple defendants” or “responsible parties” (italics added), some of whom could be forced to pay for the greater fault of other “defendants” or “parties,” subject to a right of “equitable reimbursement from other defendants.” (See Ballot Pamp., Gen. Elec. (June 3, 1986), Prop. 51, Official Summary of Atty. Gen., p. 32, Analysis by Legis. Analyst, p. 32.) Thus, the voters understood and intended Proposition 51 to eliminate joint liability only in “ordinary tort actions” involving “multiple defendants [whose] liability for noneconomic damages was formerly joint and several . . . .”
+
+This analysis is flawed. Title or chapter headings are unofficial and do not alter the explicit scope, meaning, or intent of a statute. (See People v. Garfield (1985) 40 Cal.3d 192, 199-200 [219 Cal.Rptr. 196, 707 P.2d 258]; In re Halcomb (1942) 21 Cal.2d 126, 130 [130 P.2d 384].) Similarly, ballot materials can help resolve ambiguities in an initiative measure (see, e.g., Amador Valley Joint Union High Sch. Dist. v. State Bd. of Equalization (1978) 22 Cal.3d 208, 245-246 [149 Cal.Rptr. 239, 583 P.2d 1281]), but they cannot vary its plain import.
+
+As noted, section 1431.2 itself contains no ambiguity which would permit resort to these extrinsic constructional aids. The statute plainly attacks the issue of joint liability for noneconomic tort damages root and branch. In every case, it limits the joint liability of every “defendant” to economic damages, and it shields every “defendant” from any share of noneconomic damages beyond that attributable to his or her own comparative fault. The statute contains no hint that a “defendant” escapes joint liability only for noneconomic damages attributable to fellow “defendants” while remaining jointly liable for noneconomic damage caused by others.
+
+In Evangelatos, addressing a vagueness challenge to Proposition 51, we noted plaintiff’s “complain[t],” among others, that the initiative’s application was unclear in “cases involving absent tortfeasors.” (44 Cal.3d at p. 1202.) We invoked the rule that any such “gap” in the statutory scheme could be resolved by judicial interpretation and did not render the initiative unconstitutionally vague. We did not purport to decide whether Proposition 51 was actually ambiguous in the respect plaintiff had asserted. (Ibid.)

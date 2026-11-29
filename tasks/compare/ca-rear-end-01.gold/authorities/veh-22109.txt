@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_22109
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=22109
+Authority: Veh. Code § 22109
+[fault-area file]
+public.law note: source updated Jan. 1, 1959; public.law accessed leginfo Nov. 23, 2026
+
+Vehicle Code section 22109
+No person shall stop or suddenly decrease the speed of a vehicle on a highway without first giving an appropriate signal in the manner provided in this chapter to the driver of any vehicle immediately to the rear when there is opportunity to give the signal.

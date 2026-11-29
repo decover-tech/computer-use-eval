@@ -1,0 +1,15 @@
+https://california.public.law/codes/civil_code_section_1431.2
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1431.2
+Authority: Civ. Code § 1431.2
+[fault-area file]
+public.law note: source updated not shown; public.law accessed leginfo not shown
+
+Civil Code section 1431.2
+Several Liability for Non-economic Damages
+(a)
+In any action for personal injury, property damage, or wrongful death, based upon principles of comparative fault, the liability of each defendant for non-economic damages shall be several only and shall not be joint. Each defendant shall be liable only for the amount of non-economic damages allocated to that defendant in direct proportion to that defendant’s percentage of fault, and a separate judgment shall be rendered against that defendant for that amount.
+(b)
+(1)For purposes of this section, the term “economic damages” means objectively verifiable monetary losses including medical expenses, loss of earnings, burial costs, loss of use of property, costs of repair or replacement, costs of obtaining substitute domestic services, loss of employment and loss of business or employment opportunities.
+(2)
+For the purposes of this section, the term “non-economic damages” means subjective, non-monetary losses including, but not limited to, pain, suffering, inconvenience, mental suffering, emotional distress, loss of society and companionship, loss of consortium, injury to reputation and humiliation.

@@ -1,0 +1,15 @@
+https://static.case.law/cal-3d/19/cases/0461-01.json
+2026-11-29
+Baxter v. Superior Court | 19 Cal. 3d 461 | decided 1977-05-06 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=TOBRINER, Acting C J.]
+
+Opinion
+
+TOBRINER, Acting C J.
+
+Our opinion in Borer v. American Airlines, ante, page 441 [138 Cal.Rptr. 302, 563 P.2d 858], holds that a child has no cause of action for the negligently caused loss of the affection and society of his parent. The present case presents the related question of whether the parents of an injured child can state a cause of action for the loss of the affection and society of their child. The two cases differ only in that by historical accident the common law permitted a parent to sue for the loss of the earnings and services of his child, but denied a child any cause of action for loss of parental support; relying upon this common law precedent, some states which do not allow a child to sue for loss of parental consortium nevertheless permit the parent, often in the guise of a suit to recover for loss of the child’s services, to recover damages for loss of filial affection and society, In California, however, the parent’s cause of action has not expanded beyond the ancient right to recover for loss of earnings and services of economic value. For the policy reasons stated in Borer, in particular the intangible nature of the injuiy and the danger of multiplication of claims and liability, we decline to enlarge the parent’s cause of action to permit recovery for the loss of affection and society.
+
+In August of 1970, Andre Baxter, aged 16, entered Huntington Memorial Hospital and was given a general anesthetic in preparation for diagnostic procedures and possible surgery. As a result of the anesthetic, he was rendered unconscious and remained comatose for four months, during which time he underwent fourteen separate neurosurgeries. Upon awakening, it was discovered that he had been reduced to the mental age of three, suffered total blindness and severe impairment of his hearing, and partial paralysis of his right side.

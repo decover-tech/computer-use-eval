@@ -1,0 +1,19 @@
+https://static.case.law/cal-4th/2/cases/1064-01.json
+2026-11-29
+Burgess v. Superior Court | 2 Cal. 4th 1064 | decided 1992-07-09 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=PANELLI, J.]
+
+Opinion
+
+PANELLI, J.
+
+[...]
+
+We have repeatedly recognized that “[t]he negligent causing of emotional distress is not an independent tort, but the tort of negligence. [Citation.] The traditional elements of duty, breach of duty, causation, and damages apply. B[] Whether a defendant owes a duty of care is a question of law. Its existence depends upon the foreseeability of the risk and a weighing of policy considerations for and against imposition of liability. [Citation.]” (Marlene F. v. Affiliated Psychiatric Medical Clinic, Inc. (1989) 48 Cal.3d 583, 588 [257 Cal.Rptr. 98, 770 P.2d 278], italics in the original, internal quotation marks omitted [hereafter Marlene F.]; accord, Christensen v. Superior Court (1991) 54 Cal.3d 868, 882, 884 [2 Cal.Rptr.2d 79, 820 P.2d 181] [hereafter Christensen].)
+
+The distinction between the “bystander” and “direct victim” cases is found in the source of the duty owed by the defendant to the plaintiff. The “bystander” cases, commencing with Dillon v. Legg (1968) 68 Cal.2d 728 [69 Cal.Rptr. 72, 441 P.2d 912], and culminating in Thing, supra, 48 Cal.3d 644, address “the question of duty in circumstances in which a plaintiff seeks to recover damages as a percipient witness to the injury of another.” (Christensen, supra, 54 Cal.3d at p. 884.) These cases “all arise in the context of physical injury or emotional distress caused by the negligent conduct of a defendant with whom the plaintiff had no preexisting relationship, and to whom the defendant had not previously assumed a duty of care beyond that owed to the public in general.” (Ibid., italics added.) In other words, bystander liability is premised upon a defendant’s violation of a duty not to negligently cause emotional distress to people who observe conduct which causes harm to another.
+
+Because in such cases the class of potential plaintiffs could be limitless, resulting in the imposition of liability out of all proportion to the culpability of the defendant, this court has circumscribed the class of bystanders to whom a defendant owes a duty to avoid negligently inflicting emotional distress. These limits are set forth in Thing as follows: “In the absence of physical injury or impact to the plaintiff himself, damages for emotional distress should be recoverable only if the plaintiff: (1) is closely related to the injury victim, (2) is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim and (3) as a result suffers emotional distress beyond that which would be anticipated in a disinterested witness.” (48 Cal.3d at p. 647.)

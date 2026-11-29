@@ -1,0 +1,9 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Judicial Council of California Civil Jury Instructions (2026 edition), official PDF on courts.ca.gov. Text extracted from the PDF; typographic ligatures (fi, fl) expanded; page furniture removed.
+
+3927. Aggravation of Preexisting Condition or Disability [Name of plaintiff] is not entitled to damages for any physical or emotional condition that [he/she/nonbinary pronoun] had before [name of defendant]’s conduct occurred. However, if [name of plaintiff] had a physical or emotional condition that was made worse by [name of defendant]’s wrongful conduct, you must award damages that will reasonably and fairly compensate [him/her/nonbinary pronoun] for the effect on that condition.
+New September 2003
+Sources and Authority
+• “[A] tortfeasor may be held liable in an action for damages where the effect of his negligence is to aggravate a preexisting condition or disease. Plaintiff may recover to the full extent that his condition has worsened as a result of defendant’s tortious act.” (Sanchez v. Kern Emergency Medical Transportation Corp. (2017) 8 Cal.App.5th 146, 168 [213 Cal.Rptr.3d 830].)
+• “It is by no means self-evident that an act which precipitates a flare-up of a

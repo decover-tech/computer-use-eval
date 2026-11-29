@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/74/cases/0733-01.json
+2026-11-29
+Savnik v. Hall | 74 Cal. App. 4th 733 | decided 1999-08-30 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=CALLAHAN, J.]
+
+Opinion
+
+CALLAHAN, J.
+
+[...]
+
+Two questions are raised by this appeal: (1) was it error for the trial court to refuse to strike the noneconomic portion of plaintiff Savnik’s damages by retroactively applying Proposition 213 (Civ. Code, § 3333.4) to the case at bar?; and (2) did Conant’s status on the Department of Motor Vehicles (DMV) records as a registered owner of the vehicle conclusively establish her as an “owner” within the meaning of Proposition 213, thereby precluding submission of the ownership issue to the jury as a disputed issue of fact?
+
+We conclude Savnik was barred from recovering his noneconomic damages by Proposition 213. On the other hand, Conant was properly awarded her noneconomic damages based on the jury’s finding she was not the “owner” of the vehicle involved in the accident. We affirm in part and reverse in part.
+
+Background

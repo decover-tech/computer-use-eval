@@ -1,0 +1,21 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Official California Legislature bulk data feed (file dated 2026-11-22): BILL_VERSION_TBL row 20250SB57793CHP (chaptered version); BILL_TBL row: measure SB 577, status Chaptered, chapter year 2026, chapter number 971. Official display URL (HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB577
+XML tags stripped. Excerpt: title and SEC. 2 (Civ. Code § 1431.2 as amended).
+
+[Feed metadata line] 20250SB__057793CHP93INTRODUCED2025-02-20AMENDED_SENATE2025-03-26AMENDED_SENATE2025-04-28AMENDED_ASSEMBLY2025-07-09AMENDED_ASSEMBLY2026-08-27PASSED_ASSEMBLY2026-08-30PASSED_SENATE2026-08-30ENROLLED2026-09-01CHAPTERED2026-09-30APPROVED2026-09-30FILED2026-09-3020250SB577CHP2026CHP0971
+
+[Title] An act to add Section 6095.2 to the Business and Professions Code, to amend Section 1431.2 of the Civil Code, to amend Sections 340.1, 340.11, 864, and 1038 of, and to add Section 340.12 to, the Code of Civil Procedure, to amend Sections 41320, 41329.52, and 41329.53 of, and to add Chapter 5 (commencing with Section 14560) to Part 9 of Division 1 of Title 1 of, the Education Code,
+to add Section 50035 to the Government Code, to add Sections 1526.76, 1534.2, and 1534.3 to the Health and Safety Code, to amend Section 11165.7 of, amend, repeal, and add Section 832.7 of, and to add Section 11054.6 to, the Penal Code, and to add Sections 2203, 16166.5, and 16500.2 to, and to add and repeal Section 16545.5 of, the Welfare and Institutions Code, relating to public entities.
+
+[...]
+
+SEC. 2.Section 1431.2 of the Civil Code is amended to read:1431.2.(a)(1)In any action for personal injury, property damage, or wrongful death, based upon principles of comparative fault, the liability of each defendant for non-economic damages shall be several only and shall not be joint. Each defendant shall be liable only for the amount of non-economic damages allocated to that defendant in direct proportion to that defendant’s percentage of fault, and a separate judgment shall be rendered against that defendant for that amount.
+(2)(A)In any action filed on or after January 1, 2027, alleging personal injury, property damage, or wrongful death against a public entity, based upon principles of comparative fault, the liability of each public entity defendant for economic damages shall be several only and shall not be joint. Each public entity defendant shall be liable only for the amount of economic damages allocated to that public entity in direct proportion to that public entity’s percentage of fault, and a separate judgment shall be rendered against that public entity defendant for that amount.
+(B)Subparagraph (A) shall not apply if the public entity is found to be more than 15 percent at fault.
+(b)(1)For purposes of this section, the term “economic damages” means
+objectively verifiable monetary losses including medical expenses, loss of earnings, burial costs, loss of use of property, costs of repair or replacement, costs of obtaining substitute domestic services, loss of employment and loss of business or employment opportunities.
+(2)For the purposes of this section, the term “non-economic damages” means subjective, non-monetary losses including, but not limited to, pain, suffering, inconvenience, mental suffering, emotional distress, loss of society and companionship, loss of consortium, injury to reputation and humiliation.
+
+
+[... remainder of SB 577 omitted ...]

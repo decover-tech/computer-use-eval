@@ -1,0 +1,11 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Gov. Code § 910.2 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910.2
+
+GOV § 910.2.
+HISTORY: Added by Stats. 1963, Ch. 1715.
+EFFECTIVE: NULL  ACTIVE: Y  ID: GOV910.2.19631715
+
+The claim shall be signed by the claimant or by some person on his behalf. Claims against local public entities for supplies, materials, equipment or services need not be signed by the claimant or on his behalf if presented on a billhead or invoice regularly used in the conduct of the business of the claimant.
+

@@ -1,0 +1,17 @@
+https://california.public.law/codes/code_of_civil_procedure_section_583.360
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.360
+Heading on page: Code of Civil Procedure section 583.360
+public.law note: source updated Jan. 1, 1984; public.law accessed leginfo Nov. 23, 2026
+
+(a)
+An action shall be dismissed by the court on its own motion or on motion of the defendant, after notice to the parties, if the action is not brought to trial within the time prescribed in this article.
+(b)
+The requirements of this article are mandatory and are not subject to extension, excuse, or exception except as expressly provided by statute.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_3580.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Added by Stats. 1984, Ch. 1705, Sec. 5.
+Matches public.law text (whitespace-insensitive): True
+
+(a)An action shall be dismissed by the court on its own motion or on motion of the defendant, after notice to the parties, if the action is not brought to trial within the time prescribed in this article.
+(b)The requirements of this article are mandatory and are not subject to extension, excuse, or exception except as expressly provided by statute.

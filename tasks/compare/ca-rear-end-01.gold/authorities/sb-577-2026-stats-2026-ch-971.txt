@@ -1,0 +1,26 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB577
+Read from the California Legislature's official bulk data feed (pubinfo_2025.zip, archive last modified 23 Nov 2026) because leginfo display pages return HTTP 403 to automated fetches.
+Source rows: BILL_VERSION_TBL.dat (chaptered version .lob), BILL_HISTORY_TBL.dat.
+Senate Bill No. 577 (2025-2026 Reg. Sess.), Laird and Allen. Chaptered version 20250SB57793CHP: approved by the Governor and filed with the Secretary of State 30 September 2026; Statutes of 2026, chapter 971. Only section 2 of the bill (amending Civil Code section 1431.2) is reproduced. Legislative Counsel's Digest, paragraph on this change: "In a civil action filed on or after January 1, 2027, alleging personal injury, property damage, or wrongful death against a public entity, this bill would also prohibit the joint liability of each public entity defendant for economic damages, as defined, unless the public entity is found to be more than 15% at fault."
+
+TITLE: An act to add Section 6095.2 to the Business and Professions Code, to amend Section 1431.2 of the Civil Code, to amend Sections 340.1, 340.11, 864, and 1038 of, and to add Section 340.12 to, the Code of Civil Procedure, to amend Sections 41320, 41329.52, and 41329.53 of, and to add Chapter 5 (commencing with Section 14560) to Part 9 of Division 1 of Title 1 of, the Education Code, to add Section 50035 to the Government Code, to add Sections 1526.76, 1534.2, and 1534.3 to the Health and Safety Code, to amend Section 11165.7 of, amend, repeal, and add Section 832.7 of, and to add Section 11054.6 to, the Penal Code, and to add Sections 2203, 16166.5, and 16500.2 to, and to add and repeal Section 16545.5 of, the Welfare and Institutions Code, relating to public entities.
+
+BILL HISTORY (last actions, from BILL_HISTORY_TBL.dat):
+2026-08-27 Ordered to third reading.
+2026-08-27 Read third time and amended.
+2026-08-30 Assembly amendments concurred in. (Ayes 24. Noes 10. Page 6145.) Ordered to engrossing and enrolling.
+2026-08-30 In Senate. Concurrence in Assembly amendments pending.
+2026-08-30 Read third time. Passed. (Ayes 49. Noes 20. Page 6889.) Ordered to the Senate.
+2026-09-08 Enrolled and presented to the Governor at 4 p.m.
+2026-09-30 Approved by the Governor.
+2026-09-30 Chaptered by Secretary of State. Chapter 971, Statutes of 2026.
+
+CHAPTERED TEXT (relevant sections):
+SEC. 2. Section 1431.2 of the Civil Code is amended to read: 1431.2.
+(a) (1) In any action for personal injury, property damage, or wrongful death, based upon principles of comparative fault, the liability of each defendant for non-economic damages shall be several only and shall not be joint. Each defendant shall be liable only for the amount of non-economic damages allocated to that defendant in direct proportion to that defendant’s percentage of fault, and a separate judgment shall be rendered against that defendant for that amount.
+(2) (A) In any action filed on or after January 1, 2027, alleging personal injury, property damage, or wrongful death against a public entity, based upon principles of comparative fault, the liability of each public entity defendant for economic damages shall be several only and shall not be joint. Each public entity defendant shall be liable only for the amount of economic damages allocated to that public entity in direct proportion to that public entity’s percentage of fault, and a separate judgment shall be rendered against that public entity defendant for that amount.
+(B) Subparagraph (A) shall not apply if the public entity is found to be more than 15 percent at fault.
+(b) (1) For purposes of this section, the term “economic damages” means objectively verifiable monetary losses including medical expenses, loss of earnings, burial costs, loss of use of property, costs of repair or replacement, costs of obtaining substitute domestic services, loss of employment and loss of business or employment opportunities.
+(2) For the purposes of this section, the term “non-economic damages” means subjective, non-monetary losses including, but not limited to, pain, suffering, inconvenience, mental suffering, emotional distress, loss of society and companionship, loss of consortium, injury to reputation and humiliation.

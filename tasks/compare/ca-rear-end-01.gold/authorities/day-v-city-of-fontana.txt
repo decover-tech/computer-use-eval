@@ -1,0 +1,21 @@
+https://static.case.law/cal-4th/25/cases/0268-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-4th/25/cases/0268-01.json
+Authority: Day v. City of Fontana (2001) 25 Cal.4th 268
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+RUSSELL GLEN DAY, Plaintiff and Appellant, v. CITY OF FONTANA et al., Defendants and Respondents
+
+25 Cal. 4th 268
+
+2001-04-05
+
+
+[...]
+
+At the time of the accident, plaintiff did not have liability insurance on his motorcycle as required by state law. Discovery of that fact prompted the County and the City to file a motion to exclude from trial any evidence of damages for pain and suffering. The trial court granted the motion, finding plaintiff’s action subject to the restrictions of section 3333.4.
+
+Plaintiff dismissed his action against Schwartz prior to trial. At trial, a jury determined that plaintiff was not at fault in the accident. The jury awarded him $454,574.21 in economic damages and allocated responsibility for those damages between Honda (52 percent), the County (5 percent), and the City (43 percent). The trial court entered judgment accordingly.
+
+The Court of Appeal affirmed, rejecting plaintiff’s arguments that section 3333.4 is inapplicable to actions for nuisance and dangerous condition of public property, that the statute is unconstitutional, and that retroactive application of the statute to his case violated due process. We granted plaintiff’s petition for review, limiting our review to the first issue noted.

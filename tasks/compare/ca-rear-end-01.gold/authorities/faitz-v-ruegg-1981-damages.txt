@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-3d/114/cases/0967-01.json
+2026-11-29
+Faitz v. Ruegg | 114 Cal. App. 3d 967 | decided 1981-01-21 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=TAYLOR, P. J.]
+
+Opinion
+
+TAYLOR, P. J.
+
+[...]
+
+With this house of cards, the father’s first argument on this appeal collapses. His contention is predicated on the erroneous assumption that under the law of the case, he had no interest in the minor’s prior settled and dismissed action and, therefore, the instant action is properly maintainable, as it was based on his payment of his daughter’s medical expenses and his loss of her earnings, etc.
+
+The applicable rules were summarized in Bauman v. San Francisco (1940) 42 Cal.App.2d 144 [108 P.2d 989], by this court (Div. One), at pages 162-163, as follows: “The parents of a minor are normally responsible for medical and hospital care furnished the minor, and the cause of action to recover these items normally rests with the parents. But the child is also liable for the reasonable value of these expenses. Moreover, where the parents bring the action as guardians ad litem, and the bills have not been paid, and these expenses are pleaded, this constitutes a waiver of the parents’ rights, and at least where contributory negligence of the parents is not asserted as a defense, the child may properly recover these items. In such case the parents would be es-topped from recovering these expenses on their own behalf (italics partially added). (See also Morningred v. Golden State Co. (1961) 196 Cal.App.2d 130, 138-139 [16 Cal.Rptr. 219]; Shriver v. Silva (1944) 65 Cal.App.2d 753, 768 [151 P.2d 528]).
+
+One of the sources of the above rules was Finnerty v. Cummings (1933) 132 Cal.App. 48 [22 P.2d 37], whose facts are almost on all fours with the instant case. In Finnerty, the mother, as guardian ad litem of her minor daughter, recovered a judgment against defendants Cummings for injuries sustained by the minor in an automobile accident. . After being prevented from amending the complaint in the first action to include her own damages, the mother, in a subsequent action, sought to recover for her loss of her daughter’s earnings and medical expenses. Cummings’ defense of res judicata was denied on grounds that the prior action had not litigated the issue of medical expenses. This court (Div. One) stated the applicable rules as follows at page 50: “Ordinarily, that is where the usual relationship of parent and child exists in which the parent exercises his right to the child’s services and performs his duty to support it, the right to recover for loss of the child’s earnings and for medical expenses incurred in treating its injuries belongs to the parent. [Citations.] Where the parent has emancipated the child [citation], or, as guardian in the child’s action, by pleading or testimony, waived his right or estopped himself from subsequently asserting it, the child is permitted to recover these items. [Citation.]. ... If the right to these items was litigated in the first action, of course, since there cannot be a double recovery, the first judgment was a bar to the present action.” (Italics added.)

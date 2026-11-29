@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_16052
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16052
+public.law: updated Jan. 1, 2002; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row VEH16052.200173914, feed file dated 2026-11-22) history note: "Amended by Stats. 2001, Ch. 739, Sec. 14.   Effective January 1, 2002." | text identical to the text below ignoring whitespace: YES
+
+Vehicle Code section 16052
+
+Evidence may be established if the owner of the motor vehicle involved in the accident was a self-insurer. Any person in whose name more than 25 motor vehicles are registered may qualify as a self-insurer by obtaining a certificate of self-insurance issued by the department as provided in this article.

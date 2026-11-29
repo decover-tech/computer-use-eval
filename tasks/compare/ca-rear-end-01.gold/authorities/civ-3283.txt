@@ -1,0 +1,10 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3283
+Read from the California Legislature's official bulk data feed (pubinfo_2025.zip, archive last modified 23 Nov 2026) because leginfo display pages return HTTP 403 to automated fetches.
+Source rows: LAW_SECTION_TBL.dat + section .lob file.
+Civil Code section 3283
+Feed row: CIV 3283. | stats=1872 ch=NULL sec=NULL | eff=NULL | active=Y | upd=2026-10-02 01:00:11
+HISTORY: Enacted 1872.
+
+Damages may be awarded, in a judicial proceeding, for detriment resulting after the commencement thereof, or certain to result in the future.

@@ -1,0 +1,21 @@
+https://static.case.law/cal-2d/50/cases/0617-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-2d/50/cases/0617-01.json
+Authority: Alarid v. Vanier (1958) 50 Cal.2d 617
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+CLAUDE ALARID, Appellant, v. ALEXANDER J. VANIER, Respondent
+
+50 Cal. 2d 617
+
+1958-07-17
+
+
+[...]
+
+A third method of expressing what would serve as a justification or excuse is found in an instruction, approved by some cases, which declares that the jury may assume that a person of ordinary prudence will reasonably endeavor to obey the law and will do so unless causes, not of his own intended making, induce him, without moral fault, to do otherwise. (Combs v. Los Angeles Ry. Corp., 29 Cal.2d 606, 609-611 [177 P.2d 293] ; see McEachen v. Richmond, 150 Cal.App.2d 546, 551 [310 P.2d 122] ; see also Cal. Jury Instns., Civ. (4th rev. ed., 1956), pp. 392-393.) However, it has been held not error to refuse to give this instruction because it contains vague and shadowy concepts which lack the precision of good legal definition. (Cucuk v. Payne, 140 Cal.App.2d 881, 887 [296 P.2d 7].) The criticism seems to be valid, since it would be difficult, if not impossible, for jurors to understand from this language what they were expected to look for in passing upon the conduct of the person who is charged with having violated the statute.
+
+In our opinion the correct test is whether the person who has violated a statute has sustained the burden of showing that he did what might reasonably be expected of a person of ordinary prudence, acting under similar circumstances, who desired to comply with the law. The language contained in the second and third groups of cases referred to above is disapproved insofar as it is inconsistent with the rule just stated.
+
+The jury in the present case was instructed that, in order to overcome the presumption of negligence, the evidence must show that the statutory violation resulted from causes or things beyond the control of the person charged with the violation. Plaintiff, however, is not in a position to complain of this instruction since he requested it and it was more favorable to him than a statement of the proper rule.

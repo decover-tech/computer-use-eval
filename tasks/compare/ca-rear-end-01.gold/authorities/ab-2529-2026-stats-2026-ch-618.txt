@@ -1,0 +1,45 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+AB 2529 (Johnson), 2025-2026 Reg. Sess., Stats. 2026, ch. 618. Official URL: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2529 (HTTP 403 to automated fetch). Read from the California Legislature official bulk data feed (archive dated 2026-11-22): BILL_TBL.dat, BILL_HISTORY_TBL.dat, BILL_VERSION_TBL.dat (urgency flag = No; version 96 Chaptered 2026-09-27) and chaptered text file BILL_VERSION_TBL_19065.lob (XML tags stripped; struck/added markup is not distinguishable in this plain text).
+
+BILL HISTORY (BILL_HISTORY_TBL.dat):
+2026-02-20 Read first time.  To print.
+2026-02-21 From printer.  May be heard in committee  March  23.
+2026-03-09 Referred to Com. on  JUD.
+2026-03-17 In committee: Set,  first hearing. Hearing canceled at the request of author.
+2026-04-08 From committee: Amend, and do pass as amended and re-refer to Com. on  APPR. (Ayes 11. Noes  0.) (April  7).
+2026-04-09 Read second time and amended.
+2026-04-13 Re-referred to Com. on  APPR.
+2026-04-22 From committee:  Do pass. (Ayes 13. Noes  0.) (April  22).
+2026-04-23 Read second time. Ordered to third reading.
+2026-05-28 Read third time. Passed. Ordered to the Senate. (Ayes 62. Noes  4. Page 5519.)
+2026-06-01 In Senate.  Read first time.  To Com. on RLS. for assignment.
+2026-06-10 Referred to Com. on  JUD.
+2026-07-01 From committee: Do pass and re-refer to Com. on  APPR. (Ayes 13. Noes  0.) (June  30). Re-referred to Com. on  APPR.
+2026-08-03 From committee: Be ordered to second reading pursuant to Senate Rule 28.8.
+2026-08-04 Read second time. Ordered to third reading.
+2026-08-27 Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes  0. Page 6030.).
+2026-08-28 In Assembly. Ordered to Engrossing and Enrolling.
+2026-09-08 Enrolled and presented to the Governor at  3:30 p.m.
+2026-09-27 Approved by the Governor.
+2026-09-27 Chaptered by Secretary of State - Chapter 618, Statutes of 2026.
+
+CHAPTERED TEXT (BILL_VERSION_TBL_19065.lob):
+
+20250AB__252996CHP96INTRODUCED2026-02-20AMENDED_ASSEMBLY2026-04-09PASSED_ASSEMBLY2026-05-28PASSED_SENATE2026-08-27ENROLLED2026-09-02CHAPTERED2026-09-27APPROVED2026-09-27FILED2026-09-2720250AB2529CHP2026CHP0618Introduced by Assembly Member JohnsonLEAD_AUTHORASSEMBLYJohnson An act to amend Section 910.2 of the Government Code, relating to civil procedure. 
+civil procedureCivil claims: public entities and employees: declaration.
+Existing law, the Government Claims Act, governs the tort liability and immunity of, and claims and actions against, public entities, officers, and employees.
+Existing law requires that a claim against a public entity or public employee be signed by the claimant
+ or by some person on the claimant’s behalf.
+This bill would require a claim against a public entity or public employee to include a declaration that, upon information and belief, the contents of the claim are true and correct.
+By expanding the definition of a crime, this bill would impose a state-mandated local program.
+The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+This bill would provide that no reimbursement is required by this act for a specified reason.
+MAJORITYNOYESYESNONONONONONONOThe people of the State of California do enact as follows:SECTION 1.
+Section 910.2 of the Government Code is amended to read:
+910.2.
+The claim shall be signed by the claimant or by some person on the claimant’s behalf declaring that, upon information and belief, the contents of the claim are true and correct Claims against local public entities for supplies, materials, equipment or services need not be signed by the claimant or on the claimant’s behalf if presented on a billhead or invoice regularly used in the conduct of the business of the
+ claimant.
+SEC. 2.
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution.
+

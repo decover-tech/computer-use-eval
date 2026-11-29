@@ -1,0 +1,26 @@
+https://www.courts.ca.gov/opinions/archive/B277893.PDF
+2026-11-29
+Pebley v. Santa Clara Organics, LLC (2018) 22 Cal.App.5th 1266 (2d Dist., Div. 6, B277893, filed 5/8/18, certified for publication). Slip opinion PDF on courts.ca.gov; reporter citation as given in CACI (2026 ed.).
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+Filed 5/8/18
+
+CERTIFIED FOR PUBLICATION
+
+IN THE COURT OF APPEAL OF THE STATE OF CALIFORNIA
+
+[...]
+
+turns on the reasonable value of the services rendered or expected to be rendered. (Bermudez v. Ciolek (2015) 237 Cal.App.4th 1311, 1330-1331 (Bermudez).) Thus, an uninsured plaintiff may introduce evidence of the amounts billed for medical services to prove the services’ reasonable value. (Id. at pp. 1330- 1331, 1335.)
+
+Here, we are confronted with an insured plaintiff who has chosen to treat with doctors and medical facility providers outside his insurance plan. We hold that such a plaintiff shall be considered uninsured, as opposed to insured, for the purpose of determining economic damages.
+
+Plaintiff Dave Pebley was injured in a motor vehicle accident caused by defendant Jose Pulido Estrada, an employee of defendant Santa Clara Organics, LLC (Santa Clara). Although Pebley has health insurance, he elected to obtain medical services outside his insurance plan. A jury found defendants liable for Pebley’s injuries and awarded him $3,644,000 in damages, including $269,000 for past medical expenses and $375,000 for future medical expenses. For the most part, Pebley recovered the amounts that were billed for past services and expected to be incurred for future services.
+
+[...]
+
+Defendants do not dispute, however, that Pebley is entitled to recover the lesser of (1) the amount incurred or paid for medical services, and (2) the reasonable value of the services rendered. (Howell, supra, 52 Cal.4th at pp. 555-556; Bermudez, supra, 237 Cal.App.4th at pp. 1330-1331, 1337.) The fact that Pebley chose to pay for those services out-of-pocket, rather than use his insurance, is irrelevant so long as these requirements are
+
+met. We therefore reject defendants’ argument that Pebley failed to mitigate his damages. A tortfeasor cannot force a plaintiff to use his or her insurance to obtain medical treatment for injuries caused by the tortfeasor. That choice belongs to the plaintiff. If the plaintiff elects to be treated through an insurance carrier, the plaintiff’s recovery typically will be limited to the amounts paid by the carrier for the services provided. (Howell, at p. 566.) But where, as here, the plaintiff chooses to be treated outside the available insurance plan, the plaintiff is in the same position as an uninsured plaintiff and should be classified as such under the law.
+
+There are many reasons why an injured plaintiff may elect to treat outside his or her insurance plan. As Pebley points out, plaintiffs generally make their health insurance choices before they are injured. These choices may be based on the plaintiffs’ willingness to bear the risk posed by a health maintenance organization (HMO) rationing system because the plaintiff is healthy and requires little care. This decision may appear much different after a serious accident, when the plaintiff suddenly needs complex, extensive care that an HMO is not structured to provide. (See, e.g., Pegram v. Herdrich (2000) 530 U.S. 211, 220- 221 [147 L.Ed.2d 164] [“inducement to ration care goes to the very point of any HMO scheme”].) The plaintiff also may wish to choose a physician or surgeon who specializes in treating the specific type of injury involved, but who does not accept the plaintiff’s insurance or any other type of insurance. In addition, health care providers that bill through insurance, rather than on a lien basis, may be less willing to participate in the litigation process.

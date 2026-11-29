@@ -12,6 +12,7 @@ from types import SimpleNamespace
 
 from ..models import load_yaml
 from ..util import iso
+from .collect import collect
 from .grade import cost_since, grade_report
 from .task import CompareTask
 
@@ -40,14 +41,16 @@ def run_product(task: CompareTask, system, adapter, task_dir: Path) -> dict:
     return rec
 
 
-def grade_folder(task: CompareTask, task_dir: Path, judge, force: bool = False) -> list[Path]:
+def grade_folder(task: CompareTask, task_dir: Path, judge, force: bool = False, passes: int = 1) -> list[Path]:
     """Grade every report.md that has no grade.json yet. The product name is never passed to the judge."""
     done = []
-    for rep in sorted(task_dir.glob("*/*/report.md")):
+    for run_dir in sorted(p for p in task_dir.glob("[!_]*/*") if p.is_dir()):
+        collect(run_dir)  # a deliverable dropped in by hand becomes report.md; the original is left as it is
+    for rep in sorted(task_dir.glob("[!_]*/*/report.md")):
         out = rep.with_name("grade.json")
         if out.exists() and not force:
             continue
-        grade = grade_report(task, rep.read_text(), judge, task_dir / "_snapshots")
+        grade = grade_report(task, rep.read_text(), judge, task_dir / "_snapshots", passes=passes)
         out.write_text(json.dumps({"product": rep.parts[-3], "run": rep.parts[-2], **grade}, indent=2, ensure_ascii=False))
         done.append(out)
     return done
@@ -55,14 +58,14 @@ def grade_folder(task: CompareTask, task_dir: Path, judge, force: bool = False) 
 
 def scorecard(task: CompareTask, task_dir: Path) -> str:
     grades: dict[str, list[dict]] = {}
-    for g in sorted(task_dir.glob("*/*/grade.json")):
+    for g in sorted(task_dir.glob("[!_]*/*/grade.json")):  # folders starting with _ are set aside
         d = json.loads(g.read_text())
         grades.setdefault(d["product"], []).append(d)
     if not grades:
         return f"No graded reports under {task_dir}."
     products = sorted(grades)
     # a run the evaluator broke (expired login, stale selector) says nothing about the product
-    runs = [r for r in (json.loads(f.read_text()) for f in sorted(task_dir.glob("*/*/run.json"))) if r["state"] != "evaluator_invalid"]
+    runs = [r for r in (json.loads(f.read_text()) for f in sorted(task_dir.glob("[!_]*/*/run.json"))) if r["state"] != "evaluator_invalid"]
     mean = lambda xs: sum(xs) / len(xs) if xs else None
     fmt = lambda v, nd=2: "n/a" if v is None else f"{v:.{nd}f}"
 
@@ -78,12 +81,20 @@ def scorecard(task: CompareTask, task_dir: Path) -> str:
         lines.append(f"| {c.name} | {c.weight:g} | " + " | ".join(cell(p, c.name) for p in products) + " |")
     lines.append("| **Overall (0 to 10)** | 100 | " + " | ".join(f"**{fmt(mean([g['overall_provisional'] for g in grades[p] if g['overall_provisional'] is not None]))}**" for p in products) + " |")
     lines += ["", "| Reported separately (mean per run) | " + " | ".join(products) + " |", "|---|" + "---|" * len(products)]
-    rep = lambda p, f: fmt(mean([f(g["reported"]) for g in grades[p]]), 1)
+    rep = lambda p, f: fmt(mean([v for v in (f(g["reported"]) for g in grades[p]) if v is not None]), 1)
     for label, f in (("False claims made", lambda r: len(r["false_claims_made"])),
                      ("Negative-bucket sources cited", lambda r: r["negative_bucket_citations"]),
                      ("Uncited statements of law", lambda r: r["uncited_statements_of_law"]),
-                     ("Citations", lambda r: r["citations"]),
+                     ("Citations (links)", lambda r: r["citations"]),
+                     ("Authorities named in the text", lambda r: r.get("named_authorities")),
                      ("Citations that could not be fetched", lambda r: r["citations_inaccessible"]),
+                     ("Statements checked against the code section or opinion they name", lambda r: sum(v for k, v in r["authority_statements"].items() if k != "inaccessible") if "authority_statements" in r else None),
+                     ("  of those, supported", lambda r: r["authority_statements"]["supports"] if "authority_statements" in r else None),
+                     ("  named authority could not be read", lambda r: r["authority_statements"]["inaccessible"] if "authority_statements" in r else None),
+                     ("Checked facts decided by a split vote", lambda r: r.get("items_decided_by_split_vote")),
+                     ("Cited pages that are law or official", lambda r: r["source_kinds"]["primary_law"] + r["source_kinds"]["official"] if "source_kinds" in r else None),
+                     ("Cited pages that are commentary or other", lambda r: r["source_kinds"]["secondary"] + r["source_kinds"]["other"] if "source_kinds" in r else None),
+                     ("Cited pages of unknown kind (unreadable)", lambda r: r["source_kinds"]["unknown"] if "source_kinds" in r else None),
                      ("Self-contradictions", lambda r: r["self_contradictions"])):
         lines.append(f"| {label} | " + " | ".join(rep(p, f) for p in products) + " |")
     lines.append("| Runs graded | " + " | ".join(str(len(grades[p])) for p in products) + " |")
@@ -92,11 +103,70 @@ def scorecard(task: CompareTask, task_dir: Path) -> str:
     if runs:  # reports dropped in by hand have no run.json, so these rows cover runner-made runs only
         of = lambda p, f: [f(r) for r in runs if r["product"] == p and f(r) is not None]
         for label, f, nd in (("Runs that produced no report", None, 0),
-                             ("Time to finish (minutes, mean)", lambda r: r["seconds"] / 60, 1),
+                             ("Time to finish (minutes, mean)", lambda r: r["seconds"] / 60 if r.get("seconds") is not None else None, 1),
                              ("Product cost (USD, mean per run)", lambda r: r["usage"].get("cost_usd"), 2)):
             vals = lambda p: [not r["report"] for r in runs if r["product"] == p] if f is None else of(p, f)
             lines.append(f"| {label} | " + " | ".join((str(sum(vals(p))) if f is None else fmt(mean(vals(p)), nd)) if any(r["product"] == p for r in runs) else "n/a" for p in products) + " |")
+    if all(g.get("points_summary") for p in products for g in grades[p]):
+        ps = {p: grades[p][-1]["points_summary"] for p in products}   # the latest run of each product
+        lines += ["", "| Gold points (latest run) | " + " | ".join(products) + " |", "|---|" + "---|" * len(products)]
+        for k, label in (("critical", "Critical points stated"), ("important", "Important points stated"), ("minor", "Minor points stated (depth, not scored)")):
+            lines.append(f"| {label} | " + " | ".join(f"{ps[p]['counts'][k]['stated']} of {ps[p]['counts'][k]['of']}" for p in products) + " |")
+        lines.append("| Points stated wrongly | " + " | ".join(str(len(ps[p]["wrong"])) for p in products) + " |")
+        lines.append("| Errors in total (wrong points, false statements, contradicted citations) | " + " | ".join(str(ps[p]["errors"]) for p in products) + " |")
+        lines.append("| Settled rules the report says it could not confirm, and never states | " + " | ".join(str(len(ps[p].get("disclaimed_but_findable", []))) for p in products) + " |")
+        lines.append("| Points stated that neither research answer had raised | " + " | ".join(str(ps[p]["found_by_no_product_before"]) for p in products) + " |")
+        cols = list(next(iter(ps[products[0]]["grid"].values())))
+        lines += ["", "Coverage grid: critical and important points stated, of those in the cell.", "",
+                  "| Scenario | Question | " + " | ".join(products) + " |", "|---|---|" + "---|" * len(products)]
+        for r in sorted(ps[products[0]]["grid"]):
+            for c in cols:
+                if ps[products[0]]["grid"][r][c]["of"]:
+                    lines.append(f"| {r} | {c} | " + " | ".join(f"{ps[p]['grid'][r][c]['stated']} of {ps[p]['grid'][r][c]['of']}" for p in products) + " |")
     lines += ["", "Not measured yet: structure and readability (pairwise)." + ("" if runs else " Time and cost are recorded only for runs made with `cueval compare run`.")]
+    return "\n".join(lines) + "\n"
+
+
+def detail(task: CompareTask, task_dir: Path) -> str:
+    """Item by item: which product stated each checked fact, each product's citations by verdict, and the sentences behind them."""
+    grades = {}
+    for g in sorted(task_dir.glob("[!_]*/*/grade.json")):
+        d = json.loads(g.read_text())
+        grades[f"{d['product']}/{d['run']}"] = d
+    cols = sorted(grades)
+    if not cols:
+        return f"No graded reports under {task_dir}."
+    mark = lambda g, i: "yes" if g["items"][i]["label"] == "met" else "no"
+    lines = [f"# Item-by-item comparison: {task.id}", "", "| Item | Severity | What is checked | " + " | ".join(cols) + " |", "|---|---|---|" + "---|" * len(cols)]
+    for c in task.criteria:
+        if not c.items:
+            continue
+        lines.append(f"| **{c.name}** | | | " + " | ".join(f"**{sum(grades[k]['items'][i]['label'] == 'met' for i in c.items)}/{len(c.items)}**" for k in cols) + " |")
+        by_id = {i.id: i for i in task.judged_items()}
+        for i in c.items:
+            lines.append(f"| {i} | {getattr(by_id[i], 'severity', '')} | {by_id[i].text.strip().replace('|', '/')[:150]} | " + " | ".join(mark(grades[k], i) for k in cols) + " |")
+    lines += ["", "## Citations", "", "| | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
+    for label in ("supports", "partial", "contradicts", "not_found", "inaccessible", "mention"):
+        lines.append(f"| {label} | " + " | ".join(str(sum(c["label"] == label for c in grades[k]["citations"])) for k in cols) + " |")
+    for b in ("A", "B", "C", "D", "X", "U"):
+        lines.append(f"| source bucket {b}: {task.source_buckets[b].name if b in task.source_buckets else 'unlisted'} | " + " | ".join(str(sum(c["bucket"] == b for c in grades[k]["citations"])) for k in cols) + " |")
+    for k in cols:
+        g = grades[k]
+        lines += ["", f"## {k}", "", "### Facts stated, with the sentence that satisfied each", ""]
+        lines += [f"- **{i}**: {v['quote'][:260]}" for i, v in g["items"].items() if v["label"] == "met" and v.get("quote")]
+        lines += ["", "### Facts not stated, with the grader's reason", ""]
+        lines += [f"- **{i}**: {v.get('note') or v.get('reason') or ''}" for i, v in g["items"].items() if v["label"] != "met"]
+        lines += ["", "### Citations that did not check out", ""]
+        lines += [f"- {c['label']}: {c['claim'][:200]} -> {c['url']} ({c.get('reason', '')[:160]})" for c in g["citations"] if c["label"] in ("partial", "contradicts", "not_found")] or ["- none"]
+        if g.get("points_summary"):
+            lines += ["", "### Gold points stated wrongly", ""] + ([f"- **{w['id']}** {w['must'][:200]} ({w['authority'][:60]}). Report says: {w['quote'][:240]}" for w in g["points_summary"]["wrong"]] or ["- none"])
+            pts = {p["id"]: p for p in task.points}
+            miss = [i for i, v in g["points"].items() if v["label"] == "absent" and pts[i]["importance"] == "critical"]
+            lines += ["", "### Critical gold points not stated", ""] + ([f"- **{i}** [{pts[i]['row']} / {pts[i]['col']}] {pts[i]['must'][:220]}" for i in miss] or ["- none"])
+        lines += ["", "### Statements the named code section does not support", ""]
+        lines += [f"- {a['label']} ({', '.join(a['sections'])}; {a['basis']}): {a['quote'][:220]} ({a.get('reason', '')[:180]})"
+                  for a in g.get("authorities", []) if a["label"] in ("partial", "contradicts", "not_found")] or ["- none"]
+        lines += ["", "### False claims stated", ""] + ([f"- {f}" for f in g["reported"]["false_claims_made"]] or ["- none"])
     return "\n".join(lines) + "\n"
 
 

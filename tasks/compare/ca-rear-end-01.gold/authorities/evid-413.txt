@@ -1,0 +1,11 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Evid. Code § 413 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=413
+
+EVID § 413.
+HISTORY: Enacted by Stats. 1965, Ch. 299.
+EFFECTIVE: NULL  ACTIVE: Y  ID: EVID413.1965299
+
+In determining what inferences to draw from the evidence or facts in the case against a party, the trier of fact may consider, among other things, the party’s failure to explain or to deny by his testimony such evidence or facts in the case against him, or his willful suppression of evidence relating thereto, if such be the case.
+

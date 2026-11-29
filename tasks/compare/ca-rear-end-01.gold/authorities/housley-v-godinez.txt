@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-4th/4/cases/0737-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-4th/4/cases/0737-01.json
+Authority: Housley v. Godinez (1992) 4 Cal.App.4th 737
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+JERALD B. HOUSLEY, Plaintiff and Appellant, v. DANIEL A. GODINEZ et al., Defendants and Respondents
+
+4 Cal. App. 4th 737
+
+1992-03-13
+
+
+[...]
+
+Thus, we are satisfied these points of contrast demonstrate that it was the Legislature’s plain intent to allow section 27315 to play the traditional role of a statute in tort litigation, a factor to be considered by the jury in determining the reasonableness of the conduct in question. (See Leonard, The Application of Criminal Legislation to Negligence Cases: A Reexamination (1983) 23 Santa Clara L.Rev. 427, 453-457, 462-463.)
+
+We conclude the Legislature intended section 27315, subdivision (j) only to preclude the automatic and invariable reduction of awards to plaintiffs injured while not wearing a seat belt. This construction is consistent with the language of the legislation. It permits the civil trial courts to instruct on the existence of the seat belt statute in appropriate cases, while allowing the jury to decide what weight, if any, to give the statute in determining the standard of reasonable care.
+
+Moreover, even were we to find that a reading of section 27315 to the jury was improper, in the instant case the error, if any, was harmless. The court read an instruction requested by the defendants which directly states the elements of the “seat belt defense” as follows:

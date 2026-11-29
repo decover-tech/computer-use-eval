@@ -1,0 +1,15 @@
+https://california.public.law/codes/vehicle_code_section_16021
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16021
+public.law: updated Jan. 1, 2004; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row VEH16021.200359441, feed file dated 2026-11-22) history note: "Amended by Stats. 2003, Ch. 594, Sec. 41.   Effective January 1, 2004." | text identical to the text below ignoring whitespace: YES
+
+Vehicle Code section 16021
+
+Financial responsibility of the driver or owner is established if the driver or owner of the vehicle involved in an accident described in Section 16000 is:
+(a) A self-insurer under the provisions of this division.
+(b) An insured or obligee under a form of insurance or bond that complies with the requirements of this division and that covers the driver for the vehicle involved in the accident.
+(c) The United States of America, this state, any municipality or subdivision thereof, or the lawful agent thereof.
+(d) A depositor in compliance with subdivision (a) of Section 16054.2.
+(e) An obligee under a policy issued by a charitable risk pool that complies with subdivision (b) of Section 16054.2.
+(f) In compliance with the requirements authorized by the department by any other manner which effectuates the purposes of this chapter.

@@ -1,0 +1,10 @@
+https://california.public.law/codes/government_code_section_820
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=820
+public.law: updated Jan. 1, 1963; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row GOV820.19631681, feed file dated 2026-11-22) history note: "Added by Stats. 1963, Ch. 1681." | text identical to the text below ignoring whitespace: YES
+
+Government Code section 820
+
+(a) Except as otherwise provided by statute (including Section 820.2), a public employee is liable for injury caused by his act or omission to the same extent as a private person.
+(b) The liability of a public employee established by this part (commencing with Section 814) is subject to any defenses that would be available to the public employee if he were a private person.

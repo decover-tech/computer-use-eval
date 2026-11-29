@@ -1,0 +1,12 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Gov. Code § 9600 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9600
+
+GOV § 9600.
+HISTORY: Amended by Stats. 1973, Ch. 7.
+EFFECTIVE: NULL  ACTIVE: Y  ID: GOV9600.19737
+
+(a) Except as provided in subdivision (b), a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period from the date of enactment of the statute and a statute enacted at a special session shall go into effect on the 91st day after adjournment of the special session at which the bill was passed.
+(b) Statutes calling elections, statutes providing for tax levies or appropriations for the usual current expenses of the state, and urgency statutes shall go into effect immediately upon their enactment.
+

@@ -1,0 +1,78 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+sb-66-stats-2025-ch-50 -- bill text (version id 20250SB6697CHP) from the California Legislature bulk data feed (pubinfo_2025.zip, BILL_VERSION_TBL). Tags stripped; the run of capitalised words at the top and the YES/NO lines are the feed's metadata fields.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB66
+
+20250SB__006697CHP
+97
+INTRODUCED
+2025-01-13
+PASSED_ASSEMBLY
+2025-06-23
+PASSED_SENATE
+2025-04-10
+ENROLLED
+2025-06-25
+CHAPTERED
+2025-07-14
+APPROVED
+2025-07-14
+FILED
+2025-07-14
+2025
+0
+SB
+66
+CHP
+2025
+CHP
+0
+50
+Introduced by Senator Umberg
+LEAD_AUTHOR
+SENATE
+Umberg
+An act to amend and repeal Section 2016.090 of the Code of Civil Procedure, relating to civil actions.
+civil actions
+Civil discovery.
+Existing law, the Civil Discovery Act, requires each party that has appeared in a civil action, except specified actions, to provide certain initial disclosures to the other parties to the action within 60 days of a demand by any party to the action unless modified by the stipulation of the parties. Existing law requires a party making initial disclosures of persons or records to additionally disclose persons or records that are relevant to the subject matter of the action, except as specified, and to disclose information and records regarding insurance policies or contracts that would make a person or insurance company liable to satisfy a judgment. Existing law requires initial disclosures to be verified via the written declaration of the party or the party’s authorized representative, or signed by the party’s counsel. Existing law repeals these provisions on January 1, 2027, and replaces them with prior law requiring initial disclosures to be made upon order of the court following the stipulation of the parties.
+This bill would remove the January 1, 2027 repeal date, thereby indefinitely extending the operation of the provisions described above.
+MAJORITY
+NO
+NO
+NO
+NO
+NO
+NO
+NO
+NO
+NO
+NO
+The people of the State of California do enact as follows:
+SECTION 1.
+Section 2016.090 of the Code of Civil Procedure
+, as amended by Section 1 of Chapter 284 of the Statutes of 2023, is amended to read:
+2016.090.
+(a) The following shall apply in a civil action unless modified by stipulation by all parties to the action:
+(1) Within 60 days of a demand by any party to the action, each party that has appeared in the action, including the party that made the demand, shall provide to the other parties an initial disclosure that includes all of the following information:
+(A) The names, addresses, telephone numbers, and email addresses of all persons likely to have discoverable information, along with the subjects of that information, that the disclosing party may use to support its claims or defenses, or that is relevant to the subject matter of the action or the order on any motion made in that action, unless the use would be solely for impeachment. The disclosure required by this subparagraph is not required to include persons who are expert trial witnesses or are retained as consultants who may later be designated as expert trial witnesses, as that term is described in Chapter 18 (commencing with Section 2034.010) of Title 4 of Part 4.
+(B) A copy, or a description by category and location, of all documents, electronically stored information, and tangible things that the disclosing party has in its possession, custody, or control and may use to support its claims or defenses, or that is relevant to the subject matter of the action or the order on any motion made in that action, unless the use would be solely for impeachment.
+(C) Any contractual agreement and any insurance policy under which an insurance company may be liable to satisfy, in whole or in part, a judgment entered in the action or to indemnify or reimburse for payments made to satisfy the judgment.
+(D) Any and all contractual agreements and any and all insurance policies under which a person, as defined in Section 175 of the Evidence Code, may be liable to satisfy, in whole or in part, a judgment entered in the action or to indemnify or reimburse for payments made to satisfy the judgment. Only those provisions of an agreement that are material to the terms of the insurance, indemnification, or reimbursement are required to be included in the initial disclosure. Material provisions include, but are not limited to, the identities of parties to the agreement, the nature and limits of the coverage, and any and all documents regarding whether any insurance carrier is disputing the agreement’s or policy’s coverage of the claim involved in the action.
+(2) A party shall make its initial disclosures based on the information then reasonably available to it. A party is not excused from making its initial disclosures because it has not fully investigated the case, because it challenges the sufficiency of another party’s disclosures, or because another party has not made its disclosures.
+(3) (A) A party that has made, or responded to, a demand for an initial disclosure pursuant to paragraph (1) may propound a supplemental demand on any other party to elicit any later-acquired information bearing on all disclosures previously made by any party.
+(B) A party may propound a supplemental demand twice before the initial setting of a trial date, and, subject to the time limits on discovery proceedings and motions provided in Chapter 8 (commencing with Section 2024.010) of Title 4 of Part 4, once after the initial setting of a trial date.
+(C) Notwithstanding subparagraphs (A) and (B), on motion, for good cause shown, the court may grant leave to a party to propound one additional supplemental demand.
+(4) A party’s obligations under this section may be enforced by a court on its own motion or the motion of a party to compel disclosure.
+(5) A party’s disclosures under this section shall be verified either in a written declaration by the party or the party’s authorized representative, or signed by the party’s counsel.
+(b) Notwithstanding subdivision (a), this section does not apply to the following actions:
+(1) An unlawful detainer action, as defined in Section 1161.
+(2) An action in the small claims division of a court, as defined in Section 116.210.
+(3) An action or proceeding commenced in whole or in part under the Family Code.
+(4) An action or proceeding commenced in whole or in part under the Probate Code.
+(5) An action in which a party has been granted preference pursuant to Section 36.
+(c) This section does not apply to any party in the action who is not represented by counsel.
+(d) The changes made to this section by the act adding this subdivision apply only to civil actions filed on or after January 1, 2024.
+SEC. 2.
+Section 2016.090 of the Code of Civil Procedure
+, as added by Section 2 of Chapter 284 of the Statutes of 2023, is repealed.

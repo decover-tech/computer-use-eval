@@ -1,0 +1,21 @@
+https://static.case.law/cal-3d/20/cases/0578-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-3d/20/cases/0578-01.json
+Authority: American Motorcycle Assn. v. Superior Court (1978) 20 Cal.3d 578
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+AMERICAN MOTORCYCLE ASSOCIATION, Petitioner, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; VIKING MOTORCYCLE CLUB et al., Real Parties in Interest
+
+20 Cal. 3d 578
+
+1978-02-09
+
+
+[...]
+
+In this context, of course, a trial court, in determining whether to sever a comparative indemnity claim, will have to take into consideration the fact that when the plaintiff is alleged to have been partially at fault for the injury, each of the third party defendants will have the right to litigate the question of the plaintiff’s proportionate fault for the accident; as a consequence, we recognize that in this context severance may at times not be an attractive alternative. Nonetheless, having already noted that under the comparative negligence doctrine a plaintiff’s recoveiy should be diminished only by that proportion which the plaintiff’s negligence bears to that of all tortfeasors (see fn. 2, ante), we think it only fair that a defendant who may be jointly and severally liable for all of the plaintiff’s damages be permitted to bring other concurrent tortfeasors into the suit. Thus, we conclude that the interaction of the partial indemnity doctrine with California’s existing cross-complaint procedures works no undue prejudice to the rights of plaintiffs.
+
+Accordingly, we conclude that under the governing statutory provisions a defendant is generally authorized to file a cross-complaint against a concurrent tortfeasor for partial indemnity on a comparative fault basis, even when such concurrent tortfeasor has not been named a defendant in the original complaint. In the instant case, the allegations of AMA’s cross-complaint are sufficient to suggest that Glen’s parents’ negligence may possibly have been a concurrent cause of Glen’s injuries. While we, of course, intimate absolutely no opinion as to the merits of the claim, if it is established that the parents were indeed negligent in supervising their son and that such negligence was a proximate cause of injury, under the governing California common law rule Glen’s parents could be held liable for the resulting damages. (See, e.g., Gibson v. Gibson (1971) 3 Cal.3d 914 [92 Cal.Rptr. 288, 479 P.2d 648].) Thus, we believe that AMA’s cross-complaint states a cause of action for comparative indemnity and that the trial court should have permitted its filing.
+
+6. Conclusion

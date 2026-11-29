@@ -1,0 +1,25 @@
+https://static.case.law/cal-app-4th/185/cases/0037-01.json
+2026-11-29
+Chude v. Jack in the Box Inc. | 185 Cal. App. 4th 37 | decided 2010-05-21 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=ALDRICH, J.]
+
+Opinion
+
+ALDRICH, J.
+
+INTRODUCTION
+
+Plaintiff, Teckla Chude, an uninsured driver, suffered second-degree bums when she spilled the coffee she had just purchased at the drive-through window of defendant Jack in the Box Inc. (JIB). Her negligence action was resolved after the trial court granted JIB’s motion for summary adjudication of Chude’s claim for noneconomic damages. The court relied on Proposition 213, Civil Code section 3333.4, which bars uninsured motorists and convicted drunk drivers from recovering noneconomic damages in certain cases. At issue in Chude’s appeal is whether section 3333.4 precludes Chude from recovering an award of noneconomic damages. We hold that it does and affirm the judgment.
+
+FACTUAL AND PROCEDURAL BACKGROUND
+
+[...]
+
+Harris v. Lammers, supra, 84 Cal.App.4th 1072 is on point. There, the plaintiff was injured while standing in a drugstore parking lot behind her uninsured vehicle and handing out balloons to her children inside. (Id. at p. 1074.) The Harris court held that the accident occurred while the plaintiff was “ ‘using’ ” the vehicle to transport her children and supplies. Thus, the accident “arose out of’ and flowed from that “use.” “Indeed, it appears that Harris was in the parking lot where the accident occurred precisely because she was using the [vehicle] to transport her children and supplies. We conclude this was an action ‘arising out of . . . [the] use of a motor vehicle’ and that Civil Code section 3333.4 applied.” (Harris v. Lammers, supra, at p. 1077, italics added.)
+
+Likewise, here, Chude used her car to drive up to the drive-through window. Even more than the plaintiff in Harris or Cabral, both of whom had parked and were outside of their vehicles, Chude was seated inside her car, with her seatbelt on, with the motor running and the transmission engaged. Here, the accident “arose out of’ her “operation” and “use of’ her vehicle at the time of the incident. More important, Chude would not have been in the drive-through lane purchasing coffee but for her vehicle. It is JIB’s policy not to serve anyone at a drive-through window who is not in a motorized vehicle. Thus, the accident “arose out of’ or “flowed” from Chude’s operation and use of her vehicle. Stated otherwise, she was in the drive-through lane precisely because she was using her car to purchase coffee from the drive-through window part of the restaurant. Accordingly, this “action to recover damages ar[ose] out of the operation or use of a motor vehicle” and so section 3333.4, subdivision (a) applies to bar her recovery of noneconomic damages.
+
+We requested the parties to address “[w]hether the uninsured vehicle in this case was involved in an ‘accident’ as contemplated by Civil Code section 3333.4, subdivision (a)(2).” (Italics added.)

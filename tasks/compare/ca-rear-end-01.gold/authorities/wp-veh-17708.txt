@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_17708
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17708
+public.law: updated Jan. 1, 1967; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row VEH17708.1967702, feed file dated 2026-11-22) history note: "Amended by Stats. 1967, Ch. 702." | text identical to the text below ignoring whitespace: YES
+
+Vehicle Code section 17708
+
+Any civil liability of a minor, whether licensed or not under this code, arising out of his driving a motor vehicle upon a highway with the express or implied permission of the parents or the person or guardian having custody of the minor is hereby imposed upon the parents, person, or guardian and the parents, person, or guardian shall be jointly and severally liable with the minor for any damages proximately resulting from the negligent or wrongful act or omission of the minor in driving a motor vehicle.

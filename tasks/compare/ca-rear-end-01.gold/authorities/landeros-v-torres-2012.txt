@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/206/cases/0398-01.json
+2026-11-29
+Landeros v. Torres | 206 Cal. App. 4th 398 | decided 2012-05-24 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=CORNELL, J.]
+
+Opinion
+
+CORNELL, J.
+
+[...]
+
+The action arose out of an automobile collision that caused severe and permanent brain injuries to Landeros and significant but lesser injuries to Perez. Torres was intoxicated at the time of the collision. The jury awarded Landeros a total of $31,656,208 and awarded Perez $77,986.55.
+
+The primary issue is whether Landeros was insured at the time of the collision within the meaning of Civil Code section 3333.4 (hereafter section 3333.4). If Landeros was uninsured, then section 3333.4 would prevent her from recovering $22 million in noneconomic damages awarded to her by the jury. The vehicle Landeros was driving was purchased and insured by her father, Miguel Landeros. Landeros was unlicensed at the time of the collision. As we shall explain, we conclude Landeros was insured as a permissive user under Miguel Landeros’s insurance policy, notwithstanding her unlicensed status.
+
+Torres also argues (1) the trial court erred in instructing the jury, (2) Landeros’s counsel committed misconduct, and (3) the punitive damage award was not supported by substantial evidence because Landeros failed to provide meaningful evidence of Torres’s financial condition. We reject each of these arguments and affirm the judgment.

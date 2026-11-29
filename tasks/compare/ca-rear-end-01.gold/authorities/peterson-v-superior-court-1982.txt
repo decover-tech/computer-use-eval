@@ -1,0 +1,19 @@
+https://static.case.law/cal-3d/31/cases/0147-01.json
+2026-11-29
+Peterson v. Superior Court | 31 Cal. 3d 147 | decided 1982-04-08 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=BROUSSARD, J.]
+
+Opinion
+
+BROUSSARD, J.
+
+[...]
+
+The Mau court based its rejection of retroactive application of Taylor on the additional ground that insurance companies may have relied on the old rule. There are several reasons why the asserted reliance by insurance companies on the old rule in setting premium rates is not a legitimate justification for requiring prospective application of the Taylor rule. First, as defendant recognizes, insurance policies do not cover punitive damages. (City Products Corp. v. Globe Indemnity Co. (1979) 88 Cal.App.3d 31 [151 Cal.Rptr. 494].) In addition, as the Busboom court noted, insurance rates are determined considering many factors (113 Cal.App.3d at p. 553); and tort cases, which inevitably affect insurance rates, are normally applied retroactively. (113 Cal.App.3d at p. 554, citing, e.g., Li v. Yellow Cab Co., supra, 13 Cal.3d 804; Archibald v. Braverman (1969) 275 Cal.App.2d 253 [79 Cal.Rptr. 723]; Cummings v. Morez (1974) 42 Cal.App.3d 66 [116 Cal.Rptr. 586].) In Cummings v. Morez, for example, the court retroactively applied Brown v. Merlo (1973) 8 Cal.3d 855 [106 Cal.Rptr. 388, 506 P.2d 212, 66 A.L.R.3d 505], which held that, as applied to a negligently injured passenger, the California guest statute violates the equal protection guarantees of the California and United States Constitutions. (Id., at p. 882.) The Cummings court applied the general rule that a decision of a court of supreme jurisdiction overruling a former decision is retrospective in operation. (42 Cal.App.3d at p. 73.) In addition, the Cummings court rejected the argument that insurance companies had relied upon the validity of the guest statute. The court reasoned that the question was the plaintiffs rights as against the representative of the deceased driver, and that the presence or absence of insurance is not a factor in determining civil liability. (Id., at pp. 73-74.)
+
+Isolating the factor of potential claims against insured drivers who cause injury due to driving while intoxicated, insurance companies, relying on the old rule, presumably would have set rates at a level anticipating that punitive damages are not recoverable. However, the new rule, allowing punitive damages, would not affect the extent of exposure of insurance companies because public policy prohibits the payment of punitive damage awards by the insurer. (City Products, supra, 88 Cal. App.3d 31.) Thus, there could be no detrimental reliance by insurance companies on the expectation that punitive damages are not recoverable from the drunk driver causing injury. Therefore, retrospective application of the Taylor rule does not create an undue burden on insurance companies.
+
+We also reject defendant’s claim that imposition of punitive damages negates an insured’s coverage for compensatory damages as well as punitive damages. We do not consider conduct amounting to a conscious disregard of the safety of others, sufficient to support punitive damages in the intoxicated driver context, to constitute a wilful act so as to preclude any indemhification under Insurance Code section 533. Examining the interplay between section 533 and the rule prohibiting indemnification of punitive damages reveals why it is erroneous to conclude that coverage is precluded as to all damages in this type of case.

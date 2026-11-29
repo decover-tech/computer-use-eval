@@ -1,0 +1,13 @@
+https://california.public.law/codes/vehicle_code_section_17001
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17001
+Heading on page: Vehicle Code section 17001
+public.law note: source updated Jan. 1, 1965; public.law accessed leginfo Nov. 23, 2026
+
+A public entity is liable for death or injury to person or property proximately caused by a negligent or wrongful act or omission in the operation of any motor vehicle by an employee of the public entity acting within the scope of his employment.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_101707.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 1965, Ch. 1527.
+Matches public.law text (whitespace-insensitive): True
+
+A public entity is liable for death or injury to person or property proximately caused by a negligent or wrongful act or omission in the operation of any motor vehicle by an employee of the public entity acting within the scope of his employment.

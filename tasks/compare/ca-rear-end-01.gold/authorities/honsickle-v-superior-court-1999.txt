@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/69/cases/0756-01.json
+2026-11-29
+Honsickle v. Superior Court | 69 Cal. App. 4th 756 | decided 1999-01-29 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=CROSKEY, J.]
+
+Opinion
+
+CROSKEY, J.
+
+[...]
+
+3. Tomasz’s Loss of Consortium Claim Also Fails
+
+We also reject Tomasz’s claim for loss of consortium. Beyond question, that claim consists entirely of noneconomic damages. (See Meighan v. Shore (1995) 34 Cal.App.4th 1025, 1034 [40 Cal.Rptr.2d 744].) While his cause of action for loss of consortium is not derivative of Iwona’s claim against petitioners for personal injuries (Atkins v. Strayhorn (1990) 223 Cal.App.3d 1380, 1394-1396 [273 Cal.Rptr. 231]; Lantis v. Condon (1979) 95 Cal.App.3d 152, 157 [157 Cal.Rptr. 22]), it arises out of the bodily injury which she suffered and on which her claim is based. (United Services Automobile Assn. v. Warner (1976) 64 Cal.App.3d 957, 963-964 [135 Cal.Rptr. 34].) Civil Code section 3333.4 mandates that “in any action to recover damages arising out of the operation or use of a motor vehicle, a person shall not recover non-economic . . . damages if ... [H] ... [fl (2) [t]he injured person was the owner of a vehicle involved in the accident and the vehicle was not insured as required by the financial responsibility laws of this state.” (Civ. Code, § 3333.4, subd. (a)(2), italics added.) Applied to this case, Tomasz is the “injured” person, given his claim for loss of consortium damages, and he is also the owner of the vehicle which was uninsured at the time of the accident. Under subdivision (a)(2) of section 3333.4, he is barred from recovering any noneconomic damages. His claim literally falls within the statute’s express terms.
+
+If he had been a passenger in the car at the time of the accident and had himself been injured, he would have been barred from recovering any nonpecuniary damages associated with such injury. We see no reason why a different result should be reached merely because his “injury” is based on a loss of consortium resulting from his wife’s injury rather than bodily injury to himself. His claim does not gain any vitality merely because he was not in the car at the time of the accident. He is still an “injured” “owner” seeking to recover noneconomic damages “arising out of the operation or use of a motor vehicle . . . [which] was not insured. . . .” The statute placed an economic disincentive burden upon him, as the owner of the vehicle, to make sure that it was not driven except in compliance with the mandate of the financial responsibility laws. This he failed to do. We will not give a tortured, construction of the statute in order to reward him for such failure.

@@ -1,0 +1,9 @@
+https://california.public.law/codes/government_code_section_820.2
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=820.2
+Authority: Gov. Code § 820.2
+[fault-area file]
+public.law note: source updated Jan. 1, 1963; public.law accessed leginfo Nov. 23, 2026
+
+Government Code section 820.2
+Except as otherwise provided by statute, a public employee is not liable for an injury resulting from his act or omission where the act or omission was the result of the exercise of the discretion vested in him, whether or not such discretion be abused.

@@ -1,0 +1,31 @@
+https://california.public.law/codes/government_code_section_910
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910
+Heading on page: Government Code section 910
+public.law note: source updated Sep. 28, 1998; public.law accessed leginfo Nov. 23, 2026
+
+A claim shall be presented by the claimant or by a person acting on his or her behalf and shall show all of the following:
+(a)
+The name and post office address of the claimant.
+(b)
+The post office address to which the person presenting the claim desires notices to be sent.
+(c)
+The date, place and other circumstances of the occurrence or transaction which gave rise to the claim asserted.
+(d)
+A general description of the indebtedness, obligation, injury, damage or loss incurred so far as it may be known at the time of presentation of the claim.
+(e)
+The name or names of the public employee or employees causing the injury, damage, or loss, if known.
+(f)
+The amount claimed if it totals less than ten thousand dollars ($10,000) as of the date of presentation of the claim, including the estimated amount of any prospective injury, damage, or loss, insofar as it may be known at the time of the presentation of the claim, together with the basis of computation of the amount claimed. If the amount claimed exceeds ten thousand dollars ($10,000), no dollar amount shall be included in the claim. However, it shall indicate whether the claim would be a limited civil case.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_62730.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 1998, Ch. 931, Sec. 174.   Effective September 28, 1998.
+Matches public.law text (whitespace-insensitive): True
+
+A claim shall be presented by the claimant or by a person acting on his or her behalf and shall show all of the following:
+(a)The name and post office address of the claimant.
+(b)The post office address to which the person presenting the claim desires notices to be sent.
+(c)The date, place and other circumstances of the occurrence or transaction which gave rise to the claim asserted.
+(d)A general description of the indebtedness, obligation, injury, damage or loss incurred so far as it may be known at the time of presentation of the claim.
+(e)The name or names of the public employee or employees causing the injury, damage, or loss, if known.
+(f)The amount claimed if it totals less than ten thousand dollars ($10,000) as of the date of presentation of the claim, including the estimated amount of any prospective injury, damage, or loss, insofar as it may be known at the time of the presentation of the claim, together with the basis of computation of the amount claimed. If the amount claimed exceeds ten thousand dollars ($10,000), no dollar amount shall be included in the claim. However, it shall indicate whether the claim would be a limited civil case.

@@ -1,0 +1,13 @@
+https://california.public.law/codes/code_of_civil_procedure_section_12
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=12
+Heading on page: Code of Civil Procedure section 12
+public.law note: source updated ?; public.law accessed leginfo Nov. 23, 2026
+
+The time in which any act provided by law is to be done is computed by excluding the first day, and including the last, unless the last day is a holiday, and then it is also excluded.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_8281.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Enacted 1872.
+Matches public.law text (whitespace-insensitive): True
+
+The time in which any act provided by law is to be done is computed by excluding the first day, and including the last, unless the last day is a holiday, and then it is also excluded.

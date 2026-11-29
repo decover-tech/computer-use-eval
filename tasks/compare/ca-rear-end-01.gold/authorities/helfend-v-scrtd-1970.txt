@@ -1,0 +1,19 @@
+https://static.case.law/cal-3d/2/cases/0001-01.json
+2026-11-29
+Helfend v. Southern California Rapid Transit District | 2 Cal. 3d 1 | decided 1970-02-18 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=TOBRINER, Acting C. J]
+
+Opinion
+
+TOBRINER, Acting C. J
+
+[...]
+
+2. The collateral source rule.
+
+The Supreme Court of California has long adhered to the doctrine that if an injured party receives some compensation for his injuries from a source wholly independent of the tortfeasor, such payment should not be deducted from the damages which the plaintiff would otherwise collect from the tortfeasor. (See, e.g., Peri v. Los Angeles Junction Ry. Co. (1943) 22 Cal.2d 111, 131 [137 P.2d 441].) As recently as August 1968 we unanimously reaffirmed our adherence to this doctrine, which is known as the “collateral source rule.” (De Cruz v. Reid (1968) 69 Cal.2d 217, 223-227 [70 Cal.Rptr. 550, 444 P.2d 342]; see City of Salinas v. Souza & McCue Constr. Co., supra, 66 Cal.2d 217, 226.)
+
+Although the collateral source rule remains generally accepted in the United States, nevertheless many other jurisdictions have restricted or repealed it. In this country most commentators have criticized the rule and called for its early demise." In Souza we took note of the academic criticism of the rule, characterized the rule as “punitive,” and held it inapplicable to the governmental entity involved in that case.

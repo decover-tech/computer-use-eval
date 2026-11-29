@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_22350
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=22350
+Authority: Veh. Code § 22350
+[fault-area file]
+public.law note: source updated Jan. 1, 1963; public.law accessed leginfo Nov. 23, 2026
+
+Vehicle Code section 22350
+No person shall drive a vehicle upon a highway at a speed greater than is reasonable or prudent having due regard for weather, visibility, the traffic on, and the surface and width of, the highway, and in no event at a speed which endangers the safety of persons or property.

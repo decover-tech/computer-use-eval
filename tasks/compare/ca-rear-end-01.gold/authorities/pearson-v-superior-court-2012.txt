@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/202/cases/1333-01.json
+2026-11-29
+Pearson v. Superior Court | 202 Cal. App. 4th 1333 | decided 2012-01-25 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=YEGAN, J.]
+
+Opinion
+
+YEGAN, J.
+
+[...]
+
+Defendants filed opposition to the petition on the ground that the settlement agreement was not enforceable because it had not been approved by the court before the minor’s death, which extinguished damages attributable to pain and suffering. Guardian ad litem moved to enforce the settlement agreement, contending that section 372 allows only the minor to repudiate a settlement agreement before it is approved by the court. In its statement of decision, the superior court denied the petition and the motion to enforce the settlement agreement. It reasoned that the settlement agreement never became final because it had not been approved by the court prior to the minor’s death. Because certain claims were extinguished by that event, the trial court concluded approval of the settlement agreement would result in a “windfall” for plaintiffs.
+
+Guardian ad litem filed this petition for writ of mandate to compel the superior court to grant the motion for approval of the minor’s compromise and enforcement of the settlement agreement. We issued an order to show cause and have considered the parties’ arguments. We conclude that while the motion for approval of the minor’s compromise is pending, the settlement agreement is voidable only at the election of the minor or his guardian. Neither the letter nor the spirit of section 372 confers any right on the defendant and/or its carrier to object when the court approves or disapproves of a settlement agreement. Accordingly, we direct the respondent superior court to vacate its order denying approval of the settlement agreement and to enter a new order granting petitioner’s motion.
+
+When no minors are involved, the parties to pending litigation may enter into a final and binding settlement agreement by reciting the terms of their agreement on the record, in the court in which the action is pending. After they have stipulated “orally before the court, for settlement of the case, or part thereof, the court, upon motion, may enter judgment pursuant to the terms of the settlement. If requested by the parties, the court may retain jurisdiction over the parties to enforce the settlement until performance in full of the terms of the settlement.” (§ 664.6.)

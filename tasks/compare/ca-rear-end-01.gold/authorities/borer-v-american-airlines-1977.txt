@@ -1,0 +1,19 @@
+https://static.case.law/cal-3d/19/cases/0441-01.json
+2026-11-29
+Borer v. American Airlines, Inc. | 19 Cal. 3d 441 | decided 1977-05-06 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=TOBRINER, Acting C. J.]
+
+Opinion
+
+TOBRINER, Acting C. J.
+
+[...]
+
+Claims for loss of consortium of parents or of children have come before our Courts of Appeal on four occasions since the date of the filing of Rodriguez. Two decisions have held that a child has no cause of action for loss of parental consortium. (Garza v. Kantor (1976) 54 Cal.App.3d 1025 [127 Cal.Rptr. 164]; Suter v. Leonard (1975) 45 Cal.App.3d 744 [120 Cal.Rptr. 110].) Two other cases have said that a parent can state a cause of action for loss of a child’s consortium. (Mobaldi v. Regents of University of California (1976) 55 Cal.App.3d 573, 586 [127 Cal.Rptr. 720]; Hair v. County of Monterey (1975) 45 Cal.App.3d 538, 545 [119 Cal.Rptr. 639] (dictum).) Unpersuaded of any legal distinction between a parent’s claim for loss of a child’s consortium and a child’s claim for loss of a parent’s consortium, we granted hearings in the instant case and in Baxter v. Superior Court in order to address generally the question whether to recognize a new cause of action for loss of consortium in a parent-child relationship.
+
+Judicial recognition of a cause of action for loss of consortium, we believe, must be narrowly circumscribed. Loss of consortium is an intangible injury for which money damages do not afford an accurate measure or suitable recompense; recognition of a right to recover for such losses in the present context, moreover, may substantially increase the number of claims asserted in ordinary accident cases, the expense of settling or resolving such claims, and the ultimate liability of the defendants. Taking these considerations into account, we shall explain why we have concluded that the payment of damages to persons for the lost affection and society of a parent or child neither truly compensates for such loss nor justifies the social cost in attempting to do so. We perceive significant differences between the marital relationship and the parent-child relationship that support the limitation of a cause of action for loss of consortium to the marital situation; we shall therefore further elaborate our reasons for concluding that a child cannot maintain a cause of action for loss of parental consortium. In similar fashion we conclude in the companion case of Baxter v. Superior Court that a parent cannot maintain a cause of action for loss of a child’s consortium.
+
+Finally, we shall explain why we reject plaintiffs’ argument that because children can recover in a wrongful death action for the loss of the affection and society of their deceased parent, a denial of plaintiffs’ cause of action for the loss of consortium of their injured parent would deprive them of the equal protection of the laws.

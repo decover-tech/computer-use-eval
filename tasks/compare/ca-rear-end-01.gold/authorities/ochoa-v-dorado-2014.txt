@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/228/cases/0120-01.json
+2026-11-29
+Ochoa v. Dorado | 228 Cal. App. 4th 120 | decided 2014-07-22 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=CROSKEY, Acting P. J.]
+
+Opinion
+
+CROSKEY, Acting P. J.
+
+[...]
+
+Defendants’ new trial and JNOV motions were premature because they were filed before the case was fully decided. Both the motions and the order ruling on the motions are void and of no effect. We therefore will reverse the order as to those rulings. In addition the order striking the awards of noneconomic damages is nonappealable, and Defendants’ appeal from the judgment is of no effect and must be dismissed because there is no judgment.
+
+We also will address certain legal questions that are likely to arise on remand concerning damages for past medical expenses. We conclude that (1) unpaid medical bills are not evidence of the reasonable value of the services provided and (2) no expert witness declaration is required for a treating physician offering an opinion based on facts acquired in the physician-patient relationship or otherwise acquired independently of the litigation, including, to the extent it is otherwise admissible, an opinion on reasonable value.
+
+FACTUAL AND PROCEDURAL BACKGROUND

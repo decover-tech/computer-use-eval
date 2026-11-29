@@ -1,0 +1,9 @@
+https://california.public.law/codes/evidence_code_section_660
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=660
+Authority: Evid. Code § 660
+[fault-area file]
+public.law note: source updated Jan. 1, 1965; public.law accessed leginfo Nov. 23, 2026
+
+Evidence Code section 660
+The presumptions established by this article, and all other rebuttable presumptions established by law that fall within the criteria of Section 605, are presumptions affecting the burden of proof.

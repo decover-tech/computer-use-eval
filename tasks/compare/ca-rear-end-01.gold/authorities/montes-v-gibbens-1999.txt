@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/71/cases/0982-01.json
+2026-11-29
+Montes v. Gibbens | 71 Cal. App. 4th 982 | decided 1999-04-29 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=MALLANO, J.]
+
+Opinion
+
+MALLANO, J.
+
+[...]
+
+Conclusion
+
+As we have seen, the Legislature has seen fit to exempt an employee who is involved in an accident while driving his or her employer’s vehicle, from having to report the accident to the department, from being cited for failing to provide proof of financial responsibility to a peace officer upon demand, from criminal liability for furnishing false evidence of the financial responsibility of his or her employer, and, finally, from having to establish proof of financial responsibility to the department. Given this clear evidence that the Legislature, in enacting our state’s financial responsibility laws, intended that an employee operating his or her employer’s vehicle need not establish his or her financial responsibility, we conclude that section 3333.4 does not apply to appellant’s case. Accordingly, he should not have been denied general damages.
+
+Our conclusion does not conflict with the spirit of Proposition 213. Quackenbush v. Superior Court (1997) 60 Cal.App.4th 454, 464 [70 Cal.Rptr.2d 271], in its discussion of Yoshioka v. Superior Court (1997) 58 Cal.App.4th 972 [68 Cal.Rptr.2d 553] (Yoshioka), states: “Addressing equal protection, Yoshioka noted Proposition 213’s legitimate purposes of restoring balance to the justice system and reducing costs of mandatory automobile insurance. The court then concluded that eliminating noneconomic damages for uninsured motorists was rationally related to both interests because it would lead to reduced costs for insurance and to fewer lawsuits. ‘Further, as Proposition 213 encourages more uninsured drivers to buy auto insurance, tax-paying and law abiding citizens will no longer be required to carry the burden of paying for those citizens that choose to directly defy the current state of the law. It was rational for the electorate to believe that a classification that eliminates the uninsured would achieve a legitimate interest in restoring balance to our justice system.’ (Yoshioka, supra, 58 Cal.App.4th at p. 991.)” If the rationale for Proposition 213 is to “encourage[] more uninsured drivers to buy auto insurance,” its application to appellant’s case is off target as it is difficult to see how denying an employee noneconomic damages when involved in an accident operating his or her employer’s motor vehicle will encourage the employer to buy motor vehicle insurance.

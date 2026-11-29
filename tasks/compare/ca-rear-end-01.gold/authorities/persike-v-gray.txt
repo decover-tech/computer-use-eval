@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/215/cases/0816-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/215/cases/0816-01.json
+Authority: Persike v. Gray (1963) 215 Cal.App.2d 816
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+LOUISE PERSIKE et al., Plaintiffs and Appellants, v. HERBERT G. GRAY, Defendant and Respondent
+
+215 Cal. App. 2d 816
+
+1963-05-07
+
+
+[...]
+
+In the second class of cases, however, where res ipsa loquitur applies as a matter of law, it is error to give the “mere fact” instruction because this forecloses the jury from drawing an inference which they might otherwise draw. (Jensen v. Minard, 44 Cal.2d 325, 329 [282 P.2d 7] ; Guerra v. Handlery Hotels, Inc., supra; Winningar v. Bales, supra; Amar v. Union Oil Co., supra, p. 428.) The ease of Alarid v. Vanier, supra, is much in point because in that ease, as in this, a stationary vehicle was struck from the rear by defendant’s vehicle. In the Alarid ease it was held error to give the “mere happening” of the accident instruction where an inference of negligence arises as a matter of law as well as in cases where a presumption of negligence arises as a result of defendant’s disobedience of a statute. (50 Cal.2d 625.) In the Alarid case the error was held nonprejudicial because other instructions “made it clear that under the admitted facts a prima facie ease has been proved against defendant and that, in order to escape liability, he must exculpate himself by showing justification or excuse.” (Ibid.) It must be admitted that a burden is put on the trial judge when res ipsa loquitur instructions are not requested in a case like this, but the burden is inescapable.
+
+We believe the error was prejudicial because: (1) The jury was foreclosed, by being told that the inference of negligence did not arise from the accident, from deducing, as reasonable persons might deduce without the assistance of a doctrine bearing a Latin title, that a stationary vehicle is not ordinarily struck from behind unless there has been negligence. (2) There was no other instruction given which would be of assistance to plaintiffs, such as were given in Alarid v. Vanier, supra. (3) The case had to be decided on the single point of defendant’s negligence, there being no culpability on plaintiffs’ part, such as contributory negligence or assumption of risk, and on this single issue the charge to the jury unduly emphasized plaintiffs’ burden of proof, as explained below.
+
+Imminent Peril Instruction

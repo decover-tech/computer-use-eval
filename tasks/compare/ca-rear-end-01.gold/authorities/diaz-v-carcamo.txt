@@ -1,0 +1,21 @@
+https://static.case.law/cal-4th/51/cases/1148-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-4th/51/cases/1148-01.json
+Authority: Diaz v. Carcamo (2011) 51 Cal.4th 1148
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+DAWN RENAE DIAZ, Plaintiff and Respondent, v. JOSE CARCAMO et al., Defendants and Appellants
+
+51 Cal. 4th 1148
+
+2011-06-23
+
+
+[...]
+
+No matter how negligent an employer was in entrusting a vehicle to an employee, however, it is only if the employee then drove negligently that the employer can be liable for negligent entrustment, hiring, or retention. (Jeld-Wen, supra, 131 Cal.App.4th at pp. 863-864.) If the employee did not drive negligently, and thus is zero percent at fault, then the employer’s share of fault is zero percent. That is true even if the employer entrusted its vehicle to an employee whom it knew, or should have known, to be a habitually careless driver with a history of accidents.
+
+Comparative fault “is a flexible, commonsense concept” adopted to enable juries to reach an “ ‘equitable apportionment or allocation of loss.’ ” (Knight v. Jewett (1992) 3 Cal.4th 296, 314 [11 Cal.Rptr.2d 2, 834 P.2d 696].) If, as here, an employer offers to admit vicarious liability for its employee’s negligent driving, then claims against the employer based on theories of negligent entrustment, hiring, or retention become superfluous. To allow such claims in that situation would subject the employer to a share of fault in addition to the share of fault assigned to the employee, for which the employer has already accepted liability. To assign to the employer a share of fault greater than that assigned to the employee whose negligent driving was a cause of the accident would be an inequitable apportionment of loss.
+
+Our conclusion finds support in certain decisions of other state courts that have adopted or retained the majority rule that a defendant-employer’s admission of vicarious liability bars claims for negligent entrustment, hiring, or retention. The relevant decisions fall into two categories: (1) those in which a state court that already used a system of comparative fault adopted the majority rule (McHaffie v. Bunch (Mo. 1995) 891 S.W.2d 822, 826; Willis v. Hill (1967) 116 Ga.App. 848 [159 S.E.2d 145, 160], revd. on other grounds (1968) 224 Ga. 263 [161 S.E.2d 281]) and (2) those in which a state court, having first adopted the majority rule and having later adopted comparative fault, then chose to retain the majority rule, as we now do (Gant v. L.U. Transport, Inc. (2002) 331 Ill.App.3d 924 [264 Ill.Dec. 459, 770 N.E.2d 1155, 1159-1160]; Loom Craft Carpet Mills, Inc. v. Gorrell (Tex.App. 1992) 823 S.W.2d 431, 432).

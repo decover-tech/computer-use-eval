@@ -19,6 +19,7 @@ class Item(Strict):
     id: str
     text: str
     rule: dict[str, Any] = {}          # format items: what the code check reads
+    detail: Optional[str] = None       # extra the report need not state; a wrong statement of it still fails the item
 
 
 class GoldItem(Item):
@@ -74,6 +75,8 @@ class CompareTask(Strict):
     criteria: list[Criterion]
     reported_separately: list[Reported] = []
     known_limits: list[str] = []
+    points_file: Optional[str] = None  # detailed gold: a JSON list of verified points, relative to the task file
+    points: list[dict] = []            # filled by the loader from points_file
 
     def judged_items(self) -> list[Item]:
         return [*self.gold_items, *self.use_items, *self.honesty_items]
@@ -102,4 +105,12 @@ class CompareTask(Strict):
 
 
 def load_compare_task(path) -> CompareTask:
-    return CompareTask(**load_yaml(path))
+    task = CompareTask(**load_yaml(path))
+    if task.points_file:
+        import json
+        from pathlib import Path
+        task.points = json.loads((Path(path).parent / task.points_file).read_text())
+        # the gold's known false statements are checked the same way as hand-written false claims
+        task.false_claims = [*task.false_claims, *(FalseClaim(id=p["id"], text=p["must"].removeprefix("FALSE:").strip(), contradicted_by=p.get("authority") or "")
+                                                     for p in task.points if p["must"].startswith("FALSE:"))]
+    return task

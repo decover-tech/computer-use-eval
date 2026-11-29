@@ -1,0 +1,89 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI No. 417
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 334-335 (text extracted with pypdf; line breaks as extracted)
+
+417. Special Doctrines: Res ipsa loquitur
+[Name of plaintiff] may prove that [name of defendant]’s negligence caused
+[his/her/nonbinary pronoun] harm if [he/she/nonbinary pronoun] proves all
+of the following:
+1. That [name of plaintiff]’s harm ordinarily would not have
+happened unless someone was negligent;
+2. That the harm was caused by something that only [name of
+defendant] controlled; and
+3. That [name of plaintiff]’s voluntary actions did not cause or
+contribute to the event[s] that harmed [him/her/nonbinary
+pronoun].
+If you decide that [name of plaintiff] did not prove one or more of these
+three things, you must decide whether [name of defendant] was negligent
+in light of the other instructions I have read.
+If you decide that [name of plaintiff] proved all of these three things, you
+may, but are not required to, ﬁnd that [name of defendant] was negligent
+or that [name of defendant]’s negligence was a substantial factor in
+causing [name of plaintiff]’s harm, or both.
+[Name of defendant] contends that [he/she/nonbinary pronoun/it] was not
+negligent or that [his/her/nonbinary pronoun/its] negligence, if any, did not
+cause [name of plaintiff] harm. If after weighing all of the evidence, you
+believe that it is more probable than not that [name of defendant] was
+negligent and that [his/her/nonbinary pronoun] negligence was a
+substantial factor in causing [name of plaintiff]’s harm, you must decide
+in favor of [name of plaintiff]. Otherwise, you must decide in favor of
+[name of defendant].
+New September 2003; Revised June 2011, December 2011
+Directions for Use
+The ﬁrst paragraph of this instruction sets forth the three elements of res ipsa
+loquitur. The second paragraph explains that if the plaintiff fails to establish res ipsa
+loquitur as a presumption, the jury may still ﬁnd for the plaintiff if it ﬁnds based on
+its consideration of all of the evidence that the defendant was negligent. (See Howe
+v. Seven Forty Two Co., Inc. (2010) 189 Cal.App.4th 1155, 1163–1164 [117
+Cal.Rptr.3d 126].)
+If the plaintiff has established the three conditions that give rise to the doctrine, the
+jury is required to ﬁnd that the accident resulted from the defendant’s negligence
+unless the defendant comes forward with evidence that would support a contrary
+260
+ﬁnding. (See Cal. Law Revision Com. com. to Evid. Code, § 646.) The last two
+paragraphs of the instruction assume that the defendant has presented evidence that
+would support a ﬁnding that the defendant was not negligent or that any negligence
+on the defendant’s part was not a proximate cause of the accident. In this case, the
+presumption drops out, and the plaintiff must then prove the elements of negligence
+without the beneﬁt of the presumption of res ipsa loquitur. (See Howe, supra, 189
+Cal.App.4th at pp. 1163–1164; see also Evid. Code, § 646(c).)
+Sources and Authority
+• Res Ipsa Loquitur. Evidence Code section 646(c).
+• Presumption Affecting Burden of Producing Evidence. Evidence Code section
+604.
+• “In California, the doctrine of res ipsa loquitur is deﬁned by statute as ‘a
+presumption affecting the burden of producing evidence.’ The presumption arises
+when the evidence satisﬁes three conditions: ‘(1) the accident must be of a kind
+which ordinarily does not occur in the absence of someone’s negligence; (2) it
+must be caused by an agency or instrumentality within the exclusive control of
+the defendant; (3) it must not have been due to any voluntary action or
+contribution on the part of the plaintiff.’ A presumption affecting the burden of
+producing evidence ‘require[s] the trier of fact to assume the existence of the
+presumed fact’ unless the defendant introduces evidence to the contrary. The
+presumed fact, in this context, is that ‘a proximate cause of the occurrence was
+some negligent conduct on the part of the defendant . . . .’ If the defendant
+introduces ‘evidence which would support a ﬁnding that he was not negligent or
+that any negligence on his part was not a proximate cause of the occurrence,’ the
+trier of fact determines whether defendant was negligent without regard to the
+presumption, simply by weighing the evidence.” (Brown v. Poway Uniﬁed School
+Dist. (1993) 4 Cal.4th 820, 825–826 [15 Cal.Rptr.2d 679, 843 P.2d 624], internal
+citations omitted.)
+• “ ‘The doctrine of res ipsa loquitur is applicable where the accident is of such a
+nature that it can be said, in the light of past experience, that it probably was the
+result of negligence by someone and that the defendant is probably the one
+responsible.’ ” (Howe, supra, 189 Cal.App.4th at p. 1161.)
+• “Res ipsa loquitur is an evidentiary rule for ‘determining whether circumstantial
+evidence of negligence is sufficient.’ ” (Howe, supra, 189 Cal.App.4th at p. 1161,
+internal citation omitted.)
+• The doctrine “is based on a theory of ‘probability’ where there is no direct
+evidence of defendant’s conduct, permitting a common sense inference of
+negligence from the happening of the accident.” (Gicking v. Kimberlin (1985)
+170 Cal.App.3d 73, 75 [215 Cal.Rptr. 834].)
+• “All of the cases hold, in effect, that it must appear, either as a matter of
+common experience or from evidence in the case, that the accident is of a type
+which probably would not happen unless someone was negligent.” (Zentz v.
+NEGLIGENCE CACI No. 417
+261

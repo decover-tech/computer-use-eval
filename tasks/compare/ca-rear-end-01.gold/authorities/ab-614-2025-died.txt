@@ -1,0 +1,33 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+AB 614 (Lee), 2025-2026 Reg. Sess. Official URL: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB614 (HTTP 403 to automated fetch). Read from the official bulk data feed (archive dated 2026-11-22). BILL_TBL.dat current status: `Died`; latest version: Amended Assembly 2025-03-27 (BILL_VERSION_TBL_3698.lob).
+
+BILL HISTORY (BILL_HISTORY_TBL.dat):
+2025-02-13 Read first time.  To print.
+2025-02-14 From printer.  May be heard in committee  March  16.
+2025-03-03 Referred to Com. on  JUD.
+2025-03-26 From committee: Amend, and do pass as amended and re-refer to Com. on  APPR. (Ayes 11. Noes  0.) (March  25).
+2025-03-27 Read second time and amended.
+2025-03-28 Re-referred to Com. on  APPR.
+2025-05-07 In committee: Set,  first hearing. Referred to  APPR. suspense file.
+2025-05-23 In committee:  Held under submission.
+2026-01-31 Died pursuant to Art. IV, Sec. 10(c) of the Constitution.
+2026-02-02 From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.
+
+TEXT AS AMENDED IN ASSEMBLY 2025-03-27 (BILL_VERSION_TBL_3698.lob):
+
+20250AB__061498AMD98INTRODUCED2025-02-13AMENDED_ASSEMBLY2025-03-2720250AB614AMDIntroduced by Assembly Member LeeLEAD_AUTHORASSEMBLYLee An act to amend Section 911.2 of the Government Code, relating to state government. 
+state governmentClaims against public entities.
+Existing law, the Government Claims Act, establishes the liability and immunity of a public entity for its acts or omissions that cause harm to persons and requires that a claim against a public entity relating to a cause of action for death or for injury to person, personal property, or growing crops be presented not later than 6 months after accrual of the cause of action. Under existing law, claims relating to any other cause of action are required to be presented no later than one year after the accrual of the cause of action.
+This bill would remove the provisions requiring a claim against a public entity relating to a cause of action for death or for injury to person, personal property, or growing crops to be presented not later than 6 months after accrual of the cause of action and would instead require a claim relating to any cause of
+ action to be presented not later than one year after accrual of the cause of action, unless otherwise specified by law.
+MAJORITYNOYESNONONONONONONONOThe people of the State of California do enact as follows:SECTION 1.
+Section 911.2 of the Government Code is amended to read:
+911.2.
+(a)Unless otherwise specified by law, a claim relating to any cause of action shall be presented as provided in Article 2 (commencing with Section 915) not later than one year after the accrual of the cause of action.
+(b)For purposes of determining whether a claim was commenced within the period provided by law, the date the claim was presented to the Department of General Services is one of the following:
+(1)The date the claim is submitted with a
+ twenty-five dollar ($25) filing fee.
+(2)If a fee waiver is granted, the date the claim was submitted with the affidavit requesting the fee waiver.
+(3)If a fee waiver is denied, the date the claim was submitted with the affidavit requesting the fee waiver, provided the filing fee is paid to the department within 10 calendar days of the mailing of the notice of the denial of the fee waiver.
+

@@ -1,0 +1,9 @@
+https://california.public.law/codes/government_code_section_810.2
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=810.2
+public.law: updated Jan. 1, 1995; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row GOV810.2.199492330, feed file dated 2026-11-22) history note: "Amended by Stats. 1994, Ch. 923, Sec. 30.   Effective January 1, 1995." | text identical to the text below ignoring whitespace: YES
+
+Government Code section 810.2
+
+“Employee” includes an officer, judicial officer as defined in Section 327 of the Elections Code, employee, or servant, whether or not compensated, but does not include an independent contractor.

@@ -1,0 +1,9 @@
+https://california.public.law/codes/welfare_and_institutions_code_section_14124.785
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.785
+public.law: updated Jul. 10, 2017; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row WIC14124.785.20175235, feed file dated 2026-11-22) history note: "Amended by Stats. 2017, Ch. 52, Sec. 35.   (SB 97)   Effective July 10, 2017." | text identical to the text below ignoring whitespace: YES
+
+Welfare and Institutions Code section 14124.785
+
+The director’s recovery is limited to the amount derived from applying Section 14124.72, 14124.76, or 14124.78, whichever is less, to the total settlement, judgment, or award amount upon resolution of all actions or claims associated with the injury with regard to each and every defendant. All statutes of limitations related to the recovery of the director’s lien are tolled until the director receives notification of the resolution of all actions or claims associated with the injury with regard to each and every defendant.

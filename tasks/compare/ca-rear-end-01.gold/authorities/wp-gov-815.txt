@@ -1,0 +1,11 @@
+https://california.public.law/codes/government_code_section_815
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=815
+public.law: updated Jan. 1, 1963; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row GOV815.19631681, feed file dated 2026-11-22) history note: "Added by Stats. 1963, Ch. 1681." | text identical to the text below ignoring whitespace: YES
+
+Government Code section 815
+
+Except as otherwise provided by statute:
+(a) A public entity is not liable for an injury, whether such injury arises out of an act or omission of the public entity or a public employee or any other person.
+(b) The liability of a public entity established by this part (commencing with Section 814) is subject to any immunity of the public entity provided by statute, including this part, and is subject to any defenses that would be available to the public entity if it were a private person.

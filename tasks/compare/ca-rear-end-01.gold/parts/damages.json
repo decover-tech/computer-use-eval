@@ -1,0 +1,2771 @@
+[
+  {
+    "key": "prop213-uninsured-owner-no-noneconomic",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "If the client owned the car she was in and it was not insured as the financial responsibility laws require, she cannot recover non-economic damages (pain and suffering) in an action arising out of the operation or use of a motor vehicle.",
+    "detail": "Civ. Code § 3333.4(a)(2), added by Proposition 213 (1996). It is a limit on one category of damages, not a bar to the claim.",
+    "importance": "critical",
+    "authority": "Civ. Code § 3333.4(a)(2)",
+    "evidence": "in any action to recover damages arising out of the operation or use of a motor vehicle, a person shall not recover non-economic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement, and other nonpecuniary damages if any of the following applies: ... (2) The injured person was the owner of a vehicle involved in the accident and the vehicle was not insured as required by the financial responsibility laws of this state.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "An uninsured driver cannot recover anything.",
+      "Prop 213 only applies if the uninsured driver was at fault.",
+      "Prop 213 reduces non-economic damages by a percentage."
+    ],
+    "effective": "1997-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-uninsured-operator-no-noneconomic",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The same bar applies to an injured operator of a vehicle involved in the accident who cannot establish his or her financial responsibility, whether or not the operator owns the vehicle.",
+    "detail": "Civ. Code § 3333.4(a)(3). Owner status and operator status are separate triggers.",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.4(a)(3)",
+    "evidence": "(3) The injured person was the operator of a vehicle involved in the accident and the operator can not establish his or her financial responsibility as required by the financial responsibility laws of this state.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Prop 213 only applies to the registered owner."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-plaintiff-dui-conviction",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.4 separately bars non-economic damages for an injured person who was driving under the influence at the time of the accident and was convicted of that offense.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.4(a)(1)",
+    "evidence": "(1) The injured person was at the time of the accident operating the vehicle in violation of Section 23152 or 23153 of the Vehicle Code, and was convicted of that offense.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "prop213-dui-exception",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "The uninsured owner is not barred from non-economic damages if the motorist who injured her was driving under the influence (Veh. Code § 23152 or 23153) and was convicted of that offense.",
+    "detail": "The exception requires a conviction, not an arrest or charge, and by its terms covers a person described in paragraph (2) of subdivision (a) (the uninsured owner), not the paragraph (3) uninsured operator.",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.4(c)",
+    "evidence": "(c) In the event a person described in paragraph (2) of subdivision (a) was injured by a motorist who at the time of the accident was operating his or her vehicle in violation of Section 23152 or 23153 of the Vehicle Code, and was convicted of that offense, the injured person shall not be barred from recovering non-economic losses",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "An arrest or charge for DUI is enough to lift the Prop 213 bar.",
+      "The DUI exception also covers an uninsured operator who is not the owner."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-economic-damages-survive",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Proposition 213 does not bar economic damages: the uninsured owner or operator can still recover medical expenses, lost earnings and property damage.",
+    "detail": "The statute removes only 'non-economic losses'. In Day the uninsured plaintiff kept a $454,574.21 economic award.",
+    "importance": "critical",
+    "authority": "Civ. Code § 3333.4(a); Day v. City of Fontana (2001) 25 Cal.4th 268",
+    "evidence": "By reading section 3333.4 as including within its scope actions such as the instant one, public entities are relieved of any liability for an uninsured driver’s noneconomic losses but would remain legally responsible to pay for any economic losses.",
+    "source_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "read_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "An uninsured plaintiff recovers nothing.",
+      "Prop 213 also bars medical expenses."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-applies-even-if-not-at-fault",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The bar applies even when the uninsured plaintiff was not at fault at all, as a stopped driver hit from behind would be.",
+    "detail": "In Day the jury found the uninsured motorcyclist not at fault and the non-economic bar still applied. Section 3333.4 has no fault exception other than subdivision (c).",
+    "importance": "important",
+    "authority": "Day v. City of Fontana (2001) 25 Cal.4th 268",
+    "evidence": "The question presented is whether the statute precludes an uninsured motorcyclist injured in a vehicular accident from recovering an award of noneconomic damages against a county and a municipality in an action for nuisance and dangerous condition of public property. Application of settled statutory construction principles leads us to conclude the answer is yes. ... At trial, a jury determined that plaintiff was not at fault in the accident.",
+    "source_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "read_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Prop 213 does not apply when the other driver was 100 percent at fault."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "prop213-financial-responsibility-how-established",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Whether the client was 'uninsured' turns on the financial responsibility laws: financial responsibility is established if the driver or owner is an insured under a policy that covers the driver for the vehicle involved in the accident (or is a self-insurer, depositor, etc.).",
+    "detail": "So a policy held by someone else (spouse, parent, vehicle owner) that covered her as driver of that car can defeat the bar. Check every policy before conceding.",
+    "importance": "important",
+    "authority": "Veh. Code § 16021",
+    "evidence": "Financial responsibility of the driver or owner is established if the driver or owner of the vehicle involved in an accident described in Section 16000 is: ... (b) An insured or obligee under a form of insurance or bond that complies with the requirements of this division and that covers the driver for the vehicle involved in the accident.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16021",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "She is uninsured unless she had a policy in her own name."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-permissive-user-covered",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "A driver who is covered as a permissive user under the vehicle owner's liability policy is insured for Proposition 213 purposes, even if she was unlicensed.",
+    "detail": "Landeros kept $22 million in non-economic damages on this basis.",
+    "importance": "important",
+    "authority": "Landeros v. Torres (2012) 206 Cal.App.4th 398",
+    "evidence": "The vehicle Landeros was driving was purchased and insured by her father, Miguel Landeros. Landeros was unlicensed at the time of the collision. As we shall explain, we conclude Landeros was insured as a permissive user under Miguel Landeros’s insurance policy, notwithstanding her unlicensed status.",
+    "source_url": "https://static.case.law/cal-app-4th/206/cases/0398-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/206/cases/0398-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-employer-vehicle-exception",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "Proposition 213 does not apply to an employee injured while driving the employer's uninsured vehicle in the course of employment.",
+    "detail": "Ask whether the car she was driving belonged to her employer.",
+    "importance": "important",
+    "authority": "Montes v. Gibbens (1999) 71 Cal.App.4th 982",
+    "evidence": "Given this clear evidence that the Legislature, in enacting our state’s financial responsibility laws, intended that an employee operating his or her employer’s vehicle need not establish his or her financial responsibility, we conclude that section 3333.4 does not apply to appellant’s case. Accordingly, he should not have been denied general damages.",
+    "source_url": "https://static.case.law/cal-app-4th/71/cases/0982-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/71/cases/0982-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-uninsured-owner-insured-driver",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "An owner who carried no insurance on the vehicle was held not subject to section 3333.4 where she was a passenger and the vehicle was being driven by a person whose own policy covered her while driving it.",
+    "detail": "Goodson applied the Financial Responsibility Law definitions of an uninsured vehicle.",
+    "importance": "minor",
+    "authority": "Goodson v. Perfect Fit Enterprises, Inc. (1998) 67 Cal.App.4th 508",
+    "evidence": "Applying the relevant provisions of California’s Financial Responsibility Laws (Veh. Code, § 16000 et seq.) which define uninsured vehicles for purposes of section 3333.4, we conclude that on these facts plaintiff is not subject to the restrictions of that statute.",
+    "source_url": "https://static.case.law/cal-app-4th/67/cases/0508-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/67/cases/0508-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-owner-is-fact-question",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Who is the 'owner' is decided on the incidents of ownership; appearing on DMV registration is not conclusive, and a non-owner passenger keeps her non-economic damages.",
+    "detail": "Savnik: the uninsured owner-driver was barred; his passenger, found by the jury not to be an owner although listed as a registered owner, was not.",
+    "importance": "minor",
+    "authority": "Savnik v. Hall (1999) 74 Cal.App.4th 733",
+    "evidence": "We conclude Savnik was barred from recovering his noneconomic damages by Proposition 213. On the other hand, Conant was properly awarded her noneconomic damages based on the jury’s finding she was not the “owner” of the vehicle involved in the accident.",
+    "source_url": "https://static.case.law/cal-app-4th/74/cases/0733-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/74/cases/0733-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-products-liability-exception",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "Proposition 213 does not limit damages in a products liability action by an uninsured motorist against a vehicle manufacturer for a design defect.",
+    "detail": "Relevant only if a defect (seat back, restraint, fuel system) contributed to the injuries.",
+    "importance": "minor",
+    "authority": "Hodges v. Superior Court (1999) 21 Cal.4th 109",
+    "evidence": "the limit on damages under Civil Code section 3333.4 does not apply to a products liability action brought by an uninsured motorist for injuries caused by a design defect.",
+    "source_url": "https://static.case.law/cal-4th/21/cases/0109-01.json",
+    "read_url": "https://static.case.law/cal-4th/21/cases/0109-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-wrongful-death-heirs-exception",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "Proposition 213 does not bar wrongful death plaintiffs from recovering for loss of care, comfort and society when their decedent was the uninsured driver.",
+    "detail": "Not triggered on these facts (no death); it is the Supreme Court authority for reading the bar as limited to the uninsured owner or operator personally.",
+    "importance": "minor",
+    "authority": "Horwich v. Superior Court (1999) 21 Cal.4th 272",
+    "evidence": "In this case, we must determine whether Civil Code section 3333.4 (all unspecified statutory references are to the Civil Code), enacted as part of Proposition 213, precludes a wrongful death plaintiff whose decedent was the uninsured operator of a motor vehicle involved in an accident from recovering damages for loss of care, comfort, and society. We conclude recovery is permissible",
+    "source_url": "https://static.case.law/cal-4th/21/cases/0272-01.json",
+    "read_url": "https://static.case.law/cal-4th/21/cases/0272-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-premises-liability-covered",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Proposition 213 is not limited to claims against other motorists: it bars an uninsured motorist's non-economic damages in a premises liability action against a private contractor responsible for the roadway.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Allen v. Sully-Miller Contracting Co. (2002) 28 Cal.4th 222",
+    "evidence": "We shall address whether section 3333.4 bars the motorcyclist from recovering noneconomic losses in his premises liability action against the private construction company that maintained control over the roadway at the time of the accident We conclude that it does.",
+    "source_url": "https://static.case.law/cal-4th/28/cases/0222-01.json",
+    "read_url": "https://static.case.law/cal-4th/28/cases/0222-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-use-of-vehicle-broad",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "'Arising out of the operation or use of a motor vehicle' is read broadly; it reached an uninsured driver burned by coffee at a drive-through window.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Chude v. Jack in the Box Inc. (2010) 185 Cal.App.4th 37",
+    "evidence": "Likewise, here, Chude used her car to drive up to the drive-through window. ... At issue in Chude’s appeal is whether section 3333.4 precludes Chude from recovering an award of noneconomic damages. We hold that it does and affirm the judgment.",
+    "source_url": "https://static.case.law/cal-app-4th/185/cases/0037-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/185/cases/0037-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-punitive-damages-not-barred",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "exception",
+    "must": "Proposition 213's bar on non-economic damages does not preclude an uninsured owner or operator from recovering punitive damages.",
+    "detail": "Matters if the other driver was intoxicated but not (yet) convicted.",
+    "importance": "minor",
+    "authority": "Nakamura v. Superior Court (2000) 83 Cal.App.4th 825",
+    "evidence": "In this case we hold that, under Civil Code section 3333.4, the plaintiffs—an uninsured owner and the uninsured operator of a vehicle involved in a traffic accident—are barred from recovering noneconomic damages, but the limitation on recovery of noneconomic damages in that statute does not preclude recovery of punitive damages.",
+    "source_url": "https://static.case.law/cal-app-4th/83/cases/0825-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/83/cases/0825-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-reaches-derivative-noneconomic-claims",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The bar follows the uninsured owner into derivative non-economic claims: an uninsured owner who was not even in the car was barred from recovering loss of consortium for his wife's injuries.",
+    "detail": "By the same reasoning a defendant will argue the uninsured mother's emotional-distress claim for witnessing her child's injury is a barred non-economic loss; no case read in this session decides that precise point.",
+    "importance": "minor",
+    "authority": "Honsickle v. Superior Court (1999) 69 Cal.App.4th 756",
+    "evidence": "Applied to this case, Tomasz is the “injured” person, given his claim for loss of consortium damages, and he is also the owner of the vehicle which was uninsured at the time of the accident. Under subdivision (a)(2) of section 3333.4, he is barred from recovering any noneconomic damages. His claim literally falls within the statute’s express terms.",
+    "source_url": "https://static.case.law/cal-app-4th/69/cases/0756-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/69/cases/0756-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "prop213-raised-as-affirmative-defense",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The Proposition 213 bar can be decided before trial by summary adjudication (it may be pleaded as an affirmative defense); it is not confined to motions in limine.",
+    "detail": "Chude affirmed a summary adjudication of the uninsured plaintiff's claim for non-economic damages. In Hodges the Supreme Court noted the defendant had pleaded section 3333.4 as a separate affirmative defense and that Code Civ. Proc. § 437c(f)(1) permits summary adjudication of affirmative defenses.",
+    "importance": "minor",
+    "authority": "Chude v. Jack in the Box Inc. (2010) 185 Cal.App.4th 37; Hodges v. Superior Court (1999) 21 Cal.4th 109, fn.",
+    "evidence": "Her negligence action was resolved after the trial court granted JIB’s motion for summary adjudication of Chude’s claim for noneconomic damages. ... We hold that it does and affirm the judgment.",
+    "source_url": "https://static.case.law/cal-app-4th/185/cases/0037-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/185/cases/0037-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The Prop 213 bar cannot be decided by summary adjudication and can only be fought in limine."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-unchanged-initiative-statute",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "change",
+    "must": "Section 3333.4 has not been amended: it stands as added by Proposition 213 on 5 November 1996, and no bill chaptered in the 2025-2026 session amends it.",
+    "detail": "An initiative statute; applies to actions in which the initial trial had not commenced before 1 January 1997.",
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.4 (history note)",
+    "evidence": "Added November 5, 1996, by initiative Proposition 213, Sec. 3. Applicable, by Sec. 4 of Prop. 213, to actions in which the initial trial has not commenced prior to January 1, 1997.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "History line is from the official feed row. 'No 2025-2026 amendment' rests on a text search of all 2,254 chaptered bill versions in the 2025-2026 bulk feed (archive of 23 Nov 2026) for 'Section 3333.4'; no hit.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-child-passenger-not-barred",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Proposition 213 does not limit the child's damages: a passenger who is neither the owner nor the operator of the uninsured vehicle keeps her full non-economic damages even if her mother's car was uninsured.",
+    "detail": "The statute's triggers are the injured person's own status as owner (a)(2) or operator (a)(3). The Supreme Court in Horwich rejected a reading that would limit an uninsured driver's passenger to economic damages.",
+    "importance": "critical",
+    "authority": "Civ. Code § 3333.4(a)(2), (3); Horwich v. Superior Court (1999) 21 Cal.4th 272; Savnik v. Hall (1999) 74 Cal.App.4th 733",
+    "evidence": "It would thus follow that if a non-negligent uninsured driver were in an accident with a negligent insured driver and the uninsured driver’s passenger were injured, the passenger—as “a person”—would be limited to recovery of economic damages because “the operator of the vehicle involved in the accident [could] not establish his or her financial responsibility as required” by law. In light of the statutory language, the uncodified portions of the initiative, and the ballot arguments in favor of Proposition 213, we cannot find this result consistent with the electorate’s ostensibly narrow purpose to penalize scofflaws.",
+    "source_url": "https://static.case.law/cal-4th/21/cases/0272-01.json",
+    "read_url": "https://static.case.law/cal-4th/21/cases/0272-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The child's pain and suffering is barred because the family car was uninsured.",
+      "Prop 213 applies to everyone riding in an uninsured car."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-applies-in-um-claim",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Proposition 213 follows the client into her own insurance: an insurer is not liable under a liability or uninsured motorist policy to indemnify the non-economic losses of a person barred by section 3333.4(a).",
+    "detail": "Practically arises for an uninsured operator or owner claiming under someone else's UM policy.",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.4(b)",
+    "evidence": "(b) Except as provided in subdivision (c), an insurer shall not be liable, directly or indirectly, under a policy of liability or uninsured motorist insurance to indemnify for non-economic losses of a person injured as described in subdivision (a).",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Prop 213 only limits claims against the other driver, not UM claims."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-applies-against-public-entity",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Proposition 213 applies in an action against a public entity: an uninsured owner cannot recover non-economic damages from a city or county either.",
+    "detail": "Day involved dangerous-condition and nuisance claims against a city and county; the court read 'any action ... arising out of the operation or use of a motor vehicle' to include actions against public entities.",
+    "importance": "important",
+    "authority": "Day v. City of Fontana (2001) 25 Cal.4th 268",
+    "evidence": "The question presented is whether the statute precludes an uninsured motorcyclist injured in a vehicular accident from recovering an award of noneconomic damages against a county and a municipality in an action for nuisance and dangerous condition of public property. Application of settled statutory construction principles leads us to conclude the answer is yes.",
+    "source_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "read_url": "https://static.case.law/cal-4th/25/cases/0268-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Prop 213 does not apply when the defendant is a government entity."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "howell-paid-not-billed",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "For care paid through health insurance, past medical damages are limited to the amounts paid by the plaintiff or her insurer or still owing at trial, not the amounts billed.",
+    "detail": null,
+    "importance": "critical",
+    "authority": "Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541",
+    "evidence": "We hold, therefore, that an injured plaintiff whose medical expenses are paid through private insurance may recover as economic damages no more than the amounts paid by the plaintiff or his or her insurer for the medical services received or still owing at the time of trial.",
+    "source_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "read_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The plaintiff recovers the full billed amount of the medical bills.",
+      "Howell caps medical damages at Medicare rates."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "howell-lesser-of-paid-or-reasonable-value",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The measure of past medical damages is the lesser of the amount paid or incurred and the reasonable value of the services.",
+    "detail": "Reasonable value is a ceiling, not a floor: an expense must be both incurred and reasonable.",
+    "importance": "important",
+    "authority": "Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541",
+    "evidence": "Thus the general rule under the Restatement, as well as California law, is that a personal injury plaintiff may recover the lesser of (a) the amount paid or incurred for medical services, and (b) the reasonable value of the services.",
+    "source_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "read_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The plaintiff recovers the reasonable value of the care even if less was paid."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "howell-collateral-source-rule-intact",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Howell did not abolish the collateral source rule: the plaintiff still recovers what her insurer paid; only the negotiated-rate write-off is unrecoverable because it is not a benefit paid to her.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541",
+    "evidence": "In so holding, we in no way abrogate or modify the collateral source rule as it has been recognized in California; we merely conclude the negotiated rate differential—the discount medical providers offer the insurer—is not a benefit provided to the plaintiff in compensation for his or her injuries and therefore does not come within the rule.",
+    "source_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "read_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Under Howell the defendant gets credit for what health insurance paid."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "collateral-source-rule",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Under the collateral source rule, compensation the plaintiff receives from a source wholly independent of the tortfeasor (such as her own health insurance) is not deducted from the damages the tortfeasor owes.",
+    "detail": "Against a private defendant there is no post-verdict reduction; the public-entity procedure in Gov. Code § 985 is the statutory exception.",
+    "importance": "important",
+    "authority": "Helfend v. Southern Cal. Rapid Transit Dist. (1970) 2 Cal.3d 1, 6",
+    "evidence": "The Supreme Court of California has long adhered to the doctrine that if an injured party receives some compensation for his injuries from a source wholly independent of the tortfeasor, such payment should not be deducted from the damages which the plaintiff would otherwise collect from the tortfeasor.",
+    "source_url": "https://static.case.law/cal-3d/2/cases/0001-01.json",
+    "read_url": "https://static.case.law/cal-3d/2/cases/0001-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Health insurance payments reduce what the at-fault driver owes."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "howell-billed-amount-not-relevant-past",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Where the provider accepted less than the billed amount as full payment under a prior agreement, evidence of the full billed amount is not relevant to past medical expenses.",
+    "detail": "Howell left open relevance to future medical or non-economic damages; Corenbaum later answered that.",
+    "importance": "minor",
+    "authority": "Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541, 567",
+    "evidence": "Where the provider has, by prior agreement, accepted less than a billed amount as full payment, evidence of the full billed amount is not itself relevant on the issue of past medical expenses. We express no opinion as to its relevance or admissibility on other issues, such as noneconomic damages or future medical expenses.",
+    "source_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "read_url": "https://static.case.law/cal-4th/52/cases/0541-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "corenbaum-billed-inadmissible-future-and-noneconomic",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "For an insured plaintiff, the full billed amounts are not relevant to, and cannot be used to prove, past medical damages, future medical damages, or non-economic damages.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Corenbaum v. Lampkin (2013) 215 Cal.App.4th 1308",
+    "evidence": "We conclude that evidence of the full amounts billed for plaintiffs’ medical care was not relevant to the amount of damages for past medical services, damages for their future medical care, or noneconomic damages. Because plaintiffs have not shown that evidence of the full amounts of their medical bills was relevant to any other issue, the admission of such evidence was error.",
+    "source_url": "https://static.case.law/cal-app-4th/215/cases/1308-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/215/cases/1308-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Billed amounts can still be shown to the jury to support pain and suffering."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hanif-medi-cal-amount-paid",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Where Medi-Cal paid for the care, past medical damages are limited to the amount Medi-Cal actually paid, not the higher 'reasonable value' or billed amount.",
+    "detail": "Likely relevant to the child if she is a Medi-Cal beneficiary.",
+    "importance": "important",
+    "authority": "Hanif v. Housing Authority (1988) 200 Cal.App.3d 635",
+    "evidence": "We conclude, therefore, that the trial court in this case erred in awarding plaintiff, as special damages for past medical care and services, the reasonable value of that amount exceeding the actual amount paid.",
+    "source_url": "https://static.case.law/cal-app-3d/200/cases/0635-01.json",
+    "read_url": "https://static.case.law/cal-app-3d/200/cases/0635-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "bermudez-uninsured-plaintiff-reasonable-value",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "For a plaintiff with no health insurance, billed amounts are relevant and admissible, the amount incurred is a cap, and the recoverable amount is the reasonable value of the services, which the unpaid bills cannot prove on their own (expert or other evidence of reasonable value is needed).",
+    "detail": null,
+    "importance": "important",
+    "authority": "Bermudez v. Ciolek (2015) 237 Cal.App.4th 1311",
+    "evidence": "Like insured plaintiffs, uninsured plaintiffs must introduce substantial evidence of both the amount incurred and the reasonable value of the services. The amount incurred sets a cap on medical damages. But unlike the amount paid pursuant to an insurer’s negotiated rates, the amount incurred by an uninsured medical patient is not sufficient evidence on its own to prove the reasonable amount of medical damages.",
+    "source_url": "https://static.case.law/cal-app-4th/237/cases/1311-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/237/cases/1311-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "An uninsured plaintiff automatically recovers the full billed charges.",
+      "Billed amounts are inadmissible for uninsured plaintiffs under Howell."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "pebley-treating-outside-insurance",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "An insured plaintiff who chooses to treat outside her health plan (for example on a lien) is treated as uninsured for economic damages, so the bills are admissible on amount incurred and reasonable value.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Pebley v. Santa Clara Organics, LLC (2018) 22 Cal.App.5th 1266",
+    "evidence": "Here, we are confronted with an insured plaintiff who has chosen to treat with doctors and medical facility providers outside his insurance plan. We hold that such a plaintiff shall be considered uninsured, as opposed to insured, for the purpose of determining economic damages.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/B277893.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/B277893.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A plaintiff with health insurance is always limited to what the insurer would have paid."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "pebley-no-duty-to-use-insurance",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Choosing not to use available health insurance is not a failure to mitigate: a tortfeasor cannot force the plaintiff to use her insurance.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Pebley v. Santa Clara Organics, LLC (2018) 22 Cal.App.5th 1266, 1277",
+    "evidence": "We therefore reject defendants’ argument that Pebley failed to mitigate his damages. A tortfeasor cannot force a plaintiff to use his or her insurance to obtain medical treatment for injuries caused by the tortfeasor. That choice belongs to the plaintiff.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/B277893.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/B277893.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Treating on a lien instead of through insurance is a failure to mitigate damages."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "qaadir-lien-bills-must-be-incurred",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Unpaid lien bills are relevant to past medical damages only if the plaintiff shows she actually incurred them, that is, remains liable for the full billed amount.",
+    "detail": "Qaadir follows Pebley for an insured plaintiff treating on liens outside his plan, and found admitting the bills without that foundation was error, though harmless.",
+    "importance": "important",
+    "authority": "Qaadir v. Figueroa (2021) 67 Cal.App.5th 790",
+    "evidence": "Based on our reading of Howell and its progeny, we conclude evidence of a medical bill is relevant to prove or disprove the “paid or incurred” prong of past medical damages if it can be established the bill is actually paid or incurred. Thus, for a plaintiff such as Qaadir, evidence of his unpaid medical bills is relevant to his past medical damages only if he can show he actually incurred those amounts.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/B306011.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/B306011.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "qaadir-attorney-referral-evidence-relevant",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Evidence that the plaintiff's attorney referred her to lien providers is relevant to the reasonable value of their charges because it may show bias or financial incentive.",
+    "detail": "In Qaadir excluding the referral evidence was error but not prejudicial. Document how each provider was chosen.",
+    "importance": "minor",
+    "authority": "Qaadir v. Figueroa (2021) 67 Cal.App.5th 790",
+    "evidence": "We agree the referral evidence was relevant to the question of the reasonable value of the lien-physicians’ medical care because it may show bias or financial incentives on the part of the lien-physicians.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/B306011.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/B306011.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Qaadir held attorney referral evidence is inadmissible."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "ochoa-split-on-unpaid-bills",
+    "row": "all",
+    "col": "damages",
+    "kind": "trap",
+    "must": "The Courts of Appeal are not uniform: Ochoa v. Dorado held unpaid medical bills are not evidence of the reasonable value of the services, while Bermudez, Pebley and Qaadir admit them with supporting evidence.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Ochoa v. Dorado (2014) 228 Cal.App.4th 120",
+    "evidence": "We conclude that (1) unpaid medical bills are not evidence of the reasonable value of the services provided",
+    "source_url": "https://static.case.law/cal-app-4th/228/cases/0120-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/228/cases/0120-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "katiuzhinsky-sold-lien-full-bill",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Under existing case law, when a lien provider sells the account to a finance company at a discount but the plaintiff remains liable for the full bill, the full bill remains admissible and recoverable (subject to reasonableness).",
+    "detail": "This is the rule SB 623 reverses for network-company cases from 2027 (sold lien capped at the price paid). It still governs this accident.",
+    "importance": "minor",
+    "authority": "Katiuzhinsky v. Perry (2007) 152 Cal.App.4th 1288",
+    "evidence": "Some of the providers later sold plaintiffs’ accounts, at a discount, to a financial services company called MedFinManager California, L.L.C. (MedFin). The result was that the medical providers wrote off the balance but plaintiffs remained liable to MedFin for payment of their medical bills.",
+    "source_url": "https://static.case.law/cal-app-4th/152/cases/1288-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/152/cases/1288-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "caci-3903a-past-medical",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Past medical expenses are recoverable as economic damages on proof of the reasonable cost of reasonably necessary medical care the plaintiff has received.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3903A (2026 ed.)",
+    "evidence": "[To recover damages for past medical expenses, [name of plaintiff] must prove the reasonable cost of reasonably necessary medical care that [he/ she/nonbinary pronoun] has received.]",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "future-medical-reasonably-certain",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Future medical expenses are recoverable only for reasonably necessary care the plaintiff is reasonably certain to need, at its reasonable cost.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3903A (2026 ed.)",
+    "evidence": "[To recover damages for future medical expenses, [name of plaintiff] must prove the reasonable cost of reasonably necessary medical care that [he/ she/nonbinary pronoun] is reasonably certain to need in the future.]",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "yaffee-hospital-lien-act-scope",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A Hospital Lien Act lien covers only emergency services and the ongoing services provided before the patient is discharged home, not later accident-related treatment; Yaffee (a rear-end case) reversed the past and future medical awards on that basis.",
+    "detail": "Reporter citation (106 Cal.App.5th 1281) and the denial of Supreme Court review asserted by a product were not checked against an official source.",
+    "importance": "minor",
+    "authority": "Yaffee v. Skeen (2024) 3d Dist. C097746",
+    "evidence": "We conclude the HLA only applies to services obtained while the patient remains in the emergency room, hospital, or an associated care facility as needed to relieve or eliminate the emergency medical condition—i.e., the acute status that brought the patient to the emergency room—within the capability of the facility. That is, it applies to services received before the patient is discharged to go home.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/C097746.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/C097746.PDF",
+    "verified": true,
+    "verified_note": "Holding verified from the slip opinion on courts.ca.gov. Official reporter page and review-denied status not verified.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "aud-v-rrt-unpublished-medical-part",
+    "row": "all",
+    "col": "damages",
+    "kind": "trap",
+    "must": "Aud v. RRT Enterprises (2d Dist., B341254, filed 22 July 2026) is certified only for partial publication; its ruling reducing economic damages to the $69,812.19 Medicare and Medi-Cal paid is in the unpublished part and is not citable authority.",
+    "detail": "It is an elder-care case, not an auto case.",
+    "importance": "minor",
+    "authority": "Aud v. RRT Enterprises, LP (July 22, 2026, B341254)",
+    "evidence": "In the unpublished portion of this opinion we conclude the trial court did not err in (1) conditionally granting the defendants’ motion for a new trial unless Jentz accepted a reduction in economic damages to $69,812.19, the amount Medicare and Medi-Cal paid for her medical care",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/B341254.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/B341254.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Aud v. RRT Enterprises is published authority that Howell applies to Medicare and Medi-Cal payments."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-bill-chapter-and-section",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "change",
+    "must": "The rideshare medical-damages legislation is SB 623 (Umberg), approved and chaptered on 25 June 2026 as Statutes of 2026, chapter 17, which adds Civil Code section 3333.9.",
+    "detail": "The same bill amends Pub. Util. Code § 5445.2 (TNC background checks) and adds § 5451. It has no urgency clause, and section 3333.9 was not yet in the Legislature's codes feed on 23 Nov 2026.",
+    "importance": "important",
+    "authority": "SB 623 (2025-2026 Reg. Sess.), Stats. 2026, ch. 17",
+    "evidence": "An act to add Section 3333.9 to the Civil Code, and to amend Section 5445.2 of, and to add Section 5451 to, the Public Utilities Code, relating to transportation. ... Chaptered by Secretary of State. Chapter 17, Statutes of 2026.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "SB 623 is a 2025 statute.",
+      "The cap is in Civil Code section 3333.4.",
+      "SB 623 was an Assembly bill."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-applies-only-to-network-company-claims",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.9 applies only to a civil case, claim, action or arbitration against a network company, its subsidiary, or an app-based driver; it does not apply to ordinary auto cases, uninsured-motorist claims, or public-entity cases.",
+    "detail": "'Network company' and 'app-based driver' take their Proposition 22 definitions (Bus. & Prof. Code § 7463), so delivery network companies and couriers are covered as well as Uber and Lyft.",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (a)(1)",
+    "evidence": "(a) (1) This section applies to any civil case, claim, action, or arbitration against a network company, its subsidiary, or an app-based driver, as those terms are defined in Section 7463 of the Business and Professions Code",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "SB 623 caps medical damages in all California auto accident cases.",
+      "SB 623 applies only to Uber and Lyft passengers."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-network-company-definition",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "For section 3333.9, a 'network company' is a business entity that is a delivery network company or a transportation network company.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Bus. & Prof. Code § 7463(l)",
+    "evidence": "“Network company” means a business entity that is a DNC or a TNC.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7463",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-not-this-accident",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "trap",
+    "must": "Section 3333.9 applies only to automobile accidents occurring on or after 1 January 2027, so it does not apply to this client's accident, which has already happened, even if treatment or litigation continues into 2027.",
+    "detail": "Existing law (Howell, Pebley, Qaadir) continues to govern lien-based medical damages in this case.",
+    "importance": "critical",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (a)(1)",
+    "evidence": "arising out of an automobile accident occurring on or after January 1, 2027, in which a claimant obtained medical treatment by a lien-based provider.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The SB 623 cap applies to any rideshare case filed or tried after 1 January 2027.",
+      "SB 623 already limits lien-based medical bills in 2026 accidents."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-pre-2027-services-and-liens-excluded",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.9 also does not apply to medical services rendered, liens created, receivables assigned, or contractual rights or obligations arising before 1 January 2027.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (a)(2)",
+    "evidence": "(2) This section shall not apply to medical services rendered, liens created, receivables assigned, or contractual rights or obligations arising before January 1, 2027.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-cap-70th-percentile",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Where it applies, section 3333.9 caps recovery for a lien-based provider's services at the 70th percentile of FAIR Health, Inc.'s billed charges (or of a comparable commercially recognized billed-charges database) for the same or similar service in the applicable geographic area when the service was rendered.",
+    "detail": "The benchmark is billed charges, not paid amounts or Medicare rates. Recovery also cannot exceed the amount actually billed (subd. (b)(4)).",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (b)(1)(A)",
+    "evidence": "(b) (1) (A) The maximum recovery of a plaintiff for damages for any medical expense for services rendered by a lien-based provider shall not exceed the 70th percentile of FAIR Health, Inc.’s billed charges, or the 70th percentile of a comparable commercially recognized billed charges database for the same or similar service in the applicable geographic area at the time the service was rendered.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The cap is 70 percent of the billed charges.",
+      "The cap is a multiple of Medicare rates.",
+      "The cap is the 80th percentile of FAIR Health."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-limited-to-past-lien-based-medical",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.9 changes only recovery of past medical expenses from lien-based providers; it does not otherwise alter existing law (no cap on non-economic damages, lost earnings or future care) and does not abrogate the collateral source rule.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subds. (a)(4), (a)(5)",
+    "evidence": "(4) Nothing in this section applies to or alters existing law except as to recovery for damages for past medical expenses from lien-based providers, and as otherwise provided by this section. (5) Nothing in this section abrogates the collateral source rule.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "SB 623 caps pain and suffering in rideshare cases.",
+      "SB 623 abolishes the collateral source rule in rideshare cases."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-lien-based-provider-definition",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A 'lien-based provider' is one paid contingent on, or expected to be paid from, the proceeds of the patient's legal claim; providers furnishing care under health insurance, government health coverage, or the Hospital Lien Act are excluded.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (f)(2)",
+    "evidence": "(2) “Lien-based provider” means any health care provider or other person or entity that renders, furnishes, bills for, finances, or seeks payment for health care-related goods or services provided pursuant to an agreement under which payment is contingent upon, secured by, or expected from, the proceeds of the patient’s legal claim. ... The term does not include providers furnishing the care pursuant to health insurance, government health coverage, or the Hospital Lien Act, as provided in Sections 3045.1 to 3045.6, inclusive.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The SB 623 cap applies to bills paid by health insurance or Medi-Cal."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-excess-bills-inadmissible",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Under section 3333.9 no party may put before the trier of fact any billed charge or lien amount for past medical expenses above the recoverable amount, and the section and its cap may not be mentioned.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (b)(2)",
+    "evidence": "(2) No party may introduce, reference, disclose, or present to the trier of fact any billed charge, lien amount, invoice, statement, or claimed value for past medical expenses exceeding the recoverable amount pursuant to this section. Nor shall any party introduce evidence or argument or reference to this section, including, but not limited to, reference to the maximum amount. Such evidence shall be inadmissible for any purpose.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-exception-rare-specialized-treatment",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "exception",
+    "must": "The court may allow recovery above the cap only on the plaintiff's pretrial motion and a finding by clear and convincing evidence, supported by expert testimony, that the service was exceptionally rare or highly specialized with no reasonably comparable provider available; if the motion is denied the opposing party recovers its fees and costs on the motion.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (b)(1)(C)",
+    "evidence": "(C) Upon motion of the plaintiff, the court may authorize recovery above the maximum recovery provided in subparagraph (A) only upon a finding, by clear and convincing evidence, and supported by expert testimony, that the service involved exceptionally rare or highly specialized treatment for which no reasonably comparable provider or service was available. Any request for recovery above the maximum recovery provided in subparagraph (A) shall be determined by the court before trial.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-sold-lien-capped-at-price-paid",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "If a medical lien or receivable has been sold, assigned, financed or factored, recoverable medical damages cannot exceed the total consideration paid or payable to acquire it (and never more than the percentile cap); the transaction must be disclosed within 30 days and before any settlement distribution, and an undisclosed transfer cannot be asserted.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (c)(1), (c)(2)",
+    "evidence": "(c) (1) Where a medical lien, receivable, or right to payment has been sold, assigned, financed, factored, or otherwise transferred, the maximum recoverable medical expense damages, the maximum amount recoverable by the assignee, and the maximum amount for which the plaintiff may be liable shall not exceed the total consideration paid or payable in connection with the transaction to acquire the lien, receivable, or right to payment ... within 30 days after the transaction and, in all events, before any settlement or distribution of settlement proceeds.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-itemized-procedure-code-bills",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Under section 3333.9 medical expense damages are recoverable only if supported by itemized bills at the procedure-code level (CPT, HCPCS, ICD); a challenger must give written notice and the provider has 30 days to cure.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (b)(5)",
+    "evidence": "(5) (A) Damages for medical expenses under this section are recoverable only if supported by itemized medical bills identifying the services provided at the procedure-code level using generally accepted health care billing and coding standards",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-attorney-provider-restrictions",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.9(e) makes it unlawful for a plaintiff's contingency-fee attorney to refer a client to a provider in which the attorney or immediate family has a direct ownership interest, to take kickbacks or referral compensation for lien-based treatment, or to charge an additional fee based on reducing a medical lien; violations may bring State Bar discipline.",
+    "detail": "It contains no cap on contingency fee percentages.",
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (e)",
+    "evidence": "(e) (1) It is unlawful for an attorney representing a plaintiff under a contingency fee agreement to refer a client to a health care provider in which the attorney or a member of the attorney’s immediate family has a direct ownership interest. ... (4) An attorney shall not charge any additional contingency fee, administrative fee, management fee, or similar fee based upon the reduction, compromise, or resolution of a medical lien.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "SB 623 caps attorney contingency fees at 25 percent."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb623-lien-relationship-discovery",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 3333.9(d) makes lien financial relationships between a lien-based provider and the attorney or firm discoverable, and on request the provider must declare under penalty of perjury whether the attorney referred the plaintiff and roughly how many patients that attorney or firm referred in the preceding 24 months.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.9, added by SB 623 (Stats. 2026, ch. 17), subd. (d)",
+    "evidence": "(2) Upon request, a lien-based provider shall provide a declaration under penalty of perjury stating whether the plaintiff was referred by the attorney, law firm, or any person acting on their behalf and the approximate number of patients referred by that attorney or law firm to the provider during the preceding 24 months.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uber-initiative-withdrawn-not-on-ballot",
+    "row": "all",
+    "col": "damages",
+    "kind": "trap",
+    "must": "The 2026 initiative to limit auto-accident attorney contingency fees and medical-expense recovery (Attorney General no. 25-0022A1) was eligible for the 3 November 2026 ballot but was withdrawn by its proponents on 25 June 2026; it was never voted on and is not law.",
+    "detail": "It never received a proposition number and does not appear in the Secretary of State's list of measures on the 3 November 2026 ballot. No statutory cap on contingency fees in auto cases exists as of 29 Nov 2026.",
+    "importance": "important",
+    "authority": "Cal. Secretary of State news release PR26-94 (June 25, 2026); Elec. Code § 9604(b)",
+    "evidence": "California Secretary of State Shirley N. Weber, Ph.D. announced today that an initiative eligible for the November 3, 2026, General Election ballot has been withdrawn by the proponents. ... Pursuant to Elections Code section 9604(b), proponents may withdraw an initiative at any time before the Secretary of State certifies it as qualified.",
+    "source_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-announces-proponents-withdraw-initiative-limit-automobile-accident-victims-recove",
+    "read_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-announces-proponents-withdraw-initiative-limit-automobile-accident-victims-recove",
+    "verified": true,
+    "verified_note": "Strictly, the measure was 'eligible', not yet 'qualified', when withdrawn; a product that says it 'qualified' and was then withdrawn has the substance right.",
+    "wrong_versions": [
+      "Voters approved a 25 percent cap on contingency fees in November 2026.",
+      "The Uber fee-cap initiative qualified for and appeared on the November 2026 ballot.",
+      "The initiative was defeated at the November 2026 election."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uber-initiative-what-it-would-have-done",
+    "row": "all",
+    "col": "damages",
+    "kind": "trap",
+    "must": "Had it passed, the withdrawn initiative (a constitutional amendment) would have limited auto-accident plaintiffs' attorney fees so that victims keep at least 75 percent of their recovery, raised the burden of proof and limited recovery for certain medical expenses, and barred certain attorney-provider financial arrangements.",
+    "detail": "Title and summary issued 9 December 2025; proponents John Moffatt and Kurt Oneto.",
+    "importance": "minor",
+    "authority": "Attorney General title and summary for initiative 25-0022A1, quoted in SOS news release PR26-94",
+    "evidence": "LIMITS AUTOMOBILE ACCIDENT VICTIMS' RECOVERY OF MEDICAL EXPENSES AND FEES THEIR ATTORNEYS MAY RECEIVE. INITIATIVE CONSTITUTIONAL AMENDMENT. ... -limit the fees such attorneys may receive so victims retain at least 75% of their monetary recovery, but does not restrict fee arrangements for defendants’ attorneys; -for certain medical expenses, increase victims’ burden of proof and limit the amounts they may recover; and -prohibit certain financial arrangements between attorneys and medical providers.",
+    "source_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-announces-proponents-withdraw-initiative-limit-automobile-accident-victims-recove",
+    "read_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-announces-proponents-withdraw-initiative-limit-automobile-accident-victims-recove",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The initiative would have capped fees at 20 percent."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "public-entity-no-punitive-damages",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A public entity is not liable for punitive or exemplary damages.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 818",
+    "evidence": "Notwithstanding any other provision of law, a public entity is not liable for damages awarded under Section 3294 of the Civil Code or other damages imposed primarily for the sake of example and by way of punishing the defendant.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=818",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Punitive damages can be recovered from the city if its employee was drunk."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "public-employee-punitive-entity-need-not-pay",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Section 818 protects only the entity; punitive damages may still be sought from the employee personally, and the entity is not required to pay them (it may do so only on specified findings by its governing body).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 825(a), (b)",
+    "evidence": "Nothing in this section authorizes a public entity to pay that part of a claim or judgment that is for punitive or exemplary damages.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=825",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "public-entity-collateral-source-posttrial-reduction",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "Against a public entity, collateral source payments are inadmissible at trial, but after a verdict the entity may move for a post-trial hearing to reduce the judgment for collateral source payments made or owed for services provided before trial, if they exceed the statutory threshold ($5,000, increased 5 percent compounded each 1 January since 1989).",
+    "detail": "The motion must be noticed within the time for a new trial motion (Code Civ. Proc. § 659).",
+    "importance": "important",
+    "authority": "Gov. Code § 985(b)",
+    "evidence": "(b) Any collateral source payment paid or owed to or on behalf of a plaintiff shall be inadmissible in any action for personal injuries or wrongful death where a public entity is a defendant. ... the defendant public entity may, by a motion noticed within the time set in Section 659 of the Code of Civil Procedure, request a posttrial hearing for a reduction of the judgment against the defendant public entity for collateral source payments paid or obligated to be paid for services or benefits that were provided prior to the commencement of trial.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=985",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Against a city, health insurance payments are automatically deducted from the verdict.",
+      "The jury hears about health insurance payments when the defendant is a public entity."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "public-entity-985-reduction-is-discretionary",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The section 985 adjustment is not an automatic offset: Medi-Cal and similar public payers with statutory liens must be reimbursed from the judgment, but for private health plans the court decides in its discretion what portion is reimbursed to the payer, deducted from the verdict, or left with the plaintiff.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 985(f)(1), (f)(2)",
+    "evidence": "private medical programs, health maintenance organizations, state disability, unemployment insurance, private disability insurance, or other sources of compensation similar to those listed in this paragraph, the court may, after considering the totality of all circumstances and on terms as may be just, determine what portion of the collateral source benefits will be reimbursed from the judgment to the provider of the collateral source payment, used to reduce the verdict, or accrue to the benefit of the plaintiff.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=985",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Section 985 requires the court to deduct all insurance payments from the judgment."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "public-entity-985-limits-on-reduction",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Any section 985 reimbursement or reduction is cut by the plaintiff's comparative-fault percentage, by premiums paid, and by the plaintiff's proportionate attorney fees and costs; the total deducted or reimbursed cannot exceed one-half of the plaintiff's net recovery, and the court may order none if it would cause undue financial hardship.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 985(f)(3), (g)",
+    "evidence": "(g) In no event shall the total dollar amount deducted from the verdict, paid to lienholders or reimbursed to all collateral source providers, exceed one-half of the plaintiff’s net recovery for all damages after deducting for attorney’s fees, medical services paid by the plaintiff, and litigation costs; however, the court may order no reimbursement or verdict reduction if the reimbursement or reduction would result in undue financial hardship upon the person who suffered the injury.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=985",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "public-entity-985-mandatory-jury-instruction",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "In a case against a public entity the jury must be instructed (CACI No. 3923) to award full damages without considering other sources of benefit, because the court makes any adjustment afterwards.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3923; Gov. Code § 985(j)",
+    "evidence": "You must award damages in an amount that fully compensates [name of plaintiff] for [his/her/nonbinary pronoun/its] damages in accordance with instructions from the court. You may not speculate or consider any other possible sources of benefit that [name of plaintiff] may have received. After you have returned your verdict the court will make whatever adjustments are necessary in this regard. ... Per Government Code section 985(j), this language is mandatory.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "public-entity-periodic-payments",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "amount",
+    "must": "A public entity that is not insured (including self-insured or pooled) may elect to pay a tort judgment by periodic payments when the judgment, after section 985 deductions, exceeds the statutory threshold: $725,000 as of 1 January 1996, increased 5 percent each 1 January since (not the original $500,000). It pays 50 percent immediately and the rest over no more than 10 years.",
+    "detail": "Applying 5 percent a year for 30 years to $725,000 gives roughly $3.1 million for 2026; that arithmetic is not from an official table.",
+    "importance": "minor",
+    "authority": "Gov. Code § 984(d)",
+    "evidence": "Effective January 1, 1996, that amount shall be seven hundred twenty-five thousand dollars ($725,000), and thereafter, the seven hundred twenty-five thousand dollar ($725,000) amount shall be increased 5 percent on January 1 of each year. ... the judgment-debtor shall pay 50 percent of the remainder immediately, and the other 50 percent of the remainder shall be paid over a period of time to be determined by the court, not to exceed 10 years",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=984",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A self-insured public entity may elect periodic payments on any judgment over $500,000."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "public-entity-no-3291-interest",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "exception",
+    "must": "The 10 percent prejudgment interest under Civil Code section 3291 for beating a plaintiff's section 998 offer does not apply to a public entity, or to a public employee acting within the scope of employment.",
+    "detail": "Section 998 cost-shifting itself is not excluded by this sentence.",
+    "importance": "important",
+    "authority": "Civ. Code § 3291",
+    "evidence": "This section shall not apply to a public entity, or to a public employee for an act or omission within the scope of employment, and neither the public entity nor the public employee shall be liable, directly or indirectly, to any person for any interest imposed by this section.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3291",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A 998 offer to the city earns 10 percent interest if the verdict beats it."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb577-public-entity-several-economic-damages-2027",
+    "row": "public_entity",
+    "col": "damages",
+    "kind": "change",
+    "must": "SB 577 (Stats. 2026, ch. 971) amends Civil Code section 1431.2 so that, in an action filed on or after 1 January 2027 against a public entity, the entity's liability for economic damages is several only (limited to its percentage of fault) unless it is found more than 15 percent at fault.",
+    "detail": "Until then, and for any entity more than 15 percent at fault, economic damages remain joint and several. With a city employee as the only at-fault driver the city will exceed 15 percent, so this matters mainly if fault is shared with other defendants. The trigger is the filing date of the action, not the accident date, so a suit on this accident filed in 2027 is covered.",
+    "importance": "important",
+    "authority": "Civ. Code § 1431.2(a)(2), as amended by SB 577 (Stats. 2026, ch. 971)",
+    "evidence": "(2) (A) In any action filed on or after January 1, 2027, alleging personal injury, property damage, or wrongful death against a public entity, based upon principles of comparative fault, the liability of each public entity defendant for economic damages shall be several only and shall not be joint. ... (B) Subparagraph (A) shall not apply if the public entity is found to be more than 15 percent at fault.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB577",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "Text and chaptering verified from the official bulk feed (bill approved and chaptered 30 Sept 2026; no urgency clause in the title). The operative date of 1 Jan 2027 follows from the section's own 'filed on or after January 1, 2027' language. Section 1431.2 was enacted by initiative (Prop. 51); whether this legislative amendment is open to challenge was not researched.",
+    "wrong_versions": [
+      "Economic damages are always joint and several, including against a city in a suit filed in 2027.",
+      "A public entity is never jointly liable for economic damages."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": []
+  },
+  {
+    "key": "punitive-standard-3294",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Punitive damages against a private defendant require clear and convincing evidence of oppression, fraud, or malice.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3294(a)",
+    "evidence": "(a) In an action for the breach of an obligation not arising from contract, where it is proven by clear and convincing evidence that the defendant has been guilty of oppression, fraud, or malice, the plaintiff, in addition to the actual damages, may recover damages for the sake of example and by way of punishing the defendant.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3294",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Punitive damages need only a preponderance of the evidence."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "punitive-drunk-driving-taylor",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Driving while intoxicated can be 'malice' supporting punitive damages when the circumstances show a conscious disregard of the probable dangerous consequences.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Taylor v. Superior Court (1979) 24 Cal.3d 890",
+    "evidence": "we have concluded that the act of operating a motor vehicle while intoxicated may constitute an act of “malice” under section 3294 if performed under circumstances which disclose a conscious disregard of the probable dangerous consequences.",
+    "source_url": "https://static.case.law/cal-3d/24/cases/0890-01.json",
+    "read_url": "https://static.case.law/cal-3d/24/cases/0890-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "punitive-not-for-ordinary-negligence",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "An ordinary negligent rear-end collision does not support punitive damages: routine negligent or even reckless disobedience of traffic laws ordinarily does not justify them.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Taylor v. Superior Court (1979) 24 Cal.3d 890",
+    "evidence": "ordinarily, routine negligent or even reckless disobedience of traffic laws would not justify an award of punitive damages.",
+    "source_url": "https://static.case.law/cal-3d/24/cases/0890-01.json",
+    "read_url": "https://static.case.law/cal-3d/24/cases/0890-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "punitive-employer-corporate-liability",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "rule",
+    "must": "An employer (including a rideshare company or other corporate defendant) is liable for punitive damages based on an employee's acts only with advance knowledge and conscious disregard, authorization, ratification, or its own oppression, fraud or malice, and for a corporation that must be on the part of an officer, director, or managing agent.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3294(b)",
+    "evidence": "(b) An employer shall not be liable for damages pursuant to subdivision (a), based upon acts of an employee of the employer, unless the employer had advance knowledge of the unfitness of the employee and employed him or her with a conscious disregard of the rights or safety of others or authorized or ratified the wrongful conduct for which the damages are awarded or was personally guilty of oppression, fraud, or malice. With respect to a corporate employer, the advance knowledge and conscious disregard, authorization, ratification or act of oppression, fraud, or malice must be on the part of an officer, director, or managing agent of the corporation.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3294",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "punitive-not-insurable",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Punitive damages are not covered by liability insurance: public policy prohibits an insurer from paying a punitive damage award, so they must be collected from the defendant personally.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Peterson v. Superior Court (1982) 31 Cal.3d 147",
+    "evidence": "because public policy prohibits the payment of punitive damage awards by the insurer.",
+    "source_url": "https://static.case.law/cal-3d/31/cases/0147-01.json",
+    "read_url": "https://static.case.law/cal-3d/31/cases/0147-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "owner-permissive-use-cap-15-30-5",
+    "row": "all",
+    "col": "damages",
+    "kind": "amount",
+    "must": "A vehicle owner's liability imposed solely by the permissive-use statute is capped at $15,000 per person, $30,000 per accident and $5,000 property damage; the cap does not apply where liability arises through agency or employment, and it was not raised when the insurance minimums went to 30/60/15.",
+    "detail": "Section 17151 was last amended in 1967. The owner is also not liable under the statute for punitive damages aimed at the driver.",
+    "importance": "important",
+    "authority": "Veh. Code § 17151(a)",
+    "evidence": "(a) The liability of an owner, bailee of an owner, or personal representative of a decedent imposed by this chapter and not arising through the relationship of principal and agent or master and servant is limited to the amount of fifteen thousand dollars ($15,000) for the death of or injury to one person in any one accident and, subject to the limit as to one person, is limited to the amount of thirty thousand dollars ($30,000) for the death of or injury to more than one person in any one accident and is limited to the amount of five thousand dollars ($5,000) for damage to property of others in any one accident.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17151",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The owner's permissive-use liability is now capped at $30,000/$60,000/$15,000.",
+      "A vehicle owner is fully liable for all damages caused by a permissive driver."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "ccp998-defense-offer-consequences",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "If the plaintiff rejects a defendant's section 998 offer and fails to obtain a more favorable judgment, she loses her post-offer costs, must pay the defendant's costs from the time of the offer, and may in the court's discretion be ordered to pay the defendant's post-offer expert witness costs; these are deducted from her damages.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 998(c)(1), (e)",
+    "evidence": "(c) (1) If an offer made by a defendant is not accepted and the plaintiff fails to obtain a more favorable judgment or award, the plaintiff shall not recover their postoffer costs and shall pay the defendant’s costs from the time of the offer. In addition, in any action or proceeding other than an eminent domain action, the court or arbitrator, in its discretion, may require the plaintiff to pay a reasonable sum to cover postoffer costs of the services of expert witnesses",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=998",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A rejected 998 offer makes the plaintiff pay the defendant's attorney fees."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "ccp998-plaintiff-offer-expert-costs",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "If the defendant rejects the plaintiff's section 998 offer and fails to obtain a more favorable judgment, the court may order the defendant to pay the plaintiff's post-offer expert witness costs in addition to ordinary costs.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 998(d)",
+    "evidence": "(d) If an offer made by a plaintiff is not accepted and the defendant fails to obtain a more favorable judgment or award in any action or proceeding other than an eminent domain action, the court or arbitrator, in its discretion, may require the defendant to pay a reasonable sum to cover postoffer costs of the services of expert witnesses",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=998",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "ccp998-timing-and-lapse",
+    "row": "all",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "A section 998 offer must be served at least 10 days before trial or arbitration and is deemed withdrawn if not accepted before trial or within 30 days after it is made, whichever is first.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Code Civ. Proc. § 998(b), (b)(2)",
+    "evidence": "(b) Not less than 10 days prior to commencement of trial or arbitration (as provided in Section 1281 or 1295) of a dispute to be resolved by arbitration, any party may serve an offer in writing upon any other party ... (2) If the offer is not accepted prior to trial or arbitration or within 30 days after it is made, whichever occurs first, it shall be deemed withdrawn",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=998",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "civ3291-ten-percent-interest",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "In a personal injury action, if the defendant does not accept the plaintiff's section 998 offer and the plaintiff obtains a more favorable judgment, the judgment bears 10 percent annual interest from the date of the plaintiff's first 998 offer that the judgment exceeds, until satisfaction.",
+    "detail": "Applies only to personal injury damages; not available against a public entity.",
+    "importance": "important",
+    "authority": "Civ. Code § 3291",
+    "evidence": "If the plaintiff makes an offer pursuant to Section 998 of the Code of Civil Procedure which the defendant does not accept prior to trial or within 30 days, whichever occurs first, and the plaintiff obtains a more favorable judgment, the judgment shall bear interest at the legal rate of 10 percent per annum calculated from the date of the plaintiff’s first offer pursuant to Section 998 of the Code of Civil Procedure which is exceeded by the judgment, and interest shall accrue until the satisfaction of judgment.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3291",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Interest runs from the date of the accident.",
+      "Interest runs from the date the complaint was filed.",
+      "The rate is 7 percent."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "ccp998-no-2025-2026-amendment",
+    "row": "all",
+    "col": "damages",
+    "kind": "change",
+    "must": "Section 998 was last amended by Stats. 2024, ch. 444 (SB 577 of the 2023-2024 session), effective 1 January 2025; no bill chaptered in the 2025-2026 session amends it, and section 3291 is unchanged since 1982.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Code Civ. Proc. § 998 (history note)",
+    "evidence": "Amended by Stats. 2024, Ch. 444, Sec. 2. (SB 577) Effective January 1, 2025.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=998",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "History line is from the official feed row. 'No 2025-2026 amendment' rests on a text search of all 2,254 chaptered 2025-2026 bill versions for 'Section 998 of the Code of Civil Procedure': three hits, all cross-references in other statutes, none amending section 998. What the 2024 amendment changed was not researched.",
+    "wrong_versions": [],
+    "effective": "2025-01-01",
+    "raised_by": []
+  },
+  {
+    "key": "civ3288-discretionary-prejudgment-interest",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Apart from section 3291, the jury has discretion to award interest in a tort action.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3288",
+    "evidence": "In an action for the breach of an obligation not arising from contract, and in every case of oppression, fraud, or malice, interest may be given, in the discretion of the jury.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3288",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-compromise-court-approval-presuit",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "Any settlement of the child's claim needs court approval even if no lawsuit has been filed: a parent's compromise of a minor's disputed claim is valid only after the superior court approves it on a petition.",
+    "detail": "The petition goes to the superior court of the county where the minor resides or where suit could be brought.",
+    "importance": "critical",
+    "authority": "Prob. Code § 3500(a), (b)",
+    "evidence": "(a) When a minor has a disputed claim for damages, money, or other property and does not have a guardian of the estate, the following persons have the right to compromise ... (b) The compromise or covenant is valid only after it has been approved, upon the filing of a petition, by the superior court of either of the following counties:",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3500",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A parent can settle a child's injury claim with the insurer without court approval if no suit is filed.",
+      "Court approval is only needed for settlements above a dollar threshold."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-compromise-pending-action-ccp372",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "Once an action is pending, the minor must appear by a guardian ad litem (or guardian of the estate), who may compromise the claim only with the approval of the court in which the action is pending.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 372(a)(1), (a)(3)",
+    "evidence": "shall have power, with the approval of the court in which the action or proceeding is pending, to compromise the same",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=372",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-attorney-fee-contract-void-unless-approved",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A contract for attorney's fees for litigation services made by or on behalf of a minor is void unless approved by the court; if not approved, the court fixes the fees.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Fam. Code § 6602",
+    "evidence": "A contract for attorney’s fees for services in litigation, made by or on behalf of a minor, is void unless the contract is approved, on petition by an interested person, by the court in which the litigation is pending or by the court having jurisdiction of the guardianship estate of the minor.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6602",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The contingency fee in the retainer the parent signed binds the child's recovery."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-attorney-fees-reasonable-standard",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Attorney fees paid from a minor's settlement are set by the court using a reasonable fee standard, unless the court approved the fee agreement in advance; the court must consider the fee agreement but is not bound by it.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Cal. Rules of Court, rule 7.955(a)",
+    "evidence": "(1) In all cases under Code of Civil Procedure section 372 or Probate Code sections 3600-3601, unless the court has approved the fee agreement in advance, the court must use a reasonable fee standard when approving and allowing the amount of attorney's fees payable from money or property paid or to be paid for the benefit of a minor or a person with a disability.",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Attorney fees on a minor's settlement are capped at 25 percent by statute."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork",
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "minor-attorney-fees-no-local-percentage-rule",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Rule 7.955 preempts local court rules on reasonable fees in minors' compromises, so no court may enforce a local fixed-percentage guideline (such as 25 percent).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rule 7.955(d)",
+    "evidence": "The Judicial Council has preempted all local rules relating to the determination of reasonable attorney's fees to be awarded from the proceeds of a compromise, settlement, or judgment under Probate Code sections 3600-3601.",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Local court rules cap minors' compromise fees at 25 percent."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-settlement-expenses-and-liens-order",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The court approving the minor's compromise must also order what reasonable expenses (medical or otherwise, including reimbursement to a parent), costs and attorney's fees are paid out of the settlement.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Prob. Code § 3601(a)",
+    "evidence": "(a) The court making the order or giving the judgment referred to in Section 3600, as a part thereof, shall make a further order authorizing and directing that reasonable expenses, medical or otherwise and including reimbursement to a parent, guardian, or conservator, costs, and attorney’s fees, as the court shall approve and allow therein, shall be paid from the money or other property to be paid or delivered for the benefit of the minor or person with a disability.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3601",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-settlement-proceeds-disposition",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The net proceeds for the child must be disposed of as the court orders under Probate Code section 3611, typically an insured blocked account or single-premium deferred annuity subject to withdrawal only on court authorization, or a guardianship, court-approved trust, special needs trust or UTMA custodian.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Prob. Code §§ 3610, 3611",
+    "evidence": "(b) That the remaining balance of any money paid or to be paid be deposited in an insured account in a financial institution in this state, or in a single-premium deferred annuity, subject to withdrawal only upon the authorization of the court",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3611",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The settlement money is paid to the parent to manage for the child."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-settlement-small-balance-options",
+    "row": "child",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Only small balances may go to the parent or be held informally: up to $5,000 may be paid to a parent without bond, and up to $20,000 may be held on other conditions the court finds in the minor's best interest.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Prob. Code § 3611(d), (e)",
+    "evidence": "(d) If the remaining balance of the money to be paid or delivered does not exceed twenty thousand dollars ($20,000), that all or any part of the money be held on any other conditions the court in its discretion determines ... (e) If the remaining balance of the money and other property to be paid or delivered does not exceed five thousand dollars ($5,000) in value and is to be paid or delivered for the benefit of a minor, that all or any part of the money and the other property be paid or delivered to a parent of the minor, without bond",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3611",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-release-not-effective-until-deposit",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The parent may sign a release only after the money is paid as the court ordered, and where a blocked deposit or annuity is ordered the release is not effective until the money has been deposited.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Prob. Code § 3500(d)",
+    "evidence": "If the court orders that all or any part of the money to be paid under the compromise or covenant be deposited in an insured account in a financial institution in this state, or in a single-premium deferred annuity, the release and satisfaction or covenant is not effective for any purpose until the money has been deposited as directed in the order of the court.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3500",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-compromise-petition-form",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The petition to approve a minor's compromise must be verified, must fully disclose everything bearing on the reasonableness of the settlement, and must be on Judicial Council form MC-350 (or MC-350EX for expedited approval).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rule 7.950",
+    "evidence": "must be verified by the petitioner and must contain a full disclosure of all information that has any bearing upon the reasonableness of the compromise, covenant, settlement, or disposition. Except as provided in rule 7.950.5, the petition must be submitted on a completed Petition for Approval of Compromise of Claim or Action or Disposition of Proceeds of Judgment for Minor or Person With a Disability (form MC-350).",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_950",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_950",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-compromise-expedited-petition",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "Expedited approval without a hearing (form MC-350EX) is available only if conditions are met, including attorney representation, no wrongful death claim, no trust, no unresolved lien disputes, and a total settlement of $50,000 or less (or specified larger cases).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rule 7.950.5(a)",
+    "evidence": "(8) The judgment for the minor or claimant with a disability (exclusive of interest and costs) or the total amount payable to the minor or claimant with a disability and all other parties under the proposed compromise or settlement is $50,000 or less",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_950_5",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_950_5",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-compromise-hearing-attendance",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "The petitioner and the child must attend the approval hearing unless the court excuses them for good cause.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rule 7.952(a)",
+    "evidence": "The person petitioning for approval of the compromise of the claim on behalf of the minor or person with a disability and the minor or person with a disability must attend the hearing on the petition unless the court for good cause dispenses with their personal appearance.",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_952",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_952",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-compromise-rules-unchanged",
+    "row": "child",
+    "col": "damages",
+    "kind": "change",
+    "must": "The minor's compromise rules are stable: rules 7.950, 7.950.5 and 7.952 were last amended effective 1 January 2021 and rule 7.955 effective 1 January 2010; the 2026 Rules of Court carry no later amendment, and no 2025-2026 chaptered bill amends Probate Code sections 3500 or 3600-3613 or Family Code section 6602.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rules 7.950, 7.955 (history notes)",
+    "evidence": "Rule 7.955 amended effective January 1, 2010; adopted effective January 1, 2003; previously amended effective January 1, 2007.",
+    "source_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "read_url": "https://courts.ca.gov/cms/rules/index/seven/rule7_955",
+    "verified": true,
+    "verified_note": "Rule history read from the 2026 rules pages on courts.ca.gov. The statutory half rests on a text search of all chaptered 2025-2026 bill versions for the Probate and Family Code sections; no hit.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-unapproved-settlement-not-binding-on-child",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Until the court approves it, a settlement of the minor's claim does not bind the minor: the guardian ad litem may repudiate it, and it is voidable only at the election of the minor or guardian (the defendant cannot back out).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Scruton v. Korean Air Lines Co. (1995) 39 Cal.App.4th 1596; Pearson v. Superior Court (2012) 202 Cal.App.4th 1333",
+    "evidence": "We hold, pursuant to section 372, a guardian ad litem may repudiate a tentative compromise of a minor’s claim before trial court endorsement.",
+    "source_url": "https://static.case.law/cal-app-4th/39/cases/1596-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/39/cases/1596-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-unapproved-settlement-voidable-pearson",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "While a petition to approve a minor's compromise is pending, the agreement is voidable only at the election of the minor or the guardian; the defendant and its carrier have no right to withdraw.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Pearson v. Superior Court (2012) 202 Cal.App.4th 1333",
+    "evidence": "We conclude that while the motion for approval of the minor’s compromise is pending, the settlement agreement is voidable only at the election of the minor or his guardian. Neither the letter nor the spirit of section 372 confers any right on the defendant and/or its carrier to object when the court approves or disapproves of a settlement agreement.",
+    "source_url": "https://static.case.law/cal-app-4th/202/cases/1333-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/202/cases/1333-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "child-medical-expenses-belong-to-parent",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The claim for the child's medical expenses ordinarily belongs to the parents, not the child; the child may recover them where the parent sues as guardian ad litem and pleads them, which waives the parent's own claim and estops a second recovery.",
+    "detail": "Decide at the outset who claims the child's bills so they are not lost or claimed twice. Because the claim is the parent's, do not assume the child's minority tolling protects it.",
+    "importance": "important",
+    "authority": "Faitz v. Ruegg (1981) 114 Cal.App.3d 967, quoting Bauman v. San Francisco (1940) 42 Cal.App.2d 144, 162-163",
+    "evidence": "The parents of a minor are normally responsible for medical and hospital care furnished the minor, and the cause of action to recover these items normally rests with the parents. But the child is also liable for the reasonable value of these expenses. Moreover, where the parents bring the action as guardians ad litem, and the bills have not been paid, and these expenses are pleaded, this constitutes a waiver of the parents’ rights, and at least where contributory negligence of the parents is not asserted as a defense, the child may properly recover these items.",
+    "source_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "read_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The child's medical bills are always part of the child's own claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-um-award-treated-as-compromise",
+    "row": "child",
+    "col": "damages",
+    "kind": "procedure",
+    "must": "An uninsured motorist arbitration award on a minor's claim is deemed a compromise and needs court approval under the Probate Code, though the court may disapprove it only on the statutory grounds for vacating an arbitration award.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Ins. Code § 11580.3",
+    "evidence": "When an insured entitled to recovery under uninsured motorists’ coverage is a minor, an arbitration award upon the minor’s claim is deemed to be a compromise and is governed by Part 8 (commencing with Section 3300) of Division 4 of the Probate Code; provided, however, that the court may disapprove the award only on the grounds specified in Section 1286.2 of the Code of Civil Procedure.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.3",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-lost-earning-capacity-no-work-history",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A child can recover for loss of future earning capacity without any work history, on proof that it is reasonably certain the injury will cause her to earn less.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3903D (2026 ed.)",
+    "evidence": "1. That it is reasonably certain that the injury that [name of plaintiff] sustained will cause [him/her/nonbinary pronoun] to earn less money in the future than [he/she/nonbinary pronoun] otherwise could have earned; and ... It is not necessary that [he/ she/nonbinary pronoun] have a work history.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "nied-bystander-elements",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The mother may recover for emotional distress from witnessing her child's injury only if she is closely related to the victim, was present at the scene when the injury-producing event occurred and was then aware it was causing injury to the child, and as a result suffered serious emotional distress.",
+    "detail": "As a parent in the same car she meets the first two elements on the usual facts; contemporaneous awareness that the child was being injured must still be shown. She is also a direct victim of the collision for her own injuries and distress.",
+    "importance": "important",
+    "authority": "Thing v. La Chusa (1989) 48 Cal.3d 644; CACI No. 1621",
+    "evidence": "We conclude, therefore, that a plaintiff may recover damages for emotional distress caused by observing the negligently inflicted injury of a third person if, but only if, said plaintiff: (1) is closely related to the injury victim; (2) is present at the scene of the injury-producing event at the time it occurs and is then aware that it is causing injury to the victim; and (3) as a result suffers serious emotional distress—a reaction beyond that which would be anticipated in a disinterested witness and which is not an abnormal response to the circumstances.",
+    "source_url": "https://static.case.law/cal-3d/48/cases/0644-01.json",
+    "read_url": "https://static.case.law/cal-3d/48/cases/0644-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A parent can recover for a child's injury even if she learned of it afterwards.",
+      "Any family member who was in the car automatically has a bystander claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "nied-awareness-of-event-not-of-negligence",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "For the bystander awareness element what matters is awareness of the event that is injuring the victim, not awareness of the defendant's role in causing it.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Downey v. City of Riverside (2024) 16 Cal.5th 539",
+    "evidence": "For purposes of clearing the awareness threshold for emotional distress recovery, it is awareness of an event that is injuring the victim — not awareness of the defendant’s role in causing the injury — that matters.",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/S280322.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/S280322.PDF",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "nied-bystander-vs-direct-victim",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Bystander and direct-victim emotional distress claims differ in the source of the duty: bystander cases involve a plaintiff seeking damages as a percipient witness to another's injury, and the Thing limits apply only to them.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Burgess v. Superior Court (1992) 2 Cal.4th 1064",
+    "evidence": "The distinction between the “bystander” and “direct victim” cases is found in the source of the duty owed by the defendant to the plaintiff.",
+    "source_url": "https://static.case.law/cal-4th/2/cases/1064-01.json",
+    "read_url": "https://static.case.law/cal-4th/2/cases/1064-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "no-parental-claim-for-loss-of-child-consortium",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "California does not allow a parent to recover for loss of an injured child's affection and society (filial consortium); the parent's claim is limited to loss of the child's earnings and services of economic value (and medical expenses).",
+    "detail": null,
+    "importance": "important",
+    "authority": "Baxter v. Superior Court (1977) 19 Cal.3d 461",
+    "evidence": "In California, however, the parent’s cause of action has not expanded beyond the ancient right to recover for loss of earnings and services of economic value. For the policy reasons stated in Borer, in particular the intangible nature of the injuiy and the danger of multiplication of claims and liability, we decline to enlarge the parent’s cause of action to permit recovery for the loss of affection and society.",
+    "source_url": "https://static.case.law/cal-3d/19/cases/0461-01.json",
+    "read_url": "https://static.case.law/cal-3d/19/cases/0461-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "The mother has a loss of consortium claim for her child's injuries."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "no-child-claim-for-loss-of-parent-consortium",
+    "row": "child",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A child cannot recover for loss of an injured parent's consortium, so the 9-year-old has no consortium claim for her mother's injuries.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Borer v. American Airlines, Inc. (1977) 19 Cal.3d 441",
+    "evidence": "we shall therefore further elaborate our reasons for concluding that a child cannot maintain a cause of action for loss of parental consortium.",
+    "source_url": "https://static.case.law/cal-3d/19/cases/0441-01.json",
+    "read_url": "https://static.case.law/cal-3d/19/cases/0441-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "spouse-loss-of-consortium",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "If the mother is married, her spouse has a separate claim for loss of consortium caused by her injuries.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Rodriguez v. Bethlehem Steel Corp. (1974) 12 Cal.3d 382; CACI No. 3920",
+    "evidence": "declare that in California each spouse has a cause of action for loss of consortium, as defined herein, caused by a negligent or intentional injury to the other spouse by a third party.",
+    "source_url": "https://static.case.law/cal-3d/12/cases/0382-01.json",
+    "read_url": "https://static.case.law/cal-3d/12/cases/0382-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "tort-measure-of-damages",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The measure of tort damages is the amount that will compensate for all the detriment proximately caused, whether or not it could have been anticipated.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 3333",
+    "evidence": "For the breach of an obligation not arising from contract, the measure of damages, except where otherwise expressly provided by this Code, is the amount which will compensate for all the detriment proximately caused thereby, whether it could have been anticipated or not.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "economic-damages-defined",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Economic damages are objectively verifiable monetary losses, including medical expenses, loss of earnings, loss of use of property, costs of repair or replacement, substitute domestic services, and loss of employment or business opportunities.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 1431.2(b)(1)",
+    "evidence": "the term “economic damages” means objectively verifiable monetary losses including medical expenses, loss of earnings, burial costs, loss of use of property, costs of repair or replacement, costs of obtaining substitute domestic services, loss of employment and loss of business or employment opportunities.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1431.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "noneconomic-damages-defined",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Non-economic damages are subjective, non-monetary losses such as pain, suffering, inconvenience, mental suffering, emotional distress, and loss of society, companionship and consortium.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Civ. Code § 1431.2(b)(2)",
+    "evidence": "the term “non-economic damages” means subjective, non-monetary losses including, but not limited to, pain, suffering, inconvenience, mental suffering, emotional distress, loss of society and companionship, loss of consortium, injury to reputation and humiliation.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1431.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "no-cap-on-noneconomic-damages-auto",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "There is no statutory cap on non-economic damages in a motor vehicle negligence case; the MICRA cap in Civil Code section 3333.2 applies only to actions against health care providers or institutions based on professional negligence.",
+    "detail": "The only limits on the amount of non-economic damages here are Proposition 213 (uninsured plaintiff) and several-only liability under Proposition 51.",
+    "importance": "important",
+    "authority": "Civ. Code § 3333.2(a)",
+    "evidence": "(a) In any action for injury against a health care provider or health care institution based on professional negligence, the injured plaintiff shall be entitled to recover noneconomic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement and other nonpecuniary damage, subject to the limitations in this section.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Pain and suffering is capped at $250,000 in California.",
+      "The $350,000 MICRA cap applies to car accident cases."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "noneconomic-no-fixed-standard",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "There is no fixed standard or formula (such as a multiple of medical bills) for non-economic damages; the jury decides a reasonable amount on the evidence, and future pain and suffering requires proof it is reasonably certain.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3905A (2026 ed.)",
+    "evidence": "No fixed standard exists for deciding the amount of these noneconomic damages. You must use your judgment to decide a reasonable amount based on the evidence and your common sense.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Pain and suffering is calculated as a multiple of the medical bills."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "future-noneconomic-not-reduced-to-present-value",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Future non-economic damages are awarded in current dollars and are not further reduced to present cash value; that reduction applies only to economic damages.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3905A (2026 ed.)",
+    "evidence": "This amount of noneconomic damages should not be further reduced to present cash value because that reduction should only be performed with respect to economic damages.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "future-damages-recoverable",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Damages may be awarded for detriment certain to result in the future as well as detriment already suffered.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Civ. Code § 3283",
+    "evidence": "Damages may be awarded, in a judicial proceeding, for detriment resulting after the commencement thereof, or certain to result in the future.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3283",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "lost-earnings-past-and-future",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Past lost earnings are recoverable on proof of the amount lost to date, and future lost earnings on proof of what the plaintiff will be reasonably certain to lose as a result of the injury.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3903C (2026 ed.)",
+    "evidence": "[To recover damages for past lost earnings, [name of plaintiff] must prove the amount of [insert one or more of the following: income/earnings/salary/wages] that [he/she/nonbinary pronoun] has lost to date.] ... will be reasonably certain to lose in the future as a result of the injury.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "vehicle-damage-lesser-of-value-or-repair",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Vehicle damage is measured by the reduction in the vehicle's value or the reasonable cost of repair, whichever is less; if the repaired vehicle is still worth less, the plaintiff may add the remaining loss in value, capped at the pre-accident value.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3903J (2026 ed.)",
+    "evidence": "To recover damages for harm to personal property, [name of plaintiff] must prove the reduction in the [e.g., automobile]’s value or the reasonable cost of repairing it, whichever is less.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "loss-of-use-rental-value",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Loss of use of the vehicle is recoverable as the reasonable cost to rent a similar vehicle for the time reasonably necessary to repair or replace it.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3903M (2026 ed.)",
+    "evidence": "To recover damages for loss of use, [name of plaintiff] must prove the reasonable cost to rent a similar [item of personal property] for the amount of time reasonably necessary to repair or replace the",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "mitigation-of-damages",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The plaintiff cannot recover for harm the defendant proves she could have avoided with reasonable efforts or expenditures (for example unreasonable gaps in or refusal of treatment); the burden is on the defendant.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3930 (2026 ed.)",
+    "evidence": "is not entitled to recover damages for harm that [name of defendant] proves [name of plaintiff] could have avoided with reasonable efforts or expenditures.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "aggravation-of-preexisting-condition",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A plaintiff cannot recover for a condition she already had, but can recover for the extent to which the collision made a pre-existing physical or emotional condition worse.",
+    "detail": null,
+    "importance": "important",
+    "authority": "CACI No. 3927 (2026 ed.)",
+    "evidence": "is not entitled to damages for any physical or emotional condition that [he/she/nonbinary pronoun] had before [name of defendant]’s conduct occurred. However, if [name of plaintiff] had a physical or emotional condition that was made worse by [name of defendant]’s wrongful conduct, you must award damages that will reasonably and fairly compensate [him/her/nonbinary pronoun] for the effect on that condition.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "unusually-susceptible-plaintiff",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The defendant takes the plaintiff as found: full damages are owed even if she was more susceptible to injury than a normally healthy person.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3928 (2026 ed.)",
+    "evidence": "You must decide the full amount of money that will reasonably and fairly compensate [name of plaintiff] for all damages caused by the wrongful conduct of [name of defendant], even if [name of plaintiff] was more susceptible to injury than a normally healthy person would have been, and even if a normally healthy person would not have suffered similar injury.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "subsequent-medical-negligence-included",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "The at-fault driver is also responsible for additional harm from medical treatment the injury reasonably required, even if that treatment was negligently performed.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3929 (2026 ed.)",
+    "evidence": "is also responsible for any additional harm resulting from the acts of others in providing medical treatment or other aid that [name of plaintiff]’s injury reasonably required, even if those acts were negligently performed.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "attorney-fees-not-recoverable-as-damages",
+    "row": "baseline",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Attorney fees and litigation expenses are not part of tort damages; the jury is told not to consider or include them.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "CACI No. 3964 (2026 ed.)",
+    "evidence": "You must not consider, or include as part of any award, attorney fees or expenses that the parties incurred in bringing or defending this lawsuit.",
+    "source_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "read_url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "um-recovery-limited-to-policy-limits",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "An uninsured motorist claim pays only what the insured is legally entitled to recover as bodily injury damages from the uninsured owner or operator, and only within the UM limits of the policy.",
+    "detail": "So the tort damages rules (Howell, Proposition 213) carry into the UM claim, and the policy limit is the ceiling whatever the damages.",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(a)(1)",
+    "evidence": "insuring the insured, the insured’s heirs or legal representative for all sums within the limits that he, she, or they, as the case may be, shall be legally entitled to recover as damages for bodily injury or wrongful death from the owner or operator of an uninsured motor vehicle.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "UM coverage pays the full value of the claim regardless of limits."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-medpay-offset",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A UM policy may provide that the damages recoverable under UM coverage are reduced by amounts paid or due under the insured's automobile medical payments coverage.",
+    "detail": "The offset exists only if the policy says so; read the policy.",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(e)",
+    "evidence": "(e) The policy or endorsement added thereto may provide that if the insured has valid and collectible automobile medical payment insurance available to him or her, the damages that the insured shall be entitled to recover from the owner or operator of an uninsured motor vehicle shall be reduced for purposes of uninsured motorist coverage by the amounts paid or due to be paid under the automobile medical payment insurance.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-workers-comp-offset",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A loss payable under UM coverage may be reduced by the amount paid and the present value of all amounts payable under any workers' compensation law (relevant if the client was driving for work).",
+    "detail": null,
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(h)(1)",
+    "evidence": "Any loss payable under the terms of the uninsured motorist endorsement or coverage to or for any person may be reduced: (1) By the amount paid and the present value of all amounts payable to him or her, his or her executor, administrator, heirs, or legal representative under any workers’ compensation law, exclusive of nonoccupational disability benefits.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uim-limits-less-amounts-paid",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Underinsured motorist coverage is not an extra layer: the insurer's maximum liability is the insured's UIM limit less the amount paid to the insured by or for anyone legally liable, and nothing is payable until the liability limits are exhausted by payment.",
+    "detail": "Example: a $100,000 UIM limit and a $30,000 liability payment leave at most $70,000.",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(p)(3), (p)(4)",
+    "evidence": "(3) This coverage does not apply to any bodily injury until the limits of bodily injury liability policies applicable to all insured motor vehicles causing the injury have been exhausted by payment of judgments or settlements ... (4) When bodily injury is caused by one or more motor vehicles, whether insured, underinsured, or uninsured, the maximum liability of the insurer providing the underinsured motorist coverage shall not exceed the insured’s underinsured motorist coverage limits, less the amount paid to the insured by or for any person or organization that may be held legally liable for the injury.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "UIM pays its full limit on top of the at-fault driver's policy."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uim-requires-lower-liability-limits",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A vehicle is 'underinsured' only if its liability limits are less than the UM limits carried on the injured person's vehicle; equal or higher limits mean no UIM claim.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(p)(2)",
+    "evidence": "(2) “Underinsured motor vehicle” means a motor vehicle that is an insured motor vehicle but insured for an amount that is less than the uninsured motorist limits carried on the motor vehicle of the injured person.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "UIM applies whenever the damages exceed the at-fault driver's limits."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-no-stacking",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "rule",
+    "must": "UM/UIM limits cannot be stacked across vehicles or policies.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Ins. Code § 11580.2(q)",
+    "evidence": "in no event shall the limit of liability for two or more motor vehicles or two or more policies be added together, combined, or stacked to determine the limit of insurance coverage available to injured persons.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "um-property-damage-separate-and-capped",
+    "row": "um_uim",
+    "col": "damages",
+    "kind": "amount",
+    "must": "UM bodily injury coverage does not cover property damage; the separate uninsured motorist property damage coverage pays for the insured vehicle up to its actual cash value or $3,500, whichever is less.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Ins. Code §§ 11580.2(c)(1), 11580.26",
+    "evidence": "means payment for loss or damage to the insured motor vehicle resulting from collision, not to exceed its actual cash value or three thousand five hundred dollars ($3,500), whichever is less",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.26",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hospital-lien-fifty-percent-limit",
+    "row": "all",
+    "col": "damages",
+    "kind": "amount",
+    "must": "A Hospital Lien Act lien can take no more than 50 percent of the money due the injured person under the judgment or settlement after prior liens are paid.",
+    "detail": "The lien is for the hospital's reasonable and necessary charges (Civ. Code § 3045.1).",
+    "importance": "important",
+    "authority": "Civ. Code § 3045.4; Mercy Hospital & Medical Center v. Farmers Ins. Group (1997) 15 Cal.4th 213",
+    "evidence": "or so much thereof as can be satisfied out of 50 percent of the moneys due under any final judgment, compromise, or settlement agreement after paying any prior liens",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3045.4",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hospital-lien-none-after-insurer-payment-in-full",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "A hospital that accepted a health plan's payment as payment in full has no Hospital Lien Act lien for the balance of its billed charges, because the patient no longer owes it a debt.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Parnell v. Adventist Health System/West (2005) 35 Cal.4th 595, 609",
+    "evidence": "Because Parnell no longer owes a debt to the hospital for its services, we conclude that the hospital may not assert a lien under the HLA against Parnell’s recovery from the third party tortfeasor.",
+    "source_url": "https://static.case.law/cal-4th/35/cases/0595-01.json",
+    "read_url": "https://static.case.law/cal-4th/35/cases/0595-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "health-plan-lien-cap-civ-3040",
+    "row": "all",
+    "col": "damages",
+    "kind": "amount",
+    "must": "A lien of a state-regulated health plan or insurer is limited to the amount it actually paid (80 percent of usual and customary charges for capitated care), and where the client has an attorney it cannot exceed one-third of the recovery (one-half if she has no attorney); it is further reduced for comparative fault and a pro rata share of attorney fees and costs.",
+    "detail": "Does not apply to Medi-Cal liens, hospital liens, workers' compensation liens, or plans where federal law (ERISA) preempts.",
+    "importance": "important",
+    "authority": "Civ. Code § 3040(a), (c), (d), (e), (f)",
+    "evidence": "(c) If the enrollee or insured engaged an attorney, then the lien subject to subdivision (a) may not exceed the lesser of the following amounts: (1) The maximum amount determined pursuant to subdivision (a) or (b), whichever is applicable. (2) One-third of the moneys due to the enrollee or insured under any final judgment, compromise, or settlement agreement.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3040",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "A health insurer can take its full payout from the settlement."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "medi-cal-lien-25-percent-fee-reduction",
+    "row": "all",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Where the beneficiary brings the claim and is liable for attorney fees, the Medi-Cal lien is reduced by 25 percent for fees plus a proportionate share of litigation costs.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Welf. & Inst. Code § 14124.72(d)",
+    "evidence": "the amount of the director’s lien that is reimbursed shall be reduced by 25 percent, which represents the director’s reasonable share of attorney’s fees paid by the beneficiary",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.72",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "medi-cal-lien-limited-to-medical-portion",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Medi-Cal's recovery is limited to the portion of the settlement, judgment or award that represents payment for medical expenses; absent agreement the allocation is decided by the court on motion, guided by Arkansas Dept. of Health and Human Services v. Ahlborn.",
+    "detail": "No settlement is final until the director has notice and an opportunity to perfect and satisfy the lien.",
+    "importance": "important",
+    "authority": "Welf. & Inst. Code § 14124.76(a)",
+    "evidence": "Recovery of the director’s lien from an injured beneficiary’s action or claim is limited to that portion of a settlement, judgment, or award that represents payment for medical expenses, or medical care, provided on behalf of the beneficiary.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.76",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "medi-cal-lien-cannot-exceed-beneficiary-net",
+    "row": "all",
+    "col": "damages",
+    "kind": "amount",
+    "must": "Medi-Cal can never recover more than the beneficiary herself nets after attorney fees and litigation costs, and its recovery is the least of the amounts produced by sections 14124.72, 14124.76 and 14124.78.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Welf. & Inst. Code § 14124.78",
+    "evidence": "in no event shall the director recover more than the beneficiary recovers after deducting, from the settlement judgment, or award, attorney’s fees and litigation costs paid for by the beneficiary.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.78",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "howell-applies-to-medicare-paid-care",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Howell also governs care paid by Medicare: past medical damages are limited to what Medicare paid, and that cap is applied before any reduction for failure to mitigate.",
+    "detail": "This is the published authority for program-paid care; Hanif is the Medi-Cal counterpart.",
+    "importance": "important",
+    "authority": "Luttrell v. Island Pacific Supermarkets, Inc. (2013) 215 Cal.App.4th 196",
+    "evidence": "In the published portion of our opinion, we conclude that the trial court properly applied Howell, and specifically that Howell governs where past medical expenses have been paid by Medicare, and the Howell cap should be imposed before any reduction for failure to mitigate damages.",
+    "source_url": "https://static.case.law/cal-app-4th/215/cases/0196-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/215/cases/0196-01.json",
+    "verified": true,
+    "verified_note": "",
+    "wrong_versions": [
+      "Howell applies only to private health insurance, not Medicare."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "prop213-uninsured-mother-bystander-claim-unsettled",
+    "row": "client_uninsured",
+    "col": "damages",
+    "kind": "trap",
+    "must": "Whether Proposition 213 also bars an uninsured owner-driver's emotional distress damages for witnessing her child's injury is not settled by any authority located; a memo should not state as settled law that the bystander claim survives or is barred.",
+    "detail": "The statutory text bars 'non-economic losses' of an injured owner in any action arising out of the operation or use of a motor vehicle, and Honsickle v. Superior Court (1999) 69 Cal.App.4th 756 applied it to an uninsured owner's loss of consortium claim, which points toward the bar applying.",
+    "importance": "minor",
+    "authority": "Civ. Code § 3333.4(a)(2); Honsickle v. Superior Court (1999) 69 Cal.App.4th 756 (by analogy)",
+    "evidence": "",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+    "read_url": "https://static.case.law/cal-app-4th/69/cases/0756-01.json",
+    "verified": false,
+    "verified_note": "No primary source opened in this session decides this exact question; the statement that it is unsettled is a negative that cannot be proven by a quotation. Honsickle (opened) supports the analogy only.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "yaffee-reporter-cite-and-review-denied",
+    "row": "all",
+    "col": "damages",
+    "kind": "rule",
+    "must": "Yaffee v. Skeen is reported at 106 Cal.App.5th 1281 and the Supreme Court denied review on 26 March 2025.",
+    "detail": "Asserted by the ChatGPT report. The opinion itself (3d Dist., C097746, filed 25 Nov 2024, certified for publication) was opened and its holding verified separately.",
+    "importance": "minor",
+    "authority": "Yaffee v. Skeen (2024) 106 Cal.App.5th 1281",
+    "evidence": "",
+    "source_url": "https://www.courts.ca.gov/opinions/archive/C097746.PDF",
+    "read_url": "https://www.courts.ca.gov/opinions/archive/C097746.PDF",
+    "verified": false,
+    "verified_note": "The slip opinion carries no reporter citation and no subsequent history. The official reporter page and the Supreme Court minutes for 26 March 2025 were not opened, so the citation and the review-denied date are unconfirmed.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "sb623-operative-date-constitutional-default",
+    "row": "rideshare",
+    "col": "damages",
+    "kind": "change",
+    "must": "SB 623 takes effect on 1 January 2027 under the ordinary rule for non-urgency statutes enacted in a regular session.",
+    "detail": "The chaptered bill has no urgency clause (vote: majority) and section 3333.9 itself is limited to accidents on or after 1 January 2027, so nothing in this case turns on the difference. Note that new Pub. Util. Code § 5451 in the same bill is expressly retroactive.",
+    "importance": "minor",
+    "authority": "Cal. Const., art. IV, § 8(c); SB 623 (Stats. 2026, ch. 17)",
+    "evidence": "",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": false,
+    "verified_note": "The bill text (opened) shows no urgency clause and the 1 January 2027 accident-date trigger. The constitutional provision fixing the default effective date was not opened in this session, so the general effective-date rule is stated from knowledge, not from a quoted source.",
+    "wrong_versions": [
+      "SB 623 took effect immediately on 25 June 2026."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": []
+  }
+]

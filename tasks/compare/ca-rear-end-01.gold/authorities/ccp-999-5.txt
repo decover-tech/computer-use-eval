@@ -1,0 +1,13 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Code Civ. Proc. § 999.5 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=999.5
+
+CCP § 999.5.
+HISTORY: Added by Stats. 2022, Ch. 719, Sec. 1.   (SB 1155)   Effective January 1, 2023.
+EFFECTIVE: 2023-01-01 00:00:00  ACTIVE: Y  ID: CCP999.5.20227191
+
+(a) This chapter shall only apply to causes of action and claims covered under automobile, motor vehicle, homeowner, or commercial premises liability insurance policies for property damage, personal or bodily injury, and wrongful death claims.
+(b) Except as provided in this chapter, nothing shall alter existing law, including law relating to claims, damages, and defenses, that may be asserted in litigation seeking extracontractual damages.
+(c) This chapter shall apply to time-limited demands transmitted on or after January 1, 2023.
+

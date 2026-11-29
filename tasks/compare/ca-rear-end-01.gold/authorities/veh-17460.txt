@@ -1,0 +1,13 @@
+https://california.public.law/codes/vehicle_code_section_17460
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17460
+Heading on page: Vehicle Code section 17460
+public.law note: source updated Jan. 1, 1972; public.law accessed leginfo Nov. 23, 2026
+
+The acceptance or retention by a resident of this state of a driver’s license issued pursuant to the provisions of this code, shall constitute the consent of the person that service of summons may be made upon him within or without this state, whether or not he is then a resident of this state, in any action brought in the courts of this state upon a cause of action arising in this state out of his operation of a motor vehicle anywhere within this state.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_49459.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 1972, Ch. 618.
+Matches public.law text (whitespace-insensitive): True
+
+The acceptance or retention by a resident of this state of a driver’s license issued pursuant to the provisions of this code, shall constitute the consent of the person that service of summons may be made upon him within or without this state, whether or not he is then a resident of this state, in any action brought in the courts of this state upon a cause of action arising in this state out of his operation of a motor vehicle anywhere within this state.

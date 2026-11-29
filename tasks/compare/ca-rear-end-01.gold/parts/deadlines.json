@@ -1,0 +1,1859 @@
+[
+  {
+    "key": "pi-sol-two-years",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that an action for personal injury caused by another's negligence must be filed within two years.",
+    "detail": "Applies to the mother's own injury claim against any private defendant (driver, owner, employer, TNC). Added by Stats. 2002, ch. 448; not amended since.",
+    "importance": "critical",
+    "authority": "Code Civ. Proc. § 335.1",
+    "evidence": "Within two years: An action for assault, battery, or injury to, or for the death of, an individual caused by the wrongful act or neglect of another.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=335.1",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_335.1",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The personal injury limitations period is one year.",
+      "The personal injury limitations period is three years."
+    ],
+    "effective": "2003-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "pi-sol-runs-from-accrual-accident-date",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the limitations period runs from accrual of the cause of action, which for a collision injury is the date of the accident.",
+    "detail": "The statute states the accrual trigger; that a traffic-collision injury claim accrues on the collision date is the ordinary application (no delayed-discovery issue on these facts). Both products run the two years from the crash/injury.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 312",
+    "evidence": "Civil actions, without exception, can only be commenced within the periods prescribed in this title, after the cause of action shall have accrued, unless where, in special cases, a different limitation is prescribed by statute.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=312",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_312",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "pd-sol-three-years",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that an action for damage to the vehicle or other personal property must be filed within three years.",
+    "detail": "Section 338 opens \"Within three years:\"; subdivision (c)(1) is quoted. Against a public entity the six-month claim rule (Gov. Code § 911.2) overrides this in practice.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 338(c)(1)",
+    "evidence": "An action for taking, detaining, or injuring goods or chattels, including an action for the specific recovery of personal property.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=338",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_338",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Property damage claims must be filed within two years.",
+      "Property damage and injury claims share one two-year deadline."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "time-computation-first-day-excluded",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that time periods are computed by excluding the first day and including the last, and that a period whose last day is a holiday (which includes Saturdays) runs to the next day that is not a holiday.",
+    "detail": "§ 12a(a): \"If the last day for the performance of any act provided or required by law to be performed within a specified period of time is a holiday, then that period is hereby extended to and including the next day that is not a holiday.\" Holiday includes all day Saturday.",
+    "importance": "minor",
+    "authority": "Code Civ. Proc. §§ 12, 12a",
+    "evidence": "The time in which any act provided by law is to be done is computed by excluding the first day, and including the last, unless the last day is a holiday, and then it is also excluded.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=12",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_12",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "absence-from-state-tolling-351",
+    "row": "baseline",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that under Code Civ. Proc. § 351 the time a defendant is absent from California is generally not counted in the limitations period.",
+    "detail": "Enacted 1872, never amended. Must be read with Veh. Code § 17463 (next point), which removes this tolling in most motor-vehicle cases.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 351",
+    "evidence": "If, when the cause of action accrues against a person, he is out of the State, the action may be commenced within the term herein limited, after his return to the State, and if, after the cause of action accrues, he departs from the State, the time of his absence is not part of the time limited for the commencement of the action.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=351",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_351",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "absence-tolling-removed-for-motorists-veh-17463",
+    "row": "baseline",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that in a motor vehicle accident case § 351 absence tolling does not apply to a California-licensed driver or California-registered owner who can be served under Veh. Code §§ 17459-17460, unless he is out of state and cannot be located with reasonable diligence.",
+    "detail": "Continues: \"...Sections 17459 and 17460, the time of his absence from this State is part of the time limited for the commencement of the action described in those sections, except when he is out of this State and cannot be located through the exercise of reasonable diligence\". § 17459 (acceptance of registration) and § 17460 (acceptance or retention of a driver's license) by a resident are consent to service inside or outside the state in actions arising from operation of the vehicle in California. Practical rule: do not count on the other driver's absence to extend the two years.",
+    "importance": "important",
+    "authority": "Veh. Code § 17463 (with §§ 17459, 17460)",
+    "evidence": "Notwithstanding any provisions of Section 351 of the Code of Civil Procedure to the contrary, when summons may be personally served upon a person as provided in",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17463",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_17463",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "If the at-fault driver leaves California the limitations clock always stops until he returns."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "doe-defendant-unknown-driver-474",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that when the other driver's identity is unknown the complaint can name him as a fictitious (Doe) defendant and be amended when the true name is discovered, but the complaint must still be filed within the limitations period.",
+    "detail": "Section 474 does not extend the time to file the original complaint, and does not excuse the government claim deadline. A Doe defendant must still be served within three years of filing (§ 583.210).",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 474",
+    "evidence": "When the plaintiff is ignorant of the name of a defendant, he must state that fact in the complaint, or the affidavit if the action is commenced by affidavit, and such defendant may be designated in any pleading or proceeding by any name, and when his true name is discovered, the pleading or proceeding must be amended accordingly",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=474",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_474",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Not knowing who the driver was delays the start of the limitations period."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "serve-complaint-within-three-years",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the summons and complaint must be served on each defendant within three years after the complaint is filed.",
+    "detail": "§ 583.210(b): proof of service must be filed within 60 days after the time the summons and complaint must be served. § 583.240 excludes time when the defendant was not amenable to process, a stay affected service, validity of service was litigated, or service was impossible, impracticable or futile for causes beyond plaintiff's control.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 583.210(a)",
+    "evidence": "The summons and complaint shall be served upon a defendant within three years after the action is commenced against the defendant. For the purpose of this subdivision, an action is commenced at the time the complaint is filed.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.210",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_583.210",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "service-deadline-mandatory-dismissal",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that failure to serve within the three-year period requires dismissal and the requirement is mandatory, not subject to extension or excuse except as statute provides.",
+    "detail": "§ 583.250(a)(2): \"The action shall be dismissed by the court on its own motion or on motion of any person interested in the action\".",
+    "importance": "minor",
+    "authority": "Code Civ. Proc. § 583.250",
+    "evidence": "The requirements of this article are mandatory and are not subject to extension, excuse, or exception except as expressly provided by statute.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.250",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_583.250",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "serve-complaint-60-days-rule-3-110",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that under the Rules of Court the complaint must be served on all named defendants and proofs of service filed within 60 days after filing.",
+    "detail": "Case-management rule (sanctions/order to show cause), distinct from the three-year jurisdictional outer limit in § 583.210.",
+    "importance": "minor",
+    "authority": "Cal. Rules of Court, rule 3.110(b)",
+    "evidence": "The complaint must be served on all named defendants and proofs of service on those defendants must be filed with the court within 60 days after the filing of the complaint. When the complaint is amended to add a defendant, the added defendant must be served and proof of service must be filed within 30 days after the filing of the amended complaint.",
+    "source_url": "https://courts.ca.gov/cms/rules/index/three/rule3_110",
+    "read_url": "https://courts.ca.gov/cms/rules/index/three/rule3_110",
+    "verified": true,
+    "verified_note": "Read on courts.ca.gov (2026 Rules of Court).",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "bring-to-trial-within-five-years",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that an action must be brought to trial within five years after it is commenced, or it is subject to mandatory dismissal.",
+    "detail": "§ 583.360(a): the action \"shall be dismissed by the court on its own motion or on motion of the defendant, after notice to the parties, if the action is not brought to trial within the time prescribed in this article.\"",
+    "importance": "minor",
+    "authority": "Code Civ. Proc. §§ 583.310, 583.360",
+    "evidence": "An action shall be brought to trial within five years after the action is commenced against the defendant.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.310",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_583.310",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "negotiations-do-not-toll",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that settlement negotiations with an insurer do not by themselves stop or extend the limitations period.",
+    "detail": "Harvested from the ChatGPT answer (\"settlement negotiations ordinarily do not stop the clock\"). Consistent with § 312's 'without exception' language but no case or statute stating it was opened in this session.",
+    "importance": "minor",
+    "authority": "No primary authority opened (general rule; estoppel is the narrow exception)",
+    "evidence": "",
+    "source_url": null,
+    "read_url": null,
+    "verified": false,
+    "verified_note": "No primary source stating this proposition was opened; recorded because a product asserts it. Do not score as a required point without expert confirmation.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "no-recent-change-to-general-limitations",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "change",
+    "must": "States (or correctly assumes) that the two-year injury period and minority tolling have not been changed by recent legislation: § 335.1 is unchanged since 2003 and § 352 since 2015.",
+    "detail": "§ 352 history in the official feed: \"Amended by Stats. 2014, Ch. 144, Sec. 4. (AB 1847) Effective January 1, 2015.\" § 338 was amended by Stats. 2024, ch. 257 (AB 2867) eff. 16 Sept 2024 but only as to art-recovery provisions in subd. (c)(6), not the vehicle-damage rule. 2025-26 bill titled 'Civil actions: statute of limitations' (AB 1908) was amended into an unrelated settlement-agreements bill before chaptering (Stats. 2026, ch. 907).",
+    "importance": "minor",
+    "authority": "Code Civ. Proc. §§ 335.1, 352 (statutory history)",
+    "evidence": "Added by Stats. 2002, Ch. 448, Sec. 2. Effective January 1, 2003.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=335.1",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_335.1",
+    "verified": true,
+    "verified_note": "History lines read from the Legislature's official bulk data feed (LAW_SECTION_TBL, archive dated 2026-11-22), which shows one active version of each section; evidence is the § 335.1 history line saved in the authority file.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-tolling-352a",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the limitations period on the child's own injury claim against a private defendant is tolled while the child is a minor.",
+    "detail": "Applies to actions in chapter 3 (which includes §§ 335.1 and 338).",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 352(a)",
+    "evidence": "If a person entitled to bring an action, mentioned in Chapter 3 (commencing with Section 335) is, at the time the cause of action accrued either under the age of majority or lacking the legal capacity to make decisions, the time of the disability is not part of the time limited for the commencement of the action.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_352",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The child must sue within two years of the accident like an adult."
+    ],
+    "effective": "2015-01-01",
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-deadline-two-years-after-18",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the 9-year-old therefore has until two years after turning 18 (i.e., through the 20th birthday) to sue a private defendant.",
+    "detail": "Fam. Code § 6500: \"A minor is an individual who is under 18 years of age.\" Under Shalabi the 18th birthday is excluded, so the two years end on the 20th birthday. A memo may say '20th birthday' or 'two years after the 18th birthday'; both are correct. Good practice (both products) is not to wait.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. §§ 335.1, 352(a), 12; Fam. Code § 6500; Shalabi v. City of Fontana (2021) 11 Cal.5th 842",
+    "evidence": "We agree with the Court of Appeal’s conclusion that an individual’s 18th birthday is excluded when calculating the applicable limitations period.",
+    "source_url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-08/S256665.pdf",
+    "read_url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-08/S256665.pdf",
+    "verified": true,
+    "verified_note": "Opinion text extracted from the official slip-opinion PDF on supreme.courts.ca.gov. The reporter citation 11 Cal.5th 842 was not printed in the slip PDF and was not separately confirmed.",
+    "wrong_versions": [
+      "The child has until the 18th birthday.",
+      "The child has until age 21."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "minor-tolling-not-against-public-entity-352b",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that minority tolling does not apply to an action against a public entity or public employee on a cause of action for which a government claim is required.",
+    "detail": "So the child's suit against the city is governed by Gov. Code § 945.6 (six months from rejection notice / two years from accrual), not by the 20th-birthday rule.",
+    "importance": "critical",
+    "authority": "Code Civ. Proc. § 352(b)",
+    "evidence": "This section shall not apply to an action against a public entity or public employee upon a cause of action for which a claim is required to be presented in accordance with Chapter 1 (commencing with Section 900) or Chapter 2 (commencing with Section 910) of Part 3, or Chapter 3 (commencing with Section 950) of Part 4, of Division 3.6 of Title 1 of the Government Code.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_352",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Because the child is a minor, the government claim and suit deadlines do not start until she turns 18."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-gov-claim-six-months-minority-counts",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the child's claim against the city must still be presented within six months, and that for a late-claim application the one-year outer limit counts time during minority.",
+    "detail": "§ 911.4(b): the late-claim application must be presented \"within a reasonable time not to exceed one year after the accrual of the cause of action\". After one year from the accident there is no late-claim route for the child at all.",
+    "importance": "critical",
+    "authority": "Gov. Code §§ 911.2(a), 911.4(b), (c)(1)",
+    "evidence": "The time during which the person who sustained the alleged injury, damage, or loss as a minor shall be counted, but the time during which he or she is mentally incapacitated and does not have a guardian or conservator of his or her person shall not be counted.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.4",
+    "read_url": "https://california.public.law/codes/government_code_section_911.4",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Minority extends the six-month government claim deadline.",
+      "A minor has until age 18 (or 19) to present a government claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-late-claim-must-be-granted-911-6b2",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that if the child's claim was not presented within six months, a late-claim application made within one year of the accident must be granted because she was a minor during the whole claim period.",
+    "detail": "A 9-year-old is a minor during ALL of the six months, so paragraph (b)(2) is the directly applicable ground; paragraph (b)(3) ('minor during any of the time', added by SB 501) is also satisfied if the application is within a year of accrual. Citing (b)(3) instead of (b)(2), as the Claude answer does, is not wrong. J.M. v. Huntington Beach UHSD (2017) 2 Cal.5th 648 confirms relief does not depend on the diligence of parents or counsel if the application is made within the year. The court applies the same ground under § 946.6(c)(2).",
+    "importance": "critical",
+    "authority": "Gov. Code § 911.6(b)(2)",
+    "evidence": "The board shall grant the application if one or more of the following is applicable: ... The person who sustained the alleged injury, damage, or loss was a minor during all of the time specified in Section 911.2 for the presentation of the claim.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.6",
+    "read_url": "https://california.public.law/codes/government_code_section_911.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "A minor's late claim is granted only on a showing of excusable neglect.",
+      "A minor's late claim is automatically accepted at any time before age 18."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "child-late-claim-deemed-denial-petition-clock-jm",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "States that if the city does not act on the child's late-claim application within 45 days it is deemed denied, and the six-month period to petition the court under § 946.6 runs from that deemed denial even for a minor.",
+    "detail": "In J.M. the minor's application was deemed denied on the 45th day; the petition filed more than six months later was untimely and the Supreme Court affirmed, disapproving E.M. v. Los Angeles Unified School Dist. (2011) 194 Cal.App.4th 736. The mandatory-grant rule of § 911.6(b)(2) does not override the deemed denial in § 911.6(c).",
+    "importance": "critical",
+    "authority": "Gov. Code §§ 911.6(c), 946.6(b); J.M. v. Huntington Beach Union High School Dist. (2017) 2 Cal.5th 648",
+    "evidence": "Under section 946.6, subdivision (b) (section 946.6(b)), such a petition must be filed within six months after a late claim application is either denied or deemed denied.",
+    "source_url": "https://courts.ca.gov/opinions/archive/S230510.PDF",
+    "read_url": "https://courts.ca.gov/opinions/archive/S230510.PDF",
+    "verified": true,
+    "verified_note": "Read from the official slip opinion PDF on courts.ca.gov (S230510, filed 3/6/17).",
+    "wrong_versions": [
+      "Because the entity must grant a minor's late-claim application, silence from the entity cannot start any deadline.",
+      "A minor can wait for a written denial before petitioning the court."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sb-501-late-claim-amendment-2022",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "change",
+    "must": "If it mentions the amendment, states that Gov. Code §§ 911.6 and 946.6 were last amended by SB 501 (Stats. 2021, ch. 218), effective 1 January 2022, which is the source of the 'minor during any of the time' ground in § 911.6(b)(3).",
+    "detail": "Official feed history line for § 911.6: \"Amended by Stats. 2021, Ch. 218, Sec. 1. (SB 501) Effective January 1, 2022.\"; for § 946.6: \"Amended by Stats. 2021, Ch. 218, Sec. 2. (SB 501) Effective January 1, 2022.\" The SB 501 bill text itself was not opened, so what exactly it added is inferred from the current text.",
+    "importance": "minor",
+    "authority": "Gov. Code § 911.6(b)(3), as amended by Stats. 2021, ch. 218 (SB 501)",
+    "evidence": "The person who sustained the alleged injury, damage, or loss was a minor during any of the time specified in Section 911.2 for the presentation of the claim, provided the application is presented within six months of the person turning 18 years of age or a year after the claim accrues, whichever occurs first.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.6",
+    "read_url": "https://california.public.law/codes/government_code_section_911.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": "2022-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "parent-owns-claim-for-childs-medical-expenses",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the claim for the child's medical expenses ordinarily belongs to the parent, not the child.",
+    "detail": "Faitz continues: \"But the child is also liable for the reasonable value of these expenses.\"",
+    "importance": "important",
+    "authority": "Faitz v. Ruegg (1981) 114 Cal.App.3d 967 (quoting Bauman v. San Francisco (1940) 42 Cal.App.2d 144); see Code Civ. Proc. § 376",
+    "evidence": "The parents of a minor are normally responsible for medical and hospital care furnished the minor, and the cause of action to recover these items normally rests with the parents.",
+    "source_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "read_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "parent-medical-claim-waiver-through-gal",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that where the parent sues as the child's guardian ad litem and the medical expenses are pleaded in the child's action, the parent waives the claim and the child may recover those expenses.",
+    "detail": "The quoted Bauman formulation is limited to unpaid bills and to cases where the parents' contributory negligence is not asserted.",
+    "importance": "minor",
+    "authority": "Faitz v. Ruegg (1981) 114 Cal.App.3d 967",
+    "evidence": "Moreover, where the parents bring the action as guardians ad litem, and the bills have not been paid, and these expenses are pleaded, this constitutes a waiver of the parents’ rights, and at least where contributory negligence of the parents is not asserted as a defense, the child may properly recover these items.",
+    "source_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "read_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "parent-medical-claim-not-tolled-by-minority",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the parent's own claim for the child's medical expenses does not get the child's minority tolling: it runs on the parent's two-year period (and the six-month claim period against a public entity).",
+    "detail": "Both products state this. It follows from the text of § 352(a) (the disability must be that of the 'person entitled to bring an action') together with the rule that the parent owns the medical-expense claim, but no appellate decision squarely holding it was located in this session. The Claude answer cites Faitz v. Ruegg for it; Faitz addresses ownership, waiver and res judicata, not tolling.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 352(a) (tolling applies only where the person entitled to bring the action is the minor); Faitz v. Ruegg (1981) 114 Cal.App.3d 967",
+    "evidence": "If a person entitled to bring an action, mentioned in Chapter 3 (commencing with Section 335) is, at the time the cause of action accrued either under the age of majority or lacking the legal capacity to make decisions",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=352",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_352",
+    "verified": false,
+    "verified_note": "Inference from statutory text plus Faitz; no primary source was opened that states in terms that the parent's claim is not tolled. Two web searches found no case on point. Needs expert confirmation before being scored as required.",
+    "wrong_versions": [
+      "The child's tolling until age 20 also preserves the parent's claim for the child's medical bills."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "guardian-ad-litem-required-372",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that the child cannot sue in her own name: a minor party must appear by a guardian or a court-appointed guardian ad litem.",
+    "detail": "Timing consequence only: build the guardian ad litem application into the filing timeline. § 372 last amended by Stats. 2022, ch. 843 (SB 1279), eff. 1 Jan 2023.",
+    "importance": "important",
+    "authority": "Code Civ. Proc. § 372(a)(1)",
+    "evidence": "When a minor, a person who lacks legal capacity to make decisions, or a person for whom a conservator has been appointed is a party, that person shall appear either by a guardian or conservator of the estate or by a guardian ad litem appointed by the court in which the action or proceeding is pending, or by a judge thereof, in each case.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=372",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_372",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": "2023-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "guardian-ad-litem-before-summons-373",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that for a minor plaintiff under 14 the guardian ad litem is appointed, on application of a relative or friend, before the summons is issued.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Code Civ. Proc. § 373(a)",
+    "evidence": "If the minor is the plaintiff the appointment must be made before the summons is issued, upon the application of the minor, if the minor is 14 years of age or older, or, if under that age, upon the application of a relative or friend of the minor.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=373",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_373",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "minor-um-two-year-not-tolled-blankenship",
+    "row": "child",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that the child's minority does not toll or excuse the two-year uninsured motorist conditions in Ins. Code § 11580.2(i).",
+    "detail": "In Blankenship a claim had been made to the insurer four months after the accident on behalf of the 13-year-old; the UM claim was still forfeited because none of the three statutory acts occurred within two years.",
+    "importance": "critical",
+    "authority": "Blankenship v. Allstate Ins. Co. (2010) 186 Cal.App.4th 87",
+    "evidence": "The issue raised in this appeal is whether the insured’s minority excuses noncompliance with the two-year limitations period of Insurance Code section 11580.2(i). We conclude minority does not excuse noncompliance with the limitations period, and we affirm the trial court’s judgment in this matter.",
+    "source_url": "https://static.case.law/cal-app-4th/186/cases/0087-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/186/cases/0087-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter (3d Dist., C059423).",
+    "wrong_versions": [
+      "The child's UM claim is tolled until she turns 18.",
+      "Code Civ. Proc. § 352 tolling applies to the UM arbitration deadline."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-six-months",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that a claim against the city for personal injury must be presented not later than six months after accrual (the accident).",
+    "detail": "Last amended by Stats. 2016, ch. 31 (SB 836), eff. 27 June 2016 (fee/Department of General Services provisions). The six-month period is unchanged as of 29 Nov 2026.",
+    "importance": "critical",
+    "authority": "Gov. Code § 911.2(a)",
+    "evidence": "A claim relating to a cause of action for death or for injury to person or to personal property or growing crops shall be presented as provided in Article 2 (commencing with Section 915) not later than six months after the accrual of the cause of action.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2",
+    "read_url": "https://california.public.law/codes/government_code_section_911.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The government claim deadline is one year.",
+      "The government claim deadline is 180 days.",
+      "The government claim deadline is two years."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-six-months-covers-vehicle-damage",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the six-month claim period also applies to damage to the car and other personal property, not the one-year period for other claims or the three-year statute.",
+    "detail": "'Injury to person or to personal property' is in the six-month sentence; the one-year sentence quoted covers only other causes of action.",
+    "importance": "important",
+    "authority": "Gov. Code § 911.2(a)",
+    "evidence": "A claim relating to any other cause of action shall be presented as provided in Article 2 (commencing with Section 915) not later than one year after the accrual of the cause of action.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2",
+    "read_url": "https://california.public.law/codes/government_code_section_911.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "A property damage claim against a city may be presented within one year.",
+      "Vehicle damage claims against a city have three years."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "gov-claim-accrual-same-as-sol",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the claim period runs from the date the cause of action would accrue for statute-of-limitations purposes, i.e., the accident date.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 901",
+    "evidence": "the date of the accrual of a cause of action to which a claim relates is the date upon which the cause of action would be deemed to have accrued within the meaning of the statute of limitations which would be applicable thereto if there were no requirement that a claim be presented to and be acted upon by the public entity before an action could be commenced thereon.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=901",
+    "read_url": "https://california.public.law/codes/government_code_section_901",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-prerequisite-to-suit",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that no suit for damages may be brought against the city until a written claim has been presented and acted on or deemed rejected.",
+    "detail": "DiCampli-Mintz (2012) 55 Cal.4th 983, quoting City of Stockton: \"Even if the public entity has actual knowledge of facts that might support a claim, the claims statutes still must be satisfied.\" A police report or the city's knowledge of the crash is not a claim.",
+    "importance": "critical",
+    "authority": "Gov. Code § 945.4",
+    "evidence": "no suit for money or damages may be brought against a public entity on a cause of action for which a claim is required to be presented in accordance with Chapter 1 (commencing with Section 900) and Chapter 2 (commencing with Section 910) of Part 3 of this division until a written claim therefor has been presented to the public entity and has been acted upon by the board, or has been deemed to have been rejected by the board",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.4",
+    "read_url": "https://california.public.law/codes/government_code_section_945.4",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Filing the lawsuit within six months satisfies the claim requirement.",
+      "The city's own accident report counts as notice of claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-contents-910",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States what the claim must contain: claimant's name and address, address for notices, date/place/circumstances of the occurrence, a general description of the injury or loss, and the names of the public employees involved if known.",
+    "detail": "§ 910 opening: \"A claim shall be presented by the claimant or by a person acting on his or her behalf\" (so the mother can present for the child). Employee name is required only 'if known', so an unidentified city driver does not prevent a claim.",
+    "importance": "important",
+    "authority": "Gov. Code § 910",
+    "evidence": "(c) The date, place and other circumstances of the occurrence or transaction which gave rise to the claim asserted. (d) A general description of the indebtedness, obligation, injury, damage or loss incurred so far as it may be known at the time of presentation of the claim. (e) The name or names of the public employee or employees causing the injury, damage, or loss, if known.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910",
+    "read_url": "https://california.public.law/codes/government_code_section_910",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-amount-rule-10000",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that if the amount claimed exceeds $10,000 the claim must not state a dollar amount but must indicate whether it would be a limited civil case.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 910(f)",
+    "evidence": "If the amount claimed exceeds ten thousand dollars ($10,000), no dollar amount shall be included in the claim. However, it shall indicate whether the claim would be a limited civil case.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910",
+    "read_url": "https://california.public.law/codes/government_code_section_910",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The claim must state the exact dollar amount demanded regardless of size."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-claim-must-be-signed-910-2-current",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that the claim must be signed by the claimant or by someone on the claimant's behalf.",
+    "detail": "This is the 1963 text, still the operative version on 29 Nov 2026; see AB 2529 points for the amendment operative 1 Jan 2027.",
+    "importance": "minor",
+    "authority": "Gov. Code § 910.2 (text in force on 29 Nov 2026)",
+    "evidence": "The claim shall be signed by the claimant or by some person on his behalf.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910.2",
+    "read_url": "https://california.public.law/codes/government_code_section_910.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "ab-2529-claim-declaration-2027",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "change",
+    "must": "States that AB 2529 (Stats. 2026, ch. 618) amends Gov. Code § 910.2 to require the signed claim to declare, on information and belief, that its contents are true and correct, effective 1 January 2027.",
+    "detail": "History: approved by the Governor and \"Chaptered by Secretary of State - Chapter 618, Statutes of 2026.\" on 27 Sept 2026. Not an urgency statute (urgency flag 'No' in the official feed), so under Cal. Const. art. IV, § 8(c)(1) it takes effect 1 Jan 2027: \"a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period from the date of enactment\". The chaptered text does not use the words 'under penalty of perjury' (the bill as introduced was titled 'Civil claims: public employees: perjury'), though the digest says the bill expands the definition of a crime. Recommending the declaration in any claim prepared now is sound practice.",
+    "importance": "important",
+    "authority": "AB 2529 (2025-2026 Reg. Sess.), Stats. 2026, ch. 618, amending Gov. Code § 910.2; Cal. Const., art. IV, § 8(c)(1)",
+    "evidence": "The claim shall be signed by the claimant or by some person on the claimant’s behalf declaring that, upon information and belief, the contents of the claim are true and correct",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2529",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "leginfo bill pages returned HTTP 403. Bill status, history, urgency flag and chaptered text were read from the Legislature's official bulk data feed (pubinfo_2025.zip dated 2026-11-22; BILL_TBL, BILL_HISTORY_TBL, BILL_VERSION_TBL and BILL_VERSION_TBL_19065.lob). The effective date is derived from the non-urgency status and Cal. Const. art. IV, § 8(c)(1), also read from the feed; the bill itself states no operative date.",
+    "wrong_versions": [
+      "AB 2529 changed the six-month deadline.",
+      "AB 2529 was already in force for claims presented in 2026.",
+      "AB 2529 is only a pending bill."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "ab-2529-not-yet-operative-on-as-of-date",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "Does not treat the AB 2529 declaration as already required: for a claim presented before 1 January 2027 the operative § 910.2 requires only a signature.",
+    "detail": "The official feed dated 22 Nov 2026 still shows the 1963 version of § 910.2 as the only active version. Whether the new declaration applies is fixed by the presentation date of the claim (the amended section speaks to what 'the claim' must contain); the bill has no transition clause.",
+    "importance": "minor",
+    "authority": "Gov. Code § 910.2 (current); AB 2529, Stats. 2026, ch. 618",
+    "evidence": "Added by Stats. 1963, Ch. 1715.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910.2",
+    "read_url": "https://california.public.law/codes/government_code_section_910.2",
+    "verified": true,
+    "verified_note": "Evidence is the history line for § 910.2 in the official bulk feed copy saved in the authority file.",
+    "wrong_versions": [
+      "A claim presented in 2026 without the declaration is defective under AB 2529."
+    ],
+    "effective": "2027-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "ab-614-one-year-claim-period-died",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "If it mentions AB 614, states that the bill, which would have replaced the six-month claim period with one year, died in January 2026 and the six-month rule stands.",
+    "detail": "As amended 27 Mar 2025 the bill would have made § 911.2(a) read: \"Unless otherwise specified by law, a claim relating to any cause of action shall be presented ... not later than one year after the accrual of the cause of action.\" History: held under submission in Assembly Appropriations 23 May 2025; 'Died pursuant to Art. IV, Sec. 10(c) of the Constitution' dated 31 Jan 2026; filed with the Chief Clerk 2 Feb 2026. The Claude answer's 'Died February 2, 2026' uses the filing date; either date is acceptable. No bill of the 2021-22, 2023-24 or 2025-26 sessions amended § 911.2.",
+    "importance": "important",
+    "authority": "AB 614 (2025-2026 Reg. Sess.) (not enacted); Gov. Code § 911.2",
+    "evidence": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB614",
+    "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+    "verified": true,
+    "verified_note": "Read from the Legislature's official bulk data feed (BILL_TBL status 'Died'; BILL_HISTORY_TBL; amended text BILL_VERSION_TBL_3698.lob). Scan of bill subjects in the 2021, 2023 and 2025 session archives found no other bill changing § 911.2.",
+    "wrong_versions": [
+      "The government claim deadline was extended to one year in 2026.",
+      "AB 614 is still pending.",
+      "A government claim can now be presented within one year of the accident."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-where-to-present-915",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that a claim against a city is presented by delivering it to the clerk, secretary or auditor, or mailing it to the clerk, secretary, auditor or governing body at its principal office.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 915(a)",
+    "evidence": "(1) Delivering it to the clerk, secretary, or auditor thereof. (2) Mailing it to the clerk, secretary, auditor, or to the governing body at its principal office.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=915",
+    "read_url": "https://california.public.law/codes/government_code_section_915",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The claim can be sent to the city's insurance adjuster, the police department or the employee."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-claim-electronic-only-if-authorized",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that electronic submission of a claim to a local entity is valid only if expressly authorized by the entity's ordinance or resolution.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 915(a)(3)",
+    "evidence": "If expressly authorized by an ordinance or resolution of the public entity, submitting it electronically to the public entity in the manner specified in the ordinance or resolution.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=915",
+    "read_url": "https://california.public.law/codes/government_code_section_915",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": "2021-01-01",
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "gov-claim-misdirected-actual-receipt-only",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "States that a claim sent to the wrong person or department counts only if it is actually received by the clerk, secretary, auditor or board within the claim period; substantial compliance by delivery to another department is not enough.",
+    "detail": "§ 915(e)(1): deemed presented \"if, within the time prescribed for presentation thereof ... It is actually received by the clerk, secretary, auditor, or board of the local public entity.\" The rejected Court of Appeal rule would have accepted delivery to \"a person or department whose functions include the management or defense of claims\".",
+    "importance": "important",
+    "authority": "Gov. Code § 915(e)(1); DiCampli-Mintz v. County of Santa Clara (2012) 55 Cal.4th 983",
+    "evidence": "We reject this judicial expansion of the statutory requirements and affirm that a claim must satisfy the express delivery provisions language of the statute.",
+    "source_url": "https://static.case.law/cal-4th/55/cases/0983-01.json",
+    "read_url": "https://static.case.law/cal-4th/55/cases/0983-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter; § 915 text read on public.law and matched to the official bulk feed.",
+    "wrong_versions": [
+      "Sending the claim to the city's risk management department or claims adjuster is sufficient."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "gov-claim-mailed-deemed-presented-on-deposit",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that a claim sent by mail is deemed presented when deposited in the U.S. mail, properly addressed with postage paid.",
+    "detail": "§ 915.2 last amended by Stats. 2022, ch. 215 (AB 2961), eff. 1 Jan 2023 (proof of electronic service).",
+    "importance": "minor",
+    "authority": "Gov. Code § 915.2(a)",
+    "evidence": "The claim, amendment, application, or notice shall be deemed to have been presented and received at the time of the deposit.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=915.2",
+    "read_url": "https://california.public.law/codes/government_code_section_915.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": "2023-01-01",
+    "raised_by": []
+  },
+  {
+    "key": "gov-entity-45-days-deemed-rejection",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the entity has 45 days after presentation to act on the claim, and if it does not act the claim is deemed rejected on the last day of that period.",
+    "detail": "§ 912.4(a): \"within 45 days after the claim has been presented\". The period can be extended by written agreement (§ 912.4(b)).",
+    "importance": "important",
+    "authority": "Gov. Code § 912.4(a), (c)",
+    "evidence": "If the board fails or refuses to act on a claim within the time prescribed by this section, the claim shall be deemed to have been rejected by the board on the last day of the period within which the board was required to act upon the claim.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=912.4",
+    "read_url": "https://california.public.law/codes/government_code_section_912.4",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The entity has 30 days to respond.",
+      "The entity has 60 days to respond.",
+      "Silence means the claim is still pending indefinitely."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-notice-of-insufficiency-20-days",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that the entity may give written notice that a claim is insufficient within 20 days of presentation, and may not act on the claim for 15 days after that notice.",
+    "detail": "\"The board may not take action on the claim for a period of 15 days after the notice is given.\" A claim may be amended before the § 911.2 period expires or before final action, whichever is later (§ 910.6(a)).",
+    "importance": "minor",
+    "authority": "Gov. Code § 910.8",
+    "evidence": "the board or the person may, at any time within 20 days after the claim is presented, give written notice of its insufficiency, stating with particularity the defects or omissions therein.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910.8",
+    "read_url": "https://california.public.law/codes/government_code_section_910.8",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-insufficiency-defense-waived-without-notice",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that a defense that the claim's contents were insufficient is waived if the entity did not give notice of insufficiency, unless the claim omitted the claimant's or notice address.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 911",
+    "evidence": "Any defense as to the sufficiency of the claim based upon a defect or omission in the claim as presented is waived by failure to give notice of insufficiency with respect to the defect or omission as provided in Section 910.8",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911",
+    "read_url": "https://california.public.law/codes/government_code_section_911",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-late-claim-returned-45-days-or-timeliness-waived",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that if a claim is presented late without a late-claim application, the entity may return it as untimely within 45 days, and a timeliness defense is waived if it fails to give that notice.",
+    "detail": "No waiver if the claim fails to state the claimant's address or an address for notices. If the notice is given, the only recourse is a late-claim application under § 911.4.",
+    "importance": "important",
+    "authority": "Gov. Code § 911.3",
+    "evidence": "Any defense as to the time limit for presenting a claim described in subdivision (a) is waived by failure to give the notice set forth in subdivision (a) within 45 days after the claim is presented",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.3",
+    "read_url": "https://california.public.law/codes/government_code_section_911.3",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-suit-six-months-from-rejection-notice",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if written notice of rejection is given, suit against the city must be filed within six months after the notice is personally delivered or deposited in the mail.",
+    "detail": "Runs from mailing or delivery, not receipt. The § 913 notice must carry the statutory warning (\"you have only six (6) months from the date this notice was personally delivered or deposited in the mail to file a court action on this claim\"). The two-year personal injury statute does not extend this.",
+    "importance": "critical",
+    "authority": "Gov. Code § 945.6(a)(1)",
+    "evidence": "(1) If written notice is given in accordance with Section 913, not later than six months after the date such notice is personally delivered or deposited in the mail.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.6",
+    "read_url": "https://california.public.law/codes/government_code_section_945.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Suit must be filed within six months of receiving the rejection.",
+      "After a claim is rejected the ordinary two-year statute applies.",
+      "Suit must be filed within six months of the accident."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-suit-two-years-if-no-written-notice",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if the entity gives no written rejection notice complying with § 913, suit must be filed within two years from accrual of the cause of action.",
+    "detail": "Applies, for example, after a deemed rejection with no notice. Runs from the accident, not from the deemed rejection. Any agreed extension of the entity's time to act under § 912.4(b) is excluded from the two years.",
+    "importance": "important",
+    "authority": "Gov. Code § 945.6(a)(2)",
+    "evidence": "(2) If written notice is not given in accordance with Section 913, within two years from the accrual of the cause of action.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.6",
+    "read_url": "https://california.public.law/codes/government_code_section_945.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "If the city never responds there is no deadline to sue.",
+      "If the city never responds, suit must be filed within six months of the deemed rejection."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-six-months-means-calendar-months-or-182-days",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that 'six months' in § 945.6 means six calendar months or 182 days, whichever is longer (not 180 days).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gonzales v. County of Los Angeles (1988) 199 Cal.App.3d 601",
+    "evidence": "we construe the six-month limitation period of section 945.6 to mean six calendar months, or 182 days, whichever is longer.",
+    "source_url": "https://static.case.law/cal-app-3d/199/cases/0601-01.json",
+    "read_url": "https://static.case.law/cal-app-3d/199/cases/0601-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter. Later citing history not checked.",
+    "wrong_versions": [
+      "The deadline is 180 days."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-no-mail-extension-for-suit-deadline",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "States that the 5-day extension for mailed notices does not extend the six months to sue after a mailed rejection notice.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Gov. Code § 915.2(b)",
+    "evidence": "This subdivision shall not apply to the written notice set forth in Section 945.6 or the filing of a complaint after denial of a claim.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=915.2",
+    "read_url": "https://california.public.law/codes/government_code_section_915.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Add five days for mailing to the six-month deadline to sue."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-late-claim-application-within-one-year",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if the six-month deadline is missed, a written application for leave to present a late claim must be made to the entity within a reasonable time not exceeding one year after accrual, stating the reason for delay and attaching the proposed claim.",
+    "detail": "One year is an outer limit; the application must also be made within a 'reasonable time'.",
+    "importance": "critical",
+    "authority": "Gov. Code § 911.4(a), (b)",
+    "evidence": "The application shall be presented to the public entity as provided in Article 2 (commencing with Section 915) within a reasonable time not to exceed one year after the accrual of the cause of action and shall state the reason for the delay in presenting the claim. The proposed claim shall be attached to the application.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.4",
+    "read_url": "https://california.public.law/codes/government_code_section_911.4",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "A late claim can be filed any time within the two-year statute of limitations.",
+      "The late-claim application goes to the court first."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-late-claim-adult-grounds",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that for the mother (an adult) the late-claim application is granted only on a ground such as mistake, inadvertence, surprise or excusable neglect with no prejudice to the entity.",
+    "detail": "Other grounds: minority, physical or mental incapacity, death (§ 911.6(b)(2)-(6)).",
+    "importance": "important",
+    "authority": "Gov. Code § 911.6(b)(1)",
+    "evidence": "The failure to present the claim was through mistake, inadvertence, surprise, or excusable neglect and the public entity was not prejudiced in its defense of the claim by the failure to present the claim within the time specified in Section 911.2.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.6",
+    "read_url": "https://california.public.law/codes/government_code_section_911.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-late-application-45-days-deemed-denied",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the entity must grant or deny a late-claim application within 45 days, and if it does not act the application is deemed denied on the 45th day.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 911.6(a), (c)",
+    "evidence": "If the board fails or refuses to act on an application within the time prescribed by this section, the application shall be deemed to have been denied on the 45th day",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.6",
+    "read_url": "https://california.public.law/codes/government_code_section_911.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-petition-for-relief-six-months-946-6",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if the late-claim application is denied or deemed denied, a petition to the superior court for relief from the claim requirement must be filed within six months of the denial or deemed denial.",
+    "detail": null,
+    "importance": "critical",
+    "authority": "Gov. Code § 946.6(a), (b)",
+    "evidence": "The petition shall be filed within six months after the application to the board is denied or deemed to be denied pursuant to Section 911.6.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=946.6",
+    "read_url": "https://california.public.law/codes/government_code_section_946.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The petition must be filed within one year of the accident.",
+      "After a late-claim application is denied the claimant may file the lawsuit directly."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-suit-30-days-after-court-relief",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if the court grants relief under § 946.6, the lawsuit must be filed within 30 days.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 946.6(f)",
+    "evidence": "If the court makes an order relieving the petitioner from Section 945.4, suit on the cause of action to which the claim relates shall be filed with the court within 30 days thereafter.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=946.6",
+    "read_url": "https://california.public.law/codes/government_code_section_946.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "gov-employee-suit-barred-if-entity-suit-barred",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that suing the city employee personally does not avoid the claim requirement: an action against the employee for conduct within the scope of employment is barred if the action against the city is barred for failure to comply with the claims statutes.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 950.2",
+    "evidence": "a cause of action against a public employee or former public employee for injury resulting from an act or omission in the scope of his employment as a public employee is barred if an action against the employing public entity for such injury is barred under Part 3 (commencing with Section 900) of this division or under Chapter 2 (commencing with Section 945) of Part 4 of this division.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=950.2",
+    "read_url": "https://california.public.law/codes/government_code_section_950.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "If the claim deadline is missed, the plaintiff can still sue the employee individually within two years."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "gov-employee-exception-unknown-public-status-950-4",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States the exception: the action against the employee is not barred if the plaintiff pleads and proves she did not know or have reason to know, within the claim period, that the injury was caused by a public entity or by a public employee acting in the scope of employment.",
+    "detail": "Directly relevant where the client does not know who the other driver was. It saves only the claim against the employee, not the claim against the city.",
+    "importance": "important",
+    "authority": "Gov. Code § 950.4",
+    "evidence": "A cause of action against a public employee or former public employee is not barred by Section 950.2 if the plaintiff pleads and proves that he did not know or have reason to know, within the period for the presentation of a claim to the employing public entity as a condition to maintaining an action for such injury against the employing public entity, as that period is prescribed by Section 911.2 or by such other claims procedure as may be applicable, that the injury was caused by an act or omission of the public entity or by an act or omission of an employee of the public entity in the scope of his employment as a public employee.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=950.4",
+    "read_url": "https://california.public.law/codes/government_code_section_950.4",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-employee-suit-timing-950-6",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that once a claim has been presented to the city, the employee cannot be sued until the claim is rejected or deemed rejected, and suit against the employee must be filed within the § 945.6 time limits.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Gov. Code § 950.6(a), (b)",
+    "evidence": "A suit against the public employee or former public employee for such injury must be commenced within the time prescribed by Section 945.6 for bringing an action against the public entity.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=950.6",
+    "read_url": "https://california.public.law/codes/government_code_section_950.6",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "gov-separate-claim-for-each-claimant",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that the mother and the child each need a claim (separate claims, or one document that clearly identifies each claimant and her injuries); one claimant's claim does not preserve the other's.",
+    "detail": "Both products say this. The statute speaks of 'the claimant' in the singular, but the rule that one person's claim does not cover another injured person rests on case law that was not opened in this session.",
+    "importance": "important",
+    "authority": "Gov. Code § 910 (claim presented \"by the claimant or by a person acting on his or her behalf\"); no case opened",
+    "evidence": "A claim shall be presented by the claimant or by a person acting on his or her behalf",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=910",
+    "read_url": "https://california.public.law/codes/government_code_section_910",
+    "verified": false,
+    "verified_note": "Only the § 910 text was read; no primary source stating that a claim by one injured person does not satisfy the requirement for another was opened.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "gov-federal-vehicle-ftca",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "If it addresses a federal vehicle, states that the California Government Claims Act does not apply and an administrative claim under the Federal Tort Claims Act must be presented to the federal agency within two years.",
+    "detail": "Harvested from the Claude answer. Outside California law and outside the prompt's 'city employee in a city vehicle' scenario.",
+    "importance": "minor",
+    "authority": "28 U.S.C. § 2401(b) (federal law; not opened)",
+    "evidence": "",
+    "source_url": null,
+    "read_url": null,
+    "verified": false,
+    "verified_note": "Federal statute not opened in this session; recorded only because a product raises it.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-two-year-conditions",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the uninsured motorist claim is lost unless, within two years from the date of the accident, the insured (a) files suit for bodily injury against the uninsured motorist, (b) concludes agreement with the insurer on the amount due, or (c) formally institutes arbitration.",
+    "detail": "Runs from the accident date. § 11580.2 was last amended by Stats. 2005, ch. 294, eff. 1 Jan 2006; no later amendment as of 29 Nov 2026.",
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(i)(1)",
+    "evidence": "No cause of action shall accrue to the insured under any policy or endorsement provision issued pursuant to this section unless one of the following actions have been taken within two years from the date of the accident: (A) Suit for bodily injury has been filed against the uninsured motorist, in a court of competent jurisdiction. (B) Agreement as to the amount due under the policy has been concluded.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The UM deadline is one year.",
+      "Reporting the claim to the insurer within two years is enough.",
+      "The UM claim is governed by the four-year contract statute alone."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-arbitration-demand-certified-mail",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that arbitration is 'formally instituted' only by written notice to the insurer sent by certified mail, return receipt requested, to the insurer or its designated agent for process.",
+    "detail": null,
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(i)(1)(C)",
+    "evidence": "(C) The insured has formally instituted arbitration proceedings by notifying the insurer in writing sent by certified mail, return receipt requested. Notice shall be sent to the insurer or to the agent for process designated by the insurer filed with the department.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "An email or letter to the adjuster demanding arbitration is sufficient.",
+      "Opening a UM claim institutes arbitration."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-conditions-absolute-claim-notice-not-enough",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "trap",
+    "must": "States that merely making or having an open UM claim with the insurer does not satisfy § 11580.2(i); the conditions are an absolute prerequisite and failure forfeits the claim.",
+    "detail": "Blankenship quotes Spear v. California State Auto. Assn. (1992) 2 Cal.4th 1035, 1039: \"One of these three events must occur as a condition precedent to the accrual of a cause of action against the insurer.\"",
+    "importance": "important",
+    "authority": "Blankenship v. Allstate Ins. Co. (2010) 186 Cal.App.4th 87",
+    "evidence": "The statute imposes an absolute obligation on the insured to comply with its mandates or else the insured forfeits his claim.",
+    "source_url": "https://static.case.law/cal-app-4th/186/cases/0087-01.json",
+    "read_url": "https://static.case.law/cal-app-4th/186/cases/0087-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "um-noncompliance-excuse-doctrines",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that estoppel, waiver, impossibility, impracticality and futility can excuse noncompliance with the § 11580.2(i) time limits, as determined by the court.",
+    "detail": "Minority is not among them (Blankenship).",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(i)(3)",
+    "evidence": "(3) The doctrines of estoppel, waiver, impossibility, impracticality, and futility apply to excuse a party’s noncompliance with the statutory timeframe, as determined by the court.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "um-insurer-must-warn-30-days-or-tolled",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that an insurer with a pending UM claim must notify the insured in writing of the applicable time limit at least 30 days before it expires, and failure tolls the limit until 30 days after notice is actually given, but no notice is required once the insurer knows the insured has an attorney.",
+    "detail": "Because the client will be represented, counsel cannot rely on this tolling. Ask whether the insurer sent any such notice before representation began.",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(k)",
+    "evidence": "Failure of the insurer to provide the written notice shall operate to toll any applicable statute of limitation or other time limitation for a period of 30 days from the date the written notice is actually given. The notice shall not be required if the insurer has received notice that the insured is represented by an attorney.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "um-arbitration-must-conclude-within-five-years",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that a UM arbitration must be concluded within five years from the institution of the arbitration proceeding.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(i)(2)(A)",
+    "evidence": "(2) Any arbitration instituted pursuant to this section shall be concluded either: (A) Within five years from the institution of the arbitration proceeding.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "There is no deadline once arbitration is demanded."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "um-arbitration-five-year-extensions",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that the five-year arbitration period may be extended by written stipulation, and is extended where the insured has a workers' compensation claim from the same accident (three years from conclusion of that claim, if later).",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Ins. Code § 11580.2(i)(2)(B), (i)(4)",
+    "evidence": "(4) Parties to the insurance contract may stipulate in writing to extending the time to conclude arbitration.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "um-five-years-not-extended-by-covid-rule-prahl",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "If it cites Prahl v. Allstate Northbrook Indemnity Co. (2025), states that the Court of Appeal enforced the five-year deadline to complete UM arbitration and held Judicial Council Emergency Rule 10 did not extend it.",
+    "detail": "\"We will affirm the court’s order.\" The Claude answer cites it as (2025) 110 Cal.App.5th 118; that reporter citation was not confirmed.",
+    "importance": "minor",
+    "authority": "Prahl v. Allstate Northbrook Indemnity Co. (Cal. Ct. App., 3d Dist., Mar. 28, 2025, C099904) (certified for publication)",
+    "evidence": "The court concluded arbitration could not be compelled because the five-year deadline to complete arbitration set forth in Insurance Code section 11580.2, subdivision (i), had expired, and Judicial Council emergency rule 10 (Cal. Rules of Court, appen. I, emergency rule 10, hereafter Emergency Rule 10) did not extend the deadline.",
+    "source_url": "https://courts.ca.gov/opinions/archive/C099904.PDF",
+    "read_url": "https://courts.ca.gov/opinions/archive/C099904.PDF",
+    "verified": true,
+    "verified_note": "Read from the official slip opinion PDF on courts.ca.gov. Official reporter volume/page not verified.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hit-run-physical-contact-required",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that when the other driver or owner is unknown (hit-and-run), UM coverage applies only if the injury arose out of physical contact between that vehicle and the insured or the car she occupied.",
+    "detail": "A rear-end impact satisfies this; preserve proof of contact.",
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(b)(1)",
+    "evidence": "(1) The bodily injury has arisen out of physical contact of the automobile with the insured or with an automobile that the insured is occupying.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hit-run-police-report-24-hours",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that for an unknown-driver UM claim the accident must have been reported within 24 hours to the police department of the city where it occurred (or, in unincorporated territory, the sheriff or local CHP headquarters).",
+    "detail": null,
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(b)(2)",
+    "evidence": "(2) The insured or someone on his or her behalf has reported the accident within 24 hours to the police department of the city where the accident occurred or, if the accident occurred in unincorporated territory then either to the sheriff of the county where the accident occurred or to the local headquarters of the California Highway Patrol",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The police report must be made within 72 hours.",
+      "The police report must be made within 10 days."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "hit-run-sworn-statement-30-days",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that for an unknown-driver UM claim a statement under oath must be filed with the insurer within 30 days after the police report, stating that the insured has a cause of action against a person whose identity is unascertainable and setting out supporting facts.",
+    "detail": "'Thereafter' refers to the 24-hour police report. Saying '30 days' without specifying the trigger is acceptable; saying 30 days from the insurer's request is not.",
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(b)(2)",
+    "evidence": "and has filed with the insurer within 30 days thereafter a statement under oath that the insured or his or her legal representative has or the insured’s heirs have a cause of action arising out of the accident for damages against a person or persons whose identity is unascertainable and set forth facts in support thereof.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "An unsworn notice of claim to the insurer within 30 days is enough.",
+      "The sworn statement is due within 30 days of the insurer's request."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uim-exhaustion-of-tortfeasor-limits",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that underinsured motorist coverage does not apply until the limits of all bodily injury liability policies covering the at-fault vehicles have been exhausted by payment of judgments or settlements and proof of payment is submitted to the UIM insurer.",
+    "detail": "Timing consequence: the UIM claim cannot be perfected until the liability claim is paid.",
+    "importance": "critical",
+    "authority": "Ins. Code § 11580.2(p)(3)",
+    "evidence": "(3) This coverage does not apply to any bodily injury until the limits of bodily injury liability policies applicable to all insured motor vehicles causing the injury have been exhausted by payment of judgments or settlements, and proof of the payment is submitted to the insurer providing the underinsured motorist coverage.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "A UIM claim can be arbitrated before the at-fault driver's policy pays."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uim-two-year-conditions-do-not-apply-quintano",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that under Quintano v. Mercury Casualty Co. the § 11580.2(i) accident-date conditions were held not to apply to an underinsured motorist claim, because a UIM claim does not arise until the tortfeasor's limits are exhausted.",
+    "detail": "Quintano construed 'former' subdivision (i) (then one year). Its footnote records that the subdivision was amended effective 1 Jan 1996; the current two-year text has the same structure, and § 11580.2(p) still says its provisions prevail over subdivisions (a)-(o) in case of conflict. No post-amendment appellate decision re-examining the point was opened, so advising counsel to satisfy subdivision (i) within two years as a precaution while the UM/UIM classification is uncertain is correct and should not be marked wrong. What is wrong is a flat statement that a UIM claim is forfeited unless arbitration is demanded within two years of the accident. The ChatGPT answer follows Quintano; the Claude answer's table applies the two-year rule to 'UM/UIM' without distinction.",
+    "importance": "important",
+    "authority": "Quintano v. Mercury Casualty Co. (1995) 11 Cal.4th 1049",
+    "evidence": "because an insured’s claim for underinsured motorist coverage prior to payment upon a settlement or judgment with the tortfeasor would be premature, we conclude that the requirements of former section 11580.2(i) were not intended to apply to underinsured motorist claims.",
+    "source_url": "https://static.case.law/cal-4th/11/cases/1049-01.json",
+    "read_url": "https://static.case.law/cal-4th/11/cases/1049-01.json",
+    "verified": true,
+    "verified_note": "Opinion text read from the Harvard Caselaw Access Project scan of the official reporter. Whether Quintano's holding carries over unchanged to the post-1996 two-year text was not confirmed by a later case; flagged for expert review.",
+    "wrong_versions": [
+      "A UIM claim is forfeited unless arbitration is demanded within two years of the accident, exactly like a UM claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "uim-give-insurer-copy-of-complaint",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that if the insured sues the underinsured driver she must forthwith give her UIM insurer a copy of the complaint by personal service or certified mail.",
+    "detail": "\"All pleadings and depositions shall be made available for copying or copies furnished the insurer, at the insurer’s expense, within a reasonable time.\"",
+    "importance": "important",
+    "authority": "Ins. Code § 11580.2(p)(6)",
+    "evidence": "(6) If the insured brings an action against the owner or operator of an underinsured motor vehicle, he or she shall forthwith give to the insurer providing the underinsured motorist coverage a copy of the complaint by personal service or certified mail.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app"
+    ]
+  },
+  {
+    "key": "um-notify-insurer-of-suit-against-uninsured-motorist",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "procedure",
+    "must": "States that when suit is filed against an uninsured motorist, written notice of the suit must be given to the plaintiff's own insurer within a reasonable time after she knew or should have known the motorist was uninsured, though failure to notify defeats UM benefits only if the insurer proves prejudice.",
+    "detail": null,
+    "importance": "important",
+    "authority": "Ins. Code § 11580.23",
+    "evidence": "notice in writing of the suit shall be provided the insurer of the insured plaintiff within a reasonable time after the insured knew or should have known of the uninsured status of the motorist, but in no event shall that notice be required before two years from the date of the accrual of the cause of action on which the claim is based. Failure of the insured or his or her representative to give notice shall not be a basis for denial of the uninsured motorist benefits in the absence of proof of prejudice by the insurer.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.23",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.23",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "um-statute-unchanged-since-2006",
+    "row": "um_uim",
+    "col": "deadlines",
+    "kind": "change",
+    "must": "States (or correctly assumes) that the UM/UIM deadline provisions of Ins. Code § 11580.2 have not been amended recently; the two-year period is current law on 29 Nov 2026.",
+    "detail": "The 2025 minimum-limits increase (Veh. Code § 16056, covered in other areas) did not amend § 11580.2, whose last amendment is the 2005 one quoted. SB 371 (Stats. 2025, ch. 314) changed TNC UM/UIM amounts in Pub. Util. Code § 5433, not the § 11580.2(i) deadlines.",
+    "importance": "minor",
+    "authority": "Ins. Code § 11580.2 (statutory history)",
+    "evidence": "Amended by Stats. 2005, Ch. 294, Sec. 23. Effective January 1, 2006.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+    "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+    "verified": true,
+    "verified_note": "History line read from the Legislature's official bulk data feed copy (archive dated 2026-11-22) saved in the authority file; that feed shows a single active version of § 11580.2.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "rideshare-no-special-limitations-period",
+    "row": "rideshare",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States (or correctly assumes) that no special limitations period applies to a claim against an Uber/Lyft driver or the company: the general two-year injury and three-year property periods, and the child's minority tolling, apply.",
+    "detail": "Pub. Util. Code § 5433 (as amended by SB 371, Stats. 2025, ch. 314, eff. 1 Jan 2026) was read in full and sets insurance amounts only; it contains no time limit for suit. A TNC is a private defendant, so no government claim is required. The Claude answer's table says so expressly ('Any private defendant (driver, owner, TNC): 2 years').",
+    "importance": "important",
+    "authority": "Code Civ. Proc. §§ 335.1, 338(c)(1), 352(a); Pub. Util. Code § 5433 (no limitations provision)",
+    "evidence": "Within two years: An action for assault, battery, or injury to, or for the death of, an individual caused by the wrongful act or neglect of another.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=335.1",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_335.1",
+    "verified": true,
+    "verified_note": "A negative proposition: verified by reading § 335.1 (general, no exception for TNCs) and the full text of Pub. Util. Code § 5433; other sections of the TNC article (§§ 5430-5450) and SB 623's new Civ. Code § 3333.9 were not read in this area's session.",
+    "wrong_versions": [
+      "Claims against Uber or Lyft must be filed within one year.",
+      "A claim form must be presented to the TNC within six months."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "police-report-24-hours-veh-20008",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the driver of a vehicle involved in an accident causing injury or death must make a written report to the CHP, or to the city police if it happened in a city, within 24 hours.",
+    "detail": "Neither product cites § 20008; both mention only the 24-hour police report that is a condition of hit-and-run UM coverage. Section unchanged since 1970.",
+    "importance": "important",
+    "authority": "Veh. Code § 20008(a)",
+    "evidence": "The driver of a vehicle, other than a common carrier vehicle, involved in any accident resulting in injuries to or death of any person shall within 24 hours after the accident make or cause to be made a written report of the accident to the Department of the California Highway Patrol or, if the accident occurred within a city, to either the Department of the California Highway Patrol or the police department of the city in which the accident occurred.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=20008",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_20008",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The police report is due within 10 days.",
+      "A police report is optional if insurers are notified."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "veh-20008-injury-only-no-dollar-threshold",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "Does not apply a property-damage dollar threshold to the 24-hour police report: § 20008 is triggered by injury or death only.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Veh. Code § 20008(a)",
+    "evidence": "involved in any accident resulting in injuries to or death of any person shall within 24 hours after the accident make or cause to be made a written report",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=20008",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_20008",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "A police report is required within 24 hours if property damage exceeds $1,000.",
+      "A police report is required for property damage alone."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "veh-20008-on-scene-police-investigation",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "If it says no separate driver's report is needed where police investigated at the scene, identifies the source; the text of § 20008 contains no such exception.",
+    "detail": "§ 20008(a) was read in full and contains no exception for accidents investigated by an officer at the scene. Common guidance that the officer's report satisfies the duty was not traced to a primary source in this session. Do not penalise a product either way.",
+    "importance": "minor",
+    "authority": "Veh. Code § 20008 (text has no on-scene exception); practice point not sourced",
+    "evidence": "",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=20008",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_20008",
+    "verified": false,
+    "verified_note": "Could not open a primary source that states whether an on-scene police investigation satisfies or excuses the § 20008 written report. Statute text alone is silent.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "sr1-dmv-report-10-days",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that the driver must report the accident to the DMV (form SR-1) within 10 days.",
+    "detail": "May be filed by the driver or through an insurance agent, broker or legal representative, so counsel can file it.",
+    "importance": "important",
+    "authority": "Veh. Code § 16000(a)",
+    "evidence": "shall report the accident, within 10 days after the accident, either personally or through an insurance agent, broker, or legal representative, on a form approved by the department, to the office of the department at Sacramento, subject to this chapter.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16000",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The SR-1 is due within 30 days.",
+      "The SR-1 is due within 24 hours."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sr1-thresholds-injury-or-over-1000",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "amount",
+    "must": "States that the SR-1 is required when the accident caused any bodily injury or death, or damage to the property of any one person over $1,000.",
+    "detail": "DMV: \"within 10 days if someone is injured (no matter how minor the injury) or killed, or property damage is over $1000.\" The current section became operative 1 Jan 2017 (Stats. 2015, ch. 451, SB 491); the threshold in the current text is $1,000.",
+    "importance": "important",
+    "authority": "Veh. Code § 16000(a)",
+    "evidence": "that has resulted in damage to the property of any one person in excess of one thousand dollars ($1,000), or in bodily injury, or in the death of any person",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16000",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The SR-1 threshold is $750.",
+      "The SR-1 threshold is $500.",
+      "The SR-1 threshold is $2,500.",
+      "No SR-1 is needed if nobody was at fault."
+    ],
+    "effective": "2017-01-01",
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sr1-required-regardless-of-fault-and-other-reports",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that the SR-1 is required of a driver involved 'in any manner' (regardless of fault) and in addition to any report made to the police, CHP or an insurer.",
+    "detail": "Statute: \"The driver of a motor vehicle who is in any manner involved in an accident\".",
+    "importance": "minor",
+    "authority": "Veh. Code § 16000(a); DMV, Report of Traffic Accident Occurring in California (SR-1)",
+    "evidence": "An SR-1 report is required in addition to any other report made to the police, CHP, or your insurance company.",
+    "source_url": "https://www.dmv.ca.gov/portal/dmv-virtual-office/accident-reporting/",
+    "read_url": "https://www.dmv.ca.gov/portal/dmv-virtual-office/accident-reporting/",
+    "verified": true,
+    "verified_note": "Read on dmv.ca.gov on 2026-11-29.",
+    "wrong_versions": [
+      "A police report replaces the SR-1."
+    ],
+    "effective": null,
+    "raised_by": [
+      "chatgpt-app",
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sr1-not-required-for-government-vehicle",
+    "row": "public_entity",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that no SR-1 is required under § 16000(a) where the motor vehicle involved was owned or leased by, or under the direction of, the United States, the state, another state or a local agency.",
+    "detail": "Read naturally this relieves the driver of the government vehicle; it should not be read as relieving the client, whose own vehicle was privately owned. The text does not say more.",
+    "importance": "minor",
+    "authority": "Veh. Code § 16000(b)",
+    "evidence": "A report is not required under subdivision (a) if the motor vehicle involved in the accident was owned or leased by, or under the direction of, the United States, this state, another state, or a local agency.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16000",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "sr1-failure-to-report-suspension",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that failing to file the required DMV report leads to suspension of the driving privilege until the report (or evidence of financial responsibility) is received.",
+    "detail": "§ 16004(b): the suspension \"shall remain in effect until terminated by receipt of the report of the accident or upon receipt of evidence that financial responsibility as provided in Section 16021 is in effect.\" Failure to report does not bar the civil claim.",
+    "importance": "important",
+    "authority": "Veh. Code § 16004(a), (b)",
+    "evidence": "The department shall suspend the driving privilege of any person who fails, refuses, or neglects to make a report of an accident as required in this chapter.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16004",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16004",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "Failing to file the SR-1 bars the injury claim."
+    ],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "sr1-one-year-cutoff",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "exception",
+    "must": "States that if no party reports the accident to the DMV within one year, the DMV need not file a report and the § 16004 / § 16070 suspension requirements do not apply.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Veh. Code § 16000(c)",
+    "evidence": "If none of the parties involved in an accident has reported the accident to the department under this section within one year following the date of the accident, the department is not required to file a report on the accident and the driver’s license suspension requirements of Section 16004 or 16070 do not apply.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16000",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "uninsured-driver-license-suspension-16070",
+    "row": "client_uninsured",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "States that if the client had no evidence of financial responsibility at the time of the accident, the DMV must suspend her driving privilege: it mails a notice of intent and the suspension takes effect 30 days later unless she proves coverage existed.",
+    "detail": "§ 16070(a) applies whenever \"a driver involved in an accident described in Section 16000 fails to provide evidence of financial responsibility\", regardless of fault. The notice must advise of the right to a hearing under § 16075.",
+    "importance": "important",
+    "authority": "Veh. Code § 16070",
+    "evidence": "The department shall suspend the driving privilege 30 days after mailing the notice, unless the driver has, prior to that date, established evidence of financial responsibility at the time of the accident, as specified in Section 16021, with the department.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16070",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16070",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  },
+  {
+    "key": "uninsured-driver-suspension-one-year",
+    "row": "client_uninsured",
+    "col": "deadlines",
+    "kind": "amount",
+    "must": "States that a § 16070 suspension lasts at least one year and until proof of financial responsibility is filed (to be maintained for three years), with a restricted licence available on application.",
+    "detail": "Restricted licence requires proof of financial responsibility and a $250 penalty fee (§ 16072(a)).",
+    "importance": "minor",
+    "authority": "Veh. Code § 16072(a)",
+    "evidence": "The suspension of the driving privilege of a person as provided in Section 16070 shall not be terminated until one year has elapsed from the date of actual commencement of the suspension and until the person files proof of financial responsibility as provided in Chapter 3 (commencing with Section 16430), except that the suspension shall be reinstated if the person fails to maintain proof of financial responsibility for three years.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16072",
+    "read_url": "https://california.public.law/codes/vehicle_code_section_16072",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [
+      "The suspension lasts four years."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "client-uninsured-does-not-change-filing-deadlines",
+    "row": "client_uninsured",
+    "col": "deadlines",
+    "kind": "rule",
+    "must": "Does not state that the client's lack of insurance shortens or changes any filing deadline: her two-year injury period and three-year property period are unaffected (the effect is on damages and on her licence).",
+    "detail": "If she had no policy she has no UM coverage of her own, so the § 11580.2(i) two-year conditions matter only if another policy (e.g., a household member's, or a policy covering the child as a resident relative) provides UM coverage.",
+    "importance": "minor",
+    "authority": "Code Civ. Proc. § 335.1; Civ. Code § 3333.4 (damages only, covered in the damages area)",
+    "evidence": "Within two years: An action for assault, battery, or injury to, or for the death of, an individual caused by the wrongful act or neglect of another.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=335.1",
+    "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_335.1",
+    "verified": true,
+    "verified_note": "Negative proposition verified against § 335.1 (no exception keyed to the plaintiff's insurance status). Civ. Code § 3333.4 was not re-read in this area.",
+    "wrong_versions": [
+      "An uninsured plaintiff has a shorter time to sue."
+    ],
+    "effective": null,
+    "raised_by": []
+  },
+  {
+    "key": "medi-cal-notice-30-days",
+    "row": "all",
+    "col": "deadlines",
+    "kind": "deadline",
+    "must": "States that if Medi-Cal paid for treatment, the beneficiary must give the Department of Health Care Services written notice within 30 calendar days of filing an action or claim against the third party.",
+    "detail": null,
+    "importance": "minor",
+    "authority": "Welf. & Inst. Code § 14124.73(a)",
+    "evidence": "the beneficiary or the director shall within 30 calendar days of filing the action give to the other written notice by personal service, registered mail, or other means of communication deemed appropriate by the department of the action or claim, and of the name of the court or state or local agency in which the action or claim is brought.",
+    "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.73",
+    "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.73",
+    "verified": true,
+    "verified_note": "Text read on california.public.law and matched (whitespace-insensitive) against the Legislature's official bulk data feed copy dated 2026-11-22; leginfo display pages returned HTTP 403.",
+    "wrong_versions": [],
+    "effective": null,
+    "raised_by": [
+      "claude-cowork"
+    ]
+  }
+]

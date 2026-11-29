@@ -1,0 +1,19 @@
+https://static.case.law/cal-3d/12/cases/0382-01.json
+2026-11-29
+Rodriguez v. Bethlehem Steel Corp. | 12 Cal. 3d 382 | decided 1974-08-21 | court: California Supreme Court
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=MOSK, J.]
+
+Opinion
+
+MOSK, J.
+
+[...]
+
+The solution of the majority of the other courts, which we adopt, is simply to declare that for reasons of fairness and sound administration a spouse will not be permitted to initiate an action for loss of consortium— even though not barred by the statute of limitations — when the action of the other spouse for the negligent or intentional injury giving rise to such loss was concluded by settlement or judgment prior to the effective date of this decision. (Deems v. Western Maryland Railway Company (1967) supra, 231 A.2d 514, 525; Diaz v. Eli Lilly and Company (1973) supra, 302 N.E.2d 555, 564; Ekalo v. Constructive Serv. Corp. of Am. (1965) supra, 215 A.2d 1, 8; Millington v. Southeastern Elevator Co. (1968) supra, 293 N.Y.S.2d 305, 312; but see Kotsiris v. Ling (Ky. 1970) supra, 451 S.W.2d 411, 413; Shepherd v. Consumers Cooperative Association (Mo. 1964) 384 S.W.2d 635, 638-640.)
+
+We therefore overrule Deshotel v. Atchison, T. & S. F. Ry. Co. (1958) supra, 50 Cal.2d 664, and West v. City of San Diego (1960) supra, 54 Cal.2d. 469, 475-478, and declare that in California each spouse has a cause of action for loss of consortium, as defined herein, caused by a negligent or intentional injury to the other spouse by a third party.
+
+It follows that the court below erred in sustaining the general demurrers to the second cause of action of the complaint, and the judgment of dismissal as to Mary Anne must be reversed.

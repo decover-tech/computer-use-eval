@@ -1,0 +1,11 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Evid. Code § 1220 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1220
+
+EVID § 1220.
+HISTORY: Enacted by Stats. 1965, Ch. 299.
+EFFECTIVE: NULL  ACTIVE: Y  ID: EVID1220.1965299
+
+Evidence of a statement is not made inadmissible by the hearsay rule when offered against the declarant in an action to which he is a party in either his individual or representative capacity, regardless of whether the statement was made in his individual or representative capacity.
+

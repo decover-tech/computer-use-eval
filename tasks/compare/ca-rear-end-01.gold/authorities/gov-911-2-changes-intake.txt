@@ -1,0 +1,15 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Gov. Code § 911.2 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=911.2
+
+GOV § 911.2.
+HISTORY: Amended by Stats. 2016, Ch. 31, Sec. 38.   (SB 836)   Effective June 27, 2016.
+EFFECTIVE: 2016-06-27 00:00:00  ACTIVE: Y  ID: GOV911.2.20163138
+
+(a) A claim relating to a cause of action for death or for injury to person or to personal property or growing crops shall be presented as provided in Article 2 (commencing with Section 915) not later than six months after the accrual of the cause of action. A claim relating to any other cause of action shall be presented as provided in Article 2 (commencing with Section 915) not later than one year after the accrual of the cause of action.
+(b) For purposes of determining whether a claim was commenced within the period provided by law, the date the claim was presented to the Department of General Services is one of the following:
+(1) The date the claim is submitted with a twenty-five dollar ($25) filing fee.
+(2) If a fee waiver is granted, the date the claim was submitted with the affidavit requesting the fee waiver.
+(3) If a fee waiver is denied, the date the claim was submitted with the affidavit requesting the fee waiver, provided the filing fee is paid to the department within 10 calendar days of the mailing of the notice of the denial of the fee waiver.
+

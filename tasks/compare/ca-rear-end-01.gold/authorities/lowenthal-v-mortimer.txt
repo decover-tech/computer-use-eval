@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/125/cases/0636-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/125/cases/0636-01.json
+Authority: Lowenthal v. Mortimer (1954) 125 Cal.App.2d 636
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+JOSEPH LOWENTHAL et al., Appellants, v. ARTHUR E. MORTIMER, Respondent
+
+125 Cal. App. 2d 636
+
+1954-06-01
+
+
+[...]
+
+The jury returned a verdict for the defendant, a subsequent motion for new trial was denied, and from both the plaintiffs appeal.
+
+It is now well established that when one motor vehicle runs into the rear of another vehicle, negligence is a question of fact and not of law. (Turkovich v. Rowland, 106 Cal.App.2d 445, 447 [235 P.2d 123]; Wohlenberg v. Malcewicz, 56 Cal. App.2d 508 [133 P.2d 12].) It is also the province of the jury to determine the proximate cause of an accident. (Turkovich v. Rowland, supra.)
+
+Cases involving rear-end collisions are legion. Although the contention is made often that the leader alone, or the follower alone, is guilty of negligence, in general it has been held that the ease as presented by each party creates a question of fact for the jury and not a question of law for the court. (Donahue v. Mazzoli, 27 Cal.App.2d 102 [80 P.2d 743].)

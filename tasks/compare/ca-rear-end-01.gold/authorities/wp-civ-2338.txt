@@ -1,0 +1,9 @@
+https://california.public.law/codes/civil_code_section_2338
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2338
+public.law: updated (no update date shown); accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row CIV2338.1872, feed file dated 2026-11-22) history note: "Enacted 1872." | text identical to the text below ignoring whitespace: YES
+
+Civil Code section 2338
+
+Unless required by or under the authority of law to employ that particular agent, a principal is responsible to third persons for the negligence of his agent in the transaction of the business of the agency, including wrongful acts committed by such agent in and as a part of the transaction of such business, and for his willful omission to fulfill the obligations of the principal.

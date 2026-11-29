@@ -1,0 +1,13 @@
+https://california.public.law/codes/government_code_section_945.4
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=945.4
+Heading on page: Government Code section 945.4
+public.law note: source updated Jan. 1, 1965; public.law accessed leginfo Nov. 23, 2026
+
+Except as provided in Section 946.4 and 946.6, no suit for money or damages may be brought against a public entity on a cause of action for which a claim is required to be presented in accordance with Chapter 1 (commencing with Section 900) and Chapter 2 (commencing with Section 910) of Part 3 of this division until a written claim therefor has been presented to the public entity and has been acted upon by the board, or has been deemed to have been rejected by the board, in accordance with Chapters 1 and 2 of Part 3 of this division.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_66359.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Amended by Stats. 1965, Ch. 653.
+Matches public.law text (whitespace-insensitive): False
+
+Except as provided in Sections 946.4 and 946.6, no suit for money or damages may be brought against a public entity on a cause of action for which a claim is required to be presented in accordance with Chapter 1 (commencing with Section 900) and Chapter 2 (commencing with Section 910) of Part 3 of this division until a written claim therefor has been presented to the public entity and has been acted upon by the board, or has been deemed to have been rejected by the board, in accordance with Chapters 1 and 2 of Part 3 of this division.

@@ -1,0 +1,8 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Judicial Council of California Civil Jury Instructions (2026 edition), official PDF on courts.ca.gov. Text extracted from the PDF; typographic ligatures (fi, fl) expanded; page furniture removed.
+
+3929. Subsequent Medical Treatment or Aid If you decide that [name of defendant] is legally responsible for [name of plaintiff]’s harm, [he/she/nonbinary pronoun/it] is also responsible for any additional harm resulting from the acts of others in providing medical treatment or other aid that [name of plaintiff]’s injury reasonably required, even if those acts were negligently performed.
+New September 2003; Revised December 2007, October 2008
+Directions for Use Under Proposition 51 (Civ. Code § 1431.2), the original tortfeasor is entitled to have the jury allocate fault to any subsequent tortfeasors with regard to the subsequent aggravation of the injury. Each is responsible only for a comparative share of the noneconomic damages attributable to the aggravated injury. (Henry v. Superior Court (2008) 160 Cal.App.4th 440, 455 [72 Cal.Rptr.3d 808]; see also Marina Emergency Medical Group v. Superior Court (2000) 84 Cal.App.4th 435 [100 Cal.Rptr.2d 866].)
+Sources and Authority

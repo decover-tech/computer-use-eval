@@ -1,0 +1,19 @@
+https://static.case.law/cal-4th/35/cases/0595-01.json
+2026-11-29
+Parnell v. Adventist Health System/West | 35 Cal. 4th 595 | decided 2005-04-04 | court: Supreme Court of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=BROWN, J.]
+
+Opinion
+
+BROWN, J.
+
+[...]
+
+III.
+
+We now apply our holding to this case. For the medical services provided to Parnell, the Community Hospital received payment from Parnell and the Health Plan in the amount specified in the hospital’s provider agreement. Under the CCN and provider agreements, the Community Hospital agreed to accept this amount as “payment in full.” As conceded by the Community Hospital, Parnell’s entire debt to the hospital has therefore been extinguished. Indeed, the bill sent by the Community Hospital to Parnell noted the hospital’s usual and customary charges and stated that the difference between these charges and the amount owed under the insurance contract “is the CCN discount received for using a CCN facility” and will be “written off” by the hospital. Because Parnell no longer owes a debt to the hospital for its services, we conclude that the hospital may not assert a lien under the HLA against Parnell’s recovery from the third party tortfeasor.
+
+In reaching this conclusion, we follow the lead of most of our sister courts that have addressed the same question under hospital lien statutes analogous to the HLA. To the extent our sister courts have reached a contrary conclusion, most of those cases are distinguishable.

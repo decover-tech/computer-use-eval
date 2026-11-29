@@ -1,0 +1,14 @@
+https://california.public.law/codes/vehicle_code_section_27360.5
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=27360.5
+Authority: Veh. Code § 27360.5
+[fault-area file]
+public.law note: source updated Jan. 1, 2026; public.law accessed leginfo Nov. 23, 2026
+
+Vehicle Code section 27360.5
+(a)
+A parent, legal guardian, or driver shall not transport on a highway in a motor vehicle, as defined in paragraph (1) of subdivision (c) of Section 27315, a child or ward who is eight years of age or older, but less than 16 years of age, without properly securing that child or ward in an appropriate child passenger restraint system or safety belt meeting applicable federal motor vehicle safety standards.
+(b)
+Subdivision (a) does not apply to a driver if the parent or legal guardian of the child is also present in the motor vehicle and is not the driver.
+(c)
+This section shall remain in effect only until January 1, 2027, and as of that date is repealed.

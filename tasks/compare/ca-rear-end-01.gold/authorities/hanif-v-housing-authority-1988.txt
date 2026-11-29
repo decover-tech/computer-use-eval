@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-3d/200/cases/0635-01.json
+2026-11-29
+Hanif v. Housing Authority | 200 Cal. App. 3d 635 | decided 1988-04-21 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=EVANS, J.]
+
+Opinion
+
+EVANS, J.
+
+[...]
+
+The rule we express is consistent with fundamental principles underlying recovery in tort of compensatory damages, and it is in harmony with other rules and practices flowing from those principles, such as the practice of discounting future damages to present value (see Rest.2d Torts, § 913A & com. a [discounting to present value prevents “over-compensation”]), the bar against double recovery (see Mozzetti v. City of Brisbane, supra, 67 Cal.App.3d at p. 576; 4 Witkin, Summary of Cal. Law, Torts, supra, § 844, p. 3139), the rule that damages not be imaginary (see Earp v. Nobmann (1981) 122 Cal.App.3d 270, 294-295 [175 Cal.Rptr. 767]), the rule that when damages may be calculated by either of two alternative measures the plaintiff may recover only the lesser (see Ferraro v. Southern Cal. Gas Co. (1980) 102 Cal.App.3d 33, 49-50 [162 Cal.Rptr. 238]; 4 Witkin, Summary of Cal. Law, Torts, supra, §§ 909-910, 918-919, pp. 3196-3198, 3203-3204), and the rule that damages be mitigated where reasonably possible (see 4 Witkin, Summary of Cal. Law, Torts, supra, §§ 870-875, pp. 3158-3162; 2 Speiser, Krause & Gans, The American Law of Torts (1985) § 8:15, p. 524 [“mitigation of damages” includes anything that tends to show the claimed damages are not as large as the plaintiff asserts]).
+
+We conclude, therefore, that the trial court in this case erred in awarding plaintiff, as special damages for past medical care and services, the reasonable value of that amount exceeding the actual amount paid. Because defendant does not dispute that the amount paid by Medi-Cal was reasonable and was for services reasonably required and proximately caused by the accident, it is appropriate for this court, on the record before us, to simply modify the judgment accordingly rather than to remand for a retrial on the issue. The trial court found the amount paid by Medi-Cal for accrued medical care and services to have been $19,317. Defendant does not dispute that amount. The trial court awarded, as the “reasonable value” of those services, the sum of $31,618. Plaintiff was therefore overcompensated in the amount of $12,301, by which amount the judgment will be reduced.
+
+IV

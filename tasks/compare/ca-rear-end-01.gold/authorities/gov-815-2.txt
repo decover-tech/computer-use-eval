@@ -1,0 +1,12 @@
+https://california.public.law/codes/government_code_section_815.2
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=815.2
+Authority: Gov. Code § 815.2
+[fault-area file]
+public.law note: source updated Jan. 1, 1963; public.law accessed leginfo Nov. 23, 2026
+
+Government Code section 815.2
+(a)
+A public entity is liable for injury proximately caused by an act or omission of an employee of the public entity within the scope of his employment if the act or omission would, apart from this section, have given rise to a cause of action against that employee or his personal representative.
+(b)
+Except as otherwise provided by statute, a public entity is not liable for an injury resulting from an act or omission of an employee of the public entity where the employee is immune from liability.

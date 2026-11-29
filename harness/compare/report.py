@@ -68,10 +68,20 @@ def citations(md: str) -> list[dict]:
             claim = "" if mention else re.sub(r"^[\s\-*>|.,;:()]+|[\s(|]+$", "", seg)
             if not mention and len(claim) < 15:  # links placed side by side support the same statement
                 claim = prev_claim
+            if not mention and len(claim) < 15:  # a link that opens its line: the statement is what follows it
+                claim = re.sub(r"^[\s\-*>|.,;:()]+|[\s(|]+$", "", m.group(1) + " " + LINK.sub(r"\1", after))
             out.append({"n": len(out) + 1, "line": lineno, "url": m.group(2), "anchor": m.group(1), "claim": claim, "mention": mention})
             if not mention:  # a mention stays inside the statement of the link that closes the sentence
                 prev_end, prev_claim = m.end(), claim
     return out
+
+
+AUTHORITY = re.compile(r"§+\s*[\d.]+[a-z]?(?:\([a-z0-9]+\))*|\b[A-Z][\w.'&-]+ v\.? [A-Z][\w.'&-]+|\b(?:SB|AB) \d+\b|CACI No\. \d+")
+
+
+def named_authorities(md: str) -> list[str]:
+    """Authorities the report names in its text (code sections, cases, bills), linked or not."""
+    return sorted({re.sub(r"\s+", " ", a) for a in AUTHORITY.findall(LINK.sub(r"\1", md))})
 
 
 def format_check(rule: dict, md: str) -> tuple[bool, str]:

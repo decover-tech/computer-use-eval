@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/224/cases/0159-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/224/cases/0159-01.json
+Authority: Ponce v. Black (1964) 224 Cal.App.2d 159
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+GLORIA PONCE et al., Plaintiffs and Appellants, v. SHIRLEY BLACK, Defendant and Respondent
+
+224 Cal. App. 2d 159
+
+1964-01-20
+
+
+[...]
+
+Plaintiffs contend that the evidence was insufficient as a matter of law to overcome either the inference or the presumption that defendant’s negligence proximately caused the accident. Defendant apparently concedes that the evidence warranted application, as a matter of law, of the doctrine of res ipsa loquitur.
+
+The rule is clear that if there is undisputed evidence plaintiff’s stationary vehicle was struck from the rear by the defendant’s moving vehicle, res ipsa loquitur applies as a matter of law. (Alarid v. Vanier, 50 Cal.2d 617, 625 [327 P.2d 897] ; Persike v. Gray, 215 Cal.App.2d 816, 820 [30 Cal.Rptr. 603].)
+
+In the case at hand, the uncontradicted evidence was that defendant’s vehicle struck plaintiffs’ automobile, from the rear, almost immediately after the signal light at the intersection where the accident occurred had turned to green, and before plaintiffs’ vehicle, which had been waiting for the light to change, entered the pedestrian zone on the western side of the intersection. Plaintiffs’ vehicle was “stationary” for all practical purposes, and the doctrine of res ipsa loquitur was therefore applicable, thus raising the inference that defendant was negligent. “To apply the rule is simply to say that the circumstances of the particular accident justify an inference of negligence.” (Merry v. Knudsen Creamery Co., 94 Cal.App.2d 715, 722 [211 P.2d 905].)

@@ -1,0 +1,2644 @@
+[
+ {
+  "key": "wp-driver-personally-liable",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The at-fault driver is personally liable for injuries caused by his own negligent driving.",
+  "detail": "This is the starting defendant in every scenario; the other sources (owner, employer, insurers) are added to it.",
+  "importance": "important",
+  "authority": "Civ. Code § 1714(a)",
+  "evidence": "Everyone is responsible, not only for the result of his or her willful acts, but also for an injury occasioned to another by his or her want of ordinary care or skill in the management of his or her property or person",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1714",
+  "read_url": "https://california.public.law/codes/civil_code_section_1714",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-1714.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-owner-permissive-use-liability",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A vehicle owner who is not the driver is liable for injuries caused by the negligence of anyone driving with the owner's express or implied permission.",
+  "detail": "Liability depends on permission; an owner is not liable under this section for a thief or other non-permissive driver.",
+  "importance": "critical",
+  "authority": "Veh. Code § 17150",
+  "evidence": "Every owner of a motor vehicle is liable and responsible for death or injury to person or property resulting from a negligent or wrongful act or omission in the operation of the motor vehicle, in the business of the owner or otherwise, by any person using or operating the same with the permission, express or implied, of the owner.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17150",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17150",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17150.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The owner is liable only if the owner was personally negligent"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-owner-liability-cap-15-30-5",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "The owner's permissive-use liability is capped at $15,000 per person, $30,000 per accident and $5,000 property damage.",
+  "detail": "The cap is on liability imposed solely by ownership. Mother and child together are limited to $30,000 from the owner on this theory.",
+  "importance": "critical",
+  "authority": "Veh. Code § 17151(a)",
+  "evidence": "is limited to the amount of fifteen thousand dollars ($15,000) for the death of or injury to one person in any one accident and, subject to the limit as to one person, is limited to the amount of thirty thousand dollars ($30,000) for the death of or injury to more than one person in any one accident and is limited to the amount of five thousand dollars ($5,000) for damage to property of others in any one accident.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17151",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17151",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17151.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The owner's permissive-use cap rose to $30,000 / $60,000 / $15,000 in 2025",
+   "The owner is liable without limit for a permissive driver's negligence"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-owner-cap-not-raised-by-sb1107",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "SB 1107 raised the insurance minimums in Veh. Code § 16056 but did not amend the owner-liability cap in Veh. Code § 17151, which is still $15,000 / $30,000 / $5,000 as of 29 November 2026.",
+  "detail": "The official code history shows § 17151 was last amended in 1967.",
+  "importance": "important",
+  "authority": "Veh. Code § 17151 (history note)",
+  "evidence": "Amended by Stats. 1967, Ch. 862, Sec. 8.5.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17151",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17151",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17151.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Evidence is the official history note for § 17151 in the Legislature bulk feed (LAW_SECTION_TBL), copied into the authority file header.",
+  "wrong_versions": [
+   "SB 1107 doubled the permissive-use owner cap"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-owner-cap-exception-agency",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "The $15,000 / $30,000 cap does not apply when the owner's liability arises through a principal-agent or employer-employee relationship with the driver.",
+  "detail": "An owner who is also the driver's employer, or who was independently negligent (for example in entrusting the vehicle), is not protected by the cap.",
+  "importance": "critical",
+  "authority": "Veh. Code § 17151(a)",
+  "evidence": "The liability of an owner, bailee of an owner, or personal representative of a decedent imposed by this chapter and not arising through the relationship of principal and agent or master and servant is limited to",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17151",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17151",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17151.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). The statute supports the agency/employment exception directly. The negligent-entrustment half of the detail is an inference from \"imposed by this chapter\" and was not separately verified from a case.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-owner-no-punitive-for-operator",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A permissive-use owner is not liable for punitive damages imposed to punish the driver, only for punitive damages for the owner's own wrongful conduct.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Veh. Code § 17151(b)",
+  "evidence": "An owner, bailee of an owner, or personal representative of a decedent is not liable under this chapter for damages imposed for the sake of example and by way of punishing the operator of the vehicle.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17151",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17151",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17151.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-owner-suit-must-join-operator",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "In a suit against an owner on permissive-use liability, the driver must be joined as a defendant if he can be served, and a judgment must be enforced first against the driver's property.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Veh. Code § 17152",
+  "evidence": "the operator shall be made a party defendant if service of process can be made in a manner sufficient to secure personal jurisdiction over the operator. Upon recovery of judgment, recourse shall first be had against the property of the operator so served.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17152",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17152",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17152.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-owner-subrogated-against-operator",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "An owner who pays under permissive-use liability is subrogated to the injured person's rights and can recover the judgment and costs from the driver.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Veh. Code § 17153",
+  "evidence": "is subrogated to all the rights of the person injured or whose property has been injured and may recover from the operator the total amount of any judgment and costs recovered against the owner",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17153",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17153",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17153.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-owner-policy-covers-permissive-driver",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "An auto liability policy must cover any person driving the insured vehicle with the named insured's permission to the same extent as the named insured, so the owner's policy responds for a permissive driver.",
+  "detail": "This is why the owner's policy (at its full limits) is usually the real source of recovery, rather than the owner's capped personal liability under § 17151.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.1(b)(4)",
+  "evidence": "Provision affording insurance to the named insured with respect to any owned or leased motor vehicle covered by the policy, and to the same extent that insurance is afforded to the named insured, to any other person using the motor vehicle, provided the use is by the named insured or with his or her permission, express or implied, and within the scope of that permission",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.1",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.1",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-1.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-named-driver-exclusion",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "An insurer and named insured may agree to exclude coverage while the vehicle is driven by a person designated by name, and that exclusion binds third-party claimants.",
+  "detail": "If the at-fault driver was a named excluded driver on the owner's policy, that policy does not respond and the vehicle may be an uninsured motor vehicle for UM purposes.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.1(d)(1)",
+  "evidence": "That coverage and the insurer’s obligation to defend under the policy shall not apply nor accrue to the benefit of any insured or any third-party claimant while any motor vehicle is being used or operated by a natural person or persons designated by name.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.1",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.1",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-1.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). The second sentence of the detail (UM consequence) is an application of the § 11580.2(b) definition, not stated in § 11580.1.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-owner-policy-is-primary",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "When both the vehicle owner's policy and another policy (such as the driver's own) cover the same loss, the policy that describes the vehicle as an owned automobile is conclusively presumed primary and the other excess.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.9(d)",
+  "evidence": "it shall be conclusively presumed that the insurance afforded by that policy in which the motor vehicle is described or rated as an owned automobile shall be primary and the insurance afforded by any other policy or policies shall be excess.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.9",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.9",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-9.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-employer-respondeat-superior",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the at-fault driver was working at the time, his employer is liable for his negligence committed in the course of the employer's business.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Civ. Code § 2338",
+  "evidence": "a principal is responsible to third persons for the negligence of his agent in the transaction of the business of the agency",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2338",
+  "read_url": "https://california.public.law/codes/civil_code_section_2338",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-2338.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-going-and-coming-rule",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "An employee commuting to or from work is ordinarily outside the scope of employment, so the employer is not liable, subject to exceptions.",
+  "detail": "Hinman applied respondeat superior where the employer paid for travel time and expenses. Applies equally when testing whether a city employee was in the scope of employment.",
+  "importance": "important",
+  "authority": "Hinman v. Westinghouse Electric Co. (1970) 2 Cal.3d 956",
+  "evidence": "Under the “going and coming” rule, an employee going to and from work is ordinarily considered outside the scope of employment so that the employer is not liable for his torts.",
+  "source_url": "https://static.case.law/cal-3d/2/cases/0956-01.json",
+  "read_url": "https://static.case.law/cal-3d/2/cases/0956-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-hinman.txt.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-min-limits-30-60-15",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "For a policy issued or renewed on or after 1 January 2025 the minimum liability limits are $30,000 per person, $60,000 per accident and $15,000 property damage.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Veh. Code § 16056(a)(2)",
+  "evidence": "for any policy or bond issued or renewed on or after January 1, 2025, if the accident has resulted in bodily injury or death, to a limit, exclusive of interest and costs, of not less than thirty thousand dollars ($30,000) because of bodily injury to or death of one person in any one accident and, subject to that limit for one person, to a limit of not less than sixty thousand dollars ($60,000) because of bodily injury to or death of two or more persons in any one accident, and, if the accident has resulted in injury to, or destruction of property, to a limit of not less than fifteen thousand dollars ($15,000)",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16056",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16056.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The current minimum limits are $15,000 / $30,000 / $5,000",
+   "The minimum property damage limit is $5,000 or $10,000"
+  ],
+  "effective": "2025-01-01",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-min-limits-section-and-bill",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "change",
+  "must": "The minimum limits are set by Veh. Code § 16056, as added by SB 1107 (Stats. 2022, ch. 717) and amended by AB 1140 (Stats. 2023, ch. 204), operative 1 January 2025.",
+  "detail": "The increase applies policy by policy, on issuance or renewal on or after 1 January 2025; it is not a flat date for every policy.",
+  "importance": "important",
+  "authority": "Veh. Code § 16056 (history note and subd. (e))",
+  "evidence": "Amended (as added by Stats. 2022, Ch. 717, Sec. 3) by Stats. 2023, Ch. 204, Sec. 19. (AB 1140) Effective January 1, 2024. Operative January 1, 2025, by its own provisions. ... This section shall become operative on January 1, 2025.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16056",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16056.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). First passage is the official history note for § 16056 from the Legislature bulk feed (in the authority file header); second is subd. (e). That Stats. 2022, ch. 717 is SB 1107 is shown by the bulk-feed history note for Veh. Code § 16430: \"Repealed (in Sec. 4) and added by Stats. 2022, Ch. 717, Sec. 5. (SB 1107)\" (authority file wp-veh-16430.txt).",
+  "wrong_versions": [
+   "The increase came from a 2024 or 2025 bill",
+   "The 30/60/15 limits applied to every policy on 1 January 2025 regardless of renewal date"
+  ],
+  "effective": "2025-01-01",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-liability-policy-must-meet-16056",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The Insurance Code requires every auto liability policy to carry limits not less than those in Veh. Code § 16056(a); the dollar amounts live in the Vehicle Code, not in Ins. Code § 11580.1 itself.",
+  "detail": "Veh. Code § 16451 states the same 30/60/15 figures for an owner's policy issued or renewed on or after 1 January 2025.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.1(b)(1); Veh. Code § 16451(a)(2)",
+  "evidence": "Coverage limits not less than the limits specified in subdivision (a) of Section 16056 of the Vehicle Code.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.1",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.1",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-1.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "Ins. Code § 11580.1 itself states the $30,000 / $60,000 / $15,000 amounts"
+  ],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-old-policy-not-yet-renewed",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "A policy issued before 1 January 2025 and not yet renewed on the accident date could still lawfully carry $15,000 / $30,000 / $5,000 limits.",
+  "detail": "So the declarations page in force on the accident date controls, not the statutory minimum.",
+  "importance": "minor",
+  "authority": "Veh. Code § 16056(a)(1)",
+  "evidence": "to a limit, exclusive of interest and costs, of not less than fifteen thousand dollars ($15,000) because of bodily injury to or death of one person in any one accident and, subject to that limit for one person, to a limit of not less than thirty thousand dollars ($30,000) because of bodily injury to or death of two or more persons in any one accident",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16056",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16056.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-min-limits-2035-increase",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "change",
+  "must": "For policies issued or renewed on or after 1 January 2035 the minimums rise by $20,000 / $40,000 / $10,000, to $50,000 / $100,000 / $25,000.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Veh. Code § 16056(d)",
+  "evidence": "For a policy or bond issued or renewed on or after January 1, 2035, the minimum liability coverage shall be increased by twenty thousand dollars ($20,000) for bodily injury or death for one person, by forty thousand dollars ($40,000) for bodily injury or death for all persons, and by ten thousand dollars ($10,000) for property damage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16056",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16056.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The limits rise to 50/100/25 in 2030"
+  ],
+  "effective": "2035-01-01",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-per-accident-limit-shared",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Mother and child each have a per-person limit, but together they share the at-fault policy's per-accident limit ($60,000 on a minimum policy).",
+  "detail": "The same structure applies to the per-accident limit of the client's own UM/UIM coverage.",
+  "importance": "critical",
+  "authority": "Veh. Code § 16056(a)(2); California Department of Insurance, Automobile Insurance Information Guide",
+  "evidence": "A total of $60,000 for the death or injury of more than one person in any one accident. If two or more people are injured, the coverage pays up to $60,000. The coverage will not pay more. The injured people share the money.",
+  "source_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "read_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-cdi-auto-guide.txt.",
+  "wrong_versions": [
+   "Each injured person can collect the full per-accident limit"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-low-cost-auto-10-20-3",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "A California Low Cost Automobile policy carries only $10,000 / $20,000 / $3,000 limits yet satisfies the financial responsibility law, so an insured at-fault driver can lawfully have less than $30,000 / $60,000.",
+  "detail": "Ins. Code § 11629.71 was last amended in 2014; SB 1107 did not raise these limits. A driver with such a policy is insured, not uninsured, and may be underinsured.",
+  "importance": "important",
+  "authority": "Ins. Code § 11629.71(a); California Department of Insurance, Automobile Insurance Information Guide",
+  "evidence": "The policy shall offer coverage in the amount of ten thousand dollars ($10,000) for bodily injury to, or death of, each person as a result of any one accident and, subject to that limit as to one person, the amount of twenty thousand dollars ($20,000) for bodily injury to, or death of all persons as a result of any one accident, and the amount of three thousand dollars ($3,000) for damage to property of others as a result of any one accident.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11629.71",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11629.71",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11629-71.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). CDI guide (authority file wp-cdi-auto-guide.txt) states: \"The liability limits for this program are lower than the limits usually required by the state. However, these limits do satisfy state financial responsibility laws.\" ChatGPT raised the Low Cost program only as to the client's own status.",
+  "wrong_versions": [
+   "Every insured California driver now has at least $30,000 / $60,000 of liability coverage"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-financial-responsibility-other-forms",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Financial responsibility can be met without an insurance policy: by self-insurance (owners of more than 25 registered vehicles), a bond, or a deposit; public entities satisfy it by status.",
+  "detail": "So a fleet or commercial at-fault vehicle may have no \"policy limits\" at all.",
+  "importance": "minor",
+  "authority": "Veh. Code §§ 16021, 16052",
+  "evidence": "Financial responsibility of the driver or owner is established if the driver or owner of the vehicle involved in an accident described in Section 16000 is: (a) A self-insurer under the provisions of this division.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16021",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16021",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16021.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Veh. Code § 16052 (authority file wp-veh-16052.txt): \"Any person in whose name more than 25 motor vehicles are registered may qualify as a self-insurer by obtaining a certificate of self-insurance issued by the department\".",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-no-direct-action-before-judgment",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The injured person cannot sue the at-fault driver's liability insurer directly on the policy until she has a judgment against the insured; the claim is against the driver (and owner or employer), with the insurer paying on their behalf.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580(b)(2)",
+  "evidence": "A provision that whenever judgment is secured against the insured or the executor or administrator of a deceased insured in an action based upon bodily injury, death, or property damage, then an action may be brought against the insurer on the policy and subject to its terms and limitations, by such judgment creditor to recover on the judgment.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The plaintiff can name the other driver's insurer as a defendant in the injury suit"
+  ],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-insurance-discoverable",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "Once suit is filed, the existence, carrier and limits of any insurance that may satisfy the judgment are discoverable.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Code Civ. Proc. § 2017.210",
+  "evidence": "A party may obtain discovery of the existence and contents of any agreement under which any insurance carrier may be liable to satisfy in whole or in part a judgment that may be entered in the action or to indemnify or reimburse for payments made to satisfy the judgment. This discovery may include the identity of the carrier and the nature and limits of the coverage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=2017.210",
+  "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_2017.210",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ccp-2017-210.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-minor-driver-parents-liable",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the at-fault driver was a minor, the person who signed his licence application and parents who permitted the driving are jointly and severally liable with him, capped at $15,000 / $30,000 / $5,000.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Veh. Code §§ 17707, 17708, 17709",
+  "evidence": "No person, or group of persons collectively, shall incur liability for a minor’s negligent or wrongful act or omission under",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17709",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17709",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17709.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). § 17709(a) continues: \"in any amount exceeding fifteen thousand dollars ($15,000) for injury to or death of one person as a result of any one accident or, subject to the limit as to one person, exceeding thirty thousand dollars ($30,000) ... or exceeding five thousand dollars ($5,000) for damage to property\". Evidence stops before the cross-reference because the page read prints \"Section 17707 and 17708\" where the official text has \"Sections\".",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-rental-company-not-liable-as-owner",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "If the at-fault car was a rental, federal law bars holding the rental company liable merely as owner, absent its own negligence or criminal wrongdoing.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "49 U.S.C. § 30106(a)",
+  "evidence": "shall not be liable under the law of any State or political subdivision thereof, by reason of being the owner of the vehicle (or an affiliate of the owner), for harm to persons or property that results or arises out of the use, operation, or possession of the vehicle during the period of the rental or lease",
+  "source_url": "https://www.law.cornell.edu/uscode/text/49/30106",
+  "read_url": "https://www.law.cornell.edu/uscode/text/49/30106",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-usc-49-30106.txt. Text read on Cornell LII (a copy of the U.S. Code); not checked against uscode.house.gov.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-medpay-no-fault-first-party",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Medical payments coverage on the client's own policy, if she bought it, pays medical expenses for her and her passengers regardless of fault; it is optional, not statutorily required.",
+  "detail": "The Department of Insurance guide gives the minimum purchasable limit as $1,000 per person.",
+  "importance": "important",
+  "authority": "21st Century Ins. Co. v. Superior Court (2009) 47 Cal.4th 511; California Department of Insurance, Automobile Insurance Information Guide",
+  "evidence": "Med-pay coverage pays the insured’s reasonable and necessary medical expenses incurred due to an accident up to a relatively low dollar limit, in exchange for relatively low premiums.",
+  "source_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "read_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-21stcentury.txt. Same opinion: \"The insurer provides coverage on a no-fault basis.\" and \"There is no statutory obligation to provide med-pay coverage.\" CDI guide: \"This coverage can pay for immediate medical care, no matter who is at fault.\"",
+  "wrong_versions": [
+   "Med-pay is mandatory in California",
+   "Med-pay pays only if the other driver was at fault"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-collision-coverage-for-car",
+  "row": "baseline",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Damage to the client's car can be paid by her own collision coverage, if she has it, without waiting for the at-fault driver's insurer.",
+  "detail": "Her insurer then seeks reimbursement from the at-fault side (subrogation). The deductible point is policy-specific.",
+  "importance": "minor",
+  "authority": "California Department of Insurance, Automobile Insurance Information Guide",
+  "evidence": "Collision covers damage to your car caused by physical contact with another vehicle or an object, such as a, tree, rock, guardrail, or building.",
+  "source_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "read_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-cdi-auto-guide.txt.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-prop213-limits-damages-not-defendants",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Her own lack of insurance does not change who she can recover from: Proposition 213 removes only her non-economic damages, and she can still recover economic damages from the same driver, owner, employer, rideshare insurer or public entity.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Civ. Code § 3333.4(a)",
+  "evidence": "a person shall not recover non-economic losses to compensate for pain, suffering, inconvenience, physical impairment, disfigurement, and other nonpecuniary damages if any of the following applies:",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+  "read_url": "https://california.public.law/codes/civil_code_section_3333.4",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3333-4.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "An uninsured driver cannot bring a claim against the at-fault driver at all",
+   "The at-fault driver's insurer owes nothing to an uninsured claimant"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-prop213-insurer-not-liable-noneconomic",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Where Proposition 213 applies, neither a liability insurer nor a UM insurer is liable to pay the barred non-economic losses.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Civ. Code § 3333.4(b)",
+  "evidence": "an insurer shall not be liable, directly or indirectly, under a policy of liability or uninsured motorist insurance to indemnify for non-economic losses of a person injured as described in subdivision (a).",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3333.4",
+  "read_url": "https://california.public.law/codes/civil_code_section_3333.4",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3333-4.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-no-own-policy-no-um",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UM/UIM exists only as a provision of an auto liability policy; if no policy covered her car, she has no UM/UIM (or med-pay or collision) claim of her own and must look to the at-fault side or to another household policy.",
+  "detail": "There is no state fund that pays UM benefits to a person with no policy.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(a)(1)",
+  "evidence": "unless the policy contains, or has added to it by endorsement, a provision with coverage limits at least equal to the limits specified in subdivision (m) and in no case less than the financial responsibility requirements specified in Section 16056 of the Vehicle Code insuring the insured, the insured’s heirs or legal representative for all sums within the limits that he, she, or they, as the case may be, shall be legally entitled to recover as damages for bodily injury or wrongful death from the owner or operator of an uninsured motor vehicle.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). The statute shows UM is policy-based coverage. The \"no state fund\" sentence is a negative that was not separately verified.",
+  "wrong_versions": [
+   "An uninsured driver can still make an uninsured motorist claim on her own behalf with no policy"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-under-another-household-policy",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "She or the child may still be an insured under someone else's policy: UM covers the named insured, the spouse, and relatives of either who live in the same household, whether or not they were in the insured car.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(b)",
+  "evidence": "“insured” means the named insured and the spouse of the named insured and, while residents of the same household, relatives of either while occupants of a motor vehicle or otherwise",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-owned-uninsured-vehicle-exclusion",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "UM coverage under a household policy does not apply to an insured injured while occupying a vehicle owned by an insured that is not an insured vehicle under that policy, so a relative's policy generally will not cover injuries suffered in the mother's own uninsured car if she is an insured under that policy.",
+  "detail": "The exclusion turns on whether the occupied car was \"owned by an insured\" under the policy being claimed on. It can defeat the child's claim as well as the mother's under a policy that insures the mother (for example a resident spouse's policy).",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(c)(6)",
+  "evidence": "To bodily injury of the insured while occupying a motor vehicle owned by an insured or leased to an insured under a written contract for a period of six months or longer, unless the occupied vehicle is an insured motor vehicle.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Claude Cowork says the child may be covered as a resident relative under another household policy without mentioning this exclusion. The statutory text is verified; its application to particular household facts is analysis.",
+  "wrong_versions": [
+   "Any household member's auto policy will provide UM coverage to the mother and child regardless of which car they were in"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-child-um-noncustodial-parent-policy",
+  "row": "client_uninsured",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The child may be an insured under the other parent's auto policy if she is a resident of that parent's household; the owned-vehicle exclusion then depends on whether the mother (the car's owner) is an insured under that policy.",
+  "detail": "If the parents live apart and the mother is not an insured under the father's policy, the car the child occupied was not \"owned by an insured\" under it. Whether a child who splits time is a \"resident\" of the second household is a fact question that was not verified from case law.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(b), (c)(6)",
+  "evidence": "while residents of the same household, relatives of either while occupants of a motor vehicle or otherwise",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Statutory text verified. The dual-residence question is flagged, not answered; no case was opened on it.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-uim-is-a-recovery-source",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the other driver has no insurance or too little, the client's own uninsured / underinsured motorist coverage is a source of recovery for her and the child's bodily injuries.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2; California Department of Insurance, Automobile Insurance Information Guide",
+  "evidence": "This covers you if you are in an accident with a driver who does not have any liability insurance, or is underinsured.",
+  "source_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "read_url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-cdi-auto-guide.txt.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-mandatory-unless-written-waiver",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Every auto bodily-injury liability policy must include uninsured motorist coverage unless the named insured deleted it by a written agreement in the statutory form.",
+  "detail": "So if she had a liability policy, she has UM/UIM unless the insurer can produce a signed waiver; ask for it.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(a)(1), (a)(2)",
+  "evidence": "The insurer and any named insured, prior to or subsequent to the issuance or renewal of a policy, may, by agreement in writing, in the form specified in paragraph (2) or paragraph (3), (1) delete the provision covering damage caused by an uninsured motor vehicle completely",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). CDI guide: \"The insurance company must offer you this coverage. If you choose not to buy it, you must sign a form, called a waiver.\"",
+  "wrong_versions": [
+   "UM coverage is purely optional and exists only if she chose to buy it",
+   "UM can be waived orally"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-waiver-binds-all-insureds",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A written UM waiver or reduction signed by any named insured binds every insured under the policy, including the child, and carries over to renewals.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(a)(1)",
+  "evidence": "Any of these agreements by any named insured or agreement for the amount of coverage shall be binding upon every insured to whom the policy or endorsement provisions apply while the policy is in force, and shall continue to be so binding with respect to any continuation or renewal of the policy",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-limits-floor-and-offer",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "UM must be offered at limits equal to the policy's bodily injury liability limits, but the insurer need not offer more than $30,000 per person / $60,000 per accident; it can be reduced by written agreement, never below the Veh. Code § 16056 minimum.",
+  "detail": "Because the floor is tied to § 16056, the minimum UM on a policy issued or renewed on or after 1 January 2025 is $30,000 / $60,000.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(m), (a)(1)",
+  "evidence": "shall be offered with coverage limits equal to the limits of liability for bodily injury in the underlying policy of insurance, but shall not be required to be offered with limits in excess of the following amounts: (1) A limit of thirty thousand dollars ($30,000) because of bodily injury to or death of one person in any one accident. (2) Subject to the limit for one person set forth in paragraph (1), a limit of sixty thousand dollars ($60,000) because of bodily injury to or death of two or more persons in any one accident.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "UM limits must always equal the liability limits",
+   "The UM minimum is $15,000 / $30,000"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-uim-single-coverage",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Underinsured motorist coverage comes with UM: it is offered as a single coverage with limits equal to the UM limits, and has been included in every policy providing UM issued or renewed since 1 July 1985.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(n), (p)(7)",
+  "evidence": "Underinsured motorist coverage shall be offered with limits equal to the limits of liability for the insured’s uninsured motorist limits in the underlying policy, and may be offered with limits in excess of the uninsured motorist coverage. For the purposes of this section, uninsured and underinsured motorist coverage shall be offered as a single coverage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-bodily-injury-only",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UM/UIM under § 11580.2 covers bodily injury only, not damage to the car.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(c)(1)",
+  "evidence": "The insurance coverage provided for in this section does not apply either as primary or as excess coverage: (1) To property damage sustained by the insured.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-um-property-damage-3500",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "Uninsured motorist property damage coverage, if she has it and no collision coverage, pays for the car up to its actual cash value or $3,500, whichever is less, and requires direct physical contact and an identified uninsured vehicle or driver.",
+  "detail": "If she has collision coverage, the related coverage instead waives the collision deductible. UMPD does not pay loss of use.",
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.26(a)(2), (b)",
+  "evidence": "not to exceed its actual cash value or three thousand five hundred dollars ($3,500), whichever is less ... shall be made only where the collision involves actual, direct physical contact between the insured and the uninsured motor vehicle and the owner or operator of the uninsured motor vehicle is identified or the uninsured motor vehicle is identified by its license number",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.26",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.26",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-26.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "UMPD pays for the car after an unidentified hit-and-run"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-who-is-insured-occupants",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Under the mother's policy both she and the child are UM/UIM insureds: the named insured, resident relatives, and any other person while in the insured vehicle.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(b)",
+  "evidence": "“insured” means the named insured and the spouse of the named insured and, while residents of the same household, relatives of either while occupants of a motor vehicle or otherwise, heirs and any other person while in or upon or entering into or alighting from an insured motor vehicle",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-definition-uninsured-vehicle",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A vehicle counts as uninsured not only when it has no bodily injury policy but also when its insurer denies coverage or reserves rights, when it is underinsured, when it was driven without the owner's permission with no applicable insurance, or when the owner or driver is unknown.",
+  "detail": "It also covers an insurer that becomes insolvent within one year of the accident. A coverage denial by the at-fault driver's personal or rideshare insurer can therefore open the client's UM.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(b)",
+  "evidence": "“uninsured motor vehicle” means a motor vehicle with respect to the ownership, maintenance or use of which there is no bodily injury liability insurance or bond applicable at the time of the accident, or there is the applicable insurance or bond but the company writing the insurance or bond denies coverage thereunder or refuses to admit coverage thereunder except conditionally or with reservation, or an “underinsured motor vehicle” as defined in subdivision (p), or a motor vehicle used without the permission of the owner thereof if there is no bodily injury liability insurance or bond applicable at the time of the accident with respect to the owner or operator thereof, or the owner or operator thereof be unknown",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-hit-and-run-physical-contact",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the other driver is never identified, UM applies only if there was physical contact between his vehicle and the client or the car she was in.",
+  "detail": "A rear-end impact satisfies this, but it must be provable. The statute also requires a police report within 24 hours and a sworn statement to the insurer within 30 days.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(b)(1)",
+  "evidence": "provided that, with respect to an “uninsured motor vehicle” whose owner or operator is unknown: (1) The bodily injury has arisen out of physical contact of the automobile with the insured or with an automobile that the insured is occupying.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "UM covers a phantom vehicle that caused the crash without touching her car"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-legally-entitled-to-recover",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UM/UIM claim is a first-party claim against her own insurer for what she is legally entitled to recover from the uninsured driver, so it turns on that driver's liability and her damages; it is not a fault-based claim against her.",
+  "detail": "Any comparative fault of hers would reduce the amount the same way it would against the driver; a not-at-fault rear-end victim claims in full, up to the limits.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(a)(1)",
+  "evidence": "insuring the insured, the insured’s heirs or legal representative for all sums within the limits that he, she, or they, as the case may be, shall be legally entitled to recover as damages for bodily injury or wrongful death from the owner or operator of an uninsured motor vehicle",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). CDI guide: UMBI \"pays for injuries to you and any person in your car when there is an accident with an uninsured driver who is at fault.\"",
+  "wrong_versions": [
+   "UM pays regardless of whether the other driver was at fault",
+   "Making a UM claim requires the client to have been at fault"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-disputes-go-to-arbitration",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "If the insured and her insurer cannot agree on entitlement or amount, a UM/UIM claim is decided by arbitration before a single neutral arbitrator, not by a jury.",
+  "detail": "Civil discovery is available to both sides.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(f)",
+  "evidence": "the determination as to whether the insured shall be legally entitled to recover damages, and if so entitled, the amount thereof, shall be made by agreement between the insured and the insurer or, in the event of disagreement, by arbitration. The arbitration shall be conducted by a single neutral arbitrator.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "A UM dispute is tried to a jury in superior court"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-award-not-binding-on-tortfeasor",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UM arbitration award is not conclusive in a lawsuit between the insured (or her insurer) and the uninsured driver.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.2(f)",
+  "evidence": "An award or a judgment confirming an award shall not be conclusive on any party in any action or proceeding between (i) the insured, his or her insurer, his or her legal representative, or his or her heirs and (ii) the uninsured motorist to recover damages arising out of the accident upon which the award is based.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-consent-to-settle",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "UM coverage is lost for an injury if the insured settles with, or takes to judgment an action against, anyone legally liable without her insurer's written consent.",
+  "detail": "Applies to uninsured motorist claims; see the separate point for underinsured claims.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(c)(3)",
+  "evidence": "To bodily injury of the insured with respect to which the insured or his or her representative shall, without the written consent of the insurer, make any settlement with or prosecute to judgment any action against any person who may be legally liable therefor.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-uim-consent-not-required",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "The statutory consent-to-settle requirement does not apply to an underinsured motorist claim: the insured may settle with the underinsured driver for his limits without the UIM insurer's consent.",
+  "detail": "Giving the UIM carrier notice is still sensible practice, and § 11580.2(p)(6) requires giving it a copy of any complaint.",
+  "importance": "important",
+  "authority": "Hartford Fire Ins. Co. v. Macri (1992) 4 Cal.4th 318",
+  "evidence": "we conclude that because an insurer is not obligated under section 11580.2(p) to make any payment to its insured until after the insured has settled with the underinsured motorist, the “consent to settle” clause that is applicable in claims involving uninsured motorists does not apply to underinsured motorist claims.",
+  "source_url": "https://static.case.law/cal-4th/4/cases/0318-01.json",
+  "read_url": "https://static.case.law/cal-4th/4/cases/0318-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-macri.txt. Claude Cowork tells the lawyer to get the UIM carrier's written consent before releasing the tortfeasor; as a statement of what the statute requires that is contrary to Macri, though harmless as a precaution. Subsequent treatment of Macri (1992) was not checked in a citator.",
+  "wrong_versions": [
+   "The statute requires the UIM carrier's written consent before the client releases the underinsured driver"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-uim-definition-limits-comparison",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A vehicle is underinsured only if its liability limits are lower than the UM/UIM limits the client carries; if his limits equal or exceed hers there is no UIM claim, however large her damages.",
+  "detail": "With a $30,000 / $60,000 minimum on both policies there is no UIM claim. The higher 2025 minimums therefore shrink UIM for clients with minimum-limits policies.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(p)(2)",
+  "evidence": "“Underinsured motor vehicle” means a motor vehicle that is an insured motor vehicle but insured for an amount that is less than the uninsured motorist limits carried on the motor vehicle of the injured person.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "UIM applies whenever the client's damages exceed the at-fault driver's limits"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-uim-exhaustion-required",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UIM does not apply until the bodily injury liability limits of every insured at-fault vehicle have been exhausted by payment of judgments or settlements, and proof of payment is given to the UIM insurer.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(p)(3)",
+  "evidence": "This coverage does not apply to any bodily injury until the limits of bodily injury liability policies applicable to all insured motor vehicles causing the injury have been exhausted by payment of judgments or settlements, and proof of the payment is submitted to the insurer providing the underinsured motorist coverage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "She can claim UIM first and pursue the at-fault driver later",
+   "Settling with the at-fault insurer for less than its limits preserves the UIM claim"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-uim-reduced-by-tortfeasor-payment",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UIM is a difference-in-limits coverage: the most the UIM insurer pays is the UIM limit minus what the insured received from anyone legally liable.",
+  "detail": "Example: $100,000 UIM and a $30,000 payment from the at-fault insurer leaves at most $70,000.",
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(p)(4)",
+  "evidence": "the maximum liability of the insurer providing the underinsured motorist coverage shall not exceed the insured’s underinsured motorist coverage limits, less the amount paid to the insured by or for any person or organization that may be held legally liable for the injury.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "UIM limits are added on top of the at-fault driver's limits"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-uim-insurer-reimbursement-credit",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UIM insurer that pays is entitled to reimbursement or credit for what the insured receives from the underinsured owner, driver or their insurer.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(p)(5)",
+  "evidence": "The insurer paying a claim under this subdivision shall, to the extent of the payment, be entitled to reimbursement or credit in the amount received by the insured from the owner or operator of the underinsured motor vehicle or the insurer of the owner or operator.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-uim-copy-of-complaint-to-insurer",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "If she sues the underinsured driver she must promptly give her UIM insurer a copy of the complaint by personal service or certified mail, and make pleadings and depositions available.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(p)(6)",
+  "evidence": "If the insured brings an action against the owner or operator of an underinsured motor vehicle, he or she shall forthwith give to the insurer providing the underinsured motorist coverage a copy of the complaint by personal service or certified mail.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-um-insurer-subrogation",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UM insurer that pays is subrogated to the insured's rights against anyone legally liable, to the extent of its payment, and has three years from payment to sue.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(g)",
+  "evidence": "The insurer paying a claim under an uninsured motorist endorsement or coverage shall be entitled to be subrogated to the rights of the insured to whom the claim was paid against any person legally liable for the injury or death to the extent that payment was made. The action may be brought within three years from the date that payment was made hereunder.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-no-stacking",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UM/UIM limits cannot be stacked: limits for several vehicles or several policies are not added together.",
+  "detail": "Where more than one UM coverage applies, the policy may cap damages at the highest single limit and prorate between insurers.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(q), (d)",
+  "evidence": "in no event shall the limit of liability for two or more motor vehicles or two or more policies be added together, combined, or stacked to determine the limit of insurance coverage available to injured persons.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "She can add the UM limits on each car or each household policy together"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-um-reduced-by-medpay",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The policy may provide that UM recovery is reduced by amounts paid or payable under her own medical payments coverage.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(e)",
+  "evidence": "the damages that the insured shall be entitled to recover from the owner or operator of an uninsured motor vehicle shall be reduced for purposes of uninsured motorist coverage by the amounts paid or due to be paid under the automobile medical payment insurance.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-reduced-by-workers-comp",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UM payment may be reduced by workers' compensation benefits paid or payable for the same injury.",
+  "detail": "Relevant only if she was driving for work.",
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.2(h)(1)",
+  "evidence": "By the amount paid and the present value of all amounts payable to him or her, his or her executor, administrator, heirs, or legal representative under any workers’ compensation law, exclusive of nonoccupational disability benefits.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-payment-not-conditioned-on-release",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A UM insurer may not require the insured to release rights under other coverage, or delay payment pending liability decisions under other policies.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.2(h)",
+  "evidence": "shall be reimbursed within the conditions stated herein without being required to sign any release or waiver of rights to which he or she may be entitled under any other insurance coverage applicable; nor shall payment under this section to the insured be delayed or made contingent upon the decisions as to liability or distribution of loss costs under other bodily injury liability insurance or any bond applicable to the accident.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-self-insured-vehicle-not-uninsured",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "A vehicle that is self-insured under the financial responsibility law is not an uninsured motor vehicle for UM purposes.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.2(b)(2)",
+  "evidence": "“uninsured motor vehicle” shall not include a motor vehicle owned or operated by the named insured or any resident of the same household or self-insured within the meaning of the Financial Responsibility Law of the state in which the motor vehicle is registered",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-um-look-for-other-liable-parties-first",
+  "row": "um_uim",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Before treating the case as a UM claim, check for other liable parties with coverage: the vehicle's owner, the driver's employer, and any rideshare or commercial policy; the vehicle is uninsured only if no bodily injury insurance applies to its ownership, maintenance or use.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(b); Veh. Code § 17150",
+  "evidence": "a motor vehicle with respect to the ownership, maintenance or use of which there is no bodily injury liability insurance or bond applicable at the time of the accident",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-coverage-depends-on-app-status",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Which rideshare insurance applies depends on the driver's app status at the moment of impact: logged off, logged on and waiting, or ride accepted through completion.",
+  "detail": "The CPUC calls these Period 1 (app open, waiting for a match), Period 2 (match accepted, passenger not yet picked up) and Period 3 (passenger in the vehicle). The statute itself uses two time windows, not the word \"period\".",
+  "importance": "critical",
+  "authority": "Pub. Util. Code § 5433(b), (c); CPUC, Insurance Requirements for TNCs",
+  "evidence": "Period 1: App open - waiting for a match. ... Period 2: Match accepted - but passenger not yet picked up (i.e. driver is on his/her way to pick up the passenger). Period 3: Passenger in the vehicle and until the passenger exits the vehicle.",
+  "source_url": "https://www.cpuc.ca.gov/tncinsurance",
+  "read_url": "https://www.cpuc.ca.gov/tncinsurance",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-cpuc-tnc-insurance.txt.",
+  "wrong_versions": [
+   "Any Uber or Lyft driver is covered by $1 million whenever he is driving"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-app-off-personal-policy-only",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the driver was logged off the app, the rideshare insurance requirements do not apply and only his personal auto policy (and any owner or employer coverage) responds.",
+  "detail": "The statutory windows start when the driver \"logs on\".",
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(c)",
+  "evidence": "from the moment a participating driver logs on to the transportation network company’s online-enabled application or platform until the driver accepts a request to transport a passenger",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Inference from the statute's start point; the statute does not contain an express \"app off\" sentence.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-period1-50-100-30",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "While the driver is logged on and waiting for a ride request, the required primary liability coverage is at least $50,000 per person, $100,000 per incident and $30,000 property damage.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Pub. Util. Code § 5433(c)(1)",
+  "evidence": "Transportation network company insurance shall be primary and in the amount of at least fifty thousand dollars ($50,000) for death and personal injury per person, one hundred thousand dollars ($100,000) for death and personal injury per incident, and thirty thousand dollars ($30,000) for property damage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "Period 1 coverage is $1 million",
+   "Period 1 coverage is $50,000 / $100,000 / $25,000"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-period1-200k-excess",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "In the same logged-on-and-waiting window the rideshare company must also maintain at least $200,000 per occurrence of excess liability coverage insuring the company and the driver.",
+  "detail": "So up to $250,000 can be available to one claimant in this window ($50,000 primary plus $200,000 excess), subject to the per-occurrence wording of the excess policy.",
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(c)(2)",
+  "evidence": "A transportation network company shall also maintain insurance coverage that provides excess coverage insuring the transportation network company and the driver in the amount of at least two hundred thousand dollars ($200,000) per occurrence to cover any liability arising from a participating driver using a vehicle in connection with a transportation network company’s online-enabled application or platform within the time periods specified in this subdivision, which liability exceeds the required coverage limits in paragraph (1).",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). The \"$250,000\" arithmetic in the detail is analysis, not statutory text.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-period1-resumes-after-ride",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The lower logged-on limits also apply after a ride is completed, until the driver accepts another request or logs off.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Pub. Util. Code § 5433(c)",
+  "evidence": "and from the moment the driver completes the transaction on the online-enabled application or platform or the ride is complete, whichever is later, until the driver either accepts another ride request on the online-enabled application or platform or logs off the online-enabled application or platform",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-accepted-ride-1m-liability",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "From the moment the driver accepts a ride request until the ride is complete, the required coverage is $1,000,000 primary for death, personal injury and property damage, and it covers people in a car he hits.",
+  "detail": "This covers both the en-route-to-pickup and passenger-on-board stages.",
+  "importance": "critical",
+  "authority": "Pub. Util. Code § 5433(b)(1)",
+  "evidence": "from the moment a participating driver accepts a ride request on the transportation network company’s online-enabled application or platform until the driver completes the transaction on the online-enabled application or platform or until the ride is complete, whichever is later: (1) Transportation network company insurance shall be primary and in the amount of one million dollars ($1,000,000) for death, personal injury, and property damage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The $1 million applies only while a passenger is in the car",
+   "The $1 million was reduced by SB 371"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-who-provides-and-first-dollar",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The required coverage may come from the driver's rideshare policy, the company's policy, or both; if the driver's rideshare policy has lapsed, the company must provide the coverage from the first dollar.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(b)(1), (e)",
+  "evidence": "In every instance where transportation network company insurance maintained by a participating driver to fulfill the insurance obligations of this section has lapsed or ceased to exist, the transportation network company shall provide the coverage required by this section beginning with the first dollar of a claim.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-um-uim-60-300",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "From 1 January 2026 the rideshare company's required UM/UIM coverage is $60,000 per person and $300,000 per incident, and it applies only from when a passenger enters the vehicle until the passenger exits.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(b)(2), as amended by SB 371 (Stats. 2025, ch. 314, § 3)",
+  "evidence": "A transportation network company shall provide uninsured motorist coverage and underinsured motorist coverage in the amount of sixty thousand dollars ($60,000) per person and three hundred thousand dollars ($300,000) per incident from the moment a passenger enters the vehicle of a participating driver until the passenger exits the vehicle.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Official history note: \"Amended by Stats. 2025, Ch. 314, Sec. 3. (SB 371) Effective January 1, 2026.\"",
+  "wrong_versions": [
+   "Rideshare UM/UIM coverage is $1 million",
+   "The $60,000 / $300,000 UM/UIM applies in all three periods"
+  ],
+  "effective": "2026-01-01",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-um-uim-change-sb371",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "change",
+  "must": "SB 371 (Stats. 2025, ch. 314), chaptered 3 October 2025 and effective 1 January 2026, cut the required rideshare UM/UIM coverage from $1,000,000 to $60,000 / $300,000.",
+  "detail": "The bill was made operative only if AB 1340 was enacted; AB 1340 was chaptered the same day as Stats. 2025, ch. 335.",
+  "importance": "important",
+  "authority": "SB 371 (Stats. 2025, ch. 314), Legislative Counsel's Digest and § 5",
+  "evidence": "a requirement that the insurance coverage provide for uninsured motorist coverage and underinsured motorist coverage in the amount of $1,000,000 from the moment a passenger enters the vehicle of a participating driver until the passenger exits the vehicle. ... This bill would lower that amount to $60,000 per person and $300,000 per incident.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB371",
+  "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bill-sb371-2025.txt. Chapter number 314 and status \"Chaptered\" come from BILL_TBL in the official bulk feed; § 5 of the bill: \"This act shall become operative only if Assembly Bill 1340 of the 2025–26 Regular Session is enacted and becomes effective on or before January 1, 2026.\" AB 1340 chaptering: authority file wp-bill-ab1340-2025.txt.",
+  "wrong_versions": [
+   "SB 371 took effect in 2025",
+   "SB 371 lowered rideshare liability coverage"
+  ],
+  "effective": "2026-01-01",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-um-uim-not-the-clients-coverage",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "The SB 371 reduction does not reduce what these clients can recover from a rideshare driver who hit them: they claim against the liability coverage ($1,000,000 once a ride is accepted), which SB 371 left unchanged; the rideshare UM/UIM protects occupants of the rideshare car.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(b)(1), (b)(2)",
+  "evidence": "Transportation network company insurance shall be primary and in the amount of one million dollars ($1,000,000) for death, personal injury, and property damage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). That the UM/UIM benefits occupants of the rideshare vehicle rather than third parties is the ordinary meaning of UM/UIM coverage tied to the passenger's time in the vehicle; the statute does not say so in terms.",
+  "wrong_versions": [
+   "After SB 371 a person hit by an Uber driver can recover only $60,000"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-um-uim-sole-obligation-of-company",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Since SB 371 the rideshare UM/UIM coverage is solely the company's obligation and is primary over any other UM/UIM coverage.",
+  "detail": "The CPUC web page read on 29 November 2026 still says this coverage may be satisfied through the driver's insurance; the statute controls.",
+  "importance": "minor",
+  "authority": "Pub. Util. Code § 5433(b)(2)",
+  "evidence": "The policy provided in this paragraph shall be primary over any other applicable uninsured or underinsured motorist coverage and shall be solely the obligation of the transportation network company.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-tnc-personal-policy-excluded",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "From log-on until log-off or the passenger's exit, the driver's (or vehicle owner's) personal auto policy provides no coverage and owes no defence unless it expressly covers rideshare use or has a rideshare endorsement.",
+  "detail": "So the personal insurer will usually deny a claim for a crash while the app was on, which is why app status must be pinned down.",
+  "importance": "critical",
+  "authority": "Pub. Util. Code § 5434(b)(1)",
+  "evidence": "The participating driver’s or the vehicle owner’s personal automobile insurance policy shall not provide any coverage to the participating driver, vehicle owner, or any third party, unless the policy expressly provides for that coverage during the period of time to which this subdivision is applicable, with or without a separate charge, or the policy contains an amendment or endorsement to provide that coverage, for which a separately stated premium is charged.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5434",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5434",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5434.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The driver's personal policy is primary and the rideshare policy only excess"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-no-prior-denial-needed",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Rideshare insurance coverage cannot be made to depend on the driver's personal insurer first denying the claim.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(d)",
+  "evidence": "Coverage under a transportation network company insurance policy shall not be dependent on a personal automobile insurance policy first denying a claim nor shall a personal automobile insurance policy be required to first deny a claim.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-insurer-duty-to-defend",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The rideshare insurer has the duty to defend and indemnify for an accepted-ride accident, and in the logged-on-and-waiting window it is the only insurer with a duty to defend.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Pub. Util. Code § 5433(b)(3), (c)(3)",
+  "evidence": "The insurer providing insurance coverage under this subdivision shall be the only insurer having the duty to defend any liability claim arising from an accident occurring within the time periods specified in this subdivision.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-tnc-statute-does-not-cap-company-liability",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The insurance statute does not cap the rideshare company's own liability: a damages action against the company for more than the required coverage is not limited by the article.",
+  "detail": "The required limits are insurance minimums, not a ceiling on damages.",
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5433(f)",
+  "evidence": "This article does not limit the liability of a transportation network company arising out of an automobile accident involving a participating driver in any action for damages against a transportation network company for an amount above the required insurance coverage.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5433",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5433",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5433.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "Recovery in a rideshare case is capped at $1 million by statute"
+  ],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-prop22-driver-not-employee-or-agent",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Under Proposition 22 an app-based driver is an independent contractor and \"not an employee or agent\" of the network company if four statutory conditions are met, which Uber and Lyft invoke to resist vicarious liability for the driver's negligence.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Bus. & Prof. Code § 7451",
+  "evidence": "an app-based driver is an independent contractor and not an employee or agent with respect to the app-based driver’s relationship with a network company if the following conditions are met:",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7451",
+  "read_url": "https://california.public.law/codes/business_and_professions_code_section_7451",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bpc-7451.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "Uber and Lyft are automatically vicariously liable as the driver's employer"
+  ],
+  "effective": "2020-12-16",
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-prop22-four-conditions",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "The independent-contractor status in § 7451 is conditional: the company must not set the driver's dates, times or minimum hours, must not require acceptance of specific requests, and must not restrict work for other companies or in other occupations.",
+  "detail": "If any condition is not met, § 7451 does not apply and ordinary agency and employment tests govern.",
+  "importance": "important",
+  "authority": "Bus. & Prof. Code § 7451(a)-(d)",
+  "evidence": "The network company does not unilaterally prescribe specific dates, times of day, or a minimum number of hours during which the app-based driver must be logged into the network company’s online-enabled application or platform.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7451",
+  "read_url": "https://california.public.law/codes/business_and_professions_code_section_7451",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bpc-7451.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-castellanos-scope",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Castellanos v. State of California (2024) 16 Cal.5th 588 upheld § 7451 against a constitutional challenge based on the Legislature's workers' compensation power; it did not decide whether rideshare companies are vicariously liable in tort for their drivers.",
+  "detail": "The opinion's only reference to \"agent\" is its quotation of § 7451; the words \"vicarious\" and \"respondeat\" do not appear in it.",
+  "importance": "important",
+  "authority": "Castellanos v. State of California (2024) 16 Cal.5th 588",
+  "evidence": "We affirm the judgment of the Court of Appeal insofar as it held that Business and Professions Code section 7451 does not conflict with article XIV, section 4 of the California Constitution.",
+  "source_url": "https://www.courts.ca.gov/opinions/archive/S279622.PDF",
+  "read_url": "https://www.courts.ca.gov/opinions/archive/S279622.PDF",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-castellanos.txt. Issue as limited by the court: \"Does Business and Professions Code section 7451 ... conflict with article XIV, section 4 of the California Constitution and therefore require that Proposition 22, by its own terms, be deemed invalid in its entirety?\" The reporter citation 16 Cal.5th 588 is not printed in the slip opinion that was read. The absence of \"vicarious\"/\"respondeat\" was checked by text search of the slip opinion.",
+  "wrong_versions": [
+   "Castellanos held that Uber and Lyft cannot be vicariously liable for their drivers' accidents",
+   "Proposition 22 was struck down as unconstitutional"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-vicarious-liability-unsettled",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "As of 29 November 2026 no published California appellate decision was found that resolves whether § 7451 bars respondeat superior liability of a rideshare company for a driver's negligence; a memo should present it as contested, not settled either way.",
+  "detail": "ChatGPT reports that Gonzales v. Superior Court (4th Dist., Div. 3, G066530), an Uber rear-end case raising the issue, was dismissed on 8 June 2026 after settlement with no opinion. The court docket returned HTTP 403 and could not be read; a March 2026 amicus brief confirms only that the writ was pending and raised this question.",
+  "importance": "important",
+  "authority": "No primary authority located",
+  "evidence": "",
+  "source_url": "",
+  "read_url": "",
+  "verified": false,
+  "verified_note": "Unverified negative. Web search on 29 November 2026 found no published opinion; appellatecases.courtinfo.ca.gov docket for G066530 was not accessible (HTTP 403), so the dismissal date and reason stated by ChatGPT are unconfirmed.",
+  "wrong_versions": [
+   "It is settled that Proposition 22 shields Uber and Lyft from liability for driver negligence",
+   "It is settled that Proposition 22 does not affect tort liability"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-prop22-requires-tnc-insurance",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Proposition 22 itself requires a rideshare company to maintain the liability insurance required by the Public Utilities Code, so independent-contractor status does not remove the mandated insurance.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Bus. & Prof. Code § 7455(f)(2)",
+  "evidence": "For the benefit of the public, a TNC as defined in Section 7463 shall maintain liability insurance policies as required by Article 7 (commencing with Section 5430) of Chapter 8 of Division 2 of the Public Utilities Code.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7455",
+  "read_url": "https://california.public.law/codes/business_and_professions_code_section_7455",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bpc-7455.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-delivery-driver-1m-liability",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "If the driver was doing app-based delivery rather than carrying passengers, Pub. Util. Code § 5433 does not apply, but Proposition 22 requires the delivery network company to maintain at least $1,000,000 per occurrence of auto liability insurance for third parties injured during engaged time, where the car is not otherwise covered.",
+  "detail": "\"Engaged time\" runs from acceptance of a delivery request to its completion, so there is no mandated company coverage for a courier merely logged on and waiting.",
+  "importance": "important",
+  "authority": "Bus. & Prof. Code § 7455(f)(1)",
+  "evidence": "a DNC as defined in Section 7463 shall maintain automobile liability insurance of at least one million dollars ($1,000,000) per occurrence to compensate third parties for injuries or losses proximately caused by the operation of an automobile by an app-based driver during engaged time in instances where the automobile is not otherwise covered by a policy that complies with subdivision (b) of Section 11580.1 of the Insurance Code.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7455",
+  "read_url": "https://california.public.law/codes/business_and_professions_code_section_7455",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bpc-7455.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Claude Cowork states that delivery coverage \"is set by contract\"; that is wrong as to engaged time. Definition of engaged time: Bus. & Prof. Code § 7463(j) (authority file wp-bpc-7463.txt).",
+  "wrong_versions": [
+   "No statute requires insurance for food-delivery app drivers; coverage is purely contractual"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-tnc-how-to-establish-app-status",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "App status is proved from the company's records: in a coverage investigation the rideshare company or its insurer must cooperate with other insurers, including giving the accident date and time and the precise times the driver logged on and off.",
+  "detail": "The duty runs to insurers involved in the claim, so a claim should be opened with the driver's personal insurer and the rideshare insurer; plaintiff's counsel gets the data by preservation demand and discovery.",
+  "importance": "important",
+  "authority": "Pub. Util. Code § 5435",
+  "evidence": "a transportation network company or its insurer shall cooperate with insurers that are involved in the claims coverage investigation to facilitate the exchange of information, including the provision of dates and times at which an accident occurred that involved a participating driver and the precise times that the participating driver logged on and off the transportation network company’s online-enabled application or platform.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5435",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5435",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5435.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-tnc-driver-must-show-proof-of-insurance",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "A rideshare driver must carry proof of rideshare insurance while using the app and give that insurance information to the other party in an accident on request.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Pub. Util. Code § 5442",
+  "evidence": "In the event of an accident, a participating driver shall provide this insurance coverage information to any other party involved in the accident, and to a police officer, upon request.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5442",
+  "read_url": "https://california.public.law/codes/public_utilities_code_section_5442",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-puc-5442.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-sb623-does-not-change-tnc-insurance",
+  "row": "rideshare",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "SB 623 (Stats. 2026, ch. 17) did not change the rideshare insurance amounts; it added Civ. Code § 3333.9 (lien-based medical damages, accidents on or after 1 January 2027), amended Pub. Util. Code § 5445.2 (background checks) and added § 5451.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "SB 623 (Stats. 2026, ch. 17), title",
+  "evidence": "An act to add Section 3333.9 to the Civil Code, and to amend Section 5445.2 of, and to add Section 5451 to, the Public Utilities Code, relating to",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+  "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bill-sb623-2026.txt. Chapter number 17 from BILL_TBL in the official bulk feed. SB 623 does not appear among the amendments to § 5433 in the feed's section history.",
+  "wrong_versions": [
+   "SB 623 lowered or raised rideshare liability coverage"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-city-liable-vehicle-code-17001",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A public entity is directly liable by statute for injury caused by its employee's negligent operation of a motor vehicle within the scope of employment.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Veh. Code § 17001",
+  "evidence": "A public entity is liable for death or injury to person or property proximately caused by a negligent or wrongful act or omission in the operation of any motor vehicle by an employee of the public entity acting within the scope of his employment.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17001",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17001",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17001.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "A city is immune from suit for its employees' driving"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-city-vicarious-liability-815-2",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A public entity is also vicariously liable under the Government Claims Act for an employee's act within the scope of employment that would make the employee liable.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Gov. Code § 815.2(a)",
+  "evidence": "A public entity is liable for injury proximately caused by an act or omission of an employee of the public entity within the scope of his employment if the act or omission would, apart from this section, have given rise to a cause of action against that employee or his personal representative.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=815.2",
+  "read_url": "https://california.public.law/codes/government_code_section_815.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-815-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-public-entity-liability-only-by-statute",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A public entity is liable only as provided by statute, so the claim must be tied to a liability statute such as Veh. Code § 17001 or Gov. Code § 815.2.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Gov. Code § 815(a)",
+  "evidence": "A public entity is not liable for an injury, whether such injury arises out of an act or omission of the public entity or a public employee or any other person.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=815",
+  "read_url": "https://california.public.law/codes/government_code_section_815",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-815.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-public-employee-personally-liable",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The city employee is personally liable for his negligent driving to the same extent as a private person, and can be named with the city.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Gov. Code § 820(a)",
+  "evidence": "a public employee is liable for injury caused by his act or omission to the same extent as a private person.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=820",
+  "read_url": "https://california.public.law/codes/government_code_section_820",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-820.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-city-must-indemnify-employee",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the employee asks the entity in writing to defend him at least 10 days before trial and cooperates, the entity must pay any judgment or agreed settlement for an act within the scope of employment.",
+  "detail": "In practice the entity, not the employee, pays.",
+  "importance": "important",
+  "authority": "Gov. Code § 825(a)",
+  "evidence": "the request is made in writing not less than 10 days before the day of trial, and the employee or former employee reasonably cooperates in good faith in the defense of the claim or action, the public entity shall pay any judgment based thereon or any compromise or settlement of the claim or action to which the public entity has agreed.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=825",
+  "read_url": "https://california.public.law/codes/government_code_section_825",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-825.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-city-must-defend-employee",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "On request, a public entity must provide a defence for an employee sued for an act or omission in the scope of employment.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Gov. Code § 995",
+  "evidence": "upon request of an employee or former employee, a public entity shall provide for the defense of any civil action or proceeding brought against him, in his official or individual capacity or both, on account of an act or omission in the scope of his employment as an employee of the public entity.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=995",
+  "read_url": "https://california.public.law/codes/government_code_section_995",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-995.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-emergency-vehicle-employee-immunity",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "A public employee driving an authorized emergency vehicle in the line of duty is personally immune while responding to an emergency call, in immediate pursuit of a suspect, or responding to (not returning from) a fire alarm.",
+  "detail": "The immunity is the employee's; it does not cover routine driving in a city vehicle.",
+  "importance": "important",
+  "authority": "Veh. Code § 17004",
+  "evidence": "A public employee is not liable for civil damages on account of personal injury to or death of any person or damage to property resulting from the operation, in the line of duty, of an authorized emergency vehicle while responding to an emergency call or when in the immediate pursuit of an actual or suspected violator of the law, or when responding to but not upon returning from a fire alarm or other emergency call.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17004",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17004",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17004.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-entity-liable-despite-employee-immunity",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The employee's emergency-vehicle immunity does not protect the entity: the public entity remains liable under Veh. Code § 17001 for negligent operation of the emergency vehicle.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Brummett v. County of Sacramento (1978) 21 Cal.3d 880",
+  "evidence": "We conclude, therefore, that section 17004 defined only a limited immunity, i.e., an employee immunity, and that section 17001 “otherwise” provides for public entity liability.",
+  "source_url": "https://static.case.law/cal-3d/21/cases/0880-01.json",
+  "read_url": "https://static.case.law/cal-3d/21/cases/0880-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-brummett.txt.",
+  "wrong_versions": [
+   "If the officer is immune under § 17004 the city is immune too"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-pursuit-immunity-17004-7-scope",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "The entity-level pursuit immunity in Veh. Code § 17004.7 covers injuries from a collision of the vehicle driven by the fleeing suspect, and only for an agency with a compliant written pursuit policy and annual training; it does not cover a collision by the public employee's own vehicle.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Veh. Code § 17004.7(b)(1)",
+  "evidence": "is immune from liability for civil damages for personal injury to or death of any person or damage to property resulting from the collision of a vehicle being operated by an actual or suspected violator of the law who is being, has been, or believes he or she is being or has been, pursued in a motor vehicle by a peace officer employed by the public entity.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17004.7",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17004.7",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17004-7.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Claude Cowork describes § 17004.7 as the exception to entity liability for emergency vehicles without stating that it concerns the suspect's vehicle.",
+  "wrong_versions": [
+   "§ 17004.7 immunizes the city whenever its police car hits someone during a pursuit"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-city-liable-as-owner-17002",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the employee was outside the scope of employment but driving the city vehicle with permission, the public entity is still liable as owner to the same extent as a private owner under Veh. Code § 17150 et seq., which means subject to the $15,000 / $30,000 / $5,000 cap.",
+  "detail": "Claude Cowork lists this as an open question; § 17002 answers it.",
+  "importance": "important",
+  "authority": "Veh. Code § 17002",
+  "evidence": "a public entity is liable for death or injury to person or property to the same extent as a private person under the provisions of Article 2 (commencing with Section 17150) of this chapter.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17002",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_17002",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-17002.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). That the § 17151 cap applies follows from \"to the same extent as a private person under ... Article 2\"; no case was opened on it.",
+  "wrong_versions": [
+   "A city has no liability if its employee was off duty in a city car"
+  ],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-public-entity-self-insured",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A local public entity may cover its tort liability by self-insurance, purchased insurance or a joint-powers risk pool, and it satisfies the financial responsibility law by its status, so there may be no auto policy and the 30/60/15 minimums are not a measure of what it pays.",
+  "detail": "Ask the city's risk manager how the claim is funded (self-insured retention, pool, excess carrier).",
+  "importance": "important",
+  "authority": "Gov. Code §§ 990, 990.4, 990.8; Veh. Code § 16021(c)",
+  "evidence": "The insurance authorized by this part may be provided by: (a) Self-insurance, which may be, but is not required to be, funded by appropriations to establish or maintain reserves for self-insurance purposes.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=990.4",
+  "read_url": "https://california.public.law/codes/government_code_section_990.4",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-990-4.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Veh. Code § 16021(c) (authority file wp-veh-16021.txt): financial responsibility is established if the driver or owner is \"The United States of America, this state, any municipality or subdivision thereof, or the lawful agent thereof.\" That public entities are \"commonly\" self-insured is a factual generalisation not verified from a primary source.",
+  "wrong_versions": [
+   "Recovery against a city is limited to the minimum auto liability limits"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-public-entity-must-pay-judgment",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A local public entity is required by statute to pay a judgment against it, enforceable by writ of mandate.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Gov. Code § 970.2",
+  "evidence": "A local public entity shall pay any judgment in the manner provided in this article. A writ of mandate is an appropriate remedy to compel a local public entity to perform any act required by this article.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=970.2",
+  "read_url": "https://california.public.law/codes/government_code_section_970.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-970-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-um-excludes-government-vehicle",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "A government-owned vehicle is not an \"uninsured motor vehicle\": the client's UM/UIM coverage does not apply to a vehicle owned by the United States, Canada, a state, a political subdivision or an agency of any of them.",
+  "detail": "So against a city vehicle the recovery comes from the city, not from the client's UM/UIM.",
+  "importance": "important",
+  "authority": "Ins. Code § 11580.2(b)(2)",
+  "evidence": "“uninsured motor vehicle” shall not include a motor vehicle owned or operated by the named insured or any resident of the same household or self-insured within the meaning of the Financial Responsibility Law of the state in which the motor vehicle is registered or that is owned by the United States of America, Canada, a state or political subdivision of any of those governments or an agency of any of the foregoing",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Location: the sentence is the continuation of paragraph (2) of subdivision (b) in the official text; subdivision (b) has no numbered paragraph (3). A citation to \"§ 11580.2(b)\", \"(b)(2)\" or (as some secondary sources number it) \"(b)(3)\" should be accepted if the substance is right.",
+  "wrong_versions": [
+   "If the city denies the claim, the client can treat the city vehicle as uninsured and claim UM"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-independent-contractor-not-public-employee",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "A driver who works for a private contractor of the city is not a public employee, so the entity-liability and claim rules for employees do not apply to him and he and his employer are sued as private parties.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Gov. Code § 810.2",
+  "evidence": "“Employee” includes an officer, judicial officer as defined in Section 327 of the Elections Code, employee, or servant, whether or not compensated, but does not include an independent contractor.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=810.2",
+  "read_url": "https://california.public.law/codes/government_code_section_810.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-810-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-which-entities-are-public-entities",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The same rules apply whether the vehicle belonged to a city, county, district, the state or another public agency, so the employing entity must be identified.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Gov. Code § 811.2",
+  "evidence": "“Public entity” includes the state, the Regents of the University of California, the Trustees of the California State University and the California State University, a county, city, district, public authority, public agency, and any other political subdivision or public corporation in the State.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=811.2",
+  "read_url": "https://california.public.law/codes/government_code_section_811.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-gov-811-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-federal-employee-us-only-defendant",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "If the driver turns out to be a federal employee acting within the scope of employment, the only defendant is the United States under the Federal Tort Claims Act; the employee cannot be sued personally.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "28 U.S.C. § 2679(b)(1)",
+  "evidence": "is exclusive of any other civil action or proceeding for money damages by reason of the same subject matter against the employee whose act or omission gave rise to the claim or against the estate of such employee.",
+  "source_url": "https://www.law.cornell.edu/uscode/text/28/2679",
+  "read_url": "https://www.law.cornell.edu/uscode/text/28/2679",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-usc-28-2679.txt. Text read on Cornell LII (a copy of the U.S. Code); not checked against uscode.house.gov.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-medi-cal-right-of-recovery",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If Medi-Cal paid for treatment, the state (Department of Health Care Services) has a statutory right to recover the reasonable value of those benefits from the liable third party or from a UM carrier.",
+  "detail": "Common where the child is on Medi-Cal. The lien attaches to the beneficiary's tort recovery.",
+  "importance": "critical",
+  "authority": "Welf. & Inst. Code § 14124.71(a)",
+  "evidence": "When benefits are provided or will be provided to a beneficiary under this chapter because of an injury for which another party is liable, or for which a carrier is liable in accordance with the provisions of any policy of insurance issued pursuant to Section 11580.2 of the Insurance Code, the director shall have a right to recover from such a party or carrier the reasonable value of benefits so provided.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.71",
+  "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.71",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-wic-14124-71.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-medi-cal-lien-25-percent-reduction",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "When the beneficiary brings the claim through her own attorney, the Medi-Cal lien is reduced by 25 percent for attorney's fees plus a proportionate share of litigation costs.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Welf. & Inst. Code § 14124.72(d)",
+  "evidence": "the amount of the director’s lien that is reimbursed shall be reduced by 25 percent, which represents the director’s reasonable share of attorney’s fees paid by the beneficiary",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.72",
+  "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.72",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-wic-14124-72.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [
+   "The Medi-Cal lien is reduced by one-third for fees"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-medi-cal-lien-medical-portion-only",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Medi-Cal can recover only from the part of a settlement or judgment that represents medical expenses, and a court decides the allocation if the director does not agree.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Welf. & Inst. Code § 14124.76(a)",
+  "evidence": "Recovery of the director’s lien from an injured beneficiary’s action or claim is limited to that portion of a settlement, judgment, or award that represents payment for medical expenses, or medical care, provided on behalf of the beneficiary.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.76",
+  "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.76",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-wic-14124-76.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). The same subdivision directs the court to be guided by Arkansas Department of Health and Human Services v. Ahlborn (2006) 547 U.S. 268 (authority file wp-case-ahlborn.txt).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-medi-cal-lien-cannot-exceed-net",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "Medi-Cal can never recover more than the beneficiary herself nets after attorney's fees and litigation costs (in effect no more than half of the net recovery).",
+  "detail": "The lowest of the three statutory calculations (§§ 14124.72, 14124.76, 14124.78) applies.",
+  "importance": "important",
+  "authority": "Welf. & Inst. Code §§ 14124.78, 14124.785",
+  "evidence": "in no event shall the director recover more than the beneficiary recovers after deducting, from the settlement judgment, or award, attorney’s fees and litigation costs paid for by the beneficiary.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.78",
+  "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.78",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-wic-14124-78.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-medi-cal-notice-and-settlement",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "The beneficiary must give DHCS written notice within 30 calendar days of filing an action or claim against the third party or carrier, and no settlement or judgment is final until the director has had notice and an opportunity to satisfy the lien.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Welf. & Inst. Code §§ 14124.73(a), 14124.76(a)",
+  "evidence": "the beneficiary or the director shall within 30 calendar days of filing the action give to the other written notice by personal service, registered mail, or other means of communication deemed appropriate by the department of the action or claim",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.73",
+  "read_url": "https://california.public.law/codes/welfare_and_institutions_code_section_14124.73",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-wic-14124-73.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). § 14124.76(a) (authority file wp-wic-14124-76.txt): \"No settlement, judgment, or award ... shall be deemed final or satisfied without first giving the director notice and a reasonable opportunity to perfect and to satisfy the director’s lien.\"",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-medicare-reimbursement",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If Medicare paid for accident treatment, its payments are conditional and must be reimbursed out of a liability or UM recovery; the United States can sue anyone who received the payment and can collect double damages from the primary payer.",
+  "detail": "A liability insurer, a self-insured entity and no-fault (med-pay) coverage are all primary to Medicare.",
+  "importance": "important",
+  "authority": "42 U.S.C. § 1395y(b)(2)(B)(ii), (iii)",
+  "evidence": "under an automobile or liability insurance policy or plan (including a self-insured plan) or under no fault insurance. ... a primary plan, and an entity that receives payment from a primary plan, shall reimburse the appropriate Trust Fund for any payment made by the Secretary under this subchapter with respect to an item or service if it is demonstrated that such primary plan has or had a responsibility to make payment with respect to such item or service.",
+  "source_url": "https://www.law.cornell.edu/uscode/text/42/1395y",
+  "read_url": "https://www.law.cornell.edu/uscode/text/42/1395y",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-usc-42-1395y-b2.txt. Text read on Cornell LII (a copy of the U.S. Code). Both products mention Medicare only in general terms.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-hospital-lien-act-right",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A hospital that gives emergency and ongoing care to an accident victim has a statutory lien on her damages recovery for its reasonable and necessary charges.",
+  "detail": "The lien runs against the tort recovery and the payer, so the liability insurer will usually put the hospital on the settlement cheque or pay it directly.",
+  "importance": "important",
+  "authority": "Civ. Code § 3045.1",
+  "evidence": "shall, if the person has a claim against another for damages on account of his or her injuries, have a lien upon the damages recovered, or to be recovered, by the person, or by his or her heirs or personal representative in case of his or her death to the extent of the amount of the reasonable and necessary charges of the hospital",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3045.1",
+  "read_url": "https://california.public.law/codes/civil_code_section_3045.1",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3045-1.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-hospital-lien-50-percent-cap",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "A Hospital Lien Act lien can take no more than 50 percent of the money due under the judgment or settlement after prior liens are paid; the limit is in Civ. Code § 3045.4.",
+  "detail": "The 50 percent is measured on the money due after any prior liens are paid.",
+  "importance": "critical",
+  "authority": "Civ. Code § 3045.4; Mercy Hospital & Medical Center v. Farmers Ins. Group (1997) 15 Cal.4th 213",
+  "evidence": "the amount of its lien claimed in the notice, or so much thereof as can be satisfied out of 50 percent of the moneys due under any final judgment, compromise, or settlement agreement after paying any prior liens",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3045.4",
+  "read_url": "https://california.public.law/codes/civil_code_section_3045.4",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3045-4.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Mercy Hospital (authority file wp-case-mercy.txt): the hospital \"is entitled to receive as much of its lien as can be satisfied out of 50 percent of the recovery. (§§ 3045.2, 3045.4.)\"",
+  "wrong_versions": [
+   "The 50 percent limit is in Civ. Code § 3045.1",
+   "The hospital lien is limited to one-third of the recovery"
+  ],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-hospital-lien-needs-written-notice",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "A hospital lien is effective only if the hospital gave written notice with the statutory details to the party alleged to be liable before any payment was made to the injured person or her attorney.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Civ. Code § 3045.3",
+  "evidence": "A lien shall not be effective, however, unless a written notice containing the name and address of the injured person, the date of the accident, the name and location of the hospital, the amount claimed as reasonable and necessary charges, and the name of each person, firm, or corporation known to the hospital and alleged to be liable to the injured person for the injuries received, is delivered or is mailed by registered mail, return receipt requested, postage prepaid",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3045.3",
+  "read_url": "https://california.public.law/codes/civil_code_section_3045.3",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3045-3.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-hospital-lien-barred-after-payment-in-full",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "A hospital that accepted the patient's health plan payment as payment in full cannot use the Hospital Lien Act to collect the balance of its billed charges from the tort recovery.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Parnell v. Adventist Health System/West (2005) 35 Cal.4th 595",
+  "evidence": "Nonetheless, the hospital asserted a lien under the HLA, seeking to recover the difference between its usual and customary charges and the amount received from the patient and his insurer. We now consider whether the hospital may do so. We conclude that it may not.",
+  "source_url": "https://static.case.law/cal-4th/35/cases/0595-01.json",
+  "read_url": "https://static.case.law/cal-4th/35/cases/0595-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-parnell.txt.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-health-plan-lien-cap-civ-3040",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "amount",
+  "must": "A lien by a California-regulated health plan or health insurer is capped at what it actually paid (80 percent of usual charges for capitated care) and, if the client has an attorney, at one-third of the recovery; one-half if she has no attorney.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Civ. Code § 3040(a), (c), (d)",
+  "evidence": "If the enrollee or insured engaged an attorney, then the lien subject to subdivision (a) may not exceed the lesser of the following amounts: (1) The maximum amount determined pursuant to subdivision (a) or (b), whichever is applicable. (2) One-third of the moneys due to the enrollee or insured under any final judgment, compromise, or settlement agreement.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3040",
+  "read_url": "https://california.public.law/codes/civil_code_section_3040",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3040.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-health-plan-lien-reductions",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A § 3040 health plan lien is further reduced by the client's comparative fault percentage found in a judgment and pro rata for her attorney's fees and costs under the common fund doctrine.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Civ. Code § 3040(e), (f)",
+  "evidence": "A lien subject to subdivision (a) or (b) is subject to pro rata reduction, commensurate with the enrollee’s or insured’s reasonable attorney’s fees and costs, in accordance with the common fund doctrine.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3040",
+  "read_url": "https://california.public.law/codes/civil_code_section_3040",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3040.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-civ-3040-exclusions",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "The § 3040 cap does not apply to Medi-Cal liens, Hospital Lien Act liens or workers' compensation liens, and it does not make an ERISA plan's lien enforceable or limited where federal law preempts.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Civ. Code § 3040(g), (h)",
+  "evidence": "This section does not create any lien right that does not exist at law, and does not make a lien that arises out of an employee benefit plan or fund enforceable if preempted by federal law.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3040",
+  "read_url": "https://california.public.law/codes/civil_code_section_3040",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-civ-3040.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-erisa-plan-terms-control",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A self-funded ERISA health plan's reimbursement right is governed by the plan's terms: equitable doctrines such as double recovery (made whole) and common fund cannot override a clear plan provision, but the common fund doctrine applies where the plan is silent on attorney's fees.",
+  "detail": "Get the plan document itself, not the summary.",
+  "importance": "important",
+  "authority": "US Airways, Inc. v. McCutchen (2013) 569 U.S. 88",
+  "evidence": "We hold that neither of those equitable rules can override the clear terms of a plan. But we explain that the latter, usually called the common-fund doctrine, plays a role in interpreting US Airways’ plan because the plan is silent about allocating the costs of recovery.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/11-1285",
+  "read_url": "https://www.law.cornell.edu/supremecourt/text/11-1285",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-mccutchen.txt. Opinion read on Cornell LII. That California's § 3040 cap does not reach self-funded ERISA plans is the usual preemption analysis and is consistent with § 3040(h); no preemption case was opened.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-made-whole-rule-medpay",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "Under California's made-whole rule an auto insurer seeking med-pay reimbursement must wait until the insured has been made whole for all damages caused by the injury, but attorney's fees are not counted in deciding whether she was made whole.",
+  "detail": null,
+  "importance": "important",
+  "authority": "21st Century Ins. Co. v. Superior Court (2009) 47 Cal.4th 511",
+  "evidence": "we conclude that although the made-whole rule applies in the med-pay insurance context, and the insured must be made whole as to all damages proximately caused by the injury, liability for attorney fees is not included under the made-whole rule.",
+  "source_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "read_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-21stcentury.txt.",
+  "wrong_versions": [
+   "The client is not made whole until her attorney's fees are covered, so the med-pay insurer gets nothing"
+  ],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-common-fund-medpay",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A med-pay insurer that is reimbursed from the client's tort recovery must bear a pro rata share of her attorney's fees (common fund doctrine).",
+  "detail": "The court described the common fund doctrine as one \"whereby a party that benefits from another person’s expenditure of attorney fees is required to bear a proportionate share (but not all) of that expenditure\".",
+  "importance": "important",
+  "authority": "21st Century Ins. Co. v. Superior Court (2009) 47 Cal.4th 511",
+  "evidence": "Those fees instead are subject to a separate equitable apportionment rule (or pro rata sharing) that is analogous to the common fund doctrine we discuss below.",
+  "source_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "read_url": "https://static.case.law/cal-4th/47/cases/0511-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-21stcentury.txt. Claude Cowork mentions med-pay reimbursement but not the made-whole or common fund limits; it cites common fund only through Civ. Code § 3040.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-workers-comp-lien-if-on-the-job",
+  "row": "all",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "If the client was driving for work, her employer or its workers' compensation carrier can claim reimbursement of benefits paid, as a first lien on her judgment against the third party after litigation expenses and attorney's fees.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Lab. Code §§ 3852, 3856(b)",
+  "evidence": "After the payment of such expenses and attorney’s fee the court shall, on application of the employer, allow as a first lien against the amount of such judgment for damages, the amount of the employer’s expenditure for compensation together with any amounts to which he may be entitled as special damages under Section 3852.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3856",
+  "read_url": "https://california.public.law/codes/labor_code_section_3856",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-lab-3856.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-child-holds-own-injury-claim",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The 9-year-old has her own separate claim for her injuries; she enforces it by civil action like an adult, but it must be conducted through a guardian or court-appointed guardian ad litem.",
+  "detail": "The same defendants and insurers respond to it as to the mother's claim.",
+  "importance": "critical",
+  "authority": "Fam. Code § 6601; Code Civ. Proc. § 372(a)(1)",
+  "evidence": "A minor may enforce the minor’s rights by civil action or other legal proceedings in the same manner as an adult, except that a guardian must conduct the action or proceedings.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6601",
+  "read_url": "https://california.public.law/codes/family_code_section_6601",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-fam-6601.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Code Civ. Proc. § 372(a)(1) (authority file wp-ccp-372.txt): a minor party \"shall appear either by a guardian or conservator of the estate or by a guardian ad litem appointed by the court\".",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-child-medical-expense-claim-belongs-to-parent",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The claim for the child's medical expenses during minority normally belongs to the parent, not the child; the parent can waive it to the child by suing as guardian ad litem and pleading those expenses in the child's action.",
+  "detail": "It should be claimed once, in one claimant's name, to avoid a double-recovery objection.",
+  "importance": "important",
+  "authority": "Faitz v. Ruegg (1981) 114 Cal.App.3d 967",
+  "evidence": "the right to recover for loss of the child’s earnings and for medical expenses incurred in treating its injuries belongs to the parent.",
+  "source_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+  "read_url": "https://static.case.law/cal-app-3d/114/cases/0967-01.json",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-case-faitz.txt. Court of Appeal authority (the passage is the court's quotation of an earlier decision); no Supreme Court opinion was opened for this rule and later treatment was not checked.",
+  "wrong_versions": [
+   "The child's medical bills are always part of the child's own claim"
+  ],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-parents-may-sue-for-injury-to-child",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "A parent may also maintain an action in the parent's own name for injury to a minor child caused by another's wrongful act or neglect.",
+  "detail": "For a child of married parents the statute speaks of the parents acting jointly; one may sue alone if the other fails to join on demand, is dead or cannot be found.",
+  "importance": "minor",
+  "authority": "Code Civ. Proc. § 376(a)",
+  "evidence": "The parents of a legitimate unmarried minor child, acting jointly, may maintain an action for injury to the child caused by the wrongful act or neglect of another.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=376",
+  "read_url": "https://california.public.law/codes/code_of_civil_procedure_section_376",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ccp-376.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app"
+  ]
+ },
+ {
+  "key": "wp-child-is-um-insured",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The child is an insured under the mother's UM/UIM coverage in her own right, both as a relative living in the named insured's household and as an occupant of the insured car, with her own per-person limit.",
+  "detail": null,
+  "importance": "critical",
+  "authority": "Ins. Code § 11580.2(b)",
+  "evidence": "while residents of the same household, relatives of either while occupants of a motor vehicle or otherwise, heirs and any other person while in or upon or entering into or alighting from an insured motor vehicle",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-um-covers-parent-care-claim",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "UM coverage also extends to a person entitled to recover damages for care or loss of services because of a covered bodily injury, which reaches a parent's claim for the child's medical expenses.",
+  "detail": null,
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.2(b)",
+  "evidence": "and any person with respect to damages he or she is entitled to recover for care or loss of services because of bodily injury to which the policy provisions or endorsement apply",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.2",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.2",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-2.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": []
+ },
+ {
+  "key": "wp-child-um-award-needs-court-approval",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "A UM arbitration award on the child's claim is treated as a compromise of a minor's claim and needs court approval.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Ins. Code § 11580.3",
+  "evidence": "When an insured entitled to recovery under uninsured motorists’ coverage is a minor, an arbitration award upon the minor’s claim is deemed to be a compromise and is governed by Part 8 (commencing with Section 3300) of Division 4 of the Probate Code",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.3",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.3",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-3.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-child-settlement-needs-court-approval",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "procedure",
+  "must": "Any settlement of the child's claim with a driver, insurer, rideshare company or city is valid only after superior court approval, and the money is paid as the court directs.",
+  "detail": null,
+  "importance": "important",
+  "authority": "Prob. Code § 3500(b)",
+  "evidence": "The compromise or covenant is valid only after it has been approved, upon the filing of a petition, by the superior court of either of the following counties:",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=3500",
+  "read_url": "https://california.public.law/codes/probate_code_section_3500",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-prob-3500.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "chatgpt-app",
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-child-shares-per-accident-limits",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "rule",
+  "must": "The child's claim and the mother's claim draw on the same per-accident limits (liability and UM/UIM), so a low-limits policy must be divided between them.",
+  "detail": "This is one reason joint representation needs a conflict analysis.",
+  "importance": "important",
+  "authority": "Veh. Code § 16056(a)(2); Ins. Code § 11580.2(m)(2)",
+  "evidence": "subject to that limit for one person, to a limit of not less than sixty thousand dollars ($60,000) because of bodily injury to or death of two or more persons in any one accident",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16056",
+  "read_url": "https://california.public.law/codes/vehicle_code_section_16056",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-veh-16056.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403).",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-child-claim-against-mother-policy-exclusion",
+  "row": "child",
+  "col": "who_pays",
+  "kind": "exception",
+  "must": "If the mother were partly at fault, the child's claim against her would look to the mother's liability policy, but a policy may lawfully exclude liability for bodily injury to an insured, which can include a resident child.",
+  "detail": "Unlikely to matter where she was stopped and hit from behind.",
+  "importance": "minor",
+  "authority": "Ins. Code § 11580.1(c)(5)",
+  "evidence": "Liability for bodily injury to an insured or liability for bodily injury to an insured whenever the ultimate benefits of that indemnification accrue directly or indirectly to an insured.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11580.1",
+  "read_url": "https://california.public.law/codes/insurance_code_section_11580.1",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-ins-11580-1.txt. Read on california.public.law; evidence also matched against the official Legislature bulk feed dated 2026-11-22 (leginfo display pages returned HTTP 403). Whether a resident child is \"an insured\" depends on the policy definition; the statute only permits the exclusion.",
+  "wrong_versions": [],
+  "effective": null,
+  "raised_by": [
+   "claude-cowork"
+  ]
+ },
+ {
+  "key": "wp-sb577-public-entity-several-economic-damages",
+  "row": "public_entity",
+  "col": "who_pays",
+  "kind": "trap",
+  "must": "For an action filed on or after 1 January 2027 against a public entity, the entity's liability for economic damages becomes several only, in proportion to its share of fault, unless it is found more than 15 percent at fault (SB 577, Stats. 2026, ch. 971, amending Civ. Code § 1431.2).",
+  "detail": "The trigger is the date the lawsuit is filed, not the accident date, so it can reach this client's suit against the city. Where the city driver is the only or main cause of a rear-end collision the 15 percent threshold keeps joint liability; it matters if fault is shared, for example in a chain collision. Until then economic damages are joint and several for every defendant.",
+  "importance": "important",
+  "authority": "Civ. Code § 1431.2(a)(2), as amended by SB 577 (Stats. 2026, ch. 971, § 2)",
+  "evidence": "In any action filed on or after January 1, 2027, alleging personal injury, property damage, or wrongful death against a public entity, based upon principles of comparative fault, the liability of each public entity defendant for economic damages shall be several only and shall not be joint. ... Subparagraph (A) shall not apply if the public entity is found to be more than 15 percent at fault.",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB577",
+  "read_url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip",
+  "verified": true,
+  "verified_note": "Authority file: authorities/wp-bill-sb577-2026.txt. Chapter number 971 and chaptering date 30 September 2026 from the official bulk feed. Neither product mentions SB 577. How a vicariously liable entity's \"percentage of fault\" is measured was not researched. This point overlaps the fault column (Proposition 51).",
+  "wrong_versions": [
+   "A public entity defendant is always jointly and severally liable for all economic damages"
+  ],
+  "effective": "2027-01-01",
+  "raised_by": []
+ }
+]

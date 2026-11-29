@@ -1,0 +1,14 @@
+https://california.public.law/codes/government_code_section_990.4
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=990.4
+public.law: updated Jan. 1, 1977; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row GOV990.4.1977904, feed file dated 2026-11-22) history note: "Amended by Stats. 1977, Ch. 904." | text identical to the text below ignoring whitespace: YES
+
+Government Code section 990.4
+
+The insurance authorized by this part may be provided by:
+(a) Self-insurance, which may be, but is not required to be, funded by appropriations to establish or maintain reserves for self-insurance purposes.
+(b) Insurance in any insurer authorized to transact such insurance in this state.
+(c) Insurance secured in accordance with Chapter 6 (commencing with Section 1760) of Part 2 of Division 1 of the Insurance Code.
+(d) Participation by a hospital district and its medical staff in a reciprocal or interinsurance exchange as provided in Section 1284 of the Insurance Code.
+(e) Any combination of insurance authorized by subdivisions (a), (b), (c), and (d).

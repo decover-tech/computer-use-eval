@@ -1,0 +1,13 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Veh. Code § 27360.5 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=27360.5
+
+VEH § 27360.5.
+HISTORY: Amended by Stats. 2025, Ch. 434, Sec. 5.   (AB 435)   Effective January 1, 2026.   Repealed as of January 1, 2027, by its own provisions.   See later operative version as added by Sec. 6 of Stats. 2025, Ch. 434.
+EFFECTIVE: 2026-01-01 00:00:00  ACTIVE: Y  ID: VEH27360.5.20254345
+
+(a) A parent, legal guardian, or driver shall not transport on a highway in a motor vehicle, as defined in paragraph (1) of subdivision (c) of Section 27315, a child or ward who is eight years of age or older, but less than 16 years of age, without properly securing that child or ward in an appropriate child passenger restraint system or safety belt meeting applicable federal motor vehicle safety standards.
+(b) Subdivision (a) does not apply to a driver if the parent or legal guardian of the child is also present in the motor vehicle and is not the driver.
+(c) This section shall remain in effect only until January 1, 2027, and as of that date is repealed.
+

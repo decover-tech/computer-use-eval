@@ -1,0 +1,13 @@
+https://california.public.law/codes/code_of_civil_procedure_section_351
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=351
+Heading on page: Code of Civil Procedure section 351
+public.law note: source updated ?; public.law accessed leginfo Nov. 23, 2026
+
+If, when the cause of action accrues against a person, he is out of the State, the action may be commenced within the term herein limited, after his return to the State, and if, after the cause of action accrues, he departs from the State, the time of his absence is not part of the time limited for the commencement of the action.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_9004.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Enacted 1872.
+Matches public.law text (whitespace-insensitive): True
+
+If, when the cause of action accrues against a person, he is out of the State, the action may be commenced within the term herein limited, after his return to the State, and if, after the cause of action accrues, he departs from the State, the time of his absence is not part of the time limited for the commencement of the action.

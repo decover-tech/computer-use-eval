@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/237/cases/1311-01.json
+2026-11-29
+Bermudez v. Ciolek | 237 Cal. App. 4th 1311 | decided 2015-06-22 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=IKOLA, J. —]
+
+Opinion
+
+IKOLA, J. —
+
+[...]
+
+Ciolek argues Bermudez failed to prove the proper measure of damages, i.e., the reasonable value of his past medical costs, with substantial evidence. Ciolek attributes this evidentiary shortfall to Bermudez’s alleged failure to present evidence pertaining to the market or exchange value of the services received.
+
+To reiterate, “[d]amages for past medical expenses are limited to the lesser of (1) the amount paid or incurred for past medical expenses and (2) the reasonable value of the services.” (Corenbaum, supra, 215 Cal.App.4th at pp. 1325-1326.) Like insured plaintiffs, uninsured plaintiffs must introduce substantial evidence of both the amount incurred and the reasonable value of the services. The amount incurred sets a cap on medical damages. But unlike the amount paid pursuant to an insurer’s negotiated rates, the amount incurred by an uninsured medical patient is not sufficient evidence on its own to prove the reasonable amount of medical damages.
+
+Neither Bermudez nor anyone else (e.g., an insurer) had paid for Bermudez’s medical expenses at the time of trial. Thus, the operative measure of damages was destined to be “the reasonable value” of the medical services as determined by the jury, rather than the amount incurred by Bermudez. The jury was properly instructed to determine “the reasonable cost of reasonably necessary medical care that he has received” and “the reasonable cost of reasonably necessary medical care that he is reasonably certain to need in the future.”

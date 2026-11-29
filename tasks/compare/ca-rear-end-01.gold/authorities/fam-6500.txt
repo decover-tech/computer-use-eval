@@ -1,0 +1,13 @@
+https://california.public.law/codes/family_code_section_6500
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=6500
+Heading on page: Family Code section 6500
+public.law note: source updated Jan. 1, 1994; public.law accessed leginfo Nov. 23, 2026
+
+A minor is an individual who is under 18 years of age. The period of minority is calculated from the first minute of the day on which the individual is born to the same minute of the corresponding day completing the period of minority.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_19043.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Matches public.law text (whitespace-insensitive): True
+
+A minor is an individual who is under 18 years of age. The period of minority is calculated from the first minute of the day on which the individual is born to the same minute of the corresponding day completing the period of minority.

@@ -289,12 +289,13 @@ def cmd_compare(a):
         print(text)
         return 0 if ok else 1
     if a.action in ("grade", "all"):
-        for g in crun.grade_folder(task, task_dir, judge, a.force):
+        for g in crun.grade_folder(task, task_dir, judge, a.force, a.passes):
             c = json.loads(g.read_text())["cost"]
             print(f"graded {g.relative_to(root)}: {c['judge_calls']} judge calls, " + (f"${c['usd']:.2f}" if c["usd"] is not None else "cost not reported"))
     text = crun.scorecard(task, task_dir)
     task_dir.mkdir(parents=True, exist_ok=True)
     (task_dir / "scorecard.md").write_text(text)
+    (task_dir / "comparison.md").write_text(crun.detail(task, task_dir))
     print(text)
 
 
@@ -339,6 +340,7 @@ def main(argv=None):
     sp = add("compare", cmd_compare, help="block 1: grade final reports against a tasks/compare task file")
     sp.add_argument("action", choices=["check", "run", "grade", "scorecard", "all", "selftest"]); sp.add_argument("--task", required=True)
     sp.add_argument("--system", help="run/all: system ids from systems/, separated by commas"); sp.add_argument("--repeats", type=int, help="run: default is the task's runs_per_product"); sp.add_argument("--no-login-prompt", action="store_true")
+    sp.add_argument("--passes", type=int, default=3, help="grade: how many times the checked facts are judged; the majority decides")
     sp.add_argument("--judges", default="judges.openrouter.yaml"); sp.add_argument("--judge", help="judge id from the judges file; default is the first"); sp.add_argument("--force", action="store_true")
 
     a = p.parse_args(argv)

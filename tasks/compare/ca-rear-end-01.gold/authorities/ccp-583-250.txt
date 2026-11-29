@@ -1,0 +1,24 @@
+https://california.public.law/codes/code_of_civil_procedure_section_583.250
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.250
+Heading on page: Code of Civil Procedure section 583.250
+public.law note: source updated Jan. 1, 1984; public.law accessed leginfo Nov. 23, 2026
+
+(a)
+If service is not made in an action within the time prescribed in this article:
+(1)
+The action shall not be further prosecuted and no further proceedings shall be held in the action.
+(2)
+The action shall be dismissed by the court on its own motion or on motion of any person interested in the action, whether named as a party or not, after notice to the parties.
+(b)
+The requirements of this article are mandatory and are not subject to extension, excuse, or exception except as expressly provided by statute.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_12834.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Added by Stats. 1984, Ch. 1705, Sec. 5.
+Matches public.law text (whitespace-insensitive): True
+
+(a)If service is not made in an action within the time prescribed in this article:
+(1)The action shall not be further prosecuted and no further proceedings shall be held in the action.
+(2)The action shall be dismissed by the court on its own motion or on motion of any person interested in the action, whether named as a party or not, after notice to the parties.
+(b)The requirements of this article are mandatory and are not subject to
+extension, excuse, or exception except as expressly provided by statute.

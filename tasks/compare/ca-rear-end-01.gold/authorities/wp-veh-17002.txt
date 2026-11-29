@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_17002
+2026-11-29
+Official URL (returned HTTP 403 to automated fetch): https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=17002
+public.law: updated Jan. 1, 1965; accessed by public.law Nov. 23, 2026
+Official bulk feed (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, LAW_SECTION_TBL row VEH17002.19651527, feed file dated 2026-11-22) history note: "Repealed and added by Stats. 1965, Ch. 1527." | text identical to the text below ignoring whitespace: YES
+
+Vehicle Code section 17002
+
+Subject to Article 4 (commencing with Section 825) of Chapter 1 of Part 2 of Division 3.6 of Title 1 of the Government Code, a public entity is liable for death or injury to person or property to the same extent as a private person under the provisions of Article 2 (commencing with Section 17150) of this chapter.

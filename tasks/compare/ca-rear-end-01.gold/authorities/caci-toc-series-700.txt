@@ -1,0 +1,86 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI (2026 ed.) Table of Contents, Series 700
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 32-33 (text extracted with pypdf; line breaks as extracted)
+
+SERIES 600 PROFESSIONAL NEGLIGENCE
+600. Standard of Care
+601. Legal Malpractice—Causation
+602. Success Not Required
+603. Alternative Legal Decisions or Strategies
+604. Referral to Legal Specialist
+605. Reserved for Future Use
+606. Legal Malpractice Causing Criminal Conviction—Actual Innocence
+607–609. Reserved for Future Use
+610. Affirmative Defense—Statute of Limitations—Attorney Malpractice—One-Year Limit
+(Code Civ. Proc., § 340.6)
+611. Affirmative Defense—Statute of Limitations—Attorney Malpractice—Four-Year Limit
+(Code Civ. Proc., § 340.6)
+612–699. Reserved for Future Use
+SERIES 700 MOTOR VEHICLES AND HIGHWAY SAFETY
+700. Basic Standard of Care
+701. Deﬁnition of Right-of-Way
+702. Waiver of Right-of-Way
+703. Deﬁnition of “Immediate Hazard”
+704. Left Turns (Veh. Code, § 21801)
+705. Turning (Veh. Code, § 22107)
+706. Basic Speed Law (Veh. Code, § 22350)
+707. Speed Limit (Veh. Code, § 22352)
+708. Maximum Speed Limit (Veh. Code, §§ 22349, 22356)
+709. Driving Under the Inﬂuence (Veh. Code, §§ 23152, 23153)
+710. Duties of Care for Pedestrians and Drivers in Crosswalk (Veh. Code, § 21950)
+711. The Passenger’s Duty of Care for Own Safety
+712. Affirmative Defense—Failure to Wear a Seat Belt
+713–719. Reserved for Future Use
+720. Motor Vehicle Owner Liability—Permissive Use of Vehicle
+721. Motor Vehicle Owner Liability—Affirmative Defense—Use Beyond Scope of
+Permission
+722. Adult’s Liability for Minor’s Permissive Use of Motor Vehicle
+723. Liability of Cosigner of Minor’s Application for Driver’s License
+724. Negligent Entrustment of Motor Vehicle
+725–729. Reserved for Future Use
+Volume 1 Table of Contents
+xxxii
+This version provided by LexisNexis® Matthew Bender®, Official Publisher, 800-533-1637, 
+store.lexisnexis.com, for public and internal court use
+730. Emergency Vehicle Exemption (Veh. Code, § 21055)
+731. Deﬁnition of “Emergency” (Veh. Code, § 21055)
+732–799. Reserved for Future Use
+VF-700. Motor Vehicle Owner Liability—Permissive Use of Vehicle
+VF-701. Motor Vehicle Owner Liability—Permissive Use of Vehicle—Affirmative
+Defense—Use Beyond Scope of Permission
+VF-702. Adult’s Liability for Minor’s Permissive Use of Motor Vehicle
+VF-703. Liability of Cosigner of Minor’s Application for Driver’s License
+VF-704. Negligent Entrustment of Motor Vehicle
+VF-705–VF-799. Reserved for Future Use
+SERIES 800 RAILROAD CROSSINGS
+800. Basic Standard of Care for Railroads
+801. Duty to Comply With Safety Regulations
+802. Reserved for Future Use
+803. Regulating Speed
+804. Lookout for Crossing Traffic
+805. Installing Warning Systems
+806. Comparative Fault—Duty to Approach Crossing With Care
+807–899. Reserved for Future Use
+SERIES 900 COMMON CARRIERS
+900. Introductory Instruction
+901. Status of Common Carrier Disputed
+902. Duty of Common Carrier
+903. Duty to Provide and Maintain Safe Equipment
+904. Duty of Common Carrier Toward Passengers With Illness or Disability
+905. Duty of Common Carrier Toward Minor Passengers
+906. Duty of Passenger for Own Safety
+907. Status of Passenger Disputed
+908. Duty to Protect Passengers From Assault
+909–999. Reserved for Future Use
+SERIES 1000 PREMISES LIABILITY
+1000. Premises Liability—Essential Factual Elements
+1001. Basic Duty of Care
+1002. Extent of Control Over Premises Area
+1003. Unsafe Conditions
+Volume 1 Table of Contents
+xxxiii
+This version provided by LexisNexis® Matthew Bender®, Official Publisher, 800-533-1637, 
+store.lexisnexis.com, for public and internal court use

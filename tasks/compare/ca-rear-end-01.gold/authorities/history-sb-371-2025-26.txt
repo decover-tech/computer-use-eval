@@ -1,0 +1,47 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Bill status and history rows from the California Legislature bulk data feed (pubinfo_2025.zip; BILL_TBL, BILL_HISTORY_TBL, BILL_VERSION_TBL). The first three lines are assembled from table fields; the history lines are the feed's action text verbatim.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB371
+
+SB 371 (2025-2026 Regular Session) -- California Legislature bulk data, BILL_TBL / BILL_HISTORY_TBL / BILL_VERSION_TBL
+BILL_TBL: latest version = Chaptered; chapter year = 2025; chapter number = 314; current house = Secretary of State; current status = Chaptered; status updated 2025-11-10 11:55:00
+Versions: 2025-02-13 Introduced (Electrical and gas corporations: new construction: application: analysis of greenhouse gases.); 2025-03-26 Amended Senate (Transportation network companies: insurance coverage.); 2025-04-30 Amended Senate (Transportation network companies: insurance coverage.); 2025-06-30 Amended Assembly (Transportation network companies: insurance coverage.); 2025-07-18 Amended Assembly (Transportation network companies: insurance coverage.); 2025-09-02 Amended Assembly (Transportation network companies: insurance coverage.); 2025-09-12 Enrolled (Transportation network companies: insurance coverage.); 2025-10-03 Chaptered (Transportation network companies: insurance coverage.)
+Bill history:
+2025-02-13  Introduced. Read first time. To Com. on RLS. for assignment. To print.
+2025-02-14  From printer. May be acted upon on or after March 16.
+2025-02-26  Referred to Com. on E., U & C.
+2025-03-26  From committee with author's amendments. Read second time and amended. Re-referred to Com. on E., U & C.
+2025-04-10  Set for hearing April 21.
+2025-04-22  From committee: Do pass and re-refer to Com. on RLS. (Ayes 16. Noes 0. Page 810.) (April 21). Re-referred to Com. on RLS.
+2025-04-23  Re-referred to Coms. on TRANS. and APPR.
+2025-04-24  Set for hearing April 28.
+2025-04-29  From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 15. Noes 0. Page 919.) (April 28).
+2025-04-30  Read second time and amended. Re-referred to Com. on APPR.
+2025-05-02  Set for hearing May 12.
+2025-05-12  From committee: Be ordered to second reading pursuant to Senate Rule 28.8.
+2025-05-13  Read second time. Ordered to third reading.
+2025-05-27  Read third time. Passed. (Ayes 39. Noes 0. Page 1249.) Ordered to the Assembly.
+2025-05-28  In Assembly. Read first time. Held at Desk.
+2025-06-16  Referred to Coms. on INS. and C. & C.
+2025-06-30  From committee with author's amendments. Read second time and amended. Re-referred to Com. on INS.
+2025-07-10  Assembly Rule 56 suspended.
+2025-07-14  Joint Rule 62(a) suspended.
+2025-07-16  From committee: Do pass and re-refer to Com. on C. & C. (Ayes 16. Noes 0.) (July 16). Re-referred to Com. on C. & C.
+2025-07-17  Assembly Rule 63 suspended. (Ayes 49. Noes 15. Page 2578.)
+2025-07-18  From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 9. Noes 0.) (July 16).
+2025-07-18  Read second time and amended. Re-referred to Com. on APPR.
+2025-08-20  August 20 set for first hearing. Placed on APPR. suspense file.
+2025-08-29  From committee: Do pass as amended. (Ayes 11. Noes 0.) (August 29).
+2025-09-02  Read second time and amended. Ordered to second reading.
+2025-09-03  Read second time. Ordered to third reading.
+2025-09-05  Coauthors revised.
+2025-09-08  Read third time. Passed. (Ayes 77. Noes 0. Page 2983.) Ordered to the Senate.
+2025-09-08  In Senate. Concurrence in Assembly amendments pending.
+2025-09-08  Re-referred to Com. on RLS. pursuant to Senate Rule 29.10(d).
+2025-09-08  From committee: Be re-referred to Com. on INS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 2628.) Re-referred to Com. on INS.
+2025-09-09  From committee: That the Assembly amendments be concurred in. (Ayes 7. Noes 0. Page 2753.)
+2025-09-10  Assembly amendments concurred in. (Ayes 39. Noes 0. Page 2835.) Ordered to engrossing and enrolling.
+2025-09-17  Enrolled and presented to the Governor at 2 p.m.
+2025-10-03  Approved by the Governor.
+2025-10-03  Chaptered by Secretary of State. Chapter 314, Statutes of 2025.
+

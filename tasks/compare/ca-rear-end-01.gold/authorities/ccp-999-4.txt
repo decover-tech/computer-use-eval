@@ -1,0 +1,13 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Code Civ. Proc. § 999.4 -- official text from the California Legislature bulk data feed (pubinfo_2025.zip, LAW_SECTION_TBL), which is the data behind leginfo.legislature.ca.gov. Whitespace normalised; no other change.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=999.4
+
+CCP § 999.4.
+HISTORY: Added by Stats. 2022, Ch. 719, Sec. 1.   (SB 1155)   Effective January 1, 2023.
+EFFECTIVE: 2023-01-01 00:00:00  ACTIVE: Y  ID: CCP999.4.20227191
+
+(a) In any lawsuit filed by a claimant, or by a claimant as an assignee of the tortfeasor or by the tortfeasor for the benefit of the claimant, a time-limited demand that does not substantially comply with the terms of this chapter shall not be considered to be a reasonable offer to settle the claims against the tortfeasor for an amount within the insurance policy limits for purposes of any lawsuit alleging extracontractual damages against the tortfeasor’s liability insurer.
+(b) This section shall not apply to a claimant that is not represented by counsel.
+(c) In the event a court determines that this chapter conflicts with the Civil Discovery Act, (Title 4 (commencing with Section 2016.010) of Part 4), the Civil Discovery Act shall prevail.
+

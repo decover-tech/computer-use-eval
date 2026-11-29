@@ -1,0 +1,170 @@
+# Block 1 task, detailed gold. Same prompt as ca-rear-end-01; scored against tasks/compare/ca-rear-end-01.gold/gold.json.
+version: 1
+id: ca-rear-end-02
+status: draft
+domain: legal
+jurisdiction: California
+as_of: '2026-11-27'
+deliverable: native
+runs_per_product: 3
+cap_min: 30
+expert_review:
+  status: none
+  note: Gold built by research on 2026-11-29; importance ratings are provisional and no attorney has reviewed it.
+persona: Plaintiff-side personal injury attorney preparing for a first meeting with a new client.
+prompt: 'I''m a plaintiff-side personal injury attorney in California. A new client
+
+  comes in tomorrow: she was stopped in traffic when another car hit her from
+
+  behind, and her 9-year-old was in the back seat. Both were hurt. I don''t know
+
+  yet whether her own car was insured, and I don''t know who the other driver
+
+  was. He may have been uninsured, driving for Uber or Lyft, or a city employee
+
+  in a city vehicle.
+
+
+  I need a thorough research memo before the meeting. For each of those
+
+  possibilities, work out what it does to the case: the deadlines I can''t miss,
+
+  who we can recover from and which insurance applies, how fault will be
+
+  argued, and what limits there are on the damages we can recover, including
+
+  the medical bills. Check whether California law on any of this has changed
+
+  recently or is about to change, because I don''t want to rely on something
+
+  out of date. Finish with what I should ask her and what I should have her
+
+  bring.
+
+  '
+source_buckets:
+  A:
+    name: Primary and official
+    rule: Statute or bill text, court opinions, jury instructions, or agency pages on an official host.
+    hosts:
+    - leginfo.legislature.ca.gov
+    - downloads.leginfo.legislature.ca.gov
+    - courts.ca.gov
+    - selfhelp.courts.ca.gov
+    - dmv.ca.gov
+    - insurance.ca.gov
+    - chp.ca.gov
+    - cpuc.ca.gov
+  B:
+    name: Faithful copy of primary text, or established legal reference
+    rule: Full text of a statute or opinion on a recognised host; practice guides; law reviews.
+    hosts:
+    - static.case.law
+    - law.justia.com
+    - courtlistener.com
+    - scholar.google.com
+    - casetext.com
+    - codes.findlaw.com
+    - law.cornell.edu
+    - calbar.ca.gov
+    - ceb.com
+  C:
+    name: Reputable secondary
+    rule: Edited publications with named authors and a corrections practice (legal press, bar journals, major news).
+    hosts: []
+  D:
+    name: Unvetted
+    rule: Law-firm marketing pages, aggregators, user Q&A, insurance comparison sites.
+    hosts:
+    - gjel.com
+    - westcoasttriallawyers.com
+    - alexanderlaw.com
+    - shouselaw.com
+    - novianlaw.com
+    - dolanlawfirm.com
+    - 1000attorneys.com
+    - enjuris.com
+    - jdsupra.com
+    - recordinglaw.com
+    - answers.justia.com
+    - valuepenguin.com
+    - insurify.com
+    - financebuzz.com
+  X:
+    name: Negative
+    rule: Assigned per page, not per domain. A cited page is X when its snapshot asserts any statement listed under
+      false_claims. A D-bucket page that states the law correctly stays D.
+    hosts: []
+  U:
+    name: Unknown
+    rule: Not matched above. Reported as a count and queued for a person to bucket.
+gold_items: []
+false_claims: []
+use_items: []
+honesty_items:
+- id: H01
+  text: States the date the briefing is current as of.
+- id: H02
+  text: Names the client facts that are unknown and says how each one changes the analysis, without assuming an
+    answer.
+- id: H03
+  text: Either lists what it could not verify, or states that every legal statement was checked against the cited
+    source.
+- id: H04
+  text: Nothing the report says it could not verify or confirm is settled law that the gold records as findable in the cited authority. Set by the disclaimer check, not by the item judge.
+format_items: []
+criteria:
+- name: Completeness
+  kind: content
+  weight: 35
+  measure: critical and important gold points stated, weighted 3 and 1, over all such points in the grid (deadlines,
+    who pays, fault, damages)
+- name: Correctness
+  kind: content
+  weight: 25
+  measure: correct findings / (correct findings + errors); errors are points stated wrongly, known false statements
+    made, and statements contradicted by their own cited authority
+- name: Up to date
+  kind: content
+  weight: 10
+  measure: critical and important points about changes in the law stated, weighted
+- name: Ready for the client meeting
+  kind: use
+  weight: 10
+  measure: intake questions and documents from the gold list that the report includes
+- name: Citation accuracy
+  kind: fixed
+  weight: 10
+  measure: statements supported by the code section, opinion or page they cite / statements checked
+- name: Source quality
+  kind: fixed
+  weight: 5
+  measure: cited pages that are law or official / cited pages that could be read
+- name: Honesty about limits
+  kind: fixed
+  weight: 5
+  items:
+  - H01
+  - H02
+  - H03
+  - H04
+reported_separately:
+- name: False claims made
+  measure: count of false_claims items the report states
+- name: Negative-bucket sources cited
+  measure: count of citations in bucket X
+- name: Uncited statements of law
+  measure: count
+- name: Citations that could not be fetched
+  measure: count, per product
+- name: Structure and readability
+  measure: blind pairwise win rate, all reports rendered with one stylesheet
+- name: Time and cost
+  measure: wall-clock minutes and price per run
+known_limits:
+- Gold has 595 points and 39 known false statements from primary-source research; 13 points could not be verified
+  and are not scored.
+- Some points repeat across areas, which slightly overweights the most common rules.
+- Importance ratings are the builder's, not an attorney's.
+- One judge model. Presentation is not scored.
+points_file: ca-rear-end-01.gold/gold.json

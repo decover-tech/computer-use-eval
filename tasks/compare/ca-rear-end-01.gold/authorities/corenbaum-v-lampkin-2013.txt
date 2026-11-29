@@ -1,0 +1,19 @@
+https://static.case.law/cal-app-4th/215/cases/1308-01.json
+2026-11-29
+Corenbaum v. Lampkin | 215 Cal. App. 4th 1308 | decided 2013-04-30 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=CROSKEY, Acting P. J.]
+
+Opinion
+
+CROSKEY, Acting P. J.
+
+[...]
+
+John Corenbaum and Charles Carter (Carter) suffered injuries when a vehicle driven by Dwight Eric Lampkin collided with a taxicab in which they were passengers. Lampkin was convicted of fleeing the scene of an injury accident (Veh. Code, § 20001, subd. (a)), but was not found guilty on another count for driving under the influence (id., § 23153, subd. (a)). Corenbaum, Carter and Daniella Carter then filed two civil actions against Lampkin, which were later consolidated. After a trial, the jury found that Corenbaum and Carter, respectively, suffered approximately $1.8 million and $1.4 million in compensatory damages, and that Daniella Carter suffered $75,000 in damages for loss of consortium. The jury also awarded Corenbaum and Carter $20,000 each in punitive damages. Lampkin appeals the separate judgments entered in favor of Corenbaum and Carter. Plaintiffs filed their own appeal from the denial of their motion for an attorney fee award under Code of Civil Procedure section 1021.4 (section 1021.4).
+
+Lampkin contends the trial court erred by admitting (1) evidence of the full amounts billed for plaintiffs’ medical care, rather than the amounts actually paid and accepted as full payment by plaintiffs’ medical providers and (2) evidence of his prior arrest for driving under the influence. He also contends Carter is not entitled to an award of punitive damages because he did not seek punitive damages in his complaint, and the amount of punitive damages awarded to both Corenbaum and Carter is excessive relative to his ability to pay. We conclude that evidence of the full amounts billed for plaintiffs’ medical care was not relevant to the amount of damages for past medical services, damages for their future medical care, or noneconomic damages. Because plaintiffs have not shown that evidence of the full amounts of their medical bills was relevant to any other issue, the admission of such evidence was error. We reject Lampkin’s challenges to the punitive damage awards. We therefore will reverse, in part, the judgments in favor of Corenbaum and Carter and remand the matter for a new trial limited to the issue of compensatory damages.
+
+In their appeal, plaintiffs contend the trial court erroneously held that section 1021.4, which authorizes an attorney fee award to the prevailing plaintiff “[i]n an action for damages against a defendant based upon that defendant’s commission of a felony offense for which that defendant has been convicted,” does not authorize a fee award in these circumstances. We conclude that the court properly held that this action is not based on the felony offense for which Lampkin was convicted. We therefore will affirm the order denying a fee award.

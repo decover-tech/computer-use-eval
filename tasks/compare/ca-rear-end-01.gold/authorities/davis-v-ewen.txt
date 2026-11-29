@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/148/cases/0410-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/148/cases/0410-01.json
+Authority: Davis v. Ewen (1957) 148 Cal.App.2d 410
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+ELSWORTH A. DAVIS, Plaintiff and Appellant, v. JOHN W. EWEN, Respondent; ARGONAUT INSURANCE EXCHANGE, Intervener and Appellant
+
+148 Cal. App. 2d 410
+
+1957-02-08
+
+
+[...]
+
+Appellants’ first contention is that the evidence is insufficient as a matter of law to support the verdict in favor of respondent. Appellants argue that the undisputed testimony of respondent himself shows that he was following too closely, that his automobile was in perfect operating condition, and that he failed to use due caution under the circumstances of the instant case.
+
+Appellate courts have consistently held that rear-end collisions usually present questions of fact and not of law. The general rule is well stated in Lowenthal v. Mortimer, 125 Cal.App.2d 636, at page 638 [270 P.2d 942], as follows:
+
+“It is now well established that when one motor vehicle runs into the rear of another vehicle, negligence is a question of fact and not of law. (Turkovich v. Rowland, 106 Cal.App.2d 445, 447 [235 P.2d 123]; Wohlenberg v. Malcewicz, 56 Cal.App.2d 508 [133 P.2d 12].) It is also the province of the jury to determine the proximate cause of an accident. (Turovich v. Rowland, supra.)

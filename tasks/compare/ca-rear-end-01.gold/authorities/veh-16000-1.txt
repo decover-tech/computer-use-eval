@@ -1,0 +1,30 @@
+https://california.public.law/codes/vehicle_code_section_16000.1
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=16000.1
+Heading on page: Vehicle Code section 16000.1
+public.law note: source updated Jan. 1, 2016; public.law accessed leginfo Nov. 23, 2026
+
+(a)
+For purposes of this division, a “reportable off-highway accident” means an accident that includes all of the following:
+(1)
+Occurs off the street or highway.
+(2)
+Involves a vehicle that is subject to registration under this code.
+(3)
+Results in damages to the property of any one person in excess of one thousand dollars ($1,000) or in bodily injury or in the death of any person.
+(b)
+A “reportable off-highway accident” does not include any accident that occurs off-highway in which damage occurs only to the property of the driver or owner of the motor vehicle and no bodily injury or death of a person occurs.
+(c)
+This section shall become operative on January 1, 2017.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_81948.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Repealed (in Sec. 30) and added by Stats. 2015, Ch. 451, Sec. 31.   (SB 491)   Effective January 1, 2016.   Section operative January 1, 2017, by its own provisions.
+Matches public.law text (whitespace-insensitive): True
+
+(a)For purposes of this division, a “reportable off-highway accident” means an accident that includes all of the following:
+(1)Occurs off the street or highway.
+(2)Involves a vehicle that is subject to registration under this code.
+(3)Results in damages to the property of any one person in excess of one thousand dollars ($1,000) or in bodily injury or in the death of any person.
+(b)A “reportable off-highway accident” does not include any accident that occurs off-highway in which damage
+ occurs only to the property of the driver or owner of the motor vehicle and no bodily injury or death of a person occurs.
+(c)This section shall become operative on January 1, 2017.

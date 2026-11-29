@@ -1,0 +1,21 @@
+https://static.case.law/cal-app-2d/258/cases/0692-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-app-2d/258/cases/0692-01.json
+Authority: Casas v. Maulhardt Buick, Inc. (1968) 258 Cal.App.2d 692
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+MICHAEL CASAS, a Minor, etc., et al., Plaintiffs and Appellants, v. MAULHARDT BUICK, INC., et al., Defendants and Respondents
+
+258 Cal. App. 2d 692
+
+1968-02-07
+
+
+[...]
+
+V Concerning the defense of contributory negligence that has been raised in this case, I instruct you that the law conclusively presumes that a child of the age of the plaintiff child, Michael Casas, is incapable of contributory negligence. However, the fact that this defense is not available against Michael Casas does not in itself require you to find that someone else was negligent.
+
+'‘You need consider the defense of contributory negligence only in respect to the conduct of the plaintiff parent. If he did not use ordinary care in the exercise of his parental duties as to control over, instructions and warnings to, discipline, care of supervision of, said child, and if any negligence on the part of said parent was a proximate cause of the injury to the child of which he here complains, then said parent may not recover in this action; but such negligence, if any, on the part of said parent may not be imputed to the child and shall not bar recovery by said child, if otherwise he is entitled to recover.” (BAJINo. 146-H (modified).)
+
+The jury was given no guidance in these instructions or in any other instruction in determining whether any of Michael’s relatives, except his father, were negligent, and it was given no instruction about which relative’s negligence, if any, could be imputed to Michael’s father. The jury was invited to browse freely through the Casas family and to attribute any negligence they might find to Mr. Casas.

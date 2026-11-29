@@ -1,0 +1,47 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI No. 430
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 370-370 (text extracted with pypdf; line breaks as extracted)
+
+430. Causation: Substantial Factor
+A substantial factor in causing harm is a factor that a reasonable person
+would consider to have contributed to the harm. It must be more than a
+remote or trivial factor. It does not have to be the only cause of the
+harm.
+[Conduct is not a substantial factor in causing harm if the same harm
+would have occurred without that conduct.]
+New September 2003; Revised October 2004, June 2005, December 2005, December
+2007, May 2018, May 2020, November 2020
+Directions for Use
+As phrased, this deﬁnition of “substantial factor” subsumes the “but for” test of
+causation, that is, “but for” the defendant’s conduct, the plaintiff’s harm would not
+have occurred. (Mitchell v. Gonzales (1991) 54 Cal.3d 1041, 1052 [1 Cal.Rptr.2d
+913, 819 P.2d 872]; see Rest.2d Torts, § 431.) The optional last sentence makes this
+explicit, and in some cases it may be error not to give this sentence. (See Soule v.
+GM Corp. (1994) 8 Cal.4th 548, 572–573 [34 Cal.Rptr.2d 607, 882 P.2d 298];
+Rest.2d Torts, § 432(1).)
+“Conduct,” in this context, refers to the culpable acts or omissions on which a claim
+of legal fault is based, e.g., negligence, product defect, breach of contract, or
+dangerous condition of public property. This is in contrast to an event that is not a
+culpable act but that happens to occur in the chain of causation, e.g., that the
+plaintiff’s alarm clock failed to go off, causing her to be at the location of the
+accident at a time when she otherwise would not have been there. The reference to
+“conduct” may be changed as appropriate to the facts of the case.
+The “but for” test of the last optional sentence does not apply to concurrent
+independent causes, which are multiple forces operating at the same time and
+independently, each of which would have been sufficient by itself to bring about the
+same harm. (Viner v. Sweet (2003) 30 Cal.4th 1232, 1240 [135 Cal.Rptr.2d 629, 70
+P.3d 1046]; Barton v. Owen (1977) 71 Cal.App.3d 484, 503–504 [139 Cal.Rptr.
+494]; see Rest.2d Torts, § 432(2).) Accordingly, do not include the last sentence in a
+case involving concurrent independent causes. (See also Major v. R.J. Reynolds
+Tobacco Co. (2017) 14 Cal.App.5th 1179, 1198 [222 Cal.Rptr.3d 563] [court did not
+err in refusing to give last sentence of instruction in case involving exposure to
+carcinogens in cigarettes].)
+In cases of multiple (concurrent dependent) causes, CACI No. 431, Causation:
+Multiple Causes, should also be given.
+A case in which the plaintiff’s claim is based on disease resulting from asbestos
+exposure requires a different instruction. (Rutherford v. Owens-Illinois, Inc. (1997)
+16 Cal.4th 953, 977 [67 Cal.Rptr.2d 16, 941 P.2d 1203]; Lopez v. The Hillshire
+296

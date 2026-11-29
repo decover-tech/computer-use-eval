@@ -1,0 +1,9 @@
+https://california.public.law/codes/vehicle_code_section_40831
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=40831
+Authority: Veh. Code § 40831
+[fault-area file]
+public.law note: source updated Jan. 1, 1959; public.law accessed leginfo Nov. 23, 2026
+
+Vehicle Code section 40831
+In any civil action proof of speed in excess of any prima facie limit declared in Section 22352 at a particular time and place does not establish negligence as a matter of law but in all such actions it shall be necessary to establish as a fact that the operation of a vehicle at the excess speed constituted negligence.

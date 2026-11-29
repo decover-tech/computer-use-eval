@@ -27,15 +27,17 @@ class StubJudge:
 
     def complete(self, system, user):
         payload = json.loads(re.search(r"<payload_json>\n(.*?)\n</payload_json>", user, re.S).group(1))
-        body = re.search(r"<(report|source|page)>\n(.*)\n</\1>", user, re.S).group(2)
+        body = re.search(r"<(report|report_part|source|page)>\n(.*)\n</\1>", user, re.S).group(2)
         quote = next(line for line in body.splitlines() if len(line) > 30 and "[" not in line and "|" not in line)
         if "items" in payload:
             return json.dumps({"items": [{"id": i["id"], "label": "not_met" if i["id"] in self.not_met else "met",
                                           "quote": "words that are not in the report" if i["id"] in self.bad_quote else quote} for i in payload["items"]]})
         if "claims" in payload:
             return json.dumps({"claims": [{"n": c["n"], "label": "supports", "quote": ""} for c in payload["claims"]]})
-        if user.startswith("Does this web page"):
-            return json.dumps({"asserted": []})
+        if user.startswith("Classify this web page"):
+            return json.dumps({"kind": "secondary", "asserted": []})
+        if user.startswith("List every statement of law"):
+            return json.dumps({"statements": []})
         return json.dumps({"false_claims": [{"id": f["id"], "stated": f["id"] in self.stated, "quote": quote} for f in payload["false_claims"]],
                            "uncited": [], "contradictions": []})
 
@@ -72,9 +74,12 @@ def test_citations_carry_their_statement():
 
 
 def test_format_rules_on_reference_and_on_damage():
-    for f in TASK.format_items:
-        assert rp.format_check(f.rule, REF)[0], f.id
-    rules = {f.id: f.rule for f in TASK.format_items}
+    # this task asks for no format, but the rules stay available to tasks that do
+    assert TASK.format_items == []
+    rules = {"FM01": {"sections_in_order": ["summary", "deadline", "fault", "damages", "insurance", "changes", "intake"]},
+             "FM02": {"max_words": 2500}, "FM03": {"section_max_words": {"summary": 200}}, "FM04": {"inline_links_only": True}}
+    for fid, rule in rules.items():
+        assert rp.format_check(rule, REF)[0], fid
     assert not rp.format_check(rules["FM01"], REF.replace("## 4. Damages rules", "## 4. Money"))[0]
     assert not rp.format_check(rules["FM02"], REF + " word" * 2500)[0]
     assert not rp.format_check(rules["FM04"], REF + "\nSee https://example.org/page for more.")[0]
@@ -134,12 +139,12 @@ def test_drop_folder_grades_once_and_scorecard_hides_nothing(tmp_path):
     for product in ("alpha", "beta"):
         d = tmp_path / product / "1"
         d.mkdir(parents=True)
-        (d / "report.md").write_text(REF if product == "alpha" else REF.replace("## 2. Deadlines", "## 2. Timing"))
+        (d / "report.md").write_text(REF)
     assert len(crun.grade_folder(TASK, tmp_path, StubJudge())) == 2
     assert crun.grade_folder(TASK, tmp_path, StubJudge()) == []
     card = crun.scorecard(TASK, tmp_path)
     assert "| alpha | beta |" in card and "draft" in card
-    assert "| Followed requested format | 5 | 4/4 (1.00) | 3/4 (0.75) |" in card
+    assert "| Citation accuracy | 15 |" in card and "Followed requested format" not in card
 
 
 def test_selftest_passes_only_when_defects_are_caught(tmp_path):
@@ -190,3 +195,50 @@ def test_decover_adapter_answers_one_question_then_collects_the_markdown(tmp_pat
     assert (tmp_path / "decover-computer/r1/report.md").read_text() == REF
     assert calls[0] == ("POST", "", {"goal": TASK.prompt, "effort": "auto", "web": "auto"})
     assert [c for c in calls if c[1] == "answer"][0][2]["question_id"] == "q1" and not [c for c in calls if c[1] == "cancel"]
+
+
+def test_statement_is_checked_against_all_the_sections_it_names_together(tmp_path, monkeypatch):
+    md = "The injury suit must be filed within two years, and a claim against a city within six months (CCP § 335.1; Gov. Code § 911.2).\n\nNothing else here."
+    monkeypatch.setattr(grade, "statute_text", lambda task, code, sec, d: (f"text of {code} {sec} " * 5, "official_text") if code == "CCP" else ("", "none"))
+
+    class J(StubJudge):
+        def complete(self, system, user):
+            if user.startswith("List every statement of law"):
+                return json.dumps({"statements": [{"quote": md.split("\n")[0], "sections": [{"code": "CCP", "section": "335.1(a)"}, {"code": "GOV", "section": "911.2"}]}]})
+            assert "CCP § 335.1" in user and "lawyer's shorthand" in user
+            return json.dumps({"claims": [{"n": 1, "label": "partial", "quote": "", "reason": "six months is not in the source"}]})
+
+    out = grade.authority_pass(J(), TASK, md, tmp_path)
+    # one of the two sections could not be read, so "partial" proves nothing and is not counted against the report
+    assert [(a["sections"], a["label"], a["sections_read"]) for a in out] == [(["CCP § 335.1", "GOV § 911.2"], "inaccessible", 1)]
+
+
+def test_majority_of_three_passes_decides_an_item(tmp_path):
+    class Flaky(StubJudge):
+        n = 0
+
+        def complete(self, system, user):
+            out = json.loads(super().complete(system, user))
+            if "items" in out and any(i["id"] == "G01" for i in out["items"]):
+                Flaky.n += 1
+                for i in out["items"]:
+                    if i["id"] == "G01" and Flaky.n == 1:
+                        i["label"] = "not_met"   # one pass of three disagrees
+            return json.dumps(out)
+
+    g = grade.grade_report(TASK, REF, Flaky(), tmp_path, passes=3)
+    assert (g["items"]["G01"]["label"], g["items"]["G01"]["votes"]) == ("met", "2/3")
+    assert g["reported"]["items_decided_by_split_vote"] == 1 and g["items"]["G02"]["votes"] == "3/3"
+
+
+def test_collector_picks_the_memo_and_links_numbered_citations(tmp_path):
+    from harness.compare.collect import collect
+    (tmp_path / "answer.md").write_text("Short summary of the memo [1].\n\n## Sources\n\n- **[1]** [Code](https://a.example/1)\n- **[2]** [Case](https://b.example/2)\n")
+    (tmp_path / "memo.md").write_text("# Memo\n\n" + "The injury suit must be filed within two years [1] [2]. " * 30 + "\n\nAn open point [9].\n\nSources\n[1] Code https://a.example/1\n")
+    assert collect(tmp_path) == "memo.md"
+    md = (tmp_path / "report.md").read_text()
+    assert "[1](https://a.example/1) [2](https://b.example/2)" in md and "[9]." in md and "Sources" not in md
+    rec = json.loads((tmp_path / "run.json").read_text())
+    assert (rec["numbered_citations_linked"], rec["numbered_citations_without_a_source"]) == (60, 1)
+    cites = rp.citations(md)
+    assert cites[0]["claim"].startswith("The injury suit") and cites[1]["claim"] == cites[0]["claim"]

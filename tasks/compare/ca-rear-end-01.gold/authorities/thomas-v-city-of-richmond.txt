@@ -1,0 +1,21 @@
+https://static.case.law/cal-4th/9/cases/1154-01.json
+2026-11-29
+Official URL: https://static.case.law/cal-4th/9/cases/1154-01.json
+Authority: Thomas v. City of Richmond (1995) 9 Cal.4th 1154
+[fault-area file]
+Caption, citation and decision date, then the passages relied on (each with the paragraph before and after), from the Harvard Caselaw Access Project scan of the official reporter. OCR errors are reproduced as they appear in the scan.
+
+PELE THOMAS, Plaintiff and Appellant, v. CITY OF RICHMOND et al., Defendants and Respondents
+
+9 Cal. 4th 1154
+
+1995-05-01
+
+
+[...]
+
+ARABIAN, J.
+
+Police officers give chase to a suspect fleeing on foot who ignores the command to halt. He is struck by a squad car in pursuit. Is the public entity that employed the officers immune from liability under Government Code section 845.8 for any ensuing injury? We conclude that section does not provide immunity for liability created by Vehicle Code section 17001, and accordingly affirm the Court of Appeal.
+
+Facts

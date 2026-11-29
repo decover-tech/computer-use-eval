@@ -1,0 +1,13 @@
+https://california.public.law/codes/code_of_civil_procedure_section_583.310
+2026-11-29
+Official URL: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=583.310
+Heading on page: Code of Civil Procedure section 583.310
+public.law note: source updated Jan. 1, 1984; public.law accessed leginfo Nov. 23, 2026
+
+An action shall be brought to trial within five years after the action is commenced against the defendant.
+
+----- OFFICIAL bulk feed copy (https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip, file LAW_SECTION_TBL_3579.lob, archive dated 2026-11-22, read 2026-11-29) -----
+History: Added by Stats. 1984, Ch. 1705, Sec. 5.
+Matches public.law text (whitespace-insensitive): True
+
+An action shall be brought to trial within five years after the action is commenced against the defendant.

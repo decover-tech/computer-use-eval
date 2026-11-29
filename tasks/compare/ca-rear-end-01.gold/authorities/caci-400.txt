@@ -1,0 +1,44 @@
+https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+2026-11-29
+Official URL: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+Authority: CACI No. 400
+[fault-area file]
+Judicial Council of California Civil Jury Instructions (2026 edition), PDF pages 306-306 (text extracted with pypdf; line breaks as extracted)
+
+400. Negligence—Essential Factual Elements
+[Name of plaintiff] claims that [he/she/nonbinary pronoun] was harmed by
+[name of defendant]’s negligence. To establish this claim, [name of plaintiff]
+must prove all of the following:
+1. That [name of defendant] was negligent;
+2. That [name of plaintiff] was harmed; and
+3. That [name of defendant]’s negligence was a substantial factor in
+causing [name of plaintiff]’s harm.
+New September 2003; Revised February 2005, June 2005, December 2007,
+December 2011
+Directions for Use
+In medical malpractice or professional negligence cases, the word “medical” or
+“professional” should be added before the word “negligence” in the ﬁrst paragraph.
+The word “harm” is used throughout these instructions, instead of terms like
+“loss,” “injury,” and “damage,” because “harm” is all-purpose and suffices in their
+place.
+Sources and Authority
+• General Duty to Exercise Due Care. Civil Code section 1714(a).
+• “Although it is true that some exceptions have been made to the general
+principle that a person is liable for injuries caused by his failure to exercise
+reasonable care in the circumstances, it is clear that in the absence of statutory
+provision declaring an exception to the fundamental principle enunciated by
+section 1714 of the Civil Code, no such exception should be made unless clearly
+supported by public policy.” (Rowland v. Christian (1968) 69 Cal.2d 108, 112
+[70 Cal.Rptr. 97, 443 P.2d 561].)
+• “ ‘The elements of a cause of action for negligence are well established. They
+are “(a) a legal duty to use due care; (b) a breach of such legal duty; [and] (c)
+the breach as the proximate or legal cause of the resulting injury.” ’ ” (Ladd v.
+County of San Mateo (1996) 12 Cal.4th 913, 917 [50 Cal.Rptr.2d 309, 911 P.2d
+496].)
+• “Breach is the failure to meet the standard of care.” (Coyle v. Historic Mission
+Inn Corp. (2018) 24 Cal.App.5th 627, 643 [234 Cal.Rptr.3d 330].)
+• “The element of causation requires there to be a connection between the
+defendant’s breach and the plaintiff’s injury.” (Coyle, supra, 24 Cal.App.5th at p.
+645.)
+• “ ‘In most cases, courts have ﬁxed no standard of care for tort liability more
+232

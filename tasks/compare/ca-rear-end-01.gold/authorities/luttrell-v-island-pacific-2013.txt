@@ -1,0 +1,17 @@
+https://static.case.law/cal-app-4th/215/cases/0196-01.json
+2026-11-29
+Luttrell v. Island Pacific Supermarkets, Inc. | 215 Cal. App. 4th 196 | decided 2013-04-08 | court: Court of Appeal of the State of California
+Source: Harvard Caselaw Access Project scan of the official reporter.
+Passages relied on, with surrounding paragraphs; omissions marked [...].
+
+[OPINION type=majority author=NEEDHAM, J.]
+
+Opinion
+
+NEEDHAM, J.
+
+James Luttrell (Luttrell) appeals from an amended judgment entered after a jury verdict and posttrial rulings in his personal injury action. He contends (1) substantial evidence did not support the jury’s finding that he was 5 percent comparatively negligent in regard to a hip fracture he sustained at respondent’s premises; (2) substantial evidence did not support the court’s ruling that Luttrell’s recovery should be reduced by 50 percent, for failure to mitigate his damages, with respect to medical expenses attributable to a decubitus ulcer he developed after his hip fracture; (3) the court should have applied this 50 percent reduction to the amount of medical expenses billed for the ulcer, rather than the amount of medical expenses paid, notwithstanding the holding in Howell v. Hamilton Meats & Provisions, Inc. (2011) 52 Cal.4th 541 [129 Cal.Rptr.3d 325, 257 P.3d 1130] (Howell)-, (4) even if Luttrell’s damages were properly reduced under Howell, the amount of a Medicare lien should have been added to the judgment; (5) the court erred in reducing the judgment by $10,000 for a payment Luttrell received under respondent’s no-fault medical expense insurance, or the $10,000 should be added to the amount paid in determining the amount of the judgment; and (6) substantial evidence does not support the jury’s award for past and future pain and suffering.
+
+In the published portion of our opinion, we conclude that the trial court properly applied Howell, and specifically that Howell governs where past medical expenses have been paid by Medicare, and the Howell cap should be imposed before any reduction for failure to mitigate damages. In the unpublished portion of our opinion, we conclude that the remainder of Luttrell’s arguments lack merit. We therefore affirm the judgment.
+
+I. FACTS AND PROCEDURAL HISTORY

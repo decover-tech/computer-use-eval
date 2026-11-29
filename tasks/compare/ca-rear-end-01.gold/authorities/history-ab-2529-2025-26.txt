@@ -1,0 +1,30 @@
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip
+2026-11-29
+Bill status and history rows from the California Legislature bulk data feed (pubinfo_2025.zip; BILL_TBL, BILL_HISTORY_TBL, BILL_VERSION_TBL). The first three lines are assembled from table fields; the history lines are the feed's action text verbatim.
+Official citation URL: https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2529
+
+AB 2529 (2025-2026 Regular Session) -- California Legislature bulk data, BILL_TBL / BILL_HISTORY_TBL / BILL_VERSION_TBL
+BILL_TBL: latest version = Chaptered; chapter year = 2026; chapter number = 618; current house = Secretary of State; current status = Chaptered; status updated 2026-11-09 11:23:08
+Versions: 2026-02-20 Introduced (Civil claims: public employees: perjury.); 2026-04-09 Amended Assembly (Civil claims: public entities and employees: declaration.); 2026-09-02 Enrolled (Civil claims: public entities and employees: declaration.); 2026-09-27 Chaptered (Civil claims: public entities and employees: declaration.)
+Bill history:
+2026-02-20  Read first time. To print.
+2026-02-21  From printer. May be heard in committee March 23.
+2026-03-09  Referred to Com. on JUD.
+2026-03-17  In committee: Set, first hearing. Hearing canceled at the request of author.
+2026-04-08  From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 11. Noes 0.) (April 7).
+2026-04-09  Read second time and amended.
+2026-04-13  Re-referred to Com. on APPR.
+2026-04-22  From committee: Do pass. (Ayes 13. Noes 0.) (April 22).
+2026-04-23  Read second time. Ordered to third reading.
+2026-05-28  Read third time. Passed. Ordered to the Senate. (Ayes 62. Noes 4. Page 5519.)
+2026-06-01  In Senate. Read first time. To Com. on RLS. for assignment.
+2026-06-10  Referred to Com. on JUD.
+2026-07-01  From committee: Do pass and re-refer to Com. on APPR. (Ayes 13. Noes 0.) (June 30). Re-referred to Com. on APPR.
+2026-08-03  From committee: Be ordered to second reading pursuant to Senate Rule 28.8.
+2026-08-04  Read second time. Ordered to third reading.
+2026-08-27  Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 6030.).
+2026-08-28  In Assembly. Ordered to Engrossing and Enrolling.
+2026-09-08  Enrolled and presented to the Governor at 3:30 p.m.
+2026-09-27  Approved by the Governor.
+2026-09-27  Chaptered by Secretary of State - Chapter 618, Statutes of 2026.
+
