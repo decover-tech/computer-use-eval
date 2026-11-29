@@ -4,8 +4,8 @@ surface: claude.ai in Chrome (not Cowork, not Claude Code)
 mode: adapter
 adapter: browser
 build_version: unknown
-model_routing: unknown        # the mode and model the UI shows, e.g. "Deep research"; preflight fails while unknown
-tier_plan: unknown
+model_routing: "Sonnet 5.5 Medium (the free plan default; no research mode selected)"
+tier_plan: free
 model_family: [anthropic]
 tools: []
 permissions: "dedicated eval account; memory and personalisation off; no connectors"
@@ -29,11 +29,11 @@ adapter_args:
     short_reply_words: 150      # a short first answer is a clarifying question: the scripted reply is sent once
     pre_steps: []               # selectors to click before typing, to choose the mode named in model_routing
     selectors:
-      prompt_input: "SET_ME"
+      prompt_input: "div[data-testid='chat-input']"   # signed in, 2026-11-29
       submit: enter
-      final_message: SET_ME     # the last answer block; needs a signed-in session to inspect
-      busy: SET_ME              # the stop button or spinner shown while it works
-      stop: SET_ME
+      final_message: "[data-testid='assistant-message'] [data-cds='Prose']"
+      busy: "button[aria-label='Stop response']"
+      stop: "button[aria-label='Stop response']"
       new_session: ""
     limit_patterns: []
     error_patterns: []

@@ -4,8 +4,8 @@ surface: perplexity.ai in Chrome
 mode: adapter
 adapter: browser
 build_version: unknown
-model_routing: unknown        # the mode and model the UI shows, e.g. "Deep research"; preflight fails while unknown
-tier_plan: unknown
+model_routing: "free plan default (Search; Computer not selected)"
+tier_plan: free
 model_family: []              # unknown routing: no judge family is excluded
 tools: []
 permissions: "dedicated eval account; memory and personalisation off; no connectors"

@@ -4,8 +4,8 @@ surface: chatgpt.com in Chrome
 mode: adapter
 adapter: browser
 build_version: unknown
-model_routing: unknown        # the mode and model the UI shows, e.g. "Deep research"; preflight fails while unknown
-tier_plan: unknown
+model_routing: "free plan default (no research mode selected)"
+tier_plan: free
 model_family: [openai]
 tools: []
 permissions: "dedicated eval account; memory and personalisation off; no connectors"
@@ -29,11 +29,11 @@ adapter_args:
     short_reply_words: 150      # a short first answer is a clarifying question: the scripted reply is sent once
     pre_steps: []               # selectors to click before typing, to choose the mode named in model_routing
     selectors:
-      prompt_input: "textarea[aria-label='Chat with ChatGPT']"
+      prompt_input: "div[role='textbox'][aria-label='Ask ChatGPT'], textarea[aria-label='Chat with ChatGPT']"   # signed in, then signed out
       submit: enter
-      final_message: "[data-assistant-markdown-root]"   # signed-out page, full task prompt run end to end on 2026-11-28; recheck signed in
-      busy: "button[aria-label='Stop generating']"
-      stop: "button[aria-label='Stop generating']"
+      final_message: "[data-response-body], [data-assistant-markdown-root]"   # signed in, then signed out (2026-11-29)
+      busy: "button[aria-label='Stop'], button[aria-label='Stop generating']"
+      stop: "button[aria-label='Stop'], button[aria-label='Stop generating']"
       new_session: ""
     limit_patterns: []
     error_patterns: []
