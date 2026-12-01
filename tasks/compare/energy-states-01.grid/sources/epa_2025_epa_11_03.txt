@@ -1,0 +1,28 @@
+https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx
+2026-12-01
+EIA Electric Power Annual, data for 2025, released 2026-10-21, Table 11.3
+Also contained in https://www.eia.gov/electricity/annual/xls/epa.zip
+File: epa_11_03.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024
+			All Events (With Major Events)						Without Major Events
+	Percent of Customers Reported		SAIDI (minutes per year)		SAIFI (times per year)		CAIDI (minutes per interruption)		SAIDI (minutes per year)		SAIFI (times per year)		CAIDI (minutes per interruption)
+Census Division and State	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024
+Illinois	0.97	0.981	144.5	156.9	0.871	0.852	165.9	184	62.1	59.4	0.704	0.644	88.2	92.3
+Ohio	0.968	0.966	205.4	510.5	1.275	1.298	161.1	393.4	130	133.2	1.082	0.999	120.2	133.4
+Georgia	0.9	0.889	269.3	1229.1	1.854	2.122	145.2	579.2	147	212.3	1.453	1.264	101.2	168
+Virginia	0.97	0.964	445.7	418.3	1.951	1.627	228.5	257.1	177	166.4	1.44	1.342	123	124
+Texas	0.992	0.981	223.5	1270.6	1.704	2.114	131.2	600.9	128.7	129.4	1.287	1.218	100	106.2
+Arizona	0.963	0.966	69.9	87.5	0.892	0.988	78.3	88.6	62.6	72	0.836	0.898	74.8	80.1
+Washington	0.952	0.952	372.5	623.5	1.413	1.752	263.5	355.9	144.3	158.6	1.024	1.087	140.9	146
+U.S. Total	0.947	0.95	262.6	611.3	1.338	1.521	196.3	401.9	120.8	126	1.053	1.043	114.7	120.8
+SAIDI = System Average Interruption Duration Index. It is the minutes of non-momentary electric interruptions, per year, the average customer experienced.
+SAIFI = System Average Interruption Frequency Index. It is the number of non-momentary electric interruptions, per year, the average customer experienced.
+CAIDI = Customer Average Interruption Duration Index. It is average number of minutes it takes to restore non-momentary electric interruptions.
+Any method combines data from utilities that use IEEE standard with data from utilities that do not.
+For utilities using the IEEE method, a Major Event Day is any day that exceeds a daily SAIDI threshold called Tmed.  Tmed is a duration statistic calculated from 
+daily SAIDI values from the past five years. For utilities not using IEEE methods, Major Events are self-determined by the reporting utility.
+Percent of Customers Reported is an estimate of the percentage of total customers covered by these metrics. The numerator is reported number of meters used on the reliability schedule, 
+while the denominator is the number of customers reported on the sales to ultimate customers schedule.  It is possible, in some instances, for this metric to exceed 100%.
+For a five minute video explanation of these metrics, go to https://youtu.be/oVH9L0fCMTU.
+Source: U.S. Energy Information Administration, Form EIA-861, Annual Electric Power Industry Report.

@@ -1,0 +1,63 @@
+https://cloud.google.com/storage/docs/storage-classes
+2026-12-01
+You can change the storage class of an existing object either by
+rewriting the object or by using Object Lifecycle Management.
+You can enable the Autoclass feature on a bucket to let
+Cloud Storage manage storage class transitions for you
+automatically.
+Available storage classes
+The following table summarizes the primary storage classes offered by
+Cloud Storage. See class descriptions for a complete
+discussion.
+ | Storage Class
+ | Name for APIs and CLIs
+ | Minimum storage duration
+ | Retrieval fees
+ | Typical monthly availability1
+ | Rapid storage2
+ | RAPID
+ | None
+ | None
+ |
+>99.95% in zones
+ | Standard storage
+ | STANDARD
+ | None
+ | None
+ |
+>99.99% in multi-regions and dual-regions
+99.99% in regions
+ | Nearline storage
+ | NEARLINE
+ | 30 days
+ | Yes
+ |
+99.95% in multi-regions and dual-regions
+99.9% in regions
+ | Coldline storage
+ | COLDLINE
+ | 90 days
+ | Yes
+ |
+99.95% in multi-regions and dual-regions
+99.9% in regions
+ | Archive storage
+ | ARCHIVE
+ | 365 days
+ | Yes
+ |
+99.95% in multi-regions and dual-regions
+99.9% in regions
+1See the class descriptions for the availability
+SLA for each storage class.
+2The Rapid storage class is only available with
+Rapid Bucket.
+Class descriptions
+The following features apply to all storage classes:
+Unlimited storage with unlimited access. Rapid storage is an exception; to
+see storage size limit for zonal buckets, see Quotas for buckets.
+No minimum object size.
+Worldwide accessibility and worldwide storage locations.
+Low latency with no offline data retrieval.
+High durability (99.999999999% annual durability).
+Redundancy across regions when data is stored in a multi-region or

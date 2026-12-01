@@ -1,0 +1,59 @@
+https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+American Airlines Group Inc. Form 10-Q, quarter ended September 30, 2026. Accession 0000006201-26-000065, filed 2026-10-22. (AAG statements, not American Airlines, Inc.)
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Passenger | 14,900 | 12,471 | 42,609 | 36,985
+Cargo | 274 | 212 | 761 | 612
+Other | 1,161 | 1,008 | 3,612 | 3,037
+Total operating revenues | 16,335 | 13,691 | 46,982 | 40,634
+Aircraft fuel and related taxes | 4,635 | 2,767 (3M)
+Total operating expenses | 16,220 | 13,540 | 46,461 | 39,619
+Operating income | 115 | 151 | 521 | 1,015
+Income (loss) before income taxes | (334) | (142) | (702) | 48
+Net income (loss) | (269) | (114) | (580) | 12
+Basic EPS ($) | (0.41) | (0.17) | (0.88) | 0.02
+Diluted EPS ($) | (0.41) | (0.17) | (0.88) | 0.02
+Basic weighted average shares (thousands) | 662,706 | 660,358 | 662,026 | 659,788
+Diluted weighted average shares (thousands) | 662,706 | 660,358 | 662,026 | 660,784
+
+CONDENSED CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash | 1,124 | 954
+Short-term investments | 7,163 | 4,882
+Restricted cash and short-term investments | 555 | 735
+Accounts receivable, net | 1,928 | 2,075
+Aircraft fuel, spare parts and supplies, net | 3,171 | 2,792
+Prepaid expenses and other | 800 | 767
+Total current assets | 14,741 | 12,205
+Operating lease right-of-use assets | 6,744 | 7,091
+Total assets | 65,018 | 61,774
+Current maturities of long-term debt and finance leases | 3,692 | 3,753
+Operating lease liabilities (current) | 1,032 | 1,058
+Long-term debt and finance leases, net of current maturities | 25,943 | 25,254
+Operating lease liabilities (noncurrent) | 5,607 | 5,905
+Total stockholders' deficit | (4,224) | (3,727)
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only
+Net cash provided by operating activities | 4,541 | 3,373
+Capital expenditures and aircraft purchase deposits | (2,728) | (2,149)
+Proceeds from sale-leaseback transactions and sale of property and equipment | 77 | 243
+Purchases of short-term investments | (5,026) | (4,801)
+Sales of short-term investments | 2,751 | 4,944
+Decrease (increase) in restricted short-term investments | 180 | (20)
+Other investing activities | (79) | 279
+Net cash used in investing activities | (4,825) | (1,504)
+Proceeds from issuance of long-term debt | 5,933 | 2,169
+Payments on long-term debt and finance leases | (5,347) | (4,087)
+Other financing activities | (130) | 85
+Net cash provided by (used in) financing activities | 456 | (1,833)
+Cash and restricted cash at end of period | 1,228 | 938
+Footnote (1): Cash 1,124 | 835; Restricted cash included in restricted cash and short-term investments 104 | 103
+
+NOTES (as relayed by the fetch tool)
+Debt note: total long-term debt before unamortized discount, premium and issuance costs $29,321 million (Sept. 30, 2026) vs $28,594 million (Dec. 31, 2025); unamortized discount, premium and issuance costs $346 million vs $314 million.
+Note 2 special items, Q3 2026: operating special items, net $17 million (mainline 9, regional 8); nonoperating special items, net $95 million, including a $78 million impairment of the Republic Holdings equity investment.
+Note 5: maximum availability under revolving and other facilities $3,510 million.
+Note 6: income tax benefit $(65) million in Q3 2026 vs $(28) million in Q3 2025; "We have used the discrete method to calculate income taxes".
+No share repurchases in the quarter (equity statement shows only employee stock plan issuances and share-based compensation).
+[The fetch tool's copy of this page ended before Item 2 (MD&A); operating statistics were taken from the 8-K earnings release, see aal-8k-earnings-release-q3-2026.txt.]

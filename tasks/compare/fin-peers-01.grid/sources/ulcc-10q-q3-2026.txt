@@ -1,0 +1,71 @@
+https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Frontier Group Holdings, Inc. Form 10-Q, quarter ended September 30, 2026. Accession 0001670076-26-000103, filed 2026-10-28.
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Operating revenues: Passenger | 1,327 | 854 | 3,514 | 2,636
+Operating revenues: Other | 28 | 32 | 112 | 91
+Total operating revenues | 1,355 | 886 | 3,626 | 2,727
+Total operating expenses | 1,463 | 963 | 4,114 | 2,925
+Operating income (loss) | (108) | (77) | (488) | (198)
+Income (loss) before income taxes | (104) | (76) | (479) | (186)
+Net income (loss) | (104) | (77) | (466) | (190)
+Earnings (loss) per share, basic | (0.45) | (0.34) | (2.03) | (0.84)
+Earnings (loss) per share, diluted | (0.45) | (0.34) | (2.03) | (0.84)
+Weighted-average common shares outstanding, basic | 230,242,641 | 228,174,036 | 229,882,164 | 227,515,630
+Weighted-average common shares outstanding, diluted | 230,242,641 | 228,174,036 | 229,882,164 | 227,515,630
+
+CONDENSED CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash and cash equivalents | 976 | 671
+Accounts receivable, net | 166 | 85
+Supplies, net | 105 | 90
+Other current assets | 104 | 112
+Total current assets | 1,351 | 958
+Operating lease right-of-use assets | 4,529 | 4,806
+Total assets | 7,032 | 7,220
+Current maturities of long-term debt, net | 160 | 301
+Current maturities of operating leases | 724 | 779
+Long-term debt, net | 322 | 313
+Long-term operating leases | 3,844 | 4,070
+Total stockholders' equity | 37 | 491
+[No finance lease row on the balance sheet.]
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only
+Net loss | (466) | (190)
+Gains recognized on sale-leaseback transactions | (126) | (157)
+Early Return Agreements charges | 180 | --
+Other liabilities | 615 | (7)
+Cash provided by (used in) operating activities | 150 | (434)
+Capital expenditures | (35) | (53)
+Pre-delivery deposits for flight equipment, net of refunds | 156 | (105)
+Other | (1) | --
+Cash provided by (used in) investing activities | 120 | (158)
+Proceeds from issuance of debt, net of issuance costs | 77 | 354
+Principal repayments on debt | (211) | (188)
+Proceeds from sale-leaseback transactions | 172 | 248
+Cash provided by financing activities | 35 | 418
+Cash, cash equivalents and restricted cash, end of period | 976 | 566
+
+OPERATING STATISTICS, MD&A (columns: 3M 2026 | 3M 2025 | change)
+Revenue passenger miles (millions) | 9,000 | 7,815 | 15%
+Available seat miles (millions) | 11,419 | 9,689 | 18%
+Load factor | 78.8% | 80.7% | (1.9) pts
+Total revenue per passenger ($) | 138.22 | 106.44 | 30%
+RASM (cents) | 11.87 | 9.14 | 30%
+CASM (cents) | 12.81 | 9.95 | 29%
+CASM excluding fuel (cents) | 9.09 | 7.53 | 21%
+Adjusted CASM excluding fuel (cents) | 7.84 | 7.53 | 4%
+Fuel gallons consumed (thousands) | 107,214 | 92,188 | 16%
+Fuel cost per gallon ($) | 3.96 | 2.54 | 56%
+
+NOTES / MD&A (as relayed by the fetch tool)
+Note 5: total debt gross $486 million; less debt acquisition costs and other discounts, net $(4) million; current maturities (net) $160 million; long-term debt, net $322 million.
+Liquidity: total available liquidity of $1,178 million, consisting of $958 million of unrestricted cash and cash equivalents plus availability under the revolver ($220 million commitments, undrawn at Sept. 30, 2026).
+Restricted cash $18 million at Sept. 30, 2026 ($17 million at Dec. 31, 2025), presented as a component of cash and cash equivalents on the balance sheet.
+Revenue increase "primarily due to the 30% increase in revenue per available seat mile"; capacity up 18%, "primarily driven by an 18% increase in average daily aircraft utilization".
+Fuel expense rose 82% to $425 million (56% higher cost per gallon, 16% more gallons).
+Adjusted CASM excludes "$136 million in expenses related to the Early Return Agreements" and a $6 million collective bargaining ratification expense.
+Non-GAAP: GAAP pre-tax loss $(104) million; adjusted pre-tax income $39 million; adjusted net income $40 million.
+Sale-leaseback gains are included "as a component of other operating expenses"; $32 million in the quarter.
+No share repurchases (only shares withheld for employee taxes).

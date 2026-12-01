@@ -1,0 +1,25 @@
+https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx
+2026-12-01
+EIA Electric Power Annual, data for 2025, released 2026-10-21, Table 9.5
+Also contained in https://www.eia.gov/electricity/annual/xls/epa.zip
+File: epa_09_05.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 9.5. Emissions from Energy Consumption at
+Conventional Power Plants and Combined-Heat-and-Power Plants,
+by State, 2024 and 2025 (Thousand Metric Tons)
+Census Division and State	Carbon Dioxide (CO2)		Sulfur Dioxide (SO2)		Nitrogen Oxides (NOx)
+	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024
+Illinois	47699	42894	32	28	21	18
+Ohio	68151	65214	72	65	33	31
+Georgia	43991	42718	40	40	34	35
+Virginia	31559	29439	11	10	17	16
+Texas	213766	211902	104	84	155	146
+Arizona	31827	33418	4	5	19	21
+Washington	10990	11610	8	10	11	11
+U.S. Total	1591983	1537073	902	808	1144	1112
+Notes:
+The emissions data presented include total emissions from both electricity generation and the production of useful thermal output.
+See Appendix A, Technical Notes, for a description of the sources and methodology used to develop the emissions estimates.
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+
+Source: Calculations made by the Office of Energy Production Conversion and Delivery, U.S. Energy Information Administration.

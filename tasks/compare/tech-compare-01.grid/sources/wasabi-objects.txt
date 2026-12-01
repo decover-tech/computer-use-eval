@@ -1,0 +1,42 @@
+https://docs.wasabi.com/docs/working-with-buckets-and-objects
+2026-12-01
+---
+title: "2—Working With Buckets and Objects"
+slug: "working-with-buckets-and-objects"
+description: "Wasabi stores objects (folders and files) in buckets. Learn how to create a bucket, store objects in a bucket, use object list tools, and work with your folders and files."
+status: "update"
+updated: 2026-09-23T14:18:45Z
+published: 2026-09-23T14:18:49Z
+canonical: "docs.wasabi.com/working-with-buckets-and-objects"
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.wasabi.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# 2—Working With Buckets and Objects
+
+## Objectives
+
+- 1—Sign up for Wasabi and sign in.
+- **2—Work with buckets and objects.**
+- 3—Create a user account and access key.
+
+Wasabi stores objects (folders and files) in buckets. Once you create a storage bucket, you can:
+
+- Upload files directly into the bucket
+- Create folders into which you can upload files
+
+You can create up to 1000 buckets per account.
+
+Folders set up your file system by sorting files into groups. You can define a folder hierarchy (folders within folders) and upload a file to the appropriate folder.
+
+> Wasabi strongly recommends that you do not store any production data while using a **Wasabi trial account**. If the trial duration lapses before converting to a paid account, your trial account and data will be deleted.
+
+### Minimum and Maximum Object Sizes That You Can Store in Wasabi
+
+Individual objects stored in Wasabi can range in size from a minimum of zero bytes to a maximum of five terabytes. The largest object that can be uploaded in a single HTTP PUT is five gigabytes. For objects larger than 100 megabytes, Wasabi recommends customers consider using the [multi-part upload capability](https://docs.wasabi.com/docs/how-does-wasabi-handle-multipart-uploads).
+
+The total volume of data and number of objects you can store with Wasabi is unlimited, but the free trial is capped. Contact your [Wasabi Sales](mailto:sales@wasabi.com) representative or a [Wasabi Customer Support](mailto:support@wasabi.com) representative for details about trial account limits.
+
+## Creating a Bucket

@@ -1,0 +1,26 @@
+https://www.eia.gov/electricity/monthly/xls/table_1_16_b.xlsx
+2026-12-01
+EIA Electric Power Monthly, data for September 2026, released 2026-11-24, Table 1.16.B
+Also contained in https://www.eia.gov/electricity/monthly/current_month/november2026.zip
+File: Table_1_16_B.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 1.16.B. Utility Scale Facility Net Generation from Geothermal
+by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours)
+	All Sectors			Electric Power Sector				Commercial Sector		Industrial Sector
+				Electric Utilities		Independent Power Producers
+	Generation at Utility Scale Facilities			Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities
+Census Division and State	September 2026 YTD	September 2025 YTD	Percentage Change	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD
+Illinois	0	0	--	0	0	0	0	0	0	0	0
+Ohio	0	0	--	0	0	0	0	0	0	0	0
+Georgia	0	0	--	0	0	0	0	0	0	0	0
+Virginia	0	0	--	0	0	0	0	0	0	0	0
+Texas	0	0	--	0	0	0	0	0	0	0	0
+Arizona	0	0	--	0	0	0	0	0	0	0	0
+Washington	0	0	--	0	0	0	0	0	0	0	0
+U.S. Total	12126	11613	0.044	691	693	11436	10920	0	0	0	0
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+NM = Not meaningful due to large relative standard error or excessive percentage change.
+Notes: See Glossary for definitions. Values for 2026 are preliminary. Values for 2025 are final. See Technical Notes for a discussion of the sample design for the Form EIA-923.
+Negative generation denotes that electric power consumed for plant use exceeds gross generation.
+Totals may not equal sum of components because of independent rounding. Percentage change is calculated before rounding.
+Source: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report.

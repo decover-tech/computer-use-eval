@@ -1,0 +1,269 @@
+https://www.eia.gov/electricity/monthly/xls/table_6_03.xlsx
+2026-12-01
+EIA Electric Power Monthly, data for September 2026, released 2026-11-24, Table 6.3
+
+Table 6.3. New Utility Scale Generating Units by Operating Company, Plant, and Month, 2026
+Year	Month	Entity ID	Entity Name	Plant Producer Type	Plant Name	Plant State	Plant ID	Generator ID	Net Summer Capacity (MW)	Technology	Energy Source Code	Prime Mover Code
+(rows for the seven states)
+2026	1	67445	BT Smith Storage LLC	IPP	TE Smith Storage	TX	69329	SMITH	125	Batteries	MWH	BA
+2026	1	66797	Cadence Solar Energy LLC	IPP	Cadence Solar Energy Center	OH	68431	CADNC	240	Solar Photovoltaic	SUN	PV
+2026	1	20180	City of Waterloo - (IL)	Electric Utility	Waterloo	IL	971	14	7.5	Natural Gas Fired Combustion Turbine	NG	GT
+2026	1	60232	Clenera LLC	IPP	Roadrunner Solar and BESS	AZ	67823	RRBES	235	Batteries	MWH	BA
+2026	1	66366	Compadre Solar, LLC	IPP	Compadre Solar	TX	67765	5191	150	Solar Photovoltaic	SUN	PV
+2026	1	67346	Cottonwood Bayou Storage, LLC	IPP	Cottonwood Bayou Storage	TX	69251	CTWST	150	Batteries	MWH	BA
+2026	1	61194	Generate Capital	IPP	KA361	IL	69201	11220	2	Solar Photovoltaic	SUN	PV
+2026	1	65961	Grimes County Solar Project, LLC	IPP	Grimes County Solar	TX	67046	GS1	210	Solar Photovoltaic	SUN	PV
+2026	1	65076	HEN Infrastructure, L.L.C.	IPP	Poteet	TX	67949	POTEB	9.9	Batteries	MWH	BA
+2026	1	50123	Leeward Asset Management, LLC	IPP	Morrow Lake Solar	TX	66775	MLPV	200	Solar Photovoltaic	SUN	PV
+2026	1	61944	MN8 Energy LLC	IPP	Prairie Solar LLC	IL	64536	KOV4A	135	Solar Photovoltaic	SUN	PV
+2026	1	61227	Nautilus Solar Solutions	IPP	St. Jacob	IL	70610	14240	4	Solar Photovoltaic	SUN	PV
+2026	1	67456	SMT Dallas III LLC	Commercial	SMT Dallas III BESS	TX	69367	SMTD3	10	Batteries	MWH	BA
+2026	1	67054	USS Beard Solar LLC	IPP	USS Beard Solar	IL	68757	USBRD	3.5	Solar Photovoltaic	SUN	PV
+2026	2	67996	Argenta Renewables, LLC	IPP	IL - Nexamp Argenta	IL	70431	ARGEN	5	Solar Photovoltaic	SUN	PV
+2026	2	66825	Blue Summit II Storage, LLC	IPP	Blue Summit II Storage	TX	68456	BSIIS	150	Batteries	MWH	BA
+2026	2	66363	Bypass BESS LLC	IPP	Bypass BESS	TX	67761	1	200	Batteries	MWH	BA
+2026	2	67388	Grenergy USA LLC	IPP	BESS La Feria	TX	69296	LFBA1	10	Batteries	MWH	BA
+2026	2	67530	Heritage Energy Holdings, LLC	IPP	Lone Wolfe Phase One	TX	69580	LW1	1.1	Solar Photovoltaic	SUN	PV
+2026	2	67494	On Energy Storage	IPP	Alamo Clean Energy Center (BESS)	TX	69453	ALBA1	10.1	Batteries	MWH	BA
+2026	2	67494	On Energy Storage	IPP	Fort Stockton Clean Energy Center (BESS)	TX	69455	FSBA1	10.1	Batteries	MWH	BA
+2026	2	67494	On Energy Storage	IPP	North Pecos Clean Energy Center (BESS)	TX	69458	NPBA1	10	Batteries	MWH	BA
+2026	2	67854	Percy Renewables 1, LLC	IPP	IL - Nexamp Percy (CSG)	IL	70065	PERCY	5	Solar Photovoltaic	SUN	PV
+2026	2	67230	Platinum Energy Storage LLC	IPP	Platinum Storage	TX	69044	PLAT	300	Batteries	MWH	BA
+2026	2	67399	Regis Gears Harris LLC	IPP	Regis Gears Harris	TX	69336	GEARS	9.9	Batteries	MWH	BA
+2026	2	67403	Regis Hidden Valley LLC	IPP	Regis Hidden Valley	TX	69335	HIDD	9.9	Batteries	MWH	BA
+2026	2	67404	Regis Laureles LLC	IPP	Regis Laureles	TX	69337	LAURE	9.9	Batteries	MWH	BA
+2026	2	67406	Regis Lyssy LLC	IPP	Regis Lyssy	TX	69339	LYSSY	9.9	Batteries	MWH	BA
+2026	2	65695	Seven Flags BESS LLC	IPP	Seven Flags BESS LLC	TX	66689	7FLAG	100	Batteries	MWH	BA
+2026	2	17650	Southern Power Co	IPP	Millers Branch Solar	TX	69101	MLB01	200	Solar Photovoltaic	SUN	PV
+2026	2	67037	Tierra Seca BESS, LLC	IPP	Tierra Seca	TX	68748	TS	100	Batteries	MWH	BA
+2026	3	64904	AES Clean Energy	IPP	Keydet Solar Center	VA	68418	KEYDT	120	Solar Photovoltaic	SUN	PV
+2026	3	66387	Babacomari Solar, LLC	IPP	Babacomari Solar	AZ	67797	BS	160	Solar Photovoltaic	SUN	PV
+2026	3	66064	Bexar ESS, LLC	IPP	Bexar ESS	TX	66400	OCBEX	100	Batteries	MWH	BA
+2026	3	67229	Big Creek Solar (IL), LLC	IPP	Big Creek Solar (IL) (CSG)	IL	69043	BC25	5	Solar Photovoltaic	SUN	PV
+2026	3	4065	City of Columbus - (OH)	Electric Utility	Jackson Pike WWTP Cogen Engines	OH	67264	1	1.4	Other Waste Biomass	OBG	IC
+2026	3	4065	City of Columbus - (OH)	Electric Utility	Jackson Pike WWTP Cogen Engines	OH	67264	2	1.4	Other Waste Biomass	OBG	IC
+2026	3	65833	Danish Fields Storage, LLC	IPP	Danish Fields Storage	TX	66916	DANST	150	Batteries	MWH	BA
+2026	3	7140	Georgia Power Co	Electric Utility	Robins Air Force Base Solar	GA	61648	2	128	Batteries	MWH	BA
+2026	3	67388	Grenergy USA LLC	IPP	BESS Stadium	TX	69297	STBA1	10	Batteries	MWH	BA
+2026	3	67829	IL Solar Bradley Project1, LLC	IPP	IL - ForeFront CS (BBCHS 1) Community Solar	IL	70014	BCHS1	5	Solar Photovoltaic	SUN	PV
+2026	3	67830	IL Solar Bradley Project2, LLC	IPP	IL - ForeFront CS (BBCHS 2) Community Solar	IL	70015	BCHS2	2	Solar Photovoltaic	SUN	PV
+2026	3	66431	Liberty 1 Solar LLC	IPP	Liberty Hybrid Solar and Storage Project	TX	67867	LIB2	65	Batteries	MWH	BA
+2026	3	66625	Lotus Wind, LLC	IPP	Lotus Wind	IL	68192	LOTUS	200	Onshore Wind Turbine	WND	WT
+2026	3	65789	Marion County Solar Project, LLC	IPP	Marion County Solar Project	OH	66860	USMNC	100	Solar Photovoltaic	SUN	PV
+2026	3	67183	Moseley Hermon Solar	IPP	Moseley Hermon Solar	VA	68971	39302	5	Solar Photovoltaic	SUN	PV
+2026	3	65830	Myrtle Storage, LLC	IPP	Myrtle Storage	TX	66913	MYRST	150	Batteries	MWH	BA
+2026	3	67356	RPC Merchant, LLC	IPP	Cedarvale Gas	TX	69267	CDRV1	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	3	67356	RPC Merchant, LLC	IPP	Cedarvale Gas	TX	69267	CDRV2	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	3	67356	RPC Merchant, LLC	IPP	Cedarvale Gas	TX	69267	CDRV3	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	3	67356	RPC Merchant, LLC	IPP	Cedarvale Gas	TX	69267	CDRV4	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	3	67409	Regis Milton LLC	IPP	Regis Milton	TX	69342	MILT	9.9	Batteries	MWH	BA
+2026	3	16572	Salt River Project	Electric Utility	Copper Crossing Energy and Research Cent	AZ	58413	CXS01	16.5	Solar Photovoltaic	SUN	PV
+2026	3	16572	Salt River Project	Electric Utility	Copper Crossing Energy and Research Cent	AZ	58413	CXS02	16.4	Solar Photovoltaic	SUN	PV
+2026	3	16572	Salt River Project	Electric Utility	Copper Crossing Energy and Research Cent	AZ	58413	CXS03	18	Solar Photovoltaic	SUN	PV
+2026	3	65815	Sunraycer Assets I LLC	IPP	Midpoint Solar, LLC	TX	66897	MIDPV	97.5	Solar Photovoltaic	SUN	PV
+2026	3	5504	Vistra Corp	IPP	Newton Solar BESS LLC	IL	65401	PV	51.8	Solar Photovoltaic	SUN	PV
+2026	3	63726	Vistra Zero LLC	IPP	Oak Hill - Dry Creek	TX	64132	PV1	200	Solar Photovoltaic	SUN	PV
+2026	4	67825	2065 George St Solar, LLC	IPP	2065 George St Community Solar	IL	69987	PV1	3.2	Solar Photovoltaic	SUN	PV
+2026	4	64904	AES Clean Energy	IPP	West Camp Wind Farm	AZ	69451	WCAMP	500	Onshore Wind Turbine	WND	WT
+2026	4	66053	Beehive Energy Storage, LLC	IPP	Beehive Energy Storage	AZ	67184	BHV1	250	Batteries	MWH	BA
+2026	4	67064	Catalyze Chicago S Western Avenue 2 Microgrid, LLC	Electric Utility	IL Chicago 2635 S Western Ave. (West)	IL	68778	20421	1.8	Solar Photovoltaic	SUN	PV
+2026	4	65835	Clean Energy Future - Trumbull, LLC.	IPP	Trumbull Energy Center	OH	66918	GT11	275.6	Natural Gas Fired Combined Cycle	NG	CA
+2026	4	65835	Clean Energy Future - Trumbull, LLC.	IPP	Trumbull Energy Center	OH	66918	GT12	275.6	Natural Gas Fired Combined Cycle	NG	CA
+2026	4	65835	Clean Energy Future - Trumbull, LLC.	IPP	Trumbull Energy Center	OH	66918	STG	349.2	Natural Gas Fired Combined Cycle	NG	CA
+2026	4	67343	CleanAmps AssetCo LLC	IPP	Meadow Park Energy Center	TX	69234	MPBA1	9.9	Batteries	MWH	BA
+2026	4	66534	Cooks Mill PV I, LLC	IPP	Cooks Mill PV I	IL	67991	CKML	99	Solar Photovoltaic	SUN	PV
+2026	4	66538	Crooked Creek PV I, LLC	IPP	Crooked Creek PV I	IL	67993	CRDCK	99	Solar Photovoltaic	SUN	PV
+2026	4	67469	DGI Rattler LLC	IPP	Aggreko MSR Grid PC2	TX	69416	PC2	10	Batteries	MWH	BA
+2026	4	67469	DGI Rattler LLC	IPP	Aggreko MSR Grid PC5	TX	69417	PC5	10	Batteries	MWH	BA
+2026	4	67469	DGI Rattler LLC	IPP	Aggreko MSR Grid PC7	TX	69418	PC7	10	Batteries	MWH	BA
+2026	4	67313	Ellomay USA Inc	IPP	Mexia Solar Project	TX	69260	MEXA1	4	Solar Photovoltaic	SUN	PV
+2026	4	67313	Ellomay USA Inc	IPP	Mexia Solar Project	TX	69260	MEXA2	4	Solar Photovoltaic	SUN	PV
+2026	4	6763	Freestone Power Generation LLC	IPP	Pin Oak Creek Energy Center, LLC	TX	67500	GT5	212	Natural Gas Fired Combustion Turbine	NG	GT
+2026	4	6763	Freestone Power Generation LLC	IPP	Pin Oak Creek Energy Center, LLC	TX	67500	GT6	212	Natural Gas Fired Combustion Turbine	NG	GT
+2026	4	7140	Georgia Power Co	Electric Utility	Moody Air Force Base Solar	GA	62377	2	49.5	Batteries	MWH	BA
+2026	4	65076	HEN Infrastructure, L.L.C.	IPP	Olney	TX	65832	OLNYD	9.9	Petroleum Liquids	DFO	IC
+2026	4	67986	IL Solar St Joseph Project1, LLC	IPP	IL-Forefront Ameren-St. Joseph 1	IL	70351	JOE01	2	Solar Photovoltaic	SUN	PV
+2026	4	67987	IL Solar St Joseph Project2, LLC	IPP	IL-Forefront-Ameren-St. Joseph 2	IL	70352	JOE02	2	Solar Photovoltaic	SUN	PV
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G11	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G12	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G13	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G14	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G15	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G16	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G17	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G18	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G19	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	11269	Lower Colorado River Authority	Electric Utility	Timmerman Power Plant	TX	66335	G20	18.6	Natural Gas Internal Combustion Engine	NG	IC
+2026	4	66572	Montpelier Solar, LLC	IPP	Montpelier Solar Project	OH	68062	MPLR	49	Solar Photovoltaic	SUN	PV
+2026	4	61227	Nautilus Solar Solutions	IPP	Lily Creek Solar	IL	70521	17491	5	Solar Photovoltaic	SUN	PV
+2026	4	66769	Old 300 Storage Center, LLC	IPP	Old 300 Storage Center	TX	68365	8681	250	Batteries	MWH	BA
+2026	4	66844	Pediment BESS I LLC	IPP	Pediment BESS I	AZ	68477	1	250	Batteries	MWH	BA
+2026	4	67192	RWE Americas, LLC	IPP	Arlington Valley Solar Energy I	AZ	57679	AVSE1	125	Solar Photovoltaic	SUN	PV
+2026	4	67408	Regis Medina Lake LLC	IPP	Regis Medina Lake	TX	69341	MEDLA	9.9	Batteries	MWH	BA
+2026	4	65265	Repsol Renewables NA	IPP	Hecate Energy Longhorn Solar LLC	TX	68839	RRPS	650	Solar Photovoltaic	SUN	PV
+2026	4	17718	Southwestern Public Service Co	Electric Utility	Plant X Solar	TX	69435	PLXS	150	Solar Photovoltaic	SUN	PV
+2026	4	66853	Sun Pond, LLC	IPP	Sun Pond	AZ	68492	GEN01	85	Solar Photovoltaic	SUN	PV
+2026	4	66853	Sun Pond, LLC	IPP	Sun Pond	AZ	68492	GEN02	85	Batteries	MWH	BA
+2026	4	67340	Sunset Road Solar 3, LLC	IPP	Sunset Road Solar 3 Community Solar	IL	69231	SR3	5	Solar Photovoltaic	SUN	PV
+2026	4	67341	Sunset Road Solar 4, LLC	IPP	Sunset Road Solar 4 Community Solar	IL	69232	SR4	2.5	Solar Photovoltaic	SUN	PV
+2026	4	5504	Vistra Corp	IPP	Newton Solar BESS LLC	IL	65401	BA	2	Batteries	MWH	BA
+2026	4	67351	Wilmot Energy Center II, LLC	IPP	Wilmot Energy Center II	AZ	69254	WIL2B	100	Batteries	MWH	BA
+2026	4	67351	Wilmot Energy Center II, LLC	IPP	Wilmot Energy Center II	AZ	69254	WIL2S	100	Solar Photovoltaic	SUN	PV
+2026	4	67303	Wizard Energy Storage LLC	IPP	Wizard Energy Storage	TX	69152	WZRD	150	Batteries	MWH	BA
+2026	5	733	Appalachian Power Co	IPP	Grover Hill Wind, LLC	OH	66359	GHW	140.3	Onshore Wind Turbine	WND	WT
+2026	5	67186	Ashley Solar LLC PV	IPP	Ashley Solar LLC PV	IL	68974	13526	5	Solar Photovoltaic	SUN	PV
+2026	5	67458	Barrett Solar Project LLC (RE)	IPP	Barrett Solar Project	TX	69359	BARS1	117	Solar Photovoltaic	SUN	PV
+2026	5	67459	Bynum Solar Project LLC (RE)	IPP	Bynum Solar Project	TX	69360	BAYS1	55	Solar Photovoltaic	SUN	PV
+2026	5	65567	Catalyze Pasadena 10585 Red Bluff Road Microgrid, LLC	IPP	TX Pasadena 10585 Red Bluff Road Solar	TX	66519	19503	2.4	Solar Photovoltaic	SUN	PV
+2026	5	67461	DGSP2 LLC	IPP	Plaza Street	TX	69362	PSBAT	9.9	Batteries	MWH	BA
+2026	5	65677	Dimension Energy LLC	IPP	Blue Iris Solar, LLC CSG	IL	69850	BLUIR	5	Solar Photovoltaic	SUN	PV
+2026	5	67460	Distributed Generation Solutions LLC	IPP	DGS Five Points	TX	69361	FPBAT	9.9	Batteries	MWH	BA
+2026	5	67508	Elevate Renewables, LLC	IPP	Prospect Power BESS	VA	68055	PPB	150	Batteries	MWH	BA
+2026	5	67345	Esmen Solar 1, LLC	IPP	NL IL - Esmen East CSG	IL	69308	ESMNE	5	Solar Photovoltaic	SUN	PV
+2026	5	67952	Freeport Solar South, LLC	IPP	IL - Ameresco - Freeport South	IL	70279	FRPTS	3.9	Solar Photovoltaic	SUN	PV
+2026	5	68048	IPX Power USA, LLC	IPP	IP Radian, LLC	TX	64859	RADBA	160	Batteries	MWH	BA
+2026	5	67853	Kewanee Renewables, LLC	IPP	IL - Nexamp Kewanee	IL	70064	KWNEE	5	Solar Photovoltaic	SUN	PV
+2026	5	65627	NRG THW GT LLC	IPP	NRG THW GT Electric Generating Station	TX	66601	GT61	204	Natural Gas Fired Combustion Turbine	NG	GT
+2026	5	65627	NRG THW GT LLC	IPP	NRG THW GT Electric Generating Station	TX	66601	GT62	204	Natural Gas Fired Combustion Turbine	NG	GT
+2026	5	61227	Nautilus Solar Solutions	IPP	Clover - (IL) CSG	IL	70043	16877	5	Solar Photovoltaic	SUN	PV
+2026	5	66924	Pineview Solar, LLC	IPP	Pineview Solar, LLC	GA	68549	PNVW1	80	Solar Photovoltaic	SUN	PV
+2026	5	67358	RE Papago PV LLC	IPP	Papago PV	AZ	69256	PPAPV	150	Solar Photovoltaic	SUN	PV
+2026	5	67410	Regis Utopia LLC	IPP	Regis Utopia	TX	69343	UTOP	9.9	Batteries	MWH	BA
+2026	5	60531	Standard Solar	IPP	AC IL - Hillsboro CSG	IL	69787	HILLS	5	Solar Photovoltaic	SUN	PV
+2026	5	60531	Standard Solar	IPP	SPG IL Green River CSG	IL	69789	GREEN	2.8	Solar Photovoltaic	SUN	PV
+2026	5	65715	Strata Clean Energy	IPP	Justice Energy Storage	AZ	69469	JES1	150	Batteries	MWH	BA
+2026	5	34623	Tejas Power Generation LLC	IPP	Friendswood Energy	TX	60468	GT-2	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	5	34623	Tejas Power Generation LLC	IPP	Friendswood Energy	TX	60468	GT-3	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	5	34623	Tejas Power Generation LLC	IPP	Friendswood Energy	TX	60468	GT-4	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	67965	1150th Sun, LLC	IPP	1150th Sun	IL	70292	14591	2	Solar Photovoltaic	SUN	PV
+2026	6	66784	311SV 8me, LLC	IPP	Catclaw Solar	AZ	68414	CC8	200	Solar Photovoltaic	SUN	PV
+2026	6	66784	311SV 8me, LLC	IPP	Catclaw Solar	AZ	68414	SV	250	Batteries	MWH	BA
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH1	61.4	Solar Photovoltaic	SUN	PV
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH2	53.3	Solar Photovoltaic	SUN	PV
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH3	36.9	Solar Photovoltaic	SUN	PV
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH4	24.6	Solar Photovoltaic	SUN	PV
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH5	49.2	Solar Photovoltaic	SUN	PV
+2026	6	67503	Archtop Property Management LLC	IPP	Archtop Solar	IL	69521	ARCH6	61.4	Solar Photovoltaic	SUN	PV
+2026	6	67550	Bexar Corrilla LLC	IPP	Bexar Corrilla BESS	TX	69607	CORR1	9.9	Batteries	MWH	BA
+2026	6	67306	Carambola BESS LLC	IPP	Carambola BESS	TX	69168	CRBLA	98.4	Batteries	MWH	BA
+2026	6	63260	Cobb Electric Membership Corporation	Electric Utility	Allatoona Substation #10	GA	69688	BES02	10	Batteries	MWH	BA
+2026	6	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFB1	89	Batteries	MWH	BA
+2026	6	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFPV1	166.7	Solar Photovoltaic	SUN	PV
+2026	6	61060	Cypress Creek Renewables	IPP	Ostrea Solar, LLC	WA	66384	GEN1	80	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	CVE US IL TAMAROA 316 LLC	IL	69845	TAMAR	3.6	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Corfee Solar LLC	IL	69849	CORFE	5	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Gerstenschlager Family Solar 1, LLC (CSG)	IL	69846	GRST1	5	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Gracy Solar 1, LLC	IL	69839	GRACY	5	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Kanesolar01 LLC	IL	69829	KANE1	5	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Salvia Solar, LLC	IL	69851	SALVI	5	Solar Photovoltaic	SUN	PV
+2026	6	65677	Dimension Energy LLC	IPP	Wild Cat Solar 22 LLC	IL	69843	WILD2	2.3	Solar Photovoltaic	SUN	PV
+2026	6	56201	Engie North America	IPP	Desna	TX	65876	DESNA	200	Batteries	MWH	BA
+2026	6	67162	Ferdinand Grid, LLC	IPP	Ferdinand Energy Center	TX	68915	1	200	Batteries	MWH	BA
+2026	6	67951	Freeport Solar North, LLC	IPP	IL - Ameresco - Freeport North	IL	70278	FRPTN	2.7	Solar Photovoltaic	SUN	PV
+2026	6	62759	Geronimo Power	IPP	Blevins Solar & Storage	TX	69414	BSLR2	132	Solar Photovoltaic	SUN	PV
+2026	6	62759	Geronimo Power	IPP	Blevins Solar & Storage	TX	69414	BSLR3	138	Solar Photovoltaic	SUN	PV
+2026	6	67415	Hwy 6 Infra LLC	IPP	Highway 6 BESS	TX	69323	HWY6	9.9	Batteries	MWH	BA
+2026	6	66950	Lydian Energy	IPP	Headcamp BESS	TX	68580	MHB	150	Batteries	MWH	BA
+2026	6	61227	Nautilus Solar Solutions	IPP	Granite City Solar	IL	70520	14233	4	Solar Photovoltaic	SUN	PV
+2026	6	67159	Padua 2	IPP	Padua 2	TX	68913	12342	150	Batteries	MWH	BA
+2026	6	65869	Prologis Logistics Services Incorporated	IPP	Prologis Portside 2509 - SLSAV502	GA	69436	SA502	2.2	Solar Photovoltaic	SUN	PV
+2026	6	67192	RWE Americas, LLC	IPP	Crowned Heron 1 - Storage, LLC	TX	68499	CWHBA	150	Batteries	MWH	BA
+2026	6	67286	SV CSG Paloma Solar LLC	IPP	SV CSG Paloma Solar	IL	69157	PALOM	4.4	Solar Photovoltaic	SUN	PV
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE13	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE14	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE15	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE16	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE17	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	16572	Salt River Project	Electric Utility	Coolidge Generation Station	AZ	56948	COE18	42	Natural Gas Fired Combustion Turbine	NG	GT
+2026	6	60531	Standard Solar	IPP	NL IL Bastian CSG	IL	70045	BASTN	5	Solar Photovoltaic	SUN	PV
+2026	6	60531	Standard Solar	IPP	NL IL Kane Rd CSG	IL	70044	KNERD	5	Solar Photovoltaic	SUN	PV
+2026	6	60531	Standard Solar	IPP	SPG IL Valley Run CSG	IL	69788	VARUN	2.3	Solar Photovoltaic	SUN	PV
+2026	6	65815	Sunraycer Assets I LLC	IPP	Midpoint Solar, LLC	TX	66897	MIDBA	50	Batteries	MWH	BA
+2026	6	24211	Tucson Electric Power Co	Electric Utility	Roadrunner Reserve Phase 2	AZ	68937	RDR2	200	Batteries	MWH	BA
+2026	7	67968	ATLAS Solar V, LLC	IPP	ATLAS Solar V, LLC	AZ	69237	ATL5	200	Solar Photovoltaic	SUN	PV
+2026	7	67416	Buda Infra LLC	IPP	Buda BESS	TX	69324	BUDA	9.9	Batteries	MWH	BA
+2026	7	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFB2	89	Batteries	MWH	BA
+2026	7	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFPV2	166.7	Solar Photovoltaic	SUN	PV
+2026	7	67413	County Rd Infra LLC	IPP	County Road BESS	TX	69422	CTRD	9.9	Batteries	MWH	BA
+2026	7	61060	Cypress Creek Renewables	IPP	Destiny Storage	TX	67654	DESTS	200	Batteries	MWH	BA
+2026	7	65677	Dimension Energy LLC	IPP	CVE US IL Ridge Farm 324 LLC (CSG)	IL	69840	RIDGF	2.5	Solar Photovoltaic	SUN	PV
+2026	7	65677	Dimension Energy LLC	IPP	Paris Solar, LLC (CSG)	IL	69838	PARIS	5	Solar Photovoltaic	SUN	PV
+2026	7	67337	ESTX-PLD-HOUSTON2, LLC	IPP	SAHARA BESS (SOHO BESS)	TX	69200	SOHO1	204.4	Batteries	MWH	BA
+2026	7	67337	ESTX-PLD-HOUSTON2, LLC	IPP	SAHARA BESS (SOHO BESS)	TX	69200	SOHO2	204.3	Batteries	MWH	BA
+2026	7	67336	Elawan Pitts Dudik Solar II, LLC	IPP	Pitts Dudik Solar II	TX	69674	PDII	30.4	Solar Photovoltaic	SUN	PV
+2026	7	67414	Elm St Infra LLC	IPP	Elm Street BESS	TX	69322	ELMST	9.9	Batteries	MWH	BA
+2026	7	61194	Generate Capital	IPP	KE109	IL	69202	11203	3.5	Solar Photovoltaic	SUN	PV
+2026	7	61194	Generate Capital	IPP	KN07	IL	69203	11227	5	Solar Photovoltaic	SUN	PV
+2026	7	61194	Generate Capital	IPP	Thoroman	IL	69217	11219	2.5	Solar Photovoltaic	SUN	PV
+2026	7	67585	Maricopa Solar	IPP	Maricopa Solar	AZ	69684	70124	550	Solar Photovoltaic	SUN	PV
+2026	7	67504	Marubeni Power International, Inc.	IPP	Cotulla BESS 1	TX	69510	COTUL	9.9	Batteries	MWH	BA
+2026	7	67504	Marubeni Power International, Inc.	IPP	Palmview BESS	TX	69511	PALMV	9.9	Batteries	MWH	BA
+2026	7	67504	Marubeni Power International, Inc.	IPP	SE Edinburg BESS	TX	69512	SEEDI	9.9	Batteries	MWH	BA
+2026	7	61227	Nautilus Solar Solutions	IPP	LI77	IL	70539	16057	4.5	Solar Photovoltaic	SUN	PV
+2026	7	67356	RPC Merchant, LLC	IPP	Pyote Gas	TX	69269	PYOT1	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	7	67356	RPC Merchant, LLC	IPP	Pyote Gas	TX	69269	PYOT2	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	7	67356	RPC Merchant, LLC	IPP	Pyote Gas	TX	69269	PYOT3	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	7	67356	RPC Merchant, LLC	IPP	Pyote Gas	TX	69269	PYOT4	2.5	Natural Gas Internal Combustion Engine	NG	IC
+2026	7	67185	Ridge Farm Renewables LLC PV	IPP	Ridge Farm Renewables LLC PV	IL	68973	13359	4	Solar Photovoltaic	SUN	PV
+2026	7	65815	Sunraycer Assets I LLC	IPP	Gaia Hybrid	TX	66342	GAIAB	76.8	Batteries	MWH	BA
+2026	7	65815	Sunraycer Assets I LLC	IPP	Gaia Hybrid	TX	66342	GAIAS	152.7	Solar Photovoltaic	SUN	PV
+2026	8	65677	Dimension Energy LLC	IPP	Spillertown CSG 1 LLC	IL	69848	SPIL1	5	Solar Photovoltaic	SUN	PV
+2026	8	65677	Dimension Energy LLC	IPP	Spillertown CSG 2 LLC	IL	69847	SPIL2	5	Solar Photovoltaic	SUN	PV
+2026	8	67842	Ferrovial Energy US	IPP	Misae Solar IV LLC	TX	70052	LEON	209	Solar Photovoltaic	SUN	PV
+2026	8	61194	Generate Capital	IPP	Allium	IL	69950	11135	5	Solar Photovoltaic	SUN	PV
+2026	8	61194	Generate Capital	IPP	Cottonwood - IL	IL	70444	11131	4.9	Solar Photovoltaic	SUN	PV
+2026	8	61194	Generate Capital	IPP	Peony	IL	70427	11131	4.9	Solar Photovoltaic	SUN	PV
+2026	8	7140	Georgia Power Co	Electric Utility	McGrau Ford Battery Storage Facility	GA	68512	1	265	Batteries	MWH	BA
+2026	8	7140	Georgia Power Co	Electric Utility	McGrau Ford Battery Storage Facility	GA	68512	2	265	Batteries	MWH	BA
+2026	8	67202	Hubbard Wind II, LLC	IPP	Hubbard Wind II	TX	69010	5111	304.5	Onshore Wind Turbine	WND	WT
+2026	8	65539	Pivot Energy	IPP	ILL060-Sangamon-Atchison	IL	69053	IL60	2	Solar Photovoltaic	SUN	PV
+2026	8	67382	Project Lynx - Giga Texas Energy	IPP	Project Lynx	TX	69286	LYNX	125	Batteries	MWH	BA
+2026	8	15474	Public Service Co of Oklahoma	IPP	Lazbuddie Wind Energy LLC	TX	69478	LZBDE	265	Onshore Wind Turbine	WND	WT
+2026	8	67401	Regis Escondido LLC	IPP	Regis Escondido	TX	69332	ESCON	9.9	Batteries	MWH	BA
+2026	8	17650	Southern Power Co	IPP	Millers Branch Solar	TX	69101	MLB02	180	Solar Photovoltaic	SUN	PV
+2026	9	67083	1000 Mile Solar, LLC	IPP	1000 Mile Solar	TX	68847	PV1	300	Solar Photovoltaic	SUN	PV
+2026	9	67913	11601 Copenhagen Ct, LLC	IPP	Copenhagen Ct	IL	70185	PV1	3.5	Solar Photovoltaic	SUN	PV
+2026	9	67969	ATLAS Solar VI, LLC	IPP	ATLAS Solar VI, LLC	AZ	69238	ATL6	100	Solar Photovoltaic	SUN	PV
+2026	9	67488	Bocanova Power II LLC	IPP	Bocanova Energy Storage II	TX	69423	BCNV2	150	Batteries	MWH	BA
+2026	9	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFB3	89	Batteries	MWH	BA
+2026	9	66217	Copia Power	IPP	Centennial Flats	AZ	68466	CFPV3	166.7	Solar Photovoltaic	SUN	PV
+2026	9	65677	Dimension Energy LLC	IPP	Bluestar Solar Project, LLC	IL	69841	BLUST	5	Solar Photovoltaic	SUN	PV
+2026	9	65677	Dimension Energy LLC	IPP	McCray Solar 1, LLC	IL	69852	MCCR1	5	Solar Photovoltaic	SUN	PV
+2026	9	68040	Dragon's Breath Solar LLC PV	IPP	Dragon's Breath Solar LLC PV	IL	70446	33699	5	Solar Photovoltaic	SUN	PV
+2026	9	68041	Ember Sun LLC PV	IPP	Ember Sun LLC PV	IL	70447	45629	3	Solar Photovoltaic	SUN	PV
+2026	9	67221	Joppa BESS LLC	IPP	Pulaski Solar	IL	69025	PLSKI	405	Solar Photovoltaic	SUN	PV
+2026	9	67535	Kaufman Solar, LLC	IPP	Kaufman Solar	TX	69585	5568	200	Solar Photovoltaic	SUN	PV
+2026	9	67628	King Mountain Solar, LLC	IPP	King Mountain Solar	TX	69755	5568	175	Solar Photovoltaic	SUN	PV
+2026	9	66950	Lydian Energy	IPP	Mendoza Trail BESS	TX	68581	MTB	200	Batteries	MWH	BA
+2026	9	66950	Lydian Energy	IPP	Pintail BESS	TX	68582	PPB	200	Batteries	MWH	BA
+2026	9	67786	Naturgy Solar Operation USA LLC	IPP	Mark Center Solar	OH	65050	MRC1	94	Solar Photovoltaic	SUN	PV
+2026	9	67494	On Energy Storage	IPP	Mesquite Clean Energy Center (BESS)	TX	69457	MEBA1	10.1	Batteries	MWH	BA
+2026	9	58764	Origis Energy USA, Inc	IPP	Rockhound A	TX	68592	OERHA	245	Solar Photovoltaic	SUN	PV
+2026	9	58764	Origis Energy USA, Inc	IPP	Rockhound C	TX	68593	OERHC	61	Solar Photovoltaic	SUN	PV
+2026	9	58764	Origis Energy USA, Inc	IPP	Rockhound D	TX	68594	OERHD	28	Solar Photovoltaic	SUN	PV
+2026	9	65869	Prologis Logistics Services Incorporated	IPP	Northlake 3-SLCHI303	IL	68142	CH303	1.6	Solar Photovoltaic	SUN	PV
+2026	9	67365	RE Desert Bloom LLC	IPP	Desert Bloom	AZ	69290	DSBLM	150	Batteries	MWH	BA
+2026	9	67192	RWE Americas, LLC	IPP	Big Star Solar, LLC (Hybrid)	TX	64202	BGSTB	80	Batteries	MWH	BA
+2026	9	67192	RWE Americas, LLC	IPP	Casey Fork Solar, LLC	IL	69578	CFSPV	150	Solar Photovoltaic	SUN	PV
+2026	9	67192	RWE Americas, LLC	IPP	Crowned Heron 2 - Storage, LLC	TX	68500	CWH2	150	Batteries	MWH	BA
+2026	9	66631	Rocky Forge Wind, LLC	IPP	Rocky Forge Wind	VA	68197	ROCKY	78	Onshore Wind Turbine	WND	WT
+2026	9	60531	Standard Solar	IPP	OER IL - Groundhog	IL	70046	GNDHG	2	Solar Photovoltaic	SUN	PV
+2026	9	67381	Three W Solar LLC	IPP	Three W Solar	TX	69283	TWPV1	110.9	Solar Photovoltaic	SUN	PV
+2026	9	67357	Vertus Energy Storage, LLC	IPP	Vertus Energy Storage Plant	TX	69255	VESP1	200	Batteries	MWH	BA
+2026	9	65329	Yaupon Solar, LLC	IPP	Yaupon Solar Project (Hybrid)	TX	66216	SOL	200	Solar Photovoltaic	SUN	PV
+
+TOTALS computed from the rows above (net summer MW, January-September 2026):
+TX: 11183.6
+VA: 353.0
+GA: 799.7
+OH: 1526.5
+AZ: 4910.0
+WA: 80.0
+IL: 1661.0
+
+NOTES:
+Capacity from facilities with a total generator nameplate capacity less than 1 MW are excluded from this table.
+Entity ID and Plant ID are official, unique identification numbers assigned by EIA; Generator IDs are assigned by plant owners and/or operators.
+Descriptions for the Energy Source Codes and the Prime Mover Codes listed in the table can be found in the Technical Notes.
+
+Sources: U.S. Energy Information Administration, Form EIA-860, 'Annual Electric Generator Report' and Form EIA-860M, 'Monthly Update to the Annual Electric Generator Report.'

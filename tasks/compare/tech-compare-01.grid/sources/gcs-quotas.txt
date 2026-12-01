@@ -1,0 +1,18 @@
+https://cloud.google.com/storage/quotas
+2026-12-01
+|
+ | Maximum number of prefixes and suffixes in total when using
+ matchesPrefix and matchesSuffix lifecycle conditions across all rules on a bucket.
+ | 1,000
+ | For information about Object Lifecycle Management, see Object Lifecycle Management.
+Objects
+ | Limit
+ | Value
+ | Notes
+ | Maximum object size
+ | 5 TiB
+ |
+This limit applies regardless of write method, including
+ object composition,
+ resumable uploads, and
+ multipart uploading.

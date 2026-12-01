@@ -1,0 +1,39 @@
+https://clinicaltrials.gov/api/v2/studies/NCT05646706
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT05646706 | Acronym: STEP UP
+Brief title: A Research Study to See How Semaglutide Helps People With Excess Weight, Lose Weight (STEP UP)
+Official title: Effect and Safety of Semaglutide 7.2 mg Once-weekly in Participants With Obesity
+Enrollment: 1407 (ACTUAL)
+Phase: ['PHASE3'] | Masking: QUADRUPLE
+Results first posted: 2026-04-23 | Last update posted: 2026-04-23
+Arms: Semaglutide 7.2 mg; Semaglutide 2.4 mg; Placebo
+Eligibility (start): Inclusion Criteria: * Male or female. * Age above or equal to 18 years at the time of signing informed consent. * Body mass index (BMI) greater than or equal to 30.0 kilogram per square meter (kg/m\^2). * History of at least one self-reported unsuccessful dietary effort to lose body weight. Exclusion Criteria: * HbA1c greater than or equal to 48 millimoles per mole (mmol/mol) (6.5 percent) as measured by the central laboratory at screening. * History of type 1 or type 2 diabetes. * Treatment with glucose-lowering agent(s) within 90 days before screening. * A self-reported change in body weight greater than 5 kilograms (kg) (11 pounds) within 90 days before screening irrespective of medical records. * Personal or first-degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma.
+PARTICIPANT FLOW pre-assignment: The trial included a treatment period of 72 weeks (20 weeks of dose escalation and 52 weeks of maintenance period) followed by 9-week follow-up period. Participants were randomized in 5:1:1 ratio in either semaglutide 7.2 milligrams (mg), semaglutide 2.4 mg or placebo as an adjunct to reduced-calorie diet and increased physical activity.
+FLOW [Overall Study] STARTED: Semaglutide 7.2 mg = 1005; Semaglutide 2.4 mg = 201; Placebo = 201
+FLOW [Overall Study] Full Analysis Set: Semaglutide 7.2 mg = 1005; Semaglutide 2.4 mg = 201; Placebo = 201
+FLOW [Overall Study] Safety Analysis Set: Semaglutide 7.2 mg = 1004; Semaglutide 2.4 mg = 201; Placebo = 201
+FLOW [Overall Study] Magnetic Resonance Imaging (MRI) Analysis Set: Semaglutide 7.2 mg = 43; Semaglutide 2.4 mg = 6; Placebo = 6
+FLOW [Overall Study] COMPLETED: Semaglutide 7.2 mg = 959; Semaglutide 2.4 mg = 190; Placebo = 180
+FLOW [Overall Study] NOT COMPLETED: Semaglutide 7.2 mg = 46; Semaglutide 2.4 mg = 11; Placebo = 21
+FLOW [Overall Study] not completed - Withdrawal by Subject: Semaglutide 7.2 mg = 18; Semaglutide 2.4 mg = 6; Placebo = 16
+FLOW [Overall Study] not completed - Lost to Follow-up: Semaglutide 7.2 mg = 24; Semaglutide 2.4 mg = 5; Placebo = 5
+FLOW [Overall Study] not completed - Physician Decision: Semaglutide 7.2 mg = 4; Semaglutide 2.4 mg = 0; Placebo = 0
+OUTCOME [PRIMARY] Semaglutide 7.2 mg Versus Placebo: Relative Change in Body Weight | time frame: Baseline (week 0), End of treatment (week 72) | MEAN (Standard Deviation) | unit: Percentage (%) change in body weight
+ population: Full analysis set included all randomized participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = Participants with available data for the outcome measure. The outcome measure was planned to be assessed for semaglutide 7.2 mg and placebo groups.
+ value: Semaglutide 7.2 mg = -19.5 (spread 10.6); Placebo = -3.8 (spread 7.1)
+ ANALYSIS Semaglutide 7.2 mg vs Placebo: Treatment difference = -14.81 (95% CI -16.21 to -13.41); p <0.0001; 
+OUTCOME [PRIMARY] Semaglutide 7.2 mg Versus Placebo: Number of Participants Who Achieve Body Weight Reduction Greater Than or Equal to (>=) 5% (Yes/no) | time frame: At week 72 | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: Full analysis set included all randomized participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = Participants with available data for the outcome measure. The outcome measure was planned to be assessed for semaglutide 7.2 mg and placebo groups.
+ Yes: Semaglutide 7.2 mg = 862; Placebo = 63
+ No: Semaglutide 7.2 mg = 88; Placebo = 108
+ ANALYSIS Semaglutide 7.2 mg vs Placebo: Odds Ratio (OR) = 12.10 (95% CI 8.32 to 17.61); p <0.0001; 
+OUTCOME [SECONDARY] Semaglutide 7.2 mg Versus Placebo: Number of Participants Who Achieve Body Weight Reduction >=10% (Yes/no) | time frame: At week 72 | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: Full analysis set included all randomized participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = Participants with available data for the outcome measure. The outcome measure was planned to be assessed for semaglutide 7.2 mg and placebo groups.
+ Yes: Semaglutide 7.2 mg = 783; Placebo = 35
+ No: Semaglutide 7.2 mg = 167; Placebo = 136
+ADVERSE EVENTS time frame: From baseline (week 0) to end of study (week 81)
+ADVERSE EVENT (other, non-serious) Constipation: Semaglutide 7.2 mg = 234/1004; Semaglutide 2.4 mg = 39/201; Placebo = 18/201
+ADVERSE EVENT (other, non-serious) Diarrhoea: Semaglutide 7.2 mg = 274/1004; Semaglutide 2.4 mg = 56/201; Placebo = 26/201
+ADVERSE EVENT (other, non-serious) Nausea: Semaglutide 7.2 mg = 439/1004; Semaglutide 2.4 mg = 77/201; Placebo = 27/201
+ADVERSE EVENT (other, non-serious) Vomiting: Semaglutide 7.2 mg = 249/1004; Semaglutide 2.4 mg = 33/201; Placebo = 14/201

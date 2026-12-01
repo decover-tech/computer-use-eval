@@ -1,0 +1,72 @@
+https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+JetBlue Airways Corporation Form 10-Q, quarter ended September 30, 2026. Accession 0001158463-26-000097, filed 2026-10-26.
+
+CONSOLIDATED STATEMENTS OF OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Passenger | 2,600 | 2,135 | 7,135 | 6,284
+Other | 212 | 187 | 614 | 534
+Total operating revenues | 2,812 | 2,322 | 7,749 | 6,818
+Total operating expenses | 2,956 | 2,422 | 8,258 | 7,086
+Operating loss | (144) | (100) | (509) | (268)
+Loss before income taxes | (270) | (196) | (877) | (561)
+Net loss | (257) | (143) | (823) | (425)
+Basic loss per common share | (0.68) | (0.39) | (2.20) | (1.18)
+Diluted loss per common share | (0.68) | (0.39) | (2.20) | (1.18)
+Weighted average basic shares (millions) | 377.3 | 363.7 | 374.7 | 359.7
+Weighted average diluted shares (millions) | 377.3 | 363.7 | 374.7 | 359.7
+
+CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash and cash equivalents | 1,258 | 1,946
+Investment securities | 251 | 213
+Receivables, less allowance | 403 | 372
+Spare parts, aircraft fuel and supplies, less allowance | 356 | 193
+Restricted cash and cash equivalents | 9 | 100
+Prepaid expenses and other | 516 | 414
+Total current assets | 2,793 | 3,238
+Total assets | 15,966 | 16,570
+Current operating lease liabilities | 101 | 79
+Current maturities of long-term debt and finance lease obligations | 482 | 769
+Long-term debt and finance lease obligations | 7,911 | 7,729
+Long-term operating lease liabilities | 852 | 839
+Total stockholders' equity | 1,337 | 2,120
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only
+Net loss | (823) | (425)
+Net cash used in operating activities | (273) | (143)
+Capital expenditures | (575) | (742)
+Pre-delivery deposits for flight equipment | (49) | (35)
+Purchase of held-to-maturity investments | (29) | --
+Proceeds from the sale and maturities of held-to-maturity investments | 202 | 74
+Purchase of available-for-sale securities | (94) | (420)
+Proceeds from the sale of available-for-sale securities | 86 | 1,895
+Proceeds from flight equipment transactions | 103 | 190
+Other, net | 8 | (1)
+Net cash (used in) provided by investing activities | (348) | 961
+Proceeds from issuance of long-term debt, net of issuance costs | 495 | --
+Proceeds from issuance of common stock | 19 | 30
+Repayment of long-term debt and finance lease obligations | (658) | (339)
+Acquisition of treasury stock | (8) | (8)
+Net cash used in financing activities | (152) | (317)
+Cash, cash equivalents, restricted cash and restricted cash equivalents at end of period | 1,522 | 2,649
+Footnote (1): Cash and cash equivalents 1,258 | 2,410; Restricted cash and cash equivalents 264 | 239
+
+OPERATING STATISTICS, MD&A (columns: 3M 2026 | 3M 2025)
+Revenue passenger miles (millions) | 14,439 | 14,372
+Available seat miles (millions) | 17,268 | 16,884
+Load factor | 83.6% | 85.1%
+Yield per passenger mile (cents) | 18.01 | 14.86
+Passenger revenue per ASM (cents) | 15.06 | 12.65
+Operating revenue per ASM (cents) | 16.28 | 13.75
+Operating expense per ASM (cents) | 17.12 | 14.34
+Operating expense per ASM, excluding fuel (cents) | 11.78 (up 7.0% year over year)
+
+NOTES / MD&A (as relayed by the fetch tool)
+Debt note: total debt and finance lease obligations $8,450 million gross at Sept. 30, 2026 (vs $8,560 million at Dec. 31, 2025); net of $57 million issuance costs, carrying value $8,393 million.
+Liquidity: "$2.2 billion in liquidity", which includes "$1.6 billion in unrestricted cash, cash equivalents, and investment securities" and the "$600 million undrawn Citibank line of credit".
+Investment securities: current $251M + long-term $117M = $368M (available-for-sale: commercial paper $70M, debt securities $6M; held-to-maturity corporate bonds $292M).
+Passenger revenue rose 21.8%, "mainly driven by a 21.2% higher yield and a 2.2% increase in revenue passengers".
+Aircraft fuel rose $329 million (61.0%); average price per gallon up 57.4%.
+Special items Q3 2026: $33 million, "the remeasurement of a litigation reserve based upon an updated estimate of probable loss".
+Non-GAAP: adjusted operating loss $(111) million; adjusted net loss $(226) million; adjusted loss per share $(0.60).
+No share repurchases in Q3 (treasury shares 163 million at both June 30 and Sept. 30, 2026).

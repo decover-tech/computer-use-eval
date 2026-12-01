@@ -1,0 +1,24 @@
+https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results.xlsx
+2026-12-01
+PJM Interconnection, 2028/2029 Base Residual Auction results workbook, sheet 'Summary' (workbook metadata: last modified 2026-07-14). Linked from https://www.pjm.com/markets-and-operations/rpm
+
+2028/2029 BRA Summary of Auction Results	
+Resource Clearing Prices [$/MW-day]	
+LDA	Base Residual Auction
+RTO	325
+MAAC	325
+EMAAC	325
+SWMAAC	325
+PS	325
+PSNORTH	325
+DPLSOUTH	325
+PEPCO	325
+ATSI	325
+ATSI-CLEVELAND	325
+COMED	325
+BGE	325
+PL	325
+DAYTON	325
+DEOK	325
+DOM	325
+JCPL	325

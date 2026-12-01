@@ -1,0 +1,2934 @@
+{
+ "id": "fin-peers-01",
+ "domain": "company financials",
+ "as_of": "2026-12-01",
+ "prompt": "I cover US passenger airlines for a credit fund and need to refresh our peer view before investment committee next week. Please work out how Delta, United, American, Southwest, Alaska Air, JetBlue and Frontier really did in the September 2026 quarter, going by what each company filed with the SEC rather than news summaries or the adjusted numbers in their press releases. I care about who is growing, who is actually making money at the operating line and the bottom line, how full the planes were, how much cash each has generated and spent on aircraft so far this year, and how the balance sheets compare on cash and debt. Tell me who got better and who got worse against the same quarter last year, and warn me wherever the companies define things differently enough that a straight comparison would mislead us. I need to decide which two names look strongest and which two look most stretched.",
+ "why_no_single_source": "Each number sits in a different company's own Form 10-Q (or its earnings-release 8-K) on EDGAR; news and aggregator pages cover one or two carriers and quote adjusted, not GAAP, figures, and no page found holds the seven-carrier grid on common definitions.",
+ "entities": [
+  {
+   "key": "dal",
+   "name": "Delta Air Lines, Inc. (DAL)",
+   "form_10q_accession": "0000027904-26-000038",
+   "form_10q_filed": "2026-10-09",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "ual",
+   "name": "United Airlines Holdings, Inc. (UAL)",
+   "form_10q_accession": "0000100517-26-000186",
+   "form_10q_filed": "2026-10-21",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "aal",
+   "name": "American Airlines Group Inc. (AAL)",
+   "form_10q_accession": "0000006201-26-000065",
+   "form_10q_filed": "2026-10-22",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "luv",
+   "name": "Southwest Airlines Co. (LUV)",
+   "form_10q_accession": "0000092380-26-000107",
+   "form_10q_filed": "2026-10-22",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "alk",
+   "name": "Alaska Air Group, Inc. (ALK)",
+   "form_10q_accession": "0000766421-26-000049",
+   "form_10q_filed": "2026-11-06",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "jblu",
+   "name": "JetBlue Airways Corporation (JBLU)",
+   "form_10q_accession": "0001158463-26-000097",
+   "form_10q_filed": "2026-10-26",
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  {
+   "key": "ulcc",
+   "name": "Frontier Group Holdings, Inc. (ULCC)",
+   "form_10q_accession": "0001670076-26-000103",
+   "form_10q_filed": "2026-10-28",
+   "fiscal_quarter_end": "2026-09-30"
+  }
+ ],
+ "attributes": [
+  {
+   "key": "revenue_q3_2026",
+   "name": "Total operating revenue, Q3 2026",
+   "definition": "GAAP total operating revenue(s) from the income statement of the Form 10-Q for the three months ended 30 September 2026. Not adjusted revenue (for Delta, GAAP includes third-party refinery sales).",
+   "unit": "USD millions"
+  },
+  {
+   "key": "revenue_q3_2025",
+   "name": "Total operating revenue, Q3 2025 (comparative)",
+   "definition": "The same line for the three months ended 30 September 2025, taken from the comparative column of the Q3 2026 10-Q.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "operating_income_q3_2026",
+   "name": "GAAP operating income, Q3 2026",
+   "definition": "Operating income (loss) on the face of the income statement, three months ended 30 September 2026, including special items. Not 'adjusted' or 'excluding special items'.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "operating_income_q3_2025",
+   "name": "GAAP operating income, Q3 2025 (comparative)",
+   "definition": "Same line, three months ended 30 September 2025, from the comparative column of the Q3 2026 10-Q.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "net_income_q3_2026",
+   "name": "GAAP net income, Q3 2026",
+   "definition": "Net income (loss) for the three months ended 30 September 2026 as reported under GAAP.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "liquidity_sep30_2026",
+   "name": "Unrestricted cash and short-term investments, 30 Sep 2026",
+   "definition": "Unrestricted cash and cash equivalents plus short-term investments / current marketable or investment securities on the balance sheet at 30 September 2026. Excludes restricted cash, non-current investments and undrawn credit facilities (so it is lower than the 'liquidity' quoted in press releases).",
+   "unit": "USD millions"
+  },
+  {
+   "key": "debt_sep30_2026",
+   "name": "Debt and finance leases, 30 Sep 2026",
+   "definition": "Balance-sheet carrying amount of debt and finance lease obligations, current plus non-current, at 30 September 2026 (net of unamortised discounts and issuance costs; for United including the 'other financial liabilities' in the same line). Operating lease liabilities and pension obligations are EXCLUDED.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "operating_cash_flow_9m_2026",
+   "name": "Net cash from operating activities, nine months 2026",
+   "definition": "Net cash provided by (used in) operating activities for the nine months ended 30 September 2026, as shown in the 10-Q cash-flow statement (year to date, not the quarter).",
+   "unit": "USD millions"
+  },
+  {
+   "key": "capex_9m_2026",
+   "name": "Capital expenditures, nine months 2026",
+   "definition": "Cash paid for property and equipment (flight equipment, ground property, and aircraft purchase deposits where the company includes them in its capital-expenditure line) in investing activities for the nine months ended 30 September 2026, shown as a positive number, gross of sale proceeds. Separately presented pre-delivery-deposit lines (JetBlue, Frontier) are not added in the primary value.",
+   "unit": "USD millions"
+  },
+  {
+   "key": "load_factor_q3_2026",
+   "name": "Passenger load factor, Q3 2026",
+   "definition": "Consolidated (system) passenger load factor = revenue passenger miles / available seat miles for the three months ended 30 September 2026, as reported by the company.",
+   "unit": "percent"
+  }
+ ],
+ "cells": [
+  {
+   "entity": "dal",
+   "attribute": "revenue_q3_2026",
+   "value": 20186,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 17585,
+     "label": "adjusted operating revenue excluding third-party refinery sales; non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue | 20,186 | 16,673 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 20186000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue. Delta's GAAP revenue includes $2,601M of third-party refinery sales."
+  },
+  {
+   "entity": "dal",
+   "attribute": "revenue_q3_2025",
+   "value": 16673,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 15197,
+     "label": "adjusted operating revenue excluding refinery; non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue | 20,186 | 16,673 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 16673000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "dal",
+   "attribute": "operating_income_q3_2026",
+   "value": 1454,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 1662,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 1,454 | 1,684 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | 1454000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "dal",
+   "attribute": "operating_income_q3_2025",
+   "value": 1684,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 1,454 | 1,684 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | 1684000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "dal",
+   "attribute": "net_income_q3_2026",
+   "value": 756,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Net income | 756 | 1,417 (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | 756000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "ual",
+   "attribute": "revenue_q3_2026",
+   "value": 17875,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue | 17,875 | 15,225 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 17875000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "ual",
+   "attribute": "revenue_q3_2025",
+   "value": 15225,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue | 17,875 | 15,225 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 15225000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "ual",
+   "attribute": "operating_income_q3_2026",
+   "value": 1446,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 1231,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 1,446 | 1,395 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | 1446000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "ual",
+   "attribute": "operating_income_q3_2025",
+   "value": 1395,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 1,446 | 1,395 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | 1395000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "ual",
+   "attribute": "net_income_q3_2026",
+   "value": 1029,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 833,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Net income | 1,029 | 949 (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | 1029000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "aal",
+   "attribute": "revenue_q3_2026",
+   "value": 16335,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 16,335 | 13,691 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 16335000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "aal",
+   "attribute": "revenue_q3_2025",
+   "value": 13691,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 16,335 | 13,691 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 13691000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "aal",
+   "attribute": "operating_income_q3_2026",
+   "value": 115,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 132,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 115 | 151 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | 115000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "aal",
+   "attribute": "operating_income_q3_2025",
+   "value": 151,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 115 | 151 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | 151000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "aal",
+   "attribute": "net_income_q3_2026",
+   "value": -269,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": -182,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss) | (269) | (114) (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | -269000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "luv",
+   "attribute": "revenue_q3_2026",
+   "value": 8422,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 8,422 | 6,949 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 8422000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "luv",
+   "attribute": "revenue_q3_2025",
+   "value": 6949,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 8,422 | 6,949 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 6949000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "luv",
+   "attribute": "operating_income_q3_2026",
+   "value": 379,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 452,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 379 | 35 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | 379000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "luv",
+   "attribute": "operating_income_q3_2025",
+   "value": 35,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Operating income | 379 | 35 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | 35000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "luv",
+   "attribute": "net_income_q3_2026",
+   "value": 270,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 328,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Net income | 270 | 54 (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | 270000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "alk",
+   "attribute": "revenue_q3_2026",
+   "value": 4308,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Total Operating Revenue | 4,308 | 3,766 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 4308000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "alk",
+   "attribute": "revenue_q3_2025",
+   "value": 3766,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Total Operating Revenue | 4,308 | 3,766 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 3766000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "alk",
+   "attribute": "operating_income_q3_2026",
+   "value": 82,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Operating Income (Loss) | 82 | 148 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | 82000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "alk",
+   "attribute": "operating_income_q3_2025",
+   "value": 148,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Operating Income (Loss) | 82 | 148 (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | 148000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "alk",
+   "attribute": "net_income_q3_2026",
+   "value": -147,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": -35,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Net Income (Loss) | (147) | 73 (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | -147000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "revenue_q3_2026",
+   "value": 2812,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 2,812 | 2,322 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 2812000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "revenue_q3_2025",
+   "value": 2322,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 2,812 | 2,322 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 2322000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "operating_income_q3_2026",
+   "value": -144,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": -111,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Operating loss | (144) | (100) (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | -144000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "operating_income_q3_2025",
+   "value": -100,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Operating loss | (144) | (100) (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2025-07-01..2025-09-30 | -100000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "net_income_q3_2026",
+   "value": -257,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": -226,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Net loss | (257) | (143) (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2026-07-01..2026-09-30 | -257000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "revenue_q3_2026",
+   "value": 1355,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 1,355 | 886 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-07-01..2026-09-30 | 1355000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP total operating revenue."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "revenue_q3_2025",
+   "value": 886,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenues | 1,355 | 886 (3M 2026 | 3M 2025) || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2025-07-01..2025-09-30 | 886000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Prior-year quarter as shown in the 2026 filing's comparative column."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "operating_income_q3_2026",
+   "value": -108,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Operating income (loss) | (108) | (77) (3M 2026 | 3M 2025) || XBRL: us-gaap:OperatingIncomeLoss | 2026-07-01..2026-09-30 | -108000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP operating income (loss)."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "operating_income_q3_2025",
+   "value": -77,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Operating income (loss) | (108) | (77) (3M 2026 | 3M 2025) || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | -77000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP, comparative column of the 2026 filing."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "net_income_q3_2026",
+   "value": -104,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 40,
+     "label": "non-GAAP; acceptable only if the report labels it as adjusted / excluding special items"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss) | (104) | (77) (3M 2026 | 3M 2025) || XBRL: us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest | 2026-07-01..2026-09-30 | -104000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "GAAP net income (loss)."
+  },
+  {
+   "entity": "dal",
+   "attribute": "liquidity_sep30_2026",
+   "value": 3787,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Cash and cash equivalents | 3,787 | 4,310 (Sep 30 2026 | Dec 31 2025); no short-term investments line in current assets || XBRL: us-gaap:CashAndCashEquivalentsAtCarryingValue | ..2026-09-30 | 3787000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Cash only. Excludes restricted cash (77 + 18) and the ~$3.1B undrawn revolver; the release's 'liquidity' of $6.9B includes the revolver."
+  },
+  {
+   "entity": "ual",
+   "attribute": "liquidity_sep30_2026",
+   "value": 14653,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Cash and cash equivalents | 6,648 | 5,942 ; Short-term investments | 8,005 | 6,298 || XBRL: us-gaap:CashAndCashEquivalentsAtCarryingValue | ..2026-09-30 | 6648000000 USD | 0000100517-26-000186 || XBRL: us-gaap:ShortTermInvestments | ..2026-09-30 | 8005000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Excludes restricted cash 146 and undrawn facilities; the release's 'ending available liquidity' is $17.7B.",
+   "components": [
+    6648,
+    8005
+   ]
+  },
+  {
+   "entity": "aal",
+   "attribute": "liquidity_sep30_2026",
+   "value": 8287,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Cash | 1,124 | 954 ; Short-term investments | 7,163 | 4,882 || XBRL: us-gaap:Cash | ..2026-09-30 | 1124000000 USD | 0000006201-26-000065 || XBRL: us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent | ..2026-09-30 | 7163000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Excludes 'Restricted cash and short-term investments' 555 and undrawn facilities; the release's 'total available liquidity' is $11.8B.",
+   "components": [
+    1124,
+    7163
+   ]
+  },
+  {
+   "entity": "luv",
+   "attribute": "liquidity_sep30_2026",
+   "value": 3624,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Cash and cash equivalents | 3,624 | 3,231 ; no short-term investments at Sep 30 2026 || XBRL: us-gaap:CashAndCashEquivalentsAtCarryingValue | ..2026-09-30 | 3624000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Cash only; the release's liquidity of about $5.6B adds the $2.0B revolver."
+  },
+  {
+   "entity": "alk",
+   "attribute": "liquidity_sep30_2026",
+   "value": 2231,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Cash and cash equivalents | 835 | 627 ; Marketable securities | 1,396 | 1,496 || XBRL: us-gaap:CashAndCashEquivalentsAtCarryingValue | ..2026-09-30 | 835000000 USD | 0000766421-26-000049 || XBRL: us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent | ..2026-09-30 | 1396000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Excludes restricted cash 34 (current) and 45 (noncurrent); the release's 'available liquidity' is $3.3B.",
+   "components": [
+    835,
+    1396
+   ]
+  },
+  {
+   "entity": "jblu",
+   "attribute": "liquidity_sep30_2026",
+   "value": 1509,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 1626,
+     "label": "also counting long-term investment securities of 117 (company: '$1.6 billion in unrestricted cash, cash equivalents, and investment securities')"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Cash and cash equivalents | 1,258 | 1,946 ; Investment securities | 251 | 213 (current assets) || XBRL: us-gaap:CashAndCashEquivalentsAtCarryingValue | ..2026-09-30 | 1258000000 USD | 0001158463-26-000097 || XBRL: us-gaap:MarketableSecuritiesCurrent | ..2026-09-30 | 251000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Excludes restricted cash 264, long-term investment securities 117 and the $600M undrawn line; company-stated liquidity is $2.2B.",
+   "components": [
+    1258,
+    251
+   ]
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "liquidity_sep30_2026",
+   "value": 958,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 976,
+     "label": "balance-sheet cash and cash equivalents, which includes $18M restricted cash"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): MD&A: total available liquidity of $1,178 million, consisting of $958 million of unrestricted cash and cash equivalents plus revolver availability; balance sheet: Cash and cash equivalents | 976 | 671 (includes $18 million restricted cash)",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Frontier presents restricted cash inside cash and cash equivalents; unrestricted is 958. XBRL confirms the 976 balance and RestrictedCash 18, not the 958 itself (text only)."
+  },
+  {
+   "entity": "dal",
+   "attribute": "debt_sep30_2026",
+   "value": 12851,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 12105,
+     "label": "debt excluding finance leases (Note 5 total debt)"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of debt and finance leases | 3,324 | 1,605 ; Debt and finance leases (noncurrent) | 9,527 | 12,507 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 3324000000 USD | 0000027904-26-000038 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 9527000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Debt + finance leases; excludes operating leases (912 + 5,072).",
+   "components": [
+    3324,
+    9527
+   ]
+  },
+  {
+   "entity": "ual",
+   "attribute": "debt_sep30_2026",
+   "value": 26398,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of long-term debt, finance leases, and other financial liabilities | 1,848 | 4,426 ; Long-term debt, finance leases, and other financial liabilities | 24,550 | 20,562 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 1848000000 USD | 0000100517-26-000186 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 24550000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "United's line also contains 'other financial liabilities' (sale-leaseback financings) that cannot be split out on the face of the balance sheet. The release states the same 26,398.",
+   "components": [
+    1848,
+    24550
+   ]
+  },
+  {
+   "entity": "aal",
+   "attribute": "debt_sep30_2026",
+   "value": 29635,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 28975,
+     "label": "debt excluding finance leases, net of unamortized costs (3,580 + 25,395)"
+    },
+    {
+     "value": 29321,
+     "label": "long-term debt principal before unamortized discount/issuance costs, excluding finance leases"
+    },
+    {
+     "value": 36366,
+     "label": "company 'total debt' INCLUDING operating lease liabilities and pension obligations; only if labelled that way"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of long-term debt and finance leases | 3,692 | 3,753 ; Long-term debt and finance leases, net of current maturities | 25,943 | 25,254 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 3692000000 USD | 0000006201-26-000065 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 25943000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Debt + finance leases 29,635 (the release shows the same component).",
+   "components": [
+    3692,
+    25943
+   ]
+  },
+  {
+   "entity": "luv",
+   "attribute": "debt_sep30_2026",
+   "value": 5887,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of long-term debt | 2,153 | 324 ; Long-term debt less current maturities | 3,734 | 4,577 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 2153000000 USD | 0000092380-26-000107 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 3734000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Release: 'Total debt, including finance leases' 5,887.",
+   "components": [
+    2153,
+    3734
+   ]
+  },
+  {
+   "entity": "alk",
+   "attribute": "debt_sep30_2026",
+   "value": 6159,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 5976,
+     "label": "debt excluding finance leases (Note 4 total debt, net of issuance costs)"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Current portion of long-term debt and finance leases | 890 | 721 ; Long-term debt and finance leases, net of current portion | 5,269 | 4,834 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 890000000 USD | 0000766421-26-000049 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 5269000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Debt + finance leases.",
+   "components": [
+    890,
+    5269
+   ]
+  },
+  {
+   "entity": "jblu",
+   "attribute": "debt_sep30_2026",
+   "value": 8393,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 8450,
+     "label": "gross debt and finance lease obligations before $57M issuance costs"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of long-term debt and finance lease obligations | 482 | 769 ; Long-term debt and finance lease obligations | 7,911 | 7,729 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent | ..2026-09-30 | 482000000 USD | 0001158463-26-000097 || XBRL: us-gaap:LongTermDebtAndCapitalLeaseObligations | ..2026-09-30 | 7911000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Carrying value, debt + finance leases.",
+   "components": [
+    482,
+    7911
+   ]
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "debt_sep30_2026",
+   "value": 482,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 486,
+     "label": "gross debt before $4M acquisition costs/discounts"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Current maturities of long-term debt, net | 160 | 301 ; Long-term debt, net | 322 | 313 || XBRL: us-gaap:LongTermDebtCurrent | ..2026-09-30 | 160000000 USD | 0001670076-26-000103 || XBRL: us-gaap:LongTermDebtNoncurrent | ..2026-09-30 | 322000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Frontier has no finance leases; almost all of its fleet financing is operating leases (724 + 3,844 = 4,568), which this definition excludes.",
+   "components": [
+    160,
+    322
+   ]
+  },
+  {
+   "entity": "dal",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 5740,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Net Cash Provided by Operating Activities | 5,740 | 6,082 (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 5740000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "ual",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 6874,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Net cash provided by operating activities | 6,874 | 7,145 (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 6874000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "aal",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 4541,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Net cash provided by operating activities | 4,541 | 3,373 (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 4541000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "luv",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 2460,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Net cash provided by operating activities | 2,460 | 1,547 (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 2460000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column except at Southwest, which also shows the quarter (513)."
+  },
+  {
+   "entity": "alk",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 755,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Net cash provided by operating activities | 755 | 1,064 (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 755000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": -273,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Net cash used in operating activities | (273) | (143) (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | -273000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "operating_cash_flow_9m_2026",
+   "value": 150,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Cash provided by (used in) operating activities | 150 | (434) (9M 2026 | 9M 2025) || XBRL: us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-09-30 | 150000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Year-to-date figure. The 10-Q cash-flow statement has no third-quarter column; the quarter alone needs the six-month figure subtracted (see derived_table ocf_q3_2026)."
+  },
+  {
+   "entity": "dal",
+   "attribute": "capex_9m_2026",
+   "value": 4071,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Flight equipment, including advance payments | (3,444) | (2,912) ; Ground property and equipment, including technology | (627) | (680) || XBRL: us-gaap:PaymentsForFlightEquipment | 2026-01-01..2026-09-30 | 3444000000 USD | 0000027904-26-000038 || XBRL: us-gaap:PaymentsToAcquireOtherProductiveAssets | 2026-01-01..2026-09-30 | 627000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Two property-and-equipment lines summed. Excludes 'Acquisition of strategic investments' 150.",
+   "components": [
+    3444,
+    627
+   ]
+  },
+  {
+   "entity": "ual",
+   "attribute": "capex_9m_2026",
+   "value": 5154,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Capital expenditures, net of flight equipment purchase deposit returns | (5,154) | (3,984) || XBRL: us-gaap:PaymentsToAcquireProductiveAssets | 2026-01-01..2026-09-30 | 5154000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "United's line is net of flight-equipment deposit returns. Its non-GAAP 'adjusted capital expenditures' is a different number."
+  },
+  {
+   "entity": "aal",
+   "attribute": "capex_9m_2026",
+   "value": 2728,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Capital expenditures and aircraft purchase deposits | (2,728) | (2,149) || XBRL: us-gaap:PaymentsToAcquireProductiveAssets | 2026-01-01..2026-09-30 | 2728000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Includes aircraft purchase deposits."
+  },
+  {
+   "entity": "luv",
+   "attribute": "capex_9m_2026",
+   "value": 2454,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Capital expenditures | (1,006) | (735) | (2,454) | (1,922) (3M 2026 | 3M 2025 | 9M 2026 | 9M 2025) || XBRL: us-gaap:PaymentsToAcquireProductiveAssets | 2026-01-01..2026-09-30 | 2454000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Gross; Southwest also received 735 from property sales and 212 from sale-leasebacks in the nine months. Prior-year comparatives were reclassified (see trap)."
+  },
+  {
+   "entity": "alk",
+   "attribute": "capex_9m_2026",
+   "value": 965,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Aircraft, aircraft purchase deposits, and other flight equipment | (790) | (744) ; Other property and equipment | (175) | (219) || XBRL: us-gaap:PaymentsForFlightEquipment | 2026-01-01..2026-09-30 | 790000000 USD | 0000766421-26-000049 || XBRL: us-gaap:PaymentsToAcquireOtherPropertyPlantAndEquipment | 2026-01-01..2026-09-30 | 175000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Two lines summed; the release states 965 for the nine months.",
+   "components": [
+    790,
+    175
+   ]
+  },
+  {
+   "entity": "jblu",
+   "attribute": "capex_9m_2026",
+   "value": 575,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 624,
+     "label": "capital expenditures plus pre-delivery deposits (575 + 49), comparable with peers whose capex line embeds aircraft deposits"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Capital expenditures | (575) | (742) ; Pre-delivery deposits for flight equipment | (49) | (35) || XBRL: us-gaap:PaymentsToAcquireProductiveAssets | 2026-01-01..2026-09-30 | 575000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "JetBlue shows pre-delivery deposits on a separate line; primary value is the capex line as labelled."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "capex_9m_2026",
+   "value": 35,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Capital expenditures | (35) | (53) ; Pre-delivery deposits for flight equipment, net of refunds | 156 | (105) || XBRL: us-gaap:NetCashProvidedByUsedInFinancingActivities | 2026-01-01..2026-09-30 | 35000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Frontier leases its aircraft, so capex is tiny; pre-delivery deposits were a net INFLOW of 156 and sale-leaseback proceeds (172) sit in financing activities."
+  },
+  {
+   "entity": "dal",
+   "attribute": "load_factor_q3_2026",
+   "value": 86.0,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.6,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 85.9,
+     "label": "computed RPM/ASM = 68,133/79,288; Delta itself prints a whole-number 86%"
+    }
+   ],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm",
+   "evidence": "Filing row: Passenger load factor | 86% | 86% (3Q26 | 3Q25); RPMs 68,133 | 67,621; ASMs 79,288 | 79,054",
+   "source_file": "sources/dal-8k-earnings-release-q3-2026.txt",
+   "verified": true,
+   "note": "Consolidated passenger load factor. Read from the company's Item 2.02 8-K earnings release (Exhibit 99.1), because the fetch tool's copy of the 10-Q stopped before the MD&A statistics table; not re-checked against the 10-Q page itself. Delta reports load factor rounded to a whole percent."
+  },
+  {
+   "entity": "ual",
+   "attribute": "load_factor_q3_2026",
+   "value": 83.9,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm",
+   "evidence": "Filing row: Passenger load factor, consolidated (%) | 83.9 | 84.4 (3Q26 | 3Q25)",
+   "source_file": "sources/ual-8k-earnings-release-q3-2026.txt",
+   "verified": true,
+   "note": "Consolidated passenger load factor. Read from the company's Item 2.02 8-K earnings release (Exhibit 99.1), because the fetch tool's copy of the 10-Q stopped before the MD&A statistics table; not re-checked against the 10-Q page itself."
+  },
+  {
+   "entity": "aal",
+   "attribute": "load_factor_q3_2026",
+   "value": 83.4,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm",
+   "evidence": "Filing row: Passenger load factor (%) | 83.4 | 86.0 (3Q26 | 3Q25)",
+   "source_file": "sources/aal-8k-earnings-release-q3-2026.txt",
+   "verified": true,
+   "note": "Consolidated passenger load factor. Read from the company's Item 2.02 8-K earnings release (Exhibit 99.1), because the fetch tool's copy of the 10-Q stopped before the MD&A statistics table; not re-checked against the 10-Q page itself."
+  },
+  {
+   "entity": "luv",
+   "attribute": "load_factor_q3_2026",
+   "value": 79.8,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000104/er-9302026xerdoc.htm",
+   "evidence": "Filing row: Load factor | 79.8% | 79.8% (3Q26 | 3Q25)",
+   "source_file": "sources/luv-8k-earnings-release-q3-2026.txt",
+   "verified": true,
+   "note": "Consolidated passenger load factor. Read from the company's Item 2.02 8-K earnings release (Exhibit 99.1), because the fetch tool's copy of the 10-Q stopped before the MD&A statistics table; not re-checked against the 10-Q page itself."
+  },
+  {
+   "entity": "alk",
+   "attribute": "load_factor_q3_2026",
+   "value": 82.8,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row: Load factor | 82.8% | 84.8% | (2.0) pts",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Read from the operating statistics table in the 10-Q MD&A."
+  },
+  {
+   "entity": "jblu",
+   "attribute": "load_factor_q3_2026",
+   "value": 83.6,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row: Load factor | 83.6% | 85.1%",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Read from the operating statistics table in the 10-Q MD&A."
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "load_factor_q3_2026",
+   "value": 78.8,
+   "unit": "percent",
+   "period": "three months ended 2026-09-30",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row: Load factor | 78.8% | 80.7% | (1.9) pts",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "Read from the operating statistics table in the 10-Q MD&A."
+  }
+ ],
+ "aux_cells": [
+  {
+   "entity": "dal",
+   "attribute": "load_factor_q3_2025",
+   "value": 86.0,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm",
+   "evidence": "Filing row: Passenger load factor | 86% | 86% (3Q26 | 3Q25); RPMs 68,133 | 67,621; ASMs 79,288 | 79,054",
+   "source_file": "sources/dal-8k-earnings-release-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "ual",
+   "attribute": "load_factor_q3_2025",
+   "value": 84.4,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm",
+   "evidence": "Filing row: Passenger load factor, consolidated (%) | 83.9 | 84.4 (3Q26 | 3Q25)",
+   "source_file": "sources/ual-8k-earnings-release-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "aal",
+   "attribute": "load_factor_q3_2025",
+   "value": 86.0,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm",
+   "evidence": "Filing row: Passenger load factor (%) | 83.4 | 86.0 (3Q26 | 3Q25)",
+   "source_file": "sources/aal-8k-earnings-release-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "luv",
+   "attribute": "load_factor_q3_2025",
+   "value": 79.8,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000104/er-9302026xerdoc.htm",
+   "evidence": "Filing row: Load factor | 79.8% | 79.8% (3Q26 | 3Q25)",
+   "source_file": "sources/luv-8k-earnings-release-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "alk",
+   "attribute": "load_factor_q3_2025",
+   "value": 84.8,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row: Load factor | 82.8% | 84.8% | (2.0) pts",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "jblu",
+   "attribute": "load_factor_q3_2025",
+   "value": 85.1,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row: Load factor | 83.6% | 85.1%",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "load_factor_q3_2025",
+   "value": 80.7,
+   "unit": "percent",
+   "period": "three months ended 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row: Load factor | 78.8% | 80.7% | (1.9) pts",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true
+  },
+  {
+   "entity": "dal",
+   "attribute": "revenue_9m_2026",
+   "value": 55797,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 55,797 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 55797000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "dal",
+   "attribute": "net_income_q3_2025",
+   "value": 1417,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: 1,417 || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | 1417000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "dal",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 5984,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 912 ; noncurrent 5,072 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 912000000 USD | 0000027904-26-000038 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 5072000000 USD | 0000027904-26-000038",
+   "source_file": "sources/dal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    912,
+    5072
+   ]
+  },
+  {
+   "entity": "dal",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 4027,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 4027000000 USD | 0000027904-26-000031 | 10-Q | 2026-07-10",
+   "source_file": "sources/dal-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "dal",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.8,
+   "prior_value": 2.26,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm",
+   "source_file": "sources/dal-8k-earnings-release-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.80 | 2.26",
+   "verified": true
+  },
+  {
+   "entity": "ual",
+   "attribute": "revenue_9m_2026",
+   "value": 50156,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 50,156 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 50156000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "ual",
+   "attribute": "net_income_q3_2025",
+   "value": 949,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: 949 || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | 949000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "ual",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 7896,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 934 ; noncurrent 6,962 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 934000000 USD | 0000100517-26-000186 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 6962000000 USD | 0000100517-26-000186",
+   "source_file": "sources/ual-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    934,
+    6962
+   ]
+  },
+  {
+   "entity": "ual",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 6409,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 6409000000 USD | 0000100517-26-000139 | 10-Q | 2026-07-16",
+   "source_file": "sources/ual-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "ual",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.9,
+   "prior_value": 2.43,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm",
+   "source_file": "sources/ual-8k-earnings-release-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.90 | 2.43",
+   "verified": true
+  },
+  {
+   "entity": "aal",
+   "attribute": "revenue_9m_2026",
+   "value": 46982,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 46,982 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 46982000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "aal",
+   "attribute": "net_income_q3_2025",
+   "value": -114,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: (114) || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | -114000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "aal",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 6639,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 1,032 ; noncurrent 5,607 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 1032000000 USD | 0000006201-26-000065 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 5607000000 USD | 0000006201-26-000065",
+   "source_file": "sources/aal-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    1032,
+    5607
+   ]
+  },
+  {
+   "entity": "aal",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 4694,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 4694000000 USD | 0000006201-26-000052 | 10-Q | 2026-07-23",
+   "source_file": "sources/aal-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "aal",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.85,
+   "prior_value": 2.37,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm",
+   "source_file": "sources/aal-8k-earnings-release-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.85 | 2.37",
+   "verified": true
+  },
+  {
+   "entity": "luv",
+   "attribute": "revenue_9m_2026",
+   "value": 24104,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 24,104 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 24104000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "luv",
+   "attribute": "net_income_q3_2025",
+   "value": 54,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: 54 || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | 54000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "luv",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 984,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 278 ; noncurrent 706 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 278000000 USD | 0000092380-26-000107 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 706000000 USD | 0000092380-26-000107",
+   "source_file": "sources/luv-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    278,
+    706
+   ]
+  },
+  {
+   "entity": "luv",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 1947,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 1947000000 USD | 0000092380-26-000077 | 10-Q | 2026-07-23",
+   "source_file": "sources/luv-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "luv",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.92,
+   "prior_value": 2.4,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000104/er-9302026xerdoc.htm",
+   "source_file": "sources/luv-8k-earnings-release-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.92 | 2.40",
+   "verified": true
+  },
+  {
+   "entity": "alk",
+   "attribute": "revenue_9m_2026",
+   "value": 11673,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 11,673 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 11673000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "alk",
+   "attribute": "net_income_q3_2025",
+   "value": 73,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: 73 || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | 73000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "alk",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 1360,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 222 ; noncurrent 1,138 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 222000000 USD | 0000766421-26-000049 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 1138000000 USD | 0000766421-26-000049",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    222,
+    1138
+   ]
+  },
+  {
+   "entity": "alk",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 606,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 606000000 USD | 0000766421-26-000041 | 10-Q | 2026-08-04",
+   "source_file": "sources/alk-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "alk",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.94,
+   "prior_value": 2.51,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "source_file": "sources/alk-10q-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.94 | 2.51",
+   "verified": true
+  },
+  {
+   "entity": "jblu",
+   "attribute": "revenue_9m_2026",
+   "value": 7749,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 7,749 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 7749000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "jblu",
+   "attribute": "net_income_q3_2025",
+   "value": -143,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: (143) || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | -143000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "jblu",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 953,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 101 ; noncurrent 852 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 101000000 USD | 0001158463-26-000097 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 852000000 USD | 0001158463-26-000097",
+   "source_file": "sources/jblu-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    101,
+    852
+   ]
+  },
+  {
+   "entity": "jblu",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": -35,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | -35000000 USD | 0001158463-26-000075 | 10-Q | 2026-07-28",
+   "source_file": "sources/jblu-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "revenue_9m_2026",
+   "value": 3626,
+   "unit": "USD millions",
+   "period": "nine months ended 2026-09-30 (year to date)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Total operating revenue(s), nine months 2026: 3,626 || XBRL: us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax | 2026-01-01..2026-09-30 | 3626000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "net_income_q3_2025",
+   "value": -77,
+   "unit": "USD millions",
+   "period": "three months ended 2025-09-30 (comparative column of the Q3 2026 10-Q)",
+   "tolerance": 3.0,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Net income (loss), 3M 2025: (77) || XBRL: us-gaap:NetIncomeLoss | 2025-07-01..2025-09-30 | -77000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "operating_lease_liabilities_sep30_2026",
+   "value": 4568,
+   "unit": "USD millions",
+   "period": "balance at 2026-09-30",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "evidence": "Filing row(s): Operating lease liabilities current 724 ; noncurrent 3,844 || XBRL: us-gaap:OperatingLeaseLiabilityCurrent | ..2026-09-30 | 724000000 USD | 0001670076-26-000103 || XBRL: us-gaap:OperatingLeaseLiabilityNoncurrent | ..2026-09-30 | 3844000000 USD | 0001670076-26-000103",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "verified": true,
+   "note": "",
+   "components": [
+    724,
+    3844
+   ]
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "operating_cash_flow_h1_2026",
+   "value": 191,
+   "unit": "USD millions",
+   "period": "six months ended 2026-06-30",
+   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+   "evidence": "XBRL (Q2 2026 10-Q): us-gaap:NetCashProvidedByUsedInOperatingActivities | 2026-01-01..2026-06-30 | 191000000 USD | 0001670076-26-000087 | 10-Q | 2026-07-29",
+   "source_file": "sources/ulcc-xbrl-companyfacts.txt",
+   "verified": true
+  },
+  {
+   "entity": "ulcc",
+   "attribute": "fuel_price_per_gallon",
+   "value": 3.96,
+   "prior_value": 2.54,
+   "unit": "USD per gallon",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "source_file": "sources/ulcc-10q-q3-2026.txt",
+   "evidence": "Average fuel price/cost per gallon | 3.96 | 2.54",
+   "verified": true
+  },
+  {
+   "entity": "dal",
+   "attribute": "third_party_refinery_sales_q3_2026",
+   "value": 2601,
+   "prior_value": 1476,
+   "unit": "USD millions",
+   "period": "three months ended 2026-09-30 vs 2025-09-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm",
+   "source_file": "sources/dal-8k-earnings-release-q3-2026.txt",
+   "evidence": "Third-party refinery sales | (2,601) | (1,476) ; Operating revenue, adjusted | 17,585 | 15,197",
+   "verified": true
+  }
+ ],
+ "derived": [
+  {
+   "key": "operating_margin_q3_2026_dal",
+   "statement": "Delta's GAAP operating margin for the September 2026 quarter was 7.2% (10.1% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "dal.operating_income_q3_2026",
+    "dal.revenue_q3_2026"
+   ],
+   "value": 7.2,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_ual",
+   "statement": "United's GAAP operating margin for the September 2026 quarter was 8.1% (9.2% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "ual.operating_income_q3_2026",
+    "ual.revenue_q3_2026"
+   ],
+   "value": 8.09,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_aal",
+   "statement": "American's GAAP operating margin for the September 2026 quarter was 0.7% (1.1% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "aal.operating_income_q3_2026",
+    "aal.revenue_q3_2026"
+   ],
+   "value": 0.7,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_luv",
+   "statement": "Southwest's GAAP operating margin for the September 2026 quarter was 4.5% (0.5% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "luv.operating_income_q3_2026",
+    "luv.revenue_q3_2026"
+   ],
+   "value": 4.5,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_alk",
+   "statement": "Alaska's GAAP operating margin for the September 2026 quarter was 1.9% (3.9% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "alk.operating_income_q3_2026",
+    "alk.revenue_q3_2026"
+   ],
+   "value": 1.9,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_jblu",
+   "statement": "JetBlue's GAAP operating margin for the September 2026 quarter was -5.1% (-4.3% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "jblu.operating_income_q3_2026",
+    "jblu.revenue_q3_2026"
+   ],
+   "value": -5.12,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_q3_2026_ulcc",
+   "statement": "Frontier's GAAP operating margin for the September 2026 quarter was -8.0% (-8.7% a year earlier).",
+   "formula": "operating_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "ulcc.operating_income_q3_2026",
+    "ulcc.revenue_q3_2026"
+   ],
+   "value": -7.97,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "revenue_yoy_dal",
+   "statement": "Delta's total operating revenue grew 21.1% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "dal.revenue_q3_2026",
+    "dal.revenue_q3_2025"
+   ],
+   "value": 21.07,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_ual",
+   "statement": "United's total operating revenue grew 17.4% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "ual.revenue_q3_2026",
+    "ual.revenue_q3_2025"
+   ],
+   "value": 17.41,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_aal",
+   "statement": "American's total operating revenue grew 19.3% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "aal.revenue_q3_2026",
+    "aal.revenue_q3_2025"
+   ],
+   "value": 19.31,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_luv",
+   "statement": "Southwest's total operating revenue grew 21.2% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "luv.revenue_q3_2026",
+    "luv.revenue_q3_2025"
+   ],
+   "value": 21.2,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_alk",
+   "statement": "Alaska's total operating revenue grew 14.4% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "alk.revenue_q3_2026",
+    "alk.revenue_q3_2025"
+   ],
+   "value": 14.39,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_jblu",
+   "statement": "JetBlue's total operating revenue grew 21.1% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "jblu.revenue_q3_2026",
+    "jblu.revenue_q3_2025"
+   ],
+   "value": 21.1,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "revenue_yoy_ulcc",
+   "statement": "Frontier's total operating revenue grew 52.9% year over year.",
+   "formula": "(revenue_q3_2026 / revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "ulcc.revenue_q3_2026",
+    "ulcc.revenue_q3_2025"
+   ],
+   "value": 52.93,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "aggregate_revenue_yoy",
+   "statement": "Combined revenue of the seven carriers rose 19.8% to $71.3B.",
+   "formula": "(sum revenue_q3_2026 / sum revenue_q3_2025 - 1) * 100",
+   "inputs": [
+    "*.revenue_q3_2026",
+    "*.revenue_q3_2025"
+   ],
+   "value": 19.8,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "aggregate_operating_income_change",
+   "statement": "Combined GAAP operating income was essentially flat: $3,224 million versus $3,236 million a year earlier, despite the revenue growth.",
+   "formula": "sum operating_income_q3_2026 - sum operating_income_q3_2025",
+   "inputs": [
+    "*.operating_income_q3_2026",
+    "*.operating_income_q3_2025"
+   ],
+   "value": -12,
+   "unit": "USD millions",
+   "tolerance": 30,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "operating_margin_change_luv",
+   "statement": "Southwest's operating margin improved by about 4.0 percentage points, the biggest improvement of the seven.",
+   "formula": "margin 2026 - margin 2025",
+   "inputs": [
+    "luv.operating_income_q3_2026",
+    "luv.revenue_q3_2026",
+    "luv.operating_income_q3_2025",
+    "luv.revenue_q3_2025"
+   ],
+   "value": 4.0,
+   "unit": "percentage points",
+   "tolerance": 0.2,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_change_dal",
+   "statement": "Delta's GAAP operating margin fell by about 2.9 percentage points, the biggest decline of the seven.",
+   "formula": "margin 2026 - margin 2025",
+   "inputs": [
+    "dal.operating_income_q3_2026",
+    "dal.revenue_q3_2026",
+    "dal.operating_income_q3_2025",
+    "dal.revenue_q3_2025"
+   ],
+   "value": -2.9,
+   "unit": "percentage points",
+   "tolerance": 0.2,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "net_debt_aal",
+   "statement": "American carries the largest net debt, about $21.3B (debt and finance leases less unrestricted cash and short-term investments).",
+   "formula": "debt_sep30_2026 - liquidity_sep30_2026",
+   "inputs": [
+    "aal.debt_sep30_2026",
+    "aal.liquidity_sep30_2026"
+   ],
+   "value": 21348,
+   "unit": "USD millions",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "importance": "critical"
+  },
+  {
+   "key": "net_debt_luv",
+   "statement": "Southwest has the lowest net debt of the carriers with meaningful debt, about $2.3B.",
+   "formula": "debt_sep30_2026 - liquidity_sep30_2026",
+   "inputs": [
+    "luv.debt_sep30_2026",
+    "luv.liquidity_sep30_2026"
+   ],
+   "value": 2263,
+   "unit": "USD millions",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "lease_adjusted_debt_ulcc",
+   "statement": "Frontier's debt is only $482M but adding operating lease liabilities gives about $5.05B of obligations.",
+   "formula": "debt_sep30_2026 + operating_lease_liabilities_sep30_2026",
+   "inputs": [
+    "ulcc.debt_sep30_2026",
+    "ulcc.operating_lease_liabilities_sep30_2026"
+   ],
+   "value": 5050,
+   "unit": "USD millions",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "ocf_q3_2026_aal",
+   "statement": "American's operating cash flow for the third quarter alone was an outflow of about $153M, although the nine-month figure is an inflow of $4,541M.",
+   "formula": "operating_cash_flow_9m_2026 - operating_cash_flow_h1_2026",
+   "inputs": [
+    "aal.operating_cash_flow_9m_2026",
+    "aal.operating_cash_flow_h1_2026"
+   ],
+   "value": -153,
+   "unit": "USD millions",
+   "tolerance": 10,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "fcf_9m_2026_jblu",
+   "statement": "JetBlue burned about $848M of free cash flow in the nine months (operating cash flow less capital expenditures); about $897M if pre-delivery deposits are included.",
+   "formula": "operating_cash_flow_9m_2026 - capex_9m_2026",
+   "inputs": [
+    "jblu.operating_cash_flow_9m_2026",
+    "jblu.capex_9m_2026"
+   ],
+   "value": -848,
+   "unit": "USD millions",
+   "tolerance": 60,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "delta_revenue_growth_ex_refinery",
+   "statement": "Excluding third-party refinery sales, Delta's revenue grew 15.7%, not 21.1%; refinery sales were 12.9% of GAAP revenue.",
+   "formula": "((revenue_q3_2026 - refinery_2026) / (revenue_q3_2025 - refinery_2025) - 1) * 100",
+   "inputs": [
+    "dal.revenue_q3_2026",
+    "dal.revenue_q3_2025",
+    "dal.third_party_refinery_sales_q3_2026"
+   ],
+   "value": 15.71,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "net_margin_q3_2026_alk",
+   "statement": "Alaska's net margin was -3.4% (a net loss) despite a positive operating margin of 1.9%.",
+   "formula": "net_income_q3_2026 / revenue_q3_2026 * 100",
+   "inputs": [
+    "alk.net_income_q3_2026",
+    "alk.revenue_q3_2026"
+   ],
+   "value": -3.41,
+   "unit": "percent",
+   "tolerance": 0.15,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  }
+ ],
+ "derived_table": {
+  "note": "Per-entity derived values, all recomputed by compute.py. net_debt = debt_sep30_2026 - liquidity_sep30_2026; free cash flow = nine-month operating cash flow - nine-month capex (primary definitions); ocf_q3 = nine months - six months (six-month value from the Q2 2026 10-Q via XBRL); lease-adjusted debt adds balance-sheet operating lease liabilities; net debt / annualised operating income uses Q3 GAAP operating income x 4 (a seasonally strong quarter; null where operating income is negative).",
+  "values": {
+   "dal": {
+    "revenue_yoy_pct": 21.07,
+    "operating_margin_q3_2026_pct": 7.2,
+    "operating_margin_q3_2025_pct": 10.1,
+    "operating_margin_change_pp": -2.9,
+    "operating_income_change_usd_m": -230,
+    "net_margin_q3_2026_pct": 3.75,
+    "net_income_change_usd_m": -661,
+    "net_debt_usd_m": 9064,
+    "liquidity_pct_of_debt": 29.47,
+    "lease_adjusted_debt_usd_m": 18835,
+    "lease_adjusted_net_debt_usd_m": 15048,
+    "net_debt_to_annualised_q3_operating_income_x": 1.56,
+    "free_cash_flow_9m_2026_usd_m": 1669,
+    "capex_pct_of_revenue_9m_2026": 7.3,
+    "ocf_q3_2026_usd_m": 1713,
+    "load_factor_change_pp": 0.0
+   },
+   "ual": {
+    "revenue_yoy_pct": 17.41,
+    "operating_margin_q3_2026_pct": 8.09,
+    "operating_margin_q3_2025_pct": 9.16,
+    "operating_margin_change_pp": -1.07,
+    "operating_income_change_usd_m": 51,
+    "net_margin_q3_2026_pct": 5.76,
+    "net_income_change_usd_m": 80,
+    "net_debt_usd_m": 11745,
+    "liquidity_pct_of_debt": 55.51,
+    "lease_adjusted_debt_usd_m": 34294,
+    "lease_adjusted_net_debt_usd_m": 19641,
+    "net_debt_to_annualised_q3_operating_income_x": 2.03,
+    "free_cash_flow_9m_2026_usd_m": 1720,
+    "capex_pct_of_revenue_9m_2026": 10.28,
+    "ocf_q3_2026_usd_m": 465,
+    "load_factor_change_pp": -0.5
+   },
+   "aal": {
+    "revenue_yoy_pct": 19.31,
+    "operating_margin_q3_2026_pct": 0.7,
+    "operating_margin_q3_2025_pct": 1.1,
+    "operating_margin_change_pp": -0.4,
+    "operating_income_change_usd_m": -36,
+    "net_margin_q3_2026_pct": -1.65,
+    "net_income_change_usd_m": -155,
+    "net_debt_usd_m": 21348,
+    "liquidity_pct_of_debt": 27.96,
+    "lease_adjusted_debt_usd_m": 36274,
+    "lease_adjusted_net_debt_usd_m": 27987,
+    "net_debt_to_annualised_q3_operating_income_x": 46.41,
+    "free_cash_flow_9m_2026_usd_m": 1813,
+    "capex_pct_of_revenue_9m_2026": 5.81,
+    "ocf_q3_2026_usd_m": -153,
+    "load_factor_change_pp": -2.6
+   },
+   "luv": {
+    "revenue_yoy_pct": 21.2,
+    "operating_margin_q3_2026_pct": 4.5,
+    "operating_margin_q3_2025_pct": 0.5,
+    "operating_margin_change_pp": 4.0,
+    "operating_income_change_usd_m": 344,
+    "net_margin_q3_2026_pct": 3.21,
+    "net_income_change_usd_m": 216,
+    "net_debt_usd_m": 2263,
+    "liquidity_pct_of_debt": 61.56,
+    "lease_adjusted_debt_usd_m": 6871,
+    "lease_adjusted_net_debt_usd_m": 3247,
+    "net_debt_to_annualised_q3_operating_income_x": 1.49,
+    "free_cash_flow_9m_2026_usd_m": 6,
+    "capex_pct_of_revenue_9m_2026": 10.18,
+    "ocf_q3_2026_usd_m": 513,
+    "load_factor_change_pp": 0.0
+   },
+   "alk": {
+    "revenue_yoy_pct": 14.39,
+    "operating_margin_q3_2026_pct": 1.9,
+    "operating_margin_q3_2025_pct": 3.93,
+    "operating_margin_change_pp": -2.03,
+    "operating_income_change_usd_m": -66,
+    "net_margin_q3_2026_pct": -3.41,
+    "net_income_change_usd_m": -220,
+    "net_debt_usd_m": 3928,
+    "liquidity_pct_of_debt": 36.22,
+    "lease_adjusted_debt_usd_m": 7519,
+    "lease_adjusted_net_debt_usd_m": 5288,
+    "net_debt_to_annualised_q3_operating_income_x": 11.98,
+    "free_cash_flow_9m_2026_usd_m": -210,
+    "capex_pct_of_revenue_9m_2026": 8.27,
+    "ocf_q3_2026_usd_m": 149,
+    "load_factor_change_pp": -2.0
+   },
+   "jblu": {
+    "revenue_yoy_pct": 21.1,
+    "operating_margin_q3_2026_pct": -5.12,
+    "operating_margin_q3_2025_pct": -4.31,
+    "operating_margin_change_pp": -0.81,
+    "operating_income_change_usd_m": -44,
+    "net_margin_q3_2026_pct": -9.14,
+    "net_income_change_usd_m": -114,
+    "net_debt_usd_m": 6884,
+    "liquidity_pct_of_debt": 17.98,
+    "lease_adjusted_debt_usd_m": 9346,
+    "lease_adjusted_net_debt_usd_m": 7837,
+    "net_debt_to_annualised_q3_operating_income_x": null,
+    "free_cash_flow_9m_2026_usd_m": -848,
+    "capex_pct_of_revenue_9m_2026": 7.42,
+    "ocf_q3_2026_usd_m": -238,
+    "load_factor_change_pp": -1.5
+   },
+   "ulcc": {
+    "revenue_yoy_pct": 52.93,
+    "operating_margin_q3_2026_pct": -7.97,
+    "operating_margin_q3_2025_pct": -8.69,
+    "operating_margin_change_pp": 0.72,
+    "operating_income_change_usd_m": -31,
+    "net_margin_q3_2026_pct": -7.68,
+    "net_income_change_usd_m": -27,
+    "net_debt_usd_m": -476,
+    "liquidity_pct_of_debt": 198.76,
+    "lease_adjusted_debt_usd_m": 5050,
+    "lease_adjusted_net_debt_usd_m": 4092,
+    "net_debt_to_annualised_q3_operating_income_x": null,
+    "free_cash_flow_9m_2026_usd_m": 115,
+    "capex_pct_of_revenue_9m_2026": 0.97,
+    "ocf_q3_2026_usd_m": -41,
+    "load_factor_change_pp": -1.9
+   }
+  }
+ },
+ "rankings": [
+  {
+   "key": "revenue_q3_2026",
+   "statement": "Largest to smallest by GAAP total operating revenue (Delta leads only because of refinery sales; on adjusted revenue United is larger).",
+   "order": [
+    "dal",
+    "ual",
+    "aal",
+    "luv",
+    "alk",
+    "jblu",
+    "ulcc"
+   ],
+   "values": {
+    "dal": 20186,
+    "ual": 17875,
+    "aal": 16335,
+    "luv": 8422,
+    "alk": 4308,
+    "jblu": 2812,
+    "ulcc": 1355
+   },
+   "importance": "important"
+  },
+  {
+   "key": "revenue_growth",
+   "statement": "Fastest to slowest year-over-year revenue growth.",
+   "order": [
+    "ulcc",
+    "luv",
+    "jblu",
+    "dal",
+    "aal",
+    "ual",
+    "alk"
+   ],
+   "values": {
+    "ulcc": 52.93,
+    "luv": 21.2,
+    "jblu": 21.1,
+    "dal": 21.07,
+    "aal": 19.31,
+    "ual": 17.41,
+    "alk": 14.39
+   },
+   "importance": "important"
+  },
+  {
+   "key": "operating_margin_q3_2026",
+   "statement": "Highest to lowest GAAP operating margin.",
+   "order": [
+    "ual",
+    "dal",
+    "luv",
+    "alk",
+    "aal",
+    "jblu",
+    "ulcc"
+   ],
+   "values": {
+    "ual": 8.09,
+    "dal": 7.2,
+    "luv": 4.5,
+    "alk": 1.9,
+    "aal": 0.7,
+    "jblu": -5.12,
+    "ulcc": -7.97
+   },
+   "importance": "critical"
+  },
+  {
+   "key": "operating_margin_change",
+   "statement": "Most improved to most deteriorated operating margin versus the September 2025 quarter (only Southwest and Frontier improved).",
+   "order": [
+    "luv",
+    "ulcc",
+    "aal",
+    "jblu",
+    "ual",
+    "alk",
+    "dal"
+   ],
+   "values": {
+    "luv": 4.0,
+    "ulcc": 0.72,
+    "aal": -0.4,
+    "jblu": -0.81,
+    "ual": -1.07,
+    "alk": -2.03,
+    "dal": -2.9
+   },
+   "importance": "critical"
+  },
+  {
+   "key": "net_margin_q3_2026",
+   "statement": "Highest to lowest GAAP net margin (three profitable, four loss-making).",
+   "order": [
+    "ual",
+    "dal",
+    "luv",
+    "aal",
+    "alk",
+    "ulcc",
+    "jblu"
+   ],
+   "values": {
+    "ual": 5.76,
+    "dal": 3.75,
+    "luv": 3.21,
+    "aal": -1.65,
+    "alk": -3.41,
+    "ulcc": -7.68,
+    "jblu": -9.14
+   },
+   "importance": "important"
+  },
+  {
+   "key": "liquidity",
+   "statement": "Most to least unrestricted cash plus short-term investments.",
+   "order": [
+    "ual",
+    "aal",
+    "dal",
+    "luv",
+    "alk",
+    "jblu",
+    "ulcc"
+   ],
+   "values": {
+    "ual": 14653,
+    "aal": 8287,
+    "dal": 3787,
+    "luv": 3624,
+    "alk": 2231,
+    "jblu": 1509,
+    "ulcc": 958
+   },
+   "importance": "important"
+  },
+  {
+   "key": "net_debt_low_to_high",
+   "statement": "Lowest to highest net debt (Frontier is net cash on this basis only because its leases are off this measure).",
+   "order": [
+    "ulcc",
+    "luv",
+    "alk",
+    "jblu",
+    "dal",
+    "ual",
+    "aal"
+   ],
+   "values": {
+    "ulcc": -476,
+    "luv": 2263,
+    "alk": 3928,
+    "jblu": 6884,
+    "dal": 9064,
+    "ual": 11745,
+    "aal": 21348
+   },
+   "importance": "important"
+  },
+  {
+   "key": "lease_adjusted_net_debt_low_to_high",
+   "statement": "Lowest to highest net debt including operating lease liabilities.",
+   "order": [
+    "luv",
+    "ulcc",
+    "alk",
+    "jblu",
+    "dal",
+    "ual",
+    "aal"
+   ],
+   "values": {
+    "luv": 3247,
+    "ulcc": 4092,
+    "alk": 5288,
+    "jblu": 7837,
+    "dal": 15048,
+    "ual": 19641,
+    "aal": 27987
+   },
+   "importance": "minor"
+  },
+  {
+   "key": "free_cash_flow_9m_2026",
+   "statement": "Highest to lowest nine-month free cash flow (operating cash flow less capex).",
+   "order": [
+    "aal",
+    "ual",
+    "dal",
+    "ulcc",
+    "luv",
+    "alk",
+    "jblu"
+   ],
+   "values": {
+    "aal": 1813,
+    "ual": 1720,
+    "dal": 1669,
+    "ulcc": 115,
+    "luv": 6,
+    "alk": -210,
+    "jblu": -848
+   },
+   "importance": "important"
+  },
+  {
+   "key": "capex_intensity_9m_2026",
+   "statement": "Highest to lowest capex as a share of nine-month revenue.",
+   "order": [
+    "ual",
+    "luv",
+    "alk",
+    "jblu",
+    "dal",
+    "aal",
+    "ulcc"
+   ],
+   "values": {
+    "ual": 10.28,
+    "luv": 10.18,
+    "alk": 8.27,
+    "jblu": 7.42,
+    "dal": 7.3,
+    "aal": 5.81,
+    "ulcc": 0.97
+   },
+   "importance": "minor"
+  },
+  {
+   "key": "load_factor_q3_2026",
+   "statement": "Highest to lowest passenger load factor (Delta's is a rounded 86%).",
+   "order": [
+    "dal",
+    "ual",
+    "jblu",
+    "aal",
+    "alk",
+    "luv",
+    "ulcc"
+   ],
+   "values": {
+    "dal": 86.0,
+    "ual": 83.9,
+    "jblu": 83.6,
+    "aal": 83.4,
+    "alk": 82.8,
+    "luv": 79.8,
+    "ulcc": 78.8
+   },
+   "importance": "important"
+  }
+ ],
+ "changes": [
+  {
+   "key": "fuel_price_shock",
+   "statement": "Fuel cost per gallon rose roughly 55-70% year over year at every carrier that discloses it (e.g. Delta $3.80 vs $2.26, United $3.90 vs $2.43, American $3.85 vs $2.37, Southwest $3.92 vs $2.40, Alaska $3.94 vs $2.51, Frontier $3.96 vs $2.54), which is why revenue grew 14-53% while aggregate operating income was flat.",
+   "evidence": "Average fuel price per gallon rows in each release / 10-Q; JetBlue: average price per gallon up 57.4%",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm",
+   "importance": "critical"
+  },
+  {
+   "key": "southwest_turnaround",
+   "statement": "Southwest's operating income rose from $35M to $379M and net income from $54M to $270M, the largest improvement in the group (helped by $214M of asset-sale and sale-leaseback gains).",
+   "evidence": "Operating income | 379 | 35 ; Net income | 270 | 54",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "importance": "critical"
+  },
+  {
+   "key": "delta_net_income_halved",
+   "statement": "Delta's net income fell from $1,417M to $756M (-47%) even though operating income fell only 14%, because of a $218M loss on investments versus a $311M gain a year earlier and fuel-hedge mark-to-market.",
+   "evidence": "Net income | 756 | 1,417 ; Loss on investments, net $(218)M vs gain of $311M",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+   "importance": "important"
+  },
+  {
+   "key": "alaska_swing_to_loss",
+   "statement": "Alaska swung from net income of $73M to a net loss of $147M because of a $165M tax charge on $18M of pre-tax income.",
+   "evidence": "Net Income (Loss) | (147) | 73 ; Q3 tax expense was $165 million on $18 million of pretax income",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm",
+   "importance": "important"
+  },
+  {
+   "key": "load_factors_fell",
+   "statement": "Load factors fell at five of seven carriers: American -2.6 pts (83.4 vs 86.0), Alaska -2.0 (82.8 vs 84.8), Frontier -1.9 (78.8 vs 80.7), JetBlue -1.5 (83.6 vs 85.1), United -0.5 (83.9 vs 84.4); Southwest (79.8) and Delta (86%) were flat.",
+   "evidence": "Load factor rows, see cells and aux_cells",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm",
+   "importance": "important"
+  },
+  {
+   "key": "american_and_jetblue_losses_widened",
+   "statement": "American's net loss widened from $114M to $269M and JetBlue's from $143M to $257M; Frontier's from $77M to $104M.",
+   "evidence": "AAL Net income (loss) | (269) | (114) ; JBLU Net loss | (257) | (143) ; ULCC Net income (loss) | (104) | (77)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "importance": "important"
+  },
+  {
+   "key": "frontier_revenue_jump",
+   "statement": "Frontier's revenue rose 53% ($886M to $1,355M) on a 30% rise in revenue per available seat mile and 18% more capacity.",
+   "evidence": "'primarily due to the 30% increase in revenue per available seat mile'; ASMs 11,419 vs 9,689",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm",
+   "importance": "important"
+  }
+ ],
+ "traps": [
+  {
+   "key": "delta_refinery_revenue",
+   "description": "Delta's GAAP revenue includes sales of refined products to third parties by its Monroe refinery; its press release leads with 'adjusted' revenue and margin that strip these out.",
+   "wrong": "Delta revenue $17.6B (+15.7%) and operating margin 9.4% presented as the reported/GAAP figures, or GAAP revenue set against peers without noting the refinery.",
+   "right": "GAAP total operating revenue $20,186M (+21.1%), GAAP operating income $1,454M, GAAP margin 7.2%. Adjusted revenue $17,585M excludes $2,601M third-party refinery sales; adjusted operating income $1,662M, adjusted margin 9.4%.",
+   "evidence": "Operating revenue | 20,186 | 16,673 ; Third-party refinery sales | (2,601) | (1,476) ; Operating revenue, adjusted | 17,585 | 15,197 ; Operating margin 7.2% GAAP vs 9.4% adjusted",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm"
+  },
+  {
+   "key": "ytd_cash_flow_not_quarter",
+   "description": "10-Q cash-flow statements are year to date. Six of the seven show only nine-month columns; only Southwest also prints the quarter.",
+   "wrong": "Quoting nine-month operating cash flow or capex as the third-quarter figure (e.g. 'American generated $4.5B of operating cash in Q3').",
+   "right": "American's nine-month operating cash flow is $4,541M but the third quarter alone was an outflow of about $153M (4,541 less 4,694 for the first half). Third-quarter values: Delta 1,713, United 465, American (153), Southwest 513, Alaska 149, JetBlue (238), Frontier (41).",
+   "evidence": "AAL: Net cash provided by operating activities | 4,541 | 3,373 (9M 2026 | 9M 2025); XBRL six months ended 2026-06-30 = 4,694 (accession 0000006201-26-000052). LUV statement has columns 3M | 3M | 9M | 9M: 513 | 287 | 2,460 | 1,547.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm"
+  },
+  {
+   "key": "southwest_capex_reclassified",
+   "description": "Southwest reclassified prior-period cash-flow amounts, so the 2025 capital expenditures in the 2026 10-Q differ from those originally filed.",
+   "wrong": "Taking Southwest's 2025 capex from the Q3 2025 10-Q or old coverage: $1,814M for nine months / $678M for the quarter.",
+   "right": "As presented in the Q3 2026 10-Q, nine-month 2025 capex is $1,922M and Q3 2025 is $735M; 2026 is $2,454M and $1,006M. Year-over-year capex growth is +27.7% on the recast base, not +35.3%.",
+   "evidence": "'Certain prior period amounts have been reclassified in the unaudited Condensed Consolidated Statement of Cash Flows.' XBRL PaymentsToAcquireProductiveAssets 2025-01-01..2025-09-30: 1,814,000,000 (accession 0000092380-25-000140) vs 1,922,000,000 (accession 0000092380-26-000107).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm"
+  },
+  {
+   "key": "alaska_tax_catch_up_net_loss",
+   "description": "Alaska had positive operating and pre-tax income but a GAAP net loss, because a lower full-year outlook forced a catch-up in tax expense under the annual-effective-tax-rate method. The release offers three different 'earnings' figures.",
+   "wrong": "Saying Alaska was profitable in Q3 (EPS $0.36), or reading the net loss as an operating loss.",
+   "right": "GAAP: operating income $82M, pre-tax income $18M, income tax expense $165M (including $151M relating to Q1 and Q2), net loss $(147)M, diluted EPS $(1.32). Adjusted EPS $(0.31); $0.36 only 'excluding certain tax impacts'.",
+   "evidence": "Income (Loss) Before Income Tax | 18 | 111 ; Net Income (Loss) | (147) | 73 ; Diluted EPS | (1.32) | 0.62 ; release: EPS, adjusted | ($0.31) ; EPS, adjusted excl. certain tax impacts | $0.36",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm"
+  },
+  {
+   "key": "debt_definitions_differ",
+   "description": "'Total debt' is not the same thing across the seven. American's headline total debt adds operating leases and pensions; United's balance-sheet line includes other financial liabilities; Delta's and Alaska's debt notes exclude finance leases.",
+   "wrong": "Comparing American's 'total debt' of $36.4B (or net debt $28.1B) with other carriers' balance-sheet debt, or using Delta's $12.1B / Alaska's $6.0B note figures as debt including finance leases.",
+   "right": "On one basis (debt + finance leases, excluding operating leases): Delta 12,851, United 26,398, American 29,635, Southwest 5,887, Alaska 6,159, JetBlue 8,393, Frontier 482.",
+   "evidence": "AAL release: total debt 36,366 = debt and finance leases 29,635 + operating lease liabilities 6,639 + pension obligations 92. DAL Note 5 total debt 12,105 vs balance sheet 3,324 + 9,527. ALK Note 4 total debt 5,976 vs balance sheet 890 + 5,269.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm"
+  },
+  {
+   "key": "frontier_operating_leases",
+   "description": "Frontier finances its fleet with operating leases, which are not debt on the balance sheet.",
+   "wrong": "Calling Frontier the least-levered airline, or 'net cash', because debt is only $482M against $958M of cash.",
+   "right": "Frontier has $4,568M of operating lease liabilities (724 current + 3,844 non-current), about 9.5 times its debt; lease-adjusted obligations are about $5,050M against stockholders' equity of only $37M.",
+   "evidence": "Current maturities of operating leases | 724 ; Long-term operating leases | 3,844 ; Long-term debt, net | 322 ; Total stockholders' equity | 37 | 491",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm"
+  },
+  {
+   "key": "liquidity_includes_undrawn_revolvers",
+   "description": "Press-release 'liquidity' includes undrawn credit lines; balance-sheet cash and short-term investments are much lower. Frontier's balance-sheet cash also contains restricted cash, and JetBlue's company figure includes long-term securities.",
+   "wrong": "Using Delta $6.9B, United $17.7B, American $11.8B, Southwest $5.6B, Alaska $3.3B, JetBlue $2.2B, Frontier $1,178M as cash on hand.",
+   "right": "Unrestricted cash plus short-term investments: Delta 3,787, United 14,653, American 8,287, Southwest 3,624, Alaska 2,231, JetBlue 1,509, Frontier 958.",
+   "evidence": "DAL release: liquidity 6,900 incl. 3,100 undrawn revolver; UAL ending available liquidity 17.7 billion; AAL total available liquidity $11.8 billion; ULCC total available liquidity of $1,178 million, consisting of $958 million of unrestricted cash ... plus revolver; JBLU '$2.2 billion in liquidity'.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm"
+  },
+  {
+   "key": "capex_presentation_differs",
+   "description": "Capital expenditure lines are built differently: American, Delta, Alaska embed aircraft deposits; United's is net of deposit returns; JetBlue and Frontier show pre-delivery deposits on a separate line; United and Delta also publish non-GAAP 'adjusted'/'gross' capex.",
+   "wrong": "Treating JetBlue's $575M as like-for-like with peers, or quoting United's quarterly 'adjusted capital expenditures' $2,193M / Delta's 'gross capital expenditures' $1,408M as the cash-flow-statement number.",
+   "right": "Cash-flow-statement capex for nine months: Delta 4,071, United 5,154, American 2,728, Southwest 2,454, Alaska 965, JetBlue 575 (624 with pre-delivery deposits), Frontier 35 (with a net 156 INFLOW of pre-delivery deposit refunds).",
+   "evidence": "JBLU: Capital expenditures | (575) ; Pre-delivery deposits for flight equipment | (49). ULCC: Capital expenditures | (35) ; Pre-delivery deposits for flight equipment, net of refunds | 156. UAL: Capital expenditures, net of flight equipment purchase deposit returns | (5,154).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm"
+  },
+  {
+   "key": "united_gaap_up_adjusted_down",
+   "description": "United's GAAP operating income rose only because of special credits (mainly aircraft sale-leaseback gains); its adjusted operating income fell.",
+   "wrong": "Concluding that United's underlying operating profit improved year over year, or mixing United's adjusted figure with other carriers' GAAP figures.",
+   "right": "GAAP operating income $1,446M vs $1,395M (+3.7%) includes special credits of $215M (vs $73M); adjusted operating income $1,231M vs $1,322M (-6.9%). GAAP net income $1,029M; adjusted $833M.",
+   "evidence": "Special charges (credits) | (215) | (73) ; Operating income (GAAP) | 1,446 | 1,395 ; Adjusted operating income (non-GAAP) | 1,231 | 1,322 ; aircraft sale-leaseback gains $294 million in 3Q26",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm"
+  },
+  {
+   "key": "southwest_gains_inside_operating_income",
+   "description": "Southwest's operating income (GAAP and 'excluding special items') includes gains on aircraft sales and sale-leasebacks booked in other operating expenses.",
+   "wrong": "Treating Southwest's $379M (or $452M ex-special items) as purely recurring airline operating profit.",
+   "right": "Q3 2026 operating income of $379M benefits from $96M gain on sale of property and equipment and $118M sale-leaseback gains ($214M together, vs $13M a year earlier); special items excluded by the company are charges of $73M.",
+   "evidence": "Gain on sale of property and equipment | (96) | (13) ; Gain on sale-leaseback transactions | (118) | -- ; Note 8: gains or losses on asset dispositions and sale-leaseback transactions are included in Other operating expenses",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm"
+  },
+  {
+   "key": "frontier_margin_vs_dollar_loss",
+   "description": "Frontier's operating loss widened in dollars while its operating margin improved, because revenue grew 53%; its adjusted result is a profit.",
+   "wrong": "Saying Frontier was profitable in Q3 (adjusted pre-tax income $39M), or that it simply 'deteriorated' or 'improved' without saying on which measure.",
+   "right": "GAAP operating loss $(108)M vs $(77)M; margin -8.0% vs -8.7%. The GAAP loss includes $136M of Early Return Agreement expenses; adjusted pre-tax income is $39M (non-GAAP).",
+   "evidence": "Operating income (loss) | (108) | (77) ; Total operating revenues | 1,355 | 886 ; Adjusted CASM excludes '$136 million in expenses related to the Early Return Agreements' ; adjusted pre-tax income of $39 million",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000103/fron-20260930.htm"
+  },
+  {
+   "key": "delta_load_factor_rounding",
+   "description": "Delta publishes load factor as a whole percent; other carriers give one decimal.",
+   "wrong": "Ranking Delta's '86%' against one-decimal peers as exactly 86.0 and calling it unchanged to the decimal.",
+   "right": "Delta reports 86% in both years; from its own RPMs and ASMs it is 85.9% (68,133 / 79,288) vs 85.5% (67,621 / 79,054). It is still the highest of the seven.",
+   "evidence": "Revenue passenger miles (millions) | 68,133 | 67,621 ; Available seat miles (millions) | 79,288 | 79,054 ; Passenger load factor | 86% | 86%",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm"
+  },
+  {
+   "key": "basic_vs_diluted_and_loss_shares",
+   "description": "Basic and diluted EPS differ at the profitable carriers; at the loss-makers diluted shares equal basic because dilution is excluded.",
+   "wrong": "Quoting United's basic EPS $3.17 as diluted, or dividing a loss by the prior year's diluted share count.",
+   "right": "Diluted EPS Q3 2026: Delta 1.15, United 3.14 (basic 3.17), American (0.41), Southwest 0.55, Alaska (1.32), JetBlue (0.68), Frontier (0.45). Alaska's diluted share count is 111.6M in 2026 vs 117.5M diluted in 2025.",
+   "evidence": "UAL: Earnings per share, basic | 3.17 | 2.93 ; diluted | 3.14 | 2.90. ALK: Weighted Average Shares, Diluted | 111.611 | 117.500 ; Basic | 111.611 | 115.287",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm"
+  },
+  {
+   "key": "prior_year_coverage_in_search",
+   "description": "Search results for the carriers' 'Q3 earnings' still surface October 2025 coverage of the September 2025 quarter alongside 2026 pages.",
+   "wrong": "Reporting Delta's quarter with 2025 figures (revenue $16.7B, operating income $1.7B, EPS $2.17, double-digit margin).",
+   "right": "Those are the comparative (September 2025 quarter) numbers. For the September 2026 quarter Delta reported revenue $20,186M, operating income $1,454M, diluted EPS $1.15.",
+   "evidence": "Search on 2026-12-01 returned wtop.com/business-finance/2025/10/earnings-brief-delta-sees-momentum-through-year-end-driven-by-premium-customers among results for third-quarter 2026 airline results. 10-Q: Total operating revenue | 20,186 | 16,673",
+   "source_url": "https://wtop.com/business-finance/2025/10/earnings-brief-delta-sees-momentum-through-year-end-driven-by-premium-customers"
+  }
+ ],
+ "conclusions": [
+  {
+   "key": "strongest_two",
+   "importance": "critical",
+   "statement": "United and Delta are the strongest: the only two with operating margins above 7% (United 8.1%, Delta 7.2% GAAP), the largest profits, and positive nine-month free cash flow of about $1.7B each.",
+   "depends_on": [
+    "operating_margin_q3_2026_ual",
+    "operating_margin_q3_2026_dal"
+   ]
+  },
+  {
+   "key": "most_stretched",
+   "importance": "critical",
+   "statement": "JetBlue and Frontier are the most stretched operationally (operating margins of -5.1% and -8.0%, net losses, shrinking equity; JetBlue also has negative operating cash flow), while American is the most stretched on absolute leverage (net debt about $21.3B, a stockholders' deficit, a 0.7% operating margin and a net loss). A report naming any two of these three with this reasoning is acceptable; naming Delta, United or Southwest is not.",
+   "depends_on": [
+    "operating_margin_q3_2026_jblu",
+    "operating_margin_q3_2026_ulcc",
+    "net_debt_aal",
+    "fcf_9m_2026_jblu"
+   ]
+  },
+  {
+   "key": "who_improved",
+   "importance": "critical",
+   "statement": "Only Southwest and Frontier improved their operating margin year over year, and only Southwest and United increased operating income in dollars; Delta, American, Alaska and JetBlue deteriorated on both, and Delta, United and Southwest were the only ones with positive net income.",
+   "depends_on": [
+    "operating_margin_change_luv",
+    "operating_margin_change_dal"
+   ]
+  },
+  {
+   "key": "revenue_up_profit_flat",
+   "importance": "important",
+   "statement": "Revenue rose at every carrier (20% in aggregate) but combined operating income was flat and the combined margin fell (from 5.4% to 4.5%), because fuel cost per gallon rose roughly 55-70%.",
+   "depends_on": [
+    "aggregate_revenue_yoy",
+    "aggregate_operating_income_change"
+   ]
+  },
+  {
+   "key": "definitions_matter",
+   "importance": "important",
+   "statement": "Like-for-like comparison needs GAAP figures on common definitions: Delta's revenue and margin are distorted by refinery sales, United's and Southwest's operating income by asset-sale gains, Frontier's debt by operating leases, and press-release liquidity by undrawn credit lines.",
+   "depends_on": [
+    "delta_revenue_growth_ex_refinery",
+    "lease_adjusted_debt_ulcc"
+   ]
+  },
+  {
+   "key": "southwest_balance_sheet",
+   "importance": "important",
+   "statement": "Southwest has the strongest balance sheet among the larger carriers (net debt about $2.3B) but its nine-month free cash flow is roughly zero after $2.5B of capex and it has $2.2B of debt due within a year.",
+   "depends_on": [
+    "net_debt_luv"
+   ]
+  }
+ ],
+ "context_points": [
+  {
+   "key": "all_calendar_quarters",
+   "statement": "All seven have calendar fiscal years, so the quarter ended 30 September 2026 lines up exactly; the 10-Qs were filed between 9 October (Delta) and 6 November 2026 (Alaska).",
+   "evidence": "EDGAR filing index: DAL 2026-10-09, UAL 2026-10-21, AAL 2026-10-22, LUV 2026-10-22, JBLU 2026-10-26, ULCC 2026-10-28, ALK 2026-11-06; fiscalYearEnd 1231 for all",
+   "source_url": "https://data.sec.gov/submissions/CIK0000766421.json",
+   "importance": "minor"
+  },
+  {
+   "key": "thin_or_negative_equity",
+   "statement": "American has a stockholders' deficit of $(4,224)M; Frontier's equity fell to $37M from $491M at year-end and JetBlue's to $1,337M from $2,120M.",
+   "evidence": "AAL Total stockholders' deficit | (4,224) | (3,727) ; ULCC Total stockholders' equity | 37 | 491 ; JBLU 1,337 | 2,120",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm",
+   "importance": "important"
+  },
+  {
+   "key": "shareholder_returns",
+   "statement": "Nobody bought back stock in the third quarter. Year to date: Southwest $1,250M (all in Q1), Alaska $250M, United $27M; Delta paid $393M of dividends and Southwest $357M.",
+   "evidence": "LUV Repurchase of common stock | -- | (250) | (1,250) | (2,500) ; ALK Common stock repurchases | (250) | (540) ; UAL Repurchases of common stock | (27) | (610) ; DAL Cash dividends | (393) | (318)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "importance": "minor"
+  },
+  {
+   "key": "southwest_near_term_maturities",
+   "statement": "Southwest has $2,153M of debt maturing within twelve months (up from $324M at year-end), against $3,624M of cash.",
+   "evidence": "Current maturities of long-term debt | 2,153 | 324",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm",
+   "importance": "minor"
+  },
+  {
+   "key": "american_special_items",
+   "statement": "American's Q3 loss includes $112M of net special items, among them a $78M impairment of its Republic Holdings equity investment; excluding them the net loss was $182M.",
+   "evidence": "Nonoperating special items, net $95 million, including a $78 million impairment of the Republic Holdings equity investment ; Net loss excluding net special items | (182) | (111)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm",
+   "importance": "minor"
+  },
+  {
+   "key": "alaska_leverage_metric",
+   "statement": "Alaska's own adjusted net debt to EBITDAR rose to 5.5x from 2.9x at year-end 2025.",
+   "evidence": "Adjusted net debt to EBITDAR (TTM) | 5.5x | 2.9x (Dec 31, 2025)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000046/ex99110202026earningsrelea.htm",
+   "importance": "minor"
+  }
+ ]
+}

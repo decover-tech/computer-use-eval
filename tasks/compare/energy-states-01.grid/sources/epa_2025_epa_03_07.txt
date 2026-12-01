@@ -1,0 +1,26 @@
+https://www.eia.gov/electricity/annual/xls/epa_03_07.xlsx
+2026-12-01
+EIA Electric Power Annual, data for 2025, released 2026-10-21, Table 3.7
+Also contained in https://www.eia.gov/electricity/annual/xls/epa.zip
+File: epa_03_07.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 3.7. Utility Scale Facility Net Generation
+by State, by Sector, 2025 and 2024 (Thousand Megawatthours)
+	All Sectors			Electric Power Sector				Commercial Sector		Industrial Sector
+				Electric Utilities		Independent Power Producers
+	Generation at Utility Scale Facilities			Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities
+Census Division and State	Year 2025	Year 2024	Percentage Change	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024
+Illinois	191821	185013	0.037	4309	4245	185028	178405	421	401	2062	1963
+Ohio	145331	142747	0.018	15454	15750	128880	125959	260	293	737	744
+Georgia	145688	139805	0.042	119704	115578	21744	19369	4	3	4236	4856
+Virginia	106389	102699	0.036	78833	76211	24511	23450	880	828	2165	2210
+Texas	600982	566503	0.061	97842	94889	458688	428890	655	601	43797	42123
+Arizona	116471	116027	0.004	82948	86749	33344	29091	144	153	35	34
+Washington	101670	102398	-0.007	86098	87935	13822	12611	16	17	1735	1835
+U.S. Total	4425029	4308634	0.027	2304535	2256336	1967425	1900291	15340	15258	137728	136749
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+NM = Not meaningful due to large relative standard error or excessive percentage change.
+Notes: See Glossary for definitions. Values are final. See Technical Notes for a discussion of the sample design for the Form EIA-923.
+Negative generation denotes that electric power consumed for plant use exceeds gross generation.
+Totals may not equal sum of components because of independent rounding. Percentage change is calculated before rounding.
+Source: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report.

@@ -1,0 +1,26 @@
+https://www.sec.gov/Archives/edgar/data/766421/000076642126000046/ex99110202026earningsrelea.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Alaska Air Group Form 8-K (Items 2.02, 7.01) Exhibit 99.1, third-quarter 2026 earnings release. Accession 0000766421-26-000046, filed 2026-10-20.
+
+(columns: 3Q26 | 3Q25)
+Total operating revenue | 4,308 | 3,766
+Operating income (loss) | 82 | 148
+Pretax income (loss), GAAP | 18 | 111
+Pretax income, adjusted | 49 | 173
+Income tax expense, GAAP | 165 | 38
+Net income (loss), GAAP | (147) | 73
+Net income (loss), adjusted | (35) | 123
+Net income, adjusted excl. certain tax impacts | 40 | not presented
+Diluted EPS, GAAP | ($1.32) | $0.62
+EPS, adjusted | ($0.31) | $1.05
+EPS, adjusted excl. certain tax impacts | $0.36 | not presented
+Tax: a $75M catch-up adjustment was recorded in Q3 in adjusted results, reducing adjusted EPS by $0.67.
+Load factor | 82.8% | 84.8%
+Economic fuel cost per gallon | $3.94 | $2.51
+Operating cash flow (three months) | 149
+Capital expenditures, nine months | 965 | 963
+Available liquidity (Sep 30, 2026) | $3.3B
+Adjusted net debt | 5,288 | 4,770 (Dec 31, 2025)
+Adjusted net debt to EBITDAR (TTM) | 5.5x | 2.9x (Dec 31, 2025)
+Special items, operating | 25 | 64

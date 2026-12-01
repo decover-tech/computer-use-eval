@@ -1,0 +1,26 @@
+https://www.eia.gov/electricity/annual/xls/epa_02_10.xlsx
+2026-12-01
+EIA Electric Power Annual, data for 2025, released 2026-10-21, Table 2.10
+Also contained in https://www.eia.gov/electricity/annual/xls/epa.zip
+File: epa_02_10.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 2.10. Average Price of Electricity to Ultimate Customers by End-Use Sector,
+by State, 2025 and 2024 (Cents per Kilowatthour)
+	Residential		Commercial		Industrial		Transportation		All Sectors
+Census Division and State	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024	Year 2025	Year 2024
+Illinois	17.67	15.87	13.1	11.81	9.63	8.83	8.86	7.76	13.56	12.21
+Ohio	16.9	15.99	11.58	10.66	8.39	7.1	9.73	7.32	12.37	11.29
+Georgia	14.74	14.08	11.53	10.87	7.88	7.21	7.88	7.64	12.06	11.4
+Virginia	15.28	14.41	9.95	8.72	9.49	8.99	9.38	9.25	11.61	10.62
+Texas	15.4	14.94	8.56	8.55	6.35	6.12	3.81	4.35	9.97	9.79
+Arizona	15.26	14.91	12.45	12.23	8.05	7.9	11.07	10.95	12.95	12.74
+Washington	13.17	11.9	10.97	9.99	7	6.61	12.24	11.64	11.12	10.13
+U.S. Total	17.23	16.48	13.37	12.75	8.51	8.13	13.87	12.75	13.56	12.94
+See Technical notes for additional information on the Commercial, Industrial, and Transportation sectors.
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+Notes: - See Glossary for definitions. - Values are final.
+See Technical Notes for a discussion of the sample design for the Form EIA-826.
+Utilities and energy service providers may classify commercial and industrial customers based on either NAICS codes or demands or usage falling within specified limits by rate schedule.
+Changes from year to year in consumer counts, sales and revenues, particularly involving the commercial and industrial consumer sectors, may result from respondent implementation of changes in the definitions of consumers, and reclassifications.
+Totals may not equal sum of components because of independent rounding.
+Source: U.S. Energy Information Administration, Form EIA-861, Annual Electric Power Industry Report.

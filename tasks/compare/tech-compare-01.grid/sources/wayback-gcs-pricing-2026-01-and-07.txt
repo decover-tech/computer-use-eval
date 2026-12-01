@@ -1,0 +1,17 @@
+https://web.archive.org/web/20260115213950/https://cloud.google.com/storage/pricing
+2026-12-01
+[Internet Archive captures of 2026-01-15 and 2026-07-01; embedded table data extracted as for the live page; first us-east1/us-east4 pair = Regions table]
+=== https://web.archive.org/web/20260115213950/https://cloud.google.com/storage/pricing
+South Carolina (us-east1): ['$0.02 / 1 gibibyte month', '$0.01 / 1 gibibyte month', '$0.004 / 1 gibibyte month', '$0.0012 / 1 gibibyte month', '$0.219 / 1 gibibyte month']
+Northern Virginia (us-east4): ['$0.023 / 1 gibibyte month', '$0.013 / 1 gibibyte month', '$0.006 / 1 gibibyte month', '$0.0025 / 1 gibibyte month', '$0.292 / 1 gibibyte month']
+Northern Virginia (us-east4): ['$0.0028 / 1 gibibyte month', '$0.0253 / 1 gibibyte month', '$0.0143 / 1 gibibyte month', '$0.0066 / 1 gibibyte month', '$0.0028 / 1 gibibyte month']
+South Carolina (us-east1): ['$0.0028 / 1 gibibyte month', '$0.022 / 1 gibibyte month', '$0.011 / 1 gibibyte month', '$0.0044 / 1 gibibyte month', '$0.0014 / 1 gibibyte month']
+general network usage prices found: ['$0.11 / 1 gibibyte, per 1 month', '$0.12 / 1 gibibyte, per 1 month', '$0.15 / 1 gibibyte, per 1 month', '$0.18 / 1 gibibyte, per 1 month', '$0.19 / 1 gibibyte, per 1 month']
+=== https://web.archive.org/web/20260701022857/https://cloud.google.com/storage/pricing
+South Carolina (us-east1): ['$0.02 / 1 gibibyte month', '$0.01 / 1 gibibyte month', '$0.004 / 1 gibibyte month', '$0.0012 / 1 gibibyte month', '$0.090009 / 1 gibibyte month']
+Northern Virginia (us-east4): ['$0.023 / 1 gibibyte month', '$0.013 / 1 gibibyte month', '$0.006 / 1 gibibyte month', '$0.0025 / 1 gibibyte month', '$0.120012 / 1 gibibyte month']
+Northern Virginia (us-east4): ['$0.0028 / 1 gibibyte month', '$0.0253 / 1 gibibyte month', '$0.0143 / 1 gibibyte month', '$0.0066 / 1 gibibyte month', '$0.0028 / 1 gibibyte month']
+South Carolina (us-east1): ['$0.0028 / 1 gibibyte month', '$0.022 / 1 gibibyte month', '$0.011 / 1 gibibyte month', '$0.0044 / 1 gibibyte month', '$0.0014 / 1 gibibyte month']
+Northern Virginia (us-east4): ['$0.015 / 1 gibibyte month', '$0.007 / 1 gibibyte month', '$0.0024 / 1 gibibyte month', '$0.11 / 1 gibibyte month', '$0.1265 / 1 gibibyte month']
+South Carolina (us-east1): ['$0.11 / 1 gibibyte month', '$0.1265 / 1 gibibyte month', '$0.1265 / 1 gibibyte month', '$0.11 / 1 gibibyte month']
+general network usage prices found: ['$0.11 / 1 gibibyte, per 1 month', '$0.12 / 1 gibibyte, per 1 month', '$0.15 / 1 gibibyte, per 1 month', '$0.18 / 1 gibibyte, per 1 month', '$0.19 / 1 gibibyte, per 1 month']

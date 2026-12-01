@@ -1,0 +1,10 @@
+https://web.archive.org/web/20260706152806/https://docs.digitalocean.com/products/spaces/details/pricing/
+2026-12-01
+[Internet Archive capture; relevant lines only]
+Last verified 22 Jun 2026
+The base price of a Spaces Standard Storage subscription is $5.00 per month. Each subscription allows you to create multiple Spaces buckets.
+Additional storage beyond this allotment costs $0.02 per GiB per month.
+Spaces subscriptions include 1,024 GiB of outbound data transfer (from Spaces buckets to the internet), which is shared between all buckets. Additional outbound transfer is $0.01 per GiB. Outbound data transfer is free in the following cases:
+Storage: $0.007 per GiB per month.
+Retrieval: $0.01 per GiB retrieved.
+Early Deletion and Update: $0.007 per GiB applies to objects deleted or updated before the 30-day minimum retention period. The first 250 GiB per month are free, and then additional early deletions or updates are billed proportionally per GiB per remaining day of the retention period.

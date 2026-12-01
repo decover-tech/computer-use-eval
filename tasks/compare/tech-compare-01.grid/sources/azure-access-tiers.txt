@@ -1,0 +1,29 @@
+https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview
+2026-12-01
+Data stored in the cloud grows at an exponential pace. To manage costs for your expanding storage needs, it can be helpful to organize your data based on how frequently it will be accessed and how long it will be retained. Azure storage offers different access tiers so that you can store your blob data in the most cost-effective manner based on how it's being used. Azure Storage access tiers include:
+
+- **Hot tier** - An online tier optimized for storing data that is accessed or modified frequently. The hot tier has the highest storage costs, but the lowest access costs.
+- **Cool tier** - An online tier optimized for storing data that is infrequently accessed or modified. Data in the cool tier should be stored for a minimum of **30** days. The cool tier has lower storage costs and higher access costs compared to the hot tier.
+- **Cold tier** - An online tier optimized for storing data that is rarely accessed or modified, but still requires fast retrieval. Data in the cold tier should be stored for a minimum of **90** days. The cold tier has lower storage costs and higher access costs compared to the cool tier.
+- **Archive tier** - An offline tier optimized for storing data that is rarely accessed, and that has flexible latency requirements, on the order of hours. Data in the archive tier should be stored for a minimum of **180** days.
+- **Smart tier** - Smart tier automatically moves your data between the hot, cool, and cold access tiers based on usage patterns, optimizing your costs for these access tiers automatically. To learn more, see [Optimize costs with smart tier](access-tiers-smart).
+- **Turbo tier (Preview)** adds SSD-backed performance for workloads that need low latency and high throughput, including AI, machine learning, and interactive analytics. Within a general-purpose storage account, Turbo accelerates reads and writes for performance-demanding data while less frequently accessed data remains in lower-cost access tiers. You can select the tier that best fits each blob’s performance and cost requirements, all within the same storage account and through standard Blob Storage APIs and tools. This feature lets you apply SSD performance where it matters most without managing a separate high-performance storage account or relocating the entire dataset.
+...
+## Storage Actions
+
+While lifecycle management helps you move data between tiers in a single account, you can use a *storage task* to accomplish this task at scale across multiple accounts. A storage task is a resource available in *Azure Storage Actions*; a serverless framework that you can use to perform common data operations on millions of objects across multiple storage accounts. To learn more, see [What is Azure Storage Actions?](../../storage-actions/overview)
+
+## Summary of access tier options
+
+The following table summarizes the features of the hot, cool, cold, and archive access tiers.
+
+| - | **Hot tier** | **Cool tier** | **Cold tier** | **Archive tier** |
+| --- | --- | --- | --- | --- |
+| **Availability** | 99.9% | 99% | 99% | 99% |
+| **Availability** **(RA-GRS reads)** | 99.99% | 99.9% | 99.9% | 99.9% |
+| **Usage charges** | Higher storage costs, but lower access and transaction costs | Lower storage costs, but higher access and transaction costs | Lower storage costs, but higher access and transaction costs | Lowest storage costs, but highest access, and transaction costs |
+| **Minimum recommended data retention period** | N/A | 30 days^1^ | 90 days^1^ | 180 days |
+| **Latency** **(Time to first byte)** | Milliseconds | Milliseconds | Milliseconds | Hours^2^ |
+| **Supported redundancy configurations** | All | All | All | LRS, GRS, and RA-GRS^3^ only |
+
+^1^ Objects in the cool tier on general-purpose v2 accounts have a minimum retention duration of 30 days. Objects in the cold tier on general-purpose v2 accounts have a minimum retention duration of 90 days. For Blob Storage accounts, there's no minimum retention duration for the cool or cold tier.

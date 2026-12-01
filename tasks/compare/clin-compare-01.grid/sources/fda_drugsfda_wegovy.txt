@@ -1,0 +1,44 @@
+https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22WEGOVY%22&limit=5
+2026-12-01
+NOTE: Drugs@FDA data via the openFDA API; one line per submission, fields copied unchanged.
+openFDA last_updated: 2026-11-30
+APPLICATION NDA218316 | sponsor NOVO
+ PRODUCT WEGOVY | TABLET | ORAL | 9MG | Prescription
+ PRODUCT WEGOVY | TABLET | ORAL | 1.5MG | Prescription
+ PRODUCT WEGOVY | TABLET | ORAL | 25MG | Prescription
+ PRODUCT WEGOVY | TABLET | ORAL | 4MG | Prescription
+ SUBMISSION NDA218316 ORIG ORIG-1 | status AP | date 20251222 | class: Type 3 - New Dosage Form | review priority: STANDARD
+ SUBMISSION NDA218316 SUPPL SUPPL-2 | status AP | date 20260129 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA218316 SUPPL SUPPL-4 | status AP | date 20260225 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA218316 SUPPL SUPPL-5 | status AP | date 20260319 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA218316 SUPPL SUPPL-3 | status AP | date 20260505 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA218316 SUPPL SUPPL-7 | status AP | date 20260618 | class: Labeling | review priority: STANDARD
+APPLICATION NDA215256 | sponsor NOVO
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 1MG/0.5ML (1MG/0.5ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 0.25MG/0.5ML (0.25MG/0.5ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 2.4MG/0.75ML (2.4MG/0.75ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 2.4MG/0.75ML (2.4MG/0.75ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 1MG/0.5ML (1MG/0.5ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 0.25MG/0.5ML (0.25MG/0.5ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 0.5MG/0.5ML (0.5MG/0.5ML) | Prescription
+ PRODUCT WEGOVY HD | SOLUTION | SUBCUTANEOUS | 7.2MG/0.75ML (7.2MG/0.75ML) | Prescription
+ PRODUCT WEGOVY FLEXTOUCH | SOLUTION | SUBCUTANEOUS | 9.6MG/3ML (3.2MG/ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 1.7MG/0.75ML (1.7MG/0.75ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 1.7MG/0.75ML (1.7MG/0.75ML) | Prescription
+ PRODUCT WEGOVY | SOLUTION | SUBCUTANEOUS | 0.5MG/0.5ML (0.5MG/0.5ML) | Prescription
+ SUBMISSION NDA215256 ORIG ORIG-1 | status AP | date 20210604 | class: Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated | review priority: PRIORITY
+ SUBMISSION NDA215256 SUPPL SUPPL-3 | status AP | date 20220824 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-5 | status AP | date 20221223 | class: Efficacy | review priority: PRIORITY
+ SUBMISSION NDA215256 SUPPL SUPPL-6 | status AP | date 20230214 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-7 | status AP | date 20230721 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-11 | status AP | date 20240308 | class: Efficacy | review priority: PRIORITY
+ SUBMISSION NDA215256 SUPPL SUPPL-21 | status AP | date 20241101 | class: Labeling | review priority: 901 REQUIRED
+ SUBMISSION NDA215256 SUPPL SUPPL-15 | status AP | date 20241127 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-24 | status AP | date 20250815 | class: Efficacy | review priority: PRIORITY
+ SUBMISSION NDA215256 SUPPL SUPPL-26 | status AP | date 20251014 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-23 | status AP | date 20251121 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-30 | status AP | date 20260129 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-33 | status AP | date 20260225 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-29 | status AP | date 20260319 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA215256 SUPPL SUPPL-31 | status AP | date 20260505 | class: Manufacturing (CMC) | review priority: N/A
+ SUBMISSION NDA215256 SUPPL SUPPL-25 | status AP | date 20260618 | class: Manufacturing (CMC) | review priority: N/A

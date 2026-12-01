@@ -1,0 +1,56 @@
+https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Delta Air Lines, Inc. Form 10-Q, quarter ended September 30, 2026. Accession 0000027904-26-000038, filed 2026-10-09.
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Passenger revenue | 15,534 | 13,506 | 43,443 | 38,852
+Cargo revenue | 301 | 233 | 821 | 654
+Other revenue | 4,351 | 2,934 | 11,533 | 7,855
+Total operating revenue | 20,186 | 16,673 | 55,797 | 47,361
+Total operating expense | 18,732 | 14,989 | 51,978 | 43,006
+Operating income | 1,454 | 1,684 | 3,819 | 4,355
+Income before income taxes | 1,074 | 1,777 | 2,868 | 4,672
+Net income | 756 | 1,417 | 2,070 | 3,786
+Basic earnings per share | 1.15 | 2.18 | 3.17 | 5.85
+Diluted earnings per share | 1.15 | 2.17 | 3.15 | 5.80
+Basic weighted average shares (millions) | 655 | 649 | 654 | 648
+Diluted weighted average shares (millions) | 659 | 654 | 657 | 653
+
+CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash and cash equivalents | 3,787 | 4,310
+Accounts receivable, net | 4,325 | 2,850
+Fuel, expendable parts and supplies inventories, net | 2,637 | 1,601
+Prepaid expenses and other | 2,741 | 2,207
+Total current assets | 13,490 | 10,968
+Total assets | 86,048 | 81,317
+Current maturities of debt and finance leases | 3,324 | 1,605
+Current maturities of operating leases | 912 | 809
+Debt and finance leases (noncurrent) | 9,527 | 12,507
+Noncurrent operating leases | 5,072 | 5,353
+Total stockholders' equity | 22,513 | 20,853
+[No short-term investments line appears in current assets.]
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only, no quarter column
+Net Cash Provided by Operating Activities | 5,740 | 6,082
+Flight equipment, including advance payments | (3,444) | (2,912)
+Ground property and equipment, including technology | (627) | (680)
+Acquisition of strategic investments and related | (150) | --
+Other, net | 143 | 134
+Net cash used in investing activities | (4,078) | (3,458)
+Proceeds from short-term obligations | 1,325 | --
+Proceeds from long-term obligations | 103 | 2,215
+Payments on debt and finance lease obligations | (3,334) | (3,931)
+Cash dividends | (393) | (318)
+Other, net | 18 | (40)
+Net cash used in financing activities | (2,281) | (2,074)
+Cash, cash equivalents and restricted cash equivalents at end of period | 3,882 | 3,971
+Reconciliation: Cash and cash equivalents 3,787 | 3,791; Restricted cash in prepaid expenses and other 77 | 97; Restricted cash in other noncurrent assets 18 | 83; Total 3,882 | 3,971
+
+NOTES (as relayed by the fetch tool)
+Note 1: "We reclassified certain prior period amounts to conform to the current period presentation."
+Note 2, Other revenue: third-party refinery revenue $2,601M in Q3 2026 vs $1,476M in Q3 2025.
+Note 9: Refinery segment operating revenue $2,967M vs $1,795M, less intersegment sales of $366M vs $319M.
+Note 5 (debt): total debt $12,105M at Sept. 30, 2026 vs $13,308M at Dec. 31, 2025 (debt only; finance leases are additional on the balance sheet). About $3.1B available under revolving credit facilities.
+Income statement: Aircraft fuel and related taxes $4,351M vs $2,570M. Loss on investments, net $(218)M vs gain of $311M. Income tax provision $318M vs $360M.
+[The fetch tool's copy of this page ended before Item 2 (MD&A); operating statistics were taken from the 8-K earnings release, see dal-8k-earnings-release-q3-2026.txt.]

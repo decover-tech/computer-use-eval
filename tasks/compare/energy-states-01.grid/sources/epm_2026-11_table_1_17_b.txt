@@ -1,0 +1,27 @@
+https://www.eia.gov/electricity/monthly/xls/table_1_17_b.xlsx
+2026-12-01
+EIA Electric Power Monthly, data for September 2026, released 2026-11-24, Table 1.17.B
+Also contained in https://www.eia.gov/electricity/monthly/current_month/november2026.zip
+File: Table_1_17_B.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 1.17.B. Net Generation from Solar Photovoltaic
+by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours)
+	All Sectors							Electric Power Sector				Commercial Sector						Industrial Sector						Residential Sector
+								Electric Utilities		Independent Power Producers
+	Estimated Generation From Utility and Small Scale Facilities			Generation at Utility Scale Facilities		Estimated Small Scale Generation		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Estimated Generation From Utility and Small Scale Facilities		Generation at Utility Scale Facilities		Estimated Small Scale Generation		Estimated Generation From Utility and Small Scale Facilities		Generation at Utility Scale Facilities		Estimated Small Scale Generation		Estimated Small Scale Generation
+Census Division and State	September 2026 YTD	September 2025 YTD	Percentage Change	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD
+Illinois	11032	7329	0.505	8595	5510	2437	1818	499	528	8078	4974	1081	724	NM	1	1077	723	30	19	14	7	15	12	1345	1083
+Ohio	8675	7212	0.203	8082	6717	593	495	6	5	8069	6707	232	202	7	5	226	197	72	55	0	0.14	72	55	296	243
+Georgia	9771	9512	0.027	9255	9030	517	482	480	477	8771	8550	106	90	3	3	103	87	210	207	0	0	210	207	204	188
+Virginia	9126	8140	0.121	8162	7264	964	876	2486	2349	5676	4914	192	199	0	1	192	198	6	6	0	0	6	6	765	672
+Texas	69408	55614	0.248	64845	51386	4563	4229	553	35	63019	50845	549	456	NM	2	547	455	1275	511	1270	505	5	6	4011	3768
+Arizona	19524	16200	0.205	14732	11704	4792	4496	965	881	13725	10781	1060	996	14	14	1046	982	44	46	27	28	17	17	3729	3497
+Washington	1341	1178	0.138	634	556	707	622	5	5	629	551	114	91	0	0	114	91	2	2	0	0	2	2	591	530
+U.S. Total	369172	312944	0.18	286121	238941	83051	74003	40955	34367	242813	203110	23350	20256	560	462	22790	19794	6196	5035	1794	1001	4403	4034	55858	50175
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+NM = Not meaningful due to large relative standard error or excessive percentage change.
+Notes: See Glossary for definitions. Values for 2026 are preliminary. Values for 2025 are final. See Technical Notes for a discussion of the sample design for the Form EIA-923.
+Negative generation denotes that electric power consumed for plant use exceeds gross generation.
+Totals may not equal sum of components because of independent rounding. Percentage change is calculated before rounding.
+Sources: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report;
+Estimated small scale solar photovoltaic generation and small scale solar photovoltaic capacity are based on data from Form EIA-861M, Form EIA-861 and from estimation methods described in the technical notes.

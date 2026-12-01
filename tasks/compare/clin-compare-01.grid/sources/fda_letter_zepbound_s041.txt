@@ -1,0 +1,98 @@
+https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217806Orig1s041ltr.pdf
+2026-12-01
+NOTE: Text of the first pages of the approval letter PDF. The letter date sits in the electronic signature block, which did not extract; the action date is taken from Drugs@FDA.
+ 
+NDA 217806/S-041 
+SUPPLEMENT APPROVAL 
+Eli Lilly and Company 
+Attention: Jacob Monroe, PhD 
+Associate Director – Global Regulatory Affairs – Regional Regulatory – Americas 
+Lilly Corporate Center, Drop Code 2543 
+Indianapolis, IN 46285 
+Dear Dr. Monroe: 
+Please refer to your supplemental new drug application (sNDA) dated October 24, 
+2025, received October 27, 2025, and your amendments, submitted under section 
+505(b) of the Federal Food, Drug, and Cosmetic Act (FDCA) for Zepbound (tirzepatide) 
+injection. 
+This Prior Approval sNDA provides for updates to the Prescribing Information (PI) to 
+add information from a completed cardiovascular outcomes trial (CVOT), I8F-MC-
+GPGN titled, The Effect of Tirzepatide versus Dulaglutide on Major Adverse 
+Cardiovascular Events in Patients with Type 2 Diabetes (SURPASS-CVOT), conducted 
+in adults with type 2 diabetes and established cardiovascular disease. This includes 
+changes to the WARNINGS AND PRECAUTIONS, Diabetic Retinopathy Complications 
+in Patients with a History of Diabetic Retinopathy based on the SURPASS-CVOT and 
+revisions to the PATIENT COUNSELING INFORMATION to align with the DOSAGE 
+AND ADMINISTRATION section of the Zepbound PI, 
+APPROVAL & LABELING 
+We have completed our review of this application, as amended. It is approved, effective 
+on the date of this letter, for use as recommended in the enclosed agreed-upon labeling 
+with minor editorial revisions listed below and reflected in the enclosed labeling: 
+• Revision to the DOSAGE FORMS AND STRENGTHS section of the Highlights of 
+the Prescribing Information. 
+CONTENT OF LABELING 
+As soon as possible, but no later than 14 days from the date of this letter, submit the 
+content of labeling [21 CFR 314.50(l)] in structured product labeling (SPL) format using 
+the FDA automated drug registration and listing system (eLIST), as described at 
+FDA.gov.1 Content of labeling must be identical to the enclosed labeling (text for the 
+1 http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/default.htm 
+Reference ID: 5858875 
+NDA 217806/S-041 
+Page 2 
+Prescribing Information, Instructions for Use, and Medication Guide), with the addition of 
+any labeling changes in pending “Changes Being Effected” (CBE) supplements, as well 
+as annual reportable changes not included in the enclosed labeling. 
+Information on submitting SPL files using eList may be found in guidance for industry 
+SPL Standard for Content of Labeling Technical Qs and As.2 
+The SPL will be accessible from publicly available labeling repositories. 
+Also within 14 days, amend all pending supplemental applications that include labeling 
+changes for this NDA, including CBE supplements for which FDA has not yet issued an 
+action letter, with the content of labeling [21 CFR 314.50(l)(1)(i)] in Microsoft Word 
+format, that includes the changes approved in this supplemental application, as well as 
+annual reportable changes. To facilitate review of your submission(s), provide a 
+highlighted or marked-up copy that shows all changes, as well as a clean Microsoft 
+Word version. The marked-up copy should provide appropriate annotations, including 
+supplement number(s) and annual report date(s). 
+REQUIRED PEDIATRIC ASSESSMENTS 
+Under the Pediatric Research Equity Act (PREA) (21 U.S.C. 355c), all applications for 
+new active ingredients (which includes new salts and new fixed combinations), new 
+indications, new dosage forms, new dosing regimens, or new routes of administration 
+are required to contain an assessment of the safety and effectiveness of the product for 
+the claimed indication in pediatric patients unless this requirement is waived, deferred, 
+or inapplicable. 
+Because none of these criteria apply to your supplemental application, you are exempt 
+from this requirement. 
+PROMOTIONAL MATERIALS 
+You may request advisory comments on proposed introductory advertising and 
+promotional labeling. For information about submitting promotional materials, see 
+guidance for industry Providing Regulatory Submissions in Electronic and Non-
+Electronic Format-Promotional Labeling and Advertising Materials for Human 
+Prescription Drugs. 
+You must submit final promotional materials and Prescribing Information, accompanied 
+by a Form FDA 2253, at the time of initial dissemination or publication 
+[21 CFR 314.81(b)(3)(i)]. Form FDA 2253 is available at FDA.gov.3 Information and 
+Instructions for completing the form can be found at FDA.gov.4 
+2 We update guidances periodically. For the most recent version of a guidance, check the FDA Guidance 
+Documents Database https://www.fda.gov/RegulatoryInformation/Guidances/default.htm. 
+3 http://www.fda.gov/downloads/AboutFDA/ReportsManualsForms/Forms/UCM083570.pdf 
+4 http://www.fda.gov/downloads/AboutFDA/ReportsManualsForms/Forms/UCM375154.pdf 
+U.S. Food and Drug Administration
+Silver Spring, MD 20993 
+www.fda.gov 
+Reference ID: 5858875 
+NDA 217806/S-041 
+Page 3 
+All promotional materials that include representations about your drug product must be 
+promptly revised to be consistent with the labeling changes approved in this 
+supplement, including any new safety-related information [21 CFR 314.70(a)(4)]. The 
+revisions in your promotional materials should include prominent disclosure of the 
+important new safety-related information that appears in the revised labeling. Within 7 
+days of receipt of this letter, submit your statement of intent to comply with 21 CFR 
+314.70(a)(4). 
+PATENT LISTING REQUIREMENTS 
+Pursuant to 21 CFR 314.53(d)(2) and 314.70(f), certain changes to an approved NDA 
+submitted in a supplement require you to submit patent information for listing in the 
+Orange Book upon approval of the supplement. You must submit the patent information 
+required by 21 CFR 314.53(d)(2)(i)(A) through (C) and 314.53(d)(2)(ii)(A) and (C), as 
+applicable, to FDA on Form FDA 3542 within 30 days after the date of approval of the 
+supplement for the patent information to be timely filed (see 21 CFR 
+3

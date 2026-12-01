@@ -1,0 +1,43 @@
+https://www.sec.gov/Archives/edgar/data/100517/000010051726000184/ual_erx09302026xex991.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+United Airlines Holdings Form 8-K (Items 2.02, 7.01) Exhibit 99.1, third-quarter 2026 earnings release. Accession 0000100517-26-000184, filed 2026-10-20.
+
+HEADLINE (columns: 3Q26 | 3Q25)
+Total operating revenue | 17,875 | 15,225
+Pre-tax income (GAAP) | 1,311 | 1,255
+Adjusted pre-tax income (non-GAAP) | 1,109 | 1,215
+Net income (GAAP) | 1,029 | 949
+Adjusted net income (non-GAAP) | 833 | 909
+Diluted EPS (GAAP, $) | 3.14 | 2.90
+Adjusted diluted EPS (non-GAAP, $) | 2.54 | 2.78
+Operating income (GAAP) | 1,446 | 1,395
+Adjusted operating income (non-GAAP) | 1,231 | 1,322
+Ending available liquidity | 17.7 billion
+Total debt, finance leases and other financial liabilities (at Sept 30) | 26,398 | 25,428
+Net leverage (non-GAAP, x) | 2.4 | 2.1
+Free cash flow (non-GAAP) | (1,843) | (153)
+Adjusted capital expenditures (non-GAAP) | 2,193 | 1,881
+
+OPERATING STATISTICS, consolidated (columns: 3Q26 | 3Q25)
+Revenue passenger miles (millions) | 74,278 | 73,769
+Available seat miles (millions) | 88,538 | 87,417
+Passenger load factor, consolidated (%) | 83.9 | 84.4
+Passenger load factor, domestic (%) | 84.4 | 85.4
+Passenger load factor, international (%) | 83.2 | 83.3
+Average yield per RPM (cents) | 21.86 | 18.73
+PRASM (cents) | 18.34 | 15.80
+TRASM (cents) | 20.19 | 17.42
+CASM (cents) | 18.56 | 15.82
+CASM-ex (non-GAAP, cents) | 13.09 | 12.15
+Fuel gallons consumed (millions) | 1,243 | 1,233
+Average aircraft fuel price per gallon ($) | 3.90 | 2.43
+
+SPECIAL CHARGES (CREDITS) (columns: 3Q26 | 3Q25)
+Labor contract ratification bonuses | (2) | --
+(Gains) losses on sale of assets and other special charges | (213) | (73)
+Total operating special charges (credits) | (215) | (73)
+Nonoperating unrealized (gains) losses on investments, net | 13 | 13
+Nonoperating debt extinguishment and modification fees | -- | 20
+Total, net of income taxes | (197) | (40)
+Within the asset-sale line, aircraft sale-leaseback gains were $294 million in 3Q26 and $75 million in 3Q25.

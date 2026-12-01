@@ -1,0 +1,72 @@
+https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Alaska Air Group, Inc. Form 10-Q, quarter ended September 30, 2026. Accession 0000766421-26-000049, filed 2026-11-06.
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Passenger revenue | 3,885 | 3,424 | 10,449 | 9,587
+Loyalty program other revenue | 263 | 200 | 748 | 617
+Cargo and other revenue | 160 | 142 | 476 | 403
+Total Operating Revenue | 4,308 | 3,766 | 11,673 | 10,607
+Aircraft fuel | 1,214 | 761 (3M)
+Total Operating Expenses | 4,226 | 3,618 | 12,038 | 10,379
+Operating Income (Loss) | 82 | 148 | (365) | 228
+Income (Loss) Before Income Tax | 18 | 111 | (513) | 116
+Net Income (Loss) | (147) | 73 | (416) | 79
+Basic Earnings (Loss) Per Share | (1.32) | 0.63 | (3.70) | 0.66
+Diluted Earnings (Loss) Per Share | (1.32) | 0.62 | (3.70) | 0.65
+Weighted Average Shares, Basic (millions) | 111.611 | 115.287 | 112.334 | 119.061
+Weighted Average Shares, Diluted (millions) | 111.611 | 117.500 | 112.334 | 121.193
+
+CONDENSED CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash and cash equivalents | 835 | 627
+Restricted cash | 34 | 28
+Marketable securities | 1,396 | 1,496
+Receivables - net | 656 | 565
+Inventories and supplies - net | 249 | 203
+Prepaid expenses | 234 | 278
+Other current assets | 37 | 69
+Total Current Assets | 3,441 | 3,266
+Operating lease assets | 1,325 | 1,268
+Total Assets | 21,029 | 20,361
+Current portion of long-term debt and finance leases | 890 | 721
+Current portion of operating lease liabilities | 222 | 197
+Long-term debt and finance leases, net of current portion | 5,269 | 4,834
+Operating lease liabilities, net of current portion | 1,138 | 1,141
+Total Shareholders' Equity | 3,530 | 4,118
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only
+Net Income (Loss) | (416) | 79
+Net cash provided by operating activities | 755 | 1,064
+Aircraft, aircraft purchase deposits, and other flight equipment | (790) | (744)
+Other property and equipment | (175) | (219)
+Purchases of marketable securities | (1,014) | (1,239)
+Sales and maturities of marketable securities | 1,090 | 1,047
+Other investing activities | (3) | 159
+Net cash used in investing activities | (892) | (996)
+Proceeds from issuance of long-term debt, net of issuance costs | 1,099 | 378
+Long-term debt payments | (511) | (389)
+Common stock repurchases | (250) | (540)
+Other financing activities | 29 | 61
+Net cash provided by (used in) financing activities | 367 | (490)
+Total cash, cash equivalents, and restricted cash at end of period | 914 | 835
+
+OPERATING STATISTICS, MD&A (columns: 3M 2026 | 3M 2025 | change)
+Revenue passengers (000) | 15,706 | 15,879 | (1.1)%
+RPMs (millions, "traffic") | 20,733 | 20,739 | --%
+ASMs (millions, "capacity") | 25,031 | 24,447 | 2.4%
+Load factor | 82.8% | 84.8% | (2.0) pts
+Yield | 18.73c | 16.51c | 13.4%
+PRASM | 15.52c | 14.00c | 10.9%
+RASM | 17.21c | 15.41c | 11.7%
+CASMex | 11.46c | 10.98c | 4.4%
+Fuel cost per gallon | $3.94 | $2.51 | 57.0%
+Fuel gallons (millions) | 308 | 303 | 1.7%
+
+NOTES (as relayed by the fetch tool)
+Note 1: Q3 tax expense was $165 million on $18 million of pretax income. The company revised its full-year outlook to a pretax loss, "primarily due to elevated fuel prices"; under the annual effective tax rate (AETR) method it recorded a corresponding adjustment in Q3, including $151 million related to Q1 and Q2 2026.
+Note 1: reportable segments changed in Q1 2026 to a single consolidated segment (Alaska/Hawaiian integration).
+Note 4: total debt $5,976 million at Sept 30, 2026 vs $5,309 million at Dec 31, 2025 (net of $52 million issuance costs; excludes finance leases). Revolving credit facility expanded to $1.1 billion, no outstanding borrowings.
+Note 7: year to date 5.9 million shares repurchased for $250 million (Q1 $203M, Q2 $47M); none in Q3; $180 million remains under the $1 billion program.
+Note 10: Q3 2026 special items (operating) $25 million, mainly Hawaiian integration costs.
+MD&A: results "adversely impacted by elevated fuel costs"; revenue growth attributed to "strong underlying demand".

@@ -1,0 +1,31 @@
+https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+American Airlines Group Form 8-K (Items 2.02, 7.01) Exhibit 99.1, third-quarter 2026 earnings release. Accession 0000006201-26-000064, filed 2026-10-22.
+
+HEADLINE (columns: 3Q26 | 3Q25)
+Total operating revenues | 16,335 | 13,691
+Operating income (GAAP) | 115 | 151
+Operating income excluding net special items | 132 | 158
+Pre-tax loss (GAAP) | (334) | (142)
+Pre-tax loss excluding net special items | (222) | (139)
+Net loss (GAAP) | (269) | (114)
+Net loss excluding net special items | (182) | (111)
+Diluted EPS (GAAP) | ($0.41) | ($0.17)
+Diluted EPS excluding net special items | ($0.28) | ($0.17)
+Total available liquidity | $11.8 billion
+Total debt (at period end) | 36,366
+Net debt (at period end) | 28,079
+Total debt is defined as "debt, finance and operating lease liabilities and pension obligations". At Sept. 30, 2026 total debt of 36,366 comprised debt and finance leases of 29,635, operating lease liabilities of 6,639 and pension obligations of 92. Net debt is total debt less unrestricted cash and short-term investments.
+
+CONSOLIDATED OPERATING STATISTICS (columns: 3Q26 | 3Q25)
+Revenue passenger miles (millions) | 67,265 | 66,580
+Available seat miles (millions) | 80,680 | 77,400
+Passenger load factor (%) | 83.4 | 86.0
+Yield (cents) | 22.15 | 18.73
+Passenger revenue per ASM (cents) | 18.47 | 16.11
+Total revenue per ASM (cents) | 20.25 | 17.69
+Operating cost per ASM (cents) | 20.10 | 17.49
+CASM excluding net special items and fuel (cents) | 14.34 | 13.91
+Fuel consumption (gallons, millions) | 1,204 | 1,169
+Average aircraft fuel price including related taxes ($/gallon) | 3.85 | 2.37

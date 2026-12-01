@@ -1,0 +1,26 @@
+https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22saxenda%22&limit=5
+2026-12-01
+NOTE: Drugs@FDA data via the openFDA API; one line per submission, fields copied unchanged.
+openFDA last_updated: 2026-11-30
+APPLICATION NDA206321 | sponsor NOVO
+ PRODUCT SAXENDA | SOLUTION | SUBCUTANEOUS | 18MG/3ML (6MG/ML) | Prescription
+ SUBMISSION NDA206321 ORIG ORIG-1 | status AP | date 20141223 | class: Type 10 - New Indication Submitted as Distinct NDA - Not Consolidated | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-1 | status AP | date 20150327 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-2 | status AP | date 20160201 | class: REMS | review priority: N/A
+ SUBMISSION NDA206321 SUPPL SUPPL-3 | status AP | date 20160922 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-6 | status AP | date 20170426 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-4 | status AP | date 20170426 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-5 | status AP | date 20170522 | class: REMS | review priority: N/A
+ SUBMISSION NDA206321 SUPPL SUPPL-7 | status AP | date 20181019 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-9 | status AP | date 20181204 | class: REMS | review priority: N/A
+ SUBMISSION NDA206321 SUPPL SUPPL-11 | status AP | date 20200325 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-14 | status AP | date 20201204 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-12 | status AP | date 20201204 | class: Efficacy | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-13 | status AP | date 20201204 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-15 | status AP | date 20220615 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-16 | status AP | date 20230420 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-19 | status AP | date 20241101 | class: Labeling | review priority: 901 REQUIRED
+ SUBMISSION NDA206321 SUPPL SUPPL-20 | status AP | date 20250528 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-22 | status AP | date 20251014 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-25 | status AP | date 20260225 | class: Labeling | review priority: STANDARD
+ SUBMISSION NDA206321 SUPPL SUPPL-24 | status AP | date 20260602 | class: Labeling | review priority: STANDARD

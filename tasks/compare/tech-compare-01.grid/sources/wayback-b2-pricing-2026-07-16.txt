@@ -1,0 +1,24 @@
+https://web.archive.org/web/20260716114415/https://www.backblaze.com/cloud-storage/pricing
+2026-12-01
+[Internet Archive capture; relevant lines only]
+Starts at
+ $6.95
+ / TB / mo
+Get Quote
+Start Free
+(TB/month)
+$6.95
+$26
+$20
+$23
+No minimum storage duration fees
+Free API calls
+Class A, B, and C API calls are free for pay-as-you-go customers. Class D transactions cost $0.004 per 10,000 calls plus the first 2,500 calls per day are free.
+Support
+Implementation support
+Add-on
+How is pay-as-you-go storage billed?
+ Service is billed monthly, based on the amount of data stored per byte-hour over the last month at a rate of $6.95/TB/30-day.
+How can I get unlimited free egress?
+Backblaze B2 offers unlimited free egress when downloading to or through partner content delivery networks (CDNs) and compute services, including Fastly, Cloudflare, bunny.net, CacheFly, CoreWeave, Equinix Metal, Vultr, and phoenixNAP. Additionally, B2 Overdrive includes unlimited free egress to any destinations, supporting throughput-intensive workloads.
+How does Backblaze's 3x free egress work?

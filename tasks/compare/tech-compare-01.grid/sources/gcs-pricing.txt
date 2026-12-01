@@ -1,0 +1,182 @@
+https://cloud.google.com/storage/pricing
+2026-12-01
+[Regional storage tables are rendered by script per selected location; values below were extracted from the table data embedded in the page HTML. First group = Regions table (single-region), second = Dual-region table, third = Rapid/zonal]
+South Carolina (us-east1) (embedded table data at byte 2196157): classes ['Rapid Cache storage', 'Standard storage', 'Nearline storage', 'Coldline storage', 'Archive storage', 'Rapid Cache storage'] -> ['$0.0001233 / 1 gibibyte hour', '$0.02 / 1 gibibyte month, per 1 month / account', '$0.01 / 1 gibibyte month', '$0.004 / 1 gibibyte month', '$0.0012 / 1 gibibyte month', '$0.090009 / 1 gibibyte month']
+Northern Virginia (us-east4) (embedded table data at byte 2201674): classes ['Rapid Cache storage', 'Standard storage', 'Nearline storage', 'Coldline storage', 'Archive storage', 'Rapid Cache storage'] -> ['$0.0001644 / 1 gibibyte hour', '$0.023 / 1 gibibyte month', '$0.013 / 1 gibibyte month', '$0.006 / 1 gibibyte month', '$0.0025 / 1 gibibyte month', '$0.120012 / 1 gibibyte month']
+Northern Virginia (us-east4) (embedded table data at byte 2214660): classes ['Coldline storage', 'Archive storage', 'Standard storage', 'Nearline storage', 'Coldline storage', 'Archive storage'] -> ['$0.000009041 / 1 gibibyte hour', '$0.000003836 / 1 gibibyte hour', '$0.0253 / 1 gibibyte month', '$0.0143 / 1 gibibyte month', '$0.0066 / 1 gibibyte month', '$0.0028 / 1 gibibyte month']
+South Carolina (us-east1) (embedded table data at byte 2222471): classes ['Coldline storage', 'Archive storage', 'Standard storage', 'Nearline storage', 'Coldline storage', 'Archive storage'] -> ['$0.000006027 / 1 gibibyte hour', '$0.000001918 / 1 gibibyte hour', '$0.022 / 1 gibibyte month', '$0.011 / 1 gibibyte month', '$0.0044 / 1 gibibyte month', '$0.0014 / 1 gibibyte month']
+Northern Virginia (us-east4) (embedded table data at byte 2247489): classes ['Rapid storage', 'Rapid storage', 'Rapid storage', 'Rapid storage'] -> ['$0.007 / 1 gibibyte month', '$0.0024 / 1 gibibyte month', '$0.000150685 / 1 gibibyte hour', '$0.11 / 1 gibibyte month', '$0.000173288 / 1 gibibyte hour', '$0.1265 / 1 gibibyte month']
+South Carolina (us-east1) (embedded table data at byte 2248168): classes ['Rapid storage', 'Rapid storage', 'Rapid storage', 'Rapid storage', 'Rapid storage', 'Rapid storage'] -> ['$0.000173288 / 1 gibibyte hour', '$0.1265 / 1 gibibyte month', '$0.000173288 / 1 gibibyte hour', '$0.1265 / 1 gibibyte month', '$0.000150685 / 1 gibibyte hour', '$0.11 / 1 gibibyte month']
+...[page text, selected sections]...
+Delhi (asia-south2)
+Singapore (asia-southeast1)
+Jakarta (asia-southeast2)
+Bangkok (asia-southeast3)
+Kuala Lumpur (asia-southeast4)
+Sydney (australia-southeast1)
+Melbourne (australia-southeast2)
+Warsaw (europe-central2)
+...
+Rapid storage
+ | $0.000150685 / 1 gibibyte hour
+If you pay in a currency other than USD, the prices listed in your currency on Cloud Platform SKUs apply.
+Dual-regions are billed to both underlying regions at the above prices. For example, Standard storage in a dual-region comprised of Iowa and Oregon will be billed at $0.022 per GB per month for the us-central1 dual-region SKU and $0.022 per GB per month for the us-west1 dual-region SKU. The six predefined dual-regions asia1, eur4, eur5, eur7, eur8, and nam4 bill usage against their locational SKUs at the prices listed.
+Data storage charges are prorated to the sub-second for each object, and data storage rates are based on the storage class of each object, not the default storage class set on the bucket that contains them. Data storage charges apply in the same way to live objects, noncurrent objects, and soft-deleted objects.
+In addition to the data contained in your uploaded objects, the following count toward your monthly storage usage:
+Custom metadata. For example, for the custom metadata NAME:VALUE, Cloud Storage counts each character in NAME and VALUE as a byte stored with the object.
+...
+Inter-region replication charges for data written to dual-regions and multi-regions
+Autoclass charges for buckets with Autoclass enabled
+Storage Intelligence charges for buckets with Storage Intelligence configured.
+Objects Contexts charges for objects with attached contextual information
+Operation charges
+Operation charges apply when you perform operations within Cloud Storage. An operation is an action that makes changes to or requests information about resources such as buckets and objects in Cloud Storage.
+Operations are divided into three categories: Class A, Class B, and free. See below for a breakdown of which operations fall into each class.
+For buckets located in a single region:
+ |
+Storage Class1
+ |
+Class A operations, flat namespace
+(per 1,000 operations)
+ |
+Class A operations, hierarchical namespace
+(per 1,000 operations)
+ |
+Class B operations, flat namespace
+(per 1,000 operations)
+ |
+Class B operations, hierarchical namespace
+(per 1,000 operations)
+ |
+Free operations
+ |
+Standard storage
+ | $0.005 | $0.0065 | $0.0004 | $0.0005 |
+Free
+ |
+Nearline Storage and Durable Reduced Availability (DRA) storage
+ | $0.01 | $0.013 | $0.001 | $0.0013 |
+Free
+ |
+Coldline storage
+ | $0.02 | $0.026 | $0.01 | $0.013 |
+...
+General data transfer, when data transfer is out of Google Cloud or between continents.
+Data transfer within Google Cloud
+Data transfer within Google Cloud applies when you move or copy data from one Cloud Storage bucket to another or when another Google Cloud service accesses data in your Cloud Storage bucket.
+The following cases of data transfer from a Cloud Storage bucket to within Google Cloud are free:
+ |
+Case
+ |
+Examples
+ |
+Notes
+ |
+Data moves within the same location.
+ |
+UA-EAST1-A to US-EAST1-B
+US-EAST1 to US-EAST1
+EU to EU
+ |
+A region is not considered the same location as a multi-region, even if the region is within the geographic limits of a multi-region.
+Data moves from different zones within the same region are considered within the same location.
+For data transfer out to BigQuery datasets, Cloud Storage will consider BigQuery US to be equivalent to us-central1 and BigQuery EU to be equivalent to europe-west4. As an example, no data transfer out charges will be assessed when BigQuery US reads data from a bucket in us-central1, or from a dual-region bucket with one region set as us-central1. However, data transfer out charges will apply when BigQuery US reads data from any other Cloud Storage bucket.
+...
+ |
+Europe
+ | $0.05 | $0.02 | $0.08 | $0.10 | $0.10 | $0.11 | $0.14 | $0.11
+ |
+Asia
+ | $0.08 | $0.08 | $0.08 | $0.10 | $0.10 | $0.11 | $0.14 | $0.11
+ |
+Indonesia
+ | $0.10 | $0.10 | $0.10 |
+N/A
+ | $0.08 | $0.11 | $0.14 | $0.14
+ |
+Oceania
+ | $0.10 | $0.10 | $0.10 | $0.08 | $0.08 | $0.11 | $0.14 | $0.14
+ |
+Middle East
+ | $0.11 | $0.11 | $0.11 | $0.11 | $0.11 | $0.08 | $0.14 | $0.11
+ |
+Latin America
+ | $0.14 | $0.14 | $0.14 | $0.14 | $0.14 | $0.14 | $0.14 | $0.14
+ |
+Africa
+ | $0.11 | $0.11 | $0.11 | $0.14 | $0.14 | $0.11 | $0.14 |
+N/A
+Prices are in per GiB units
+Specialty network services
+If you have chosen to use certain Google Cloud network products, data transfer pricing is based on their pricing tables:
+For Cloud CDN, Cloud Storage data transfer charges are waived, but cache fill charges may apply. For more information, see Cloud CDN pricing.
+For Media CDN, Cloud Storage data transfer charges are waived. For more information, contact sales.
+For CDN Interconnect, see CDN Interconnect pricing.
+For Cloud Interconnect, see Cloud Interconnect pricing. For more information, see the Cloud Interconnect overview.
+For Direct Peering, see Direct Peering pricing.
+General network usage
+General network usage applies for any data read from your Cloud Storage bucket that does not fall into one of the above categories or the Always Free usage limits. For example, general network usage applies when data moves from a Cloud Storage bucket to the Internet. You can view your current usage in the billing details for your project.
+ |
+Item
+ |
+Price (USD)
+ |
+Data transfer to Worldwide Destinations (excluding Asia & Australia)
+(per GB)
+ |
+0 gibibyte to 10 tebibyte
+$0.12 / 1 gibibyte, per 1 month / account
+10 tebibyte to 150 tebibyte
+$0.11 / 1 gibibyte, per 1 month / account
+150 tebibyte and above
+$0.08 / 1 gibibyte, per 1 month / account
+ |
+Data transfer to Asia Destinations (excluding China, but including Hong Kong)
+(per GB)
+ |
+0 gibibyte to 10 tebibyte
+$0.12 / 1 gibibyte, per 1 month / account
+10 tebibyte to 150 tebibyte
+$0.11 / 1 gibibyte, per 1 month / account
+150 tebibyte and above
+$0.08 / 1 gibibyte, per 1 month / account
+ |
+Data transfer to China Destinations (excluding Hong Kong)
+(per GB)
+ |
+0 byte to 1 tebibyte
+$0.23 / 1 gibibyte, per 1 month / account
+...
+Data transfer costs and retrieval fees are based on the amount of data accessed, not the size of the entire object. For example, if you request only the first 8 MB of a 100 MB Nearline storage object or if the download connection is broken after 8 MB is served, the data transfer cost and the retrieval fee are based on 8 MB.
+Charges accrue daily, but Cloud Storage bills you only at the end of the billing period. You can view unbilled usage in your project's billing page in the Google API console.
+For compressed objects that are transcoded during download, storage rates are based on the compressed size of the object. Data transfer rates are based on the uncompressed size of the object.
+For buckets with Object Versioning enabled, each noncurrent version of an object is charged at the same rate as the live version of the object.
+Cloud Storage also has the storage class Durable Reduced Availability (DRA) storage; however, you should use Standard storage in favor of DRA. Standard storage has lower pricing for operations but otherwise has the same price structure. Standard storage also provides better performance, particularly in terms of availability.
+There are no extra costs for using the Storage Transfer Service; however, normal Cloud Storage and external provider costs apply when using the Storage Transfer Service. See Storage Transfer Service pricing for a list of potential costs.
+Pricing updates for Cloud Storage took effect on October 1, 2022 and on April 1, 2023.
+Cloud Storage Always Free usage limits
+As part of the Google Cloud Free Tier, Cloud Storage provides resources that are free to use up to specific limits. These usage limits are available both during and after the free trial period. If you are no longer in the free trial period, usage beyond these Always Free limits is charged according to the pricing tables above.
+ |
+Resource
+ |
+Monthly Free Usage Limits1
+ |
+Standard storage
+ |
+5 GB-months
+ |
+Class A Operations
+ |
+5,000
+ |
+Class B Operations
+ |
+50,000
+ |
+Data transfer
+ |
+100 GB from North America to each Google Cloud Data transfer destination (Australia and China excluded)
+1Cloud Storage Always Free quotas apply to usage in US-WEST1, US-CENTRAL1, and US-EAST1 regions. Usage is aggregated across these 3 regions. Always Free quotas do not apply to Rapid Storage class. Always Free is subject to change. Please see our FAQ for eligibility requirements and other restrictions.
+To prevent getting billed for usage beyond the Always Free usage limits, you can set API request caps.
+Usage Policies
+The use of this service must adhere to the Google Cloud Terms of Service and Program Policies, as well as Google's Privacy Policy.

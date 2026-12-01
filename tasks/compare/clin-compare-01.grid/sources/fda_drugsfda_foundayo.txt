@@ -1,0 +1,13 @@
+https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22foundayo%22&limit=5
+2026-12-01
+NOTE: Drugs@FDA data via the openFDA API; one line per submission, fields copied unchanged.
+openFDA last_updated: 2026-11-30
+APPLICATION NDA220934 | sponsor ELI LILLY AND CO
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 2.5MG BASE | Prescription
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 14.5MG BASE | Prescription
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 5.5MG BASE | Prescription
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 0.8MG BASE | Prescription
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 17.2MG BASE | Prescription
+ PRODUCT FOUNDAYO | TABLET | ORAL | EQ 9MG BASE | Prescription
+ SUBMISSION NDA220934 ORIG ORIG-1 | status AP | date 20260401 | class: Type 1 - New Molecular Entity | review priority: STANDARD
+ SUBMISSION NDA220934 SUPPL SUPPL-3 | status AP | date 20260804 | class: Labeling | review priority: STANDARD

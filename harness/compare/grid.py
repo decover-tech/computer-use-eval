@@ -1,0 +1,207 @@
+"""Grader for "grid" tasks: a gold table of exact values (entity x attribute), figures calculated from it,
+rankings, conclusions and traps. Numbers are extracted by the judge and compared by code, within a tolerance.
+
+Task folder: tasks/compare/<id>.grid/gold.json     Runs: runs/compare/<id>/<product>/<run>/report.md
+"""
+from __future__ import annotations
+
+import json
+import re
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from ..util import sha256_bytes
+from . import report as rp
+from .collect import collect
+from .grade import _need, ask, cost_since
+from .points import LABELS, POINT_INSTRUCTIONS
+
+GRID_VERSION = "1"
+BATCH = 14
+W = {"critical": 3.0, "important": 1.0, "minor": 0.5}
+CRITERIA = (("Figures correct, of the whole grid", 30), ("Accuracy of the figures it gives", 20), ("Calculated figures", 20),
+            ("Rankings and conclusions", 15), ("Traps handled", 10), ("What changed, and context", 5))
+
+VALUE_INSTRUCTIONS = """For each requested figure, find the value the report gives for exactly that entity, measure and period.
+- Return it as a number converted to the requested `unit` (for example 20.2 billion USD is 20200 when the unit is USD millions; 7.2 cents/kWh stays 7.2; a fraction 0.072 is 7.2 when the unit is percent). For a text item (an identifier, a date as YYYY-MM-DD) return the text.
+- The measure must match the `definition`. A figure on a different basis (another period, adjusted instead of reported, another unit of population) still goes in `value`, and you say so in `basis`; do not silently treat it as the requested one.
+- If the report gives no value for it, return "found": false. Do not calculate a value the report does not state.
+Give `quote`: the passage copied from the report that contains the value ("" when not found).
+Return {"figures": [{"id": "...", "found": true|false, "value": number or text or null, "basis": "as requested" or a few words on how it differs, "quote": "..."}]} with one entry per figure."""
+
+
+def load_grid(path: Path) -> dict:
+    g = json.loads(Path(path).read_text())
+    names, attrs = {e["key"]: e["name"] for e in g["entities"]}, {a["key"]: a for a in g["attributes"]}
+    figs = []
+    for c in g["cells"]:
+        if c.get("value") is None:
+            continue   # "not applicable" cells are context, not something a report can get right or wrong
+        a = attrs[c["attribute"]]
+        figs.append({"id": f"C:{c['entity']}:{c['attribute']}", "kind": "cell", "entity": names[c["entity"]], "measure": a["name"], "definition": a.get("definition", ""),
+                     "unit": c.get("unit") or a.get("unit", ""), "period": c.get("period", ""), "gold": c, "weight": 1.0, "verified": c.get("verified", True)})
+    for d in g["derived"]:
+        figs.append({"id": f"D:{d['key']}", "kind": "derived", "entity": "", "measure": d["statement"], "definition": d.get("formula", ""), "unit": d.get("unit", ""),
+                     "period": "", "gold": d, "weight": W.get(d.get("importance"), 1.0), "verified": True})
+    pts = ([{"id": f"R:{r['key']}", "group": "rank", "must": r["statement"], "importance": r.get("importance", "important")} for r in g.get("rankings", [])]
+           + [{"id": f"K:{c['key']}", "group": "rank", "must": c["statement"], "importance": c.get("importance", "important")} for c in g.get("conclusions", [])]
+           + [{"id": f"T:{t['key']}", "group": "trap", "must": f"Gets this right or warns about it: {t['right']}", "detail": t["description"], "wrong_versions": [t["wrong"]], "importance": "important"} for t in g.get("traps", [])]
+           + [{"id": f"H:{c['key']}", "group": "context", "must": c["statement"], "importance": c.get("importance", "important")} for c in g.get("changes", [])]
+           + [{"id": f"X:{c['key']}", "group": "context", "must": c["statement"], "importance": c.get("importance", "minor")} for c in g.get("context_points", [])])
+    return {"gold": g, "figures": figs, "points": pts}
+
+
+def _num(v):
+    if isinstance(v, bool) or v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return float(v)
+    m = re.fullmatch(r"\s*\(?(-?[\d,]*\.?\d+)\)?\s*%?\s*", str(v))
+    return float(m.group(1).replace(",", "")) * (-1 if str(v).strip().startswith("(") else 1) if m else None
+
+
+def matches(gold: dict, got) -> str | None:
+    """"primary" if the value equals the gold figure, "accepted" if it equals a recorded alternative, else None."""
+    cands = [("primary", gold["value"])] + [("accepted", a["value"] if isinstance(a, dict) else a) for a in gold.get("accepted") or []]
+    for name, want in cands:
+        w, g = _num(want), _num(got)
+        if isinstance(want, str) and w is None:
+            if re.sub(r"\W", "", str(got)).lower() == re.sub(r"\W", "", want).lower():
+                return name
+            continue
+        if w is None or g is None:
+            continue
+        tol, kind = gold.get("tolerance") or 0.01, gold.get("tolerance_type") or ("relative" if w else "absolute")
+        if kind == "exact":
+            tol, kind = 1e-9, "absolute"
+        if abs(g - w) <= (tol * abs(w) if kind == "relative" else tol) + 1e-9:
+            return name
+    return None
+
+
+def extract(judge, figs: list[dict], md: str, workers: int = 8) -> dict:
+    """What the report says for each figure. A value counts only if its quote is really in the report."""
+    report_n = rp.norm(md)
+
+    def one(batch):
+        ids = [f["id"] for f in batch]
+        payload = {"figures": [{k: f[k] for k in ("id", "entity", "measure", "definition", "unit", "period") if f[k]} for f in batch]}
+        obj = ask(judge, VALUE_INSTRUCTIONS, payload, "report", md, lambda o: _need(o, "figures", "id", ids))
+        out = {}
+        for r in obj["figures"]:
+            if r.get("id") in ids:
+                ok = bool(r.get("found")) and r.get("value") is not None and bool(r.get("quote")) and rp.norm(r["quote"]) in report_n
+                out[r["id"]] = {"found": ok, "value": r.get("value") if ok else None, "basis": r.get("basis", "") if ok else "", "quote": r.get("quote", "") if ok else ""}
+        return out
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {k: v for res in pool.map(one, [figs[i:i + BATCH] for i in range(0, len(figs), BATCH)]) for k, v in res.items()}
+
+
+def label_points(judge, pts: list[dict], md: str, passes: int, workers: int = 8) -> dict:
+    report_n = rp.norm(md)
+
+    def one(batch):
+        ids = [p["id"] for p in batch]
+        obj = ask(judge, POINT_INSTRUCTIONS, {"points": [{k: p[k] for k in ("id", "must", "detail", "wrong_versions") if p.get(k)} for p in batch]}, "report", md,
+                  lambda o: _need(o, "points", "id", ids, LABELS))
+        return {r["id"]: r["label"] if r["label"] == "absent" or rp.norm(r.get("quote") or "") in report_n and r.get("quote") else "absent" for r in obj["points"] if r["id"] in ids}
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        runs = list(pool.map(one, [pts[i:i + BATCH] for _ in range(passes) for i in range(0, len(pts), BATCH)]))
+    out = {}
+    for p in pts:
+        votes = [r[p["id"]] for r in runs if p["id"] in r]
+        top = max(LABELS, key=votes.count)
+        out[p["id"]] = {"label": top if votes.count(top) * 2 > len(votes) else "absent", "votes": "/".join(str(votes.count(l)) for l in LABELS)}
+    return out
+
+
+def grade_grid(task: dict, md: str, judge, passes: int = 3) -> dict:
+    start = len(getattr(judge, "usage", []))
+    figs = [f for f in task["figures"] if f["verified"]]
+    got = extract(judge, figs, md)
+    rows = {}
+    for f in figs:
+        r = got.get(f["id"], {"found": False, "value": None, "basis": "", "quote": ""})
+        m = matches(f["gold"], r["value"]) if r["found"] else None
+        rows[f["id"]] = {**r, "gold": f["gold"]["value"], "unit": f["unit"], "label": "absent" if not r["found"] else ("correct" if m else "wrong"), "match": m}
+    pl = label_points(judge, task["points"], md, passes)
+    cells, derived = [f for f in figs if f["kind"] == "cell"], [f for f in figs if f["kind"] == "derived"]
+    n = lambda fs, lab: sum(rows[f["id"]]["label"] == lab for f in fs)
+    wsum = lambda fs, lab=None: sum(f["weight"] for f in fs if lab is None or rows[f["id"]]["label"] == lab)
+    grp = lambda g: [p for p in task["points"] if p["group"] == g]
+    pw = lambda ps, lab=None: sum(W.get(p["importance"], 1.0) for p in ps if lab is None or pl[p["id"]]["label"] == lab)
+    traps = grp("trap")
+    measures = {
+        "Figures correct, of the whole grid": (n(cells, "correct"), len(cells)),
+        "Accuracy of the figures it gives": (n(cells, "correct") + n(derived, "correct"), len(figs) - n(figs, "absent")),
+        "Calculated figures": (round(wsum(derived, "correct"), 1), round(wsum(derived), 1)),
+        "Rankings and conclusions": (round(pw(grp("rank"), "stated"), 1), round(pw(grp("rank")), 1)),
+        # a trap never met costs nothing; one fallen into costs the full point
+        "Traps handled": (sum(pl[p["id"]]["label"] == "stated" for p in traps), sum(pl[p["id"]]["label"] != "absent" for p in traps)),
+        "What changed, and context": (round(pw(grp("context"), "stated"), 1), round(pw(grp("context")), 1)),
+    }
+    crit = [{"name": k, "weight": w, "passed": measures[k][0], "total": measures[k][1], "score": (measures[k][0] / measures[k][1]) if measures[k][1] else None} for k, w in CRITERIA]
+    scored = [c for c in crit if c["score"] is not None]
+    cites = rp.citations(md)
+    return {"grid_version": GRID_VERSION, "task": task["gold"]["id"], "judge": judge.version(), "passes": passes, "gold_sha256": sha256_bytes(json.dumps(task["gold"], sort_keys=True).encode()),
+            "report_sha256": sha256_bytes(md.encode()), "words": rp.words(md), "criteria": crit,
+            "overall_provisional": round(10 * sum(c["weight"] * c["score"] for c in scored) / sum(c["weight"] for c in scored), 2) if scored else None,
+            "counts": {"cells": {l: n(cells, l) for l in ("correct", "wrong", "absent")}, "derived": {l: n(derived, l) for l in ("correct", "wrong", "absent")},
+                       "accepted_alternative_used": sum(rows[f["id"]]["match"] == "accepted" for f in figs),
+                       "traps": {"handled": measures["Traps handled"][0], "fell_into": sum(pl[p["id"]]["label"] == "wrong" for p in traps), "not_met": sum(pl[p["id"]]["label"] == "absent" for p in traps)},
+                       "citations": len(cites), "cited_hosts": len({re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", c["url"]) for c in cites})},
+            "figures": rows, "points": pl, "cost": cost_since(judge, start)}
+
+
+def grade_grid_folder(task: dict, task_dir: Path, judge, force: bool = False, passes: int = 3) -> list[Path]:
+    done = []
+    for run_dir in sorted(p for p in task_dir.glob("[!_]*/*") if p.is_dir()):
+        collect(run_dir)
+        rep, out = run_dir / "report.md", run_dir / "grade.json"
+        if rep.exists() and (force or not out.exists()):
+            g = grade_grid(task, rep.read_text(), judge, passes)
+            out.write_text(json.dumps({"product": run_dir.parent.name, "run": run_dir.name, **g}, indent=2, ensure_ascii=False))
+            done.append(out)
+    return done
+
+
+def grid_scorecard(task: dict, task_dir: Path) -> str:
+    gs = {}
+    for f in sorted(task_dir.glob("[!_]*/*/grade.json")):
+        d = json.loads(f.read_text())
+        gs[d["product"]] = d   # the latest run of each product
+    if not gs:
+        return f"No graded reports under {task_dir}."
+    ps, gold = sorted(gs), task["gold"]
+    head = lambda title: ["", f"| {title} | " + " | ".join(ps) + " |", "|---|" + "---|" * len(ps)]
+    L = [f"# Scorecard: {gold['id']} ({gold['domain']})", "", "Latest run of each product. The overall score is provisional.", "", "| Criterion | Weight | " + " | ".join(ps) + " |", "|---|---|" + "---|" * len(ps)]
+    for name, w in CRITERIA:
+        cell = lambda p: next(f"{c['passed']:g}/{c['total']:g}" + (f" ({c['score']:.2f})" if c["score"] is not None else " (n/a)") for c in gs[p]["criteria"] if c["name"] == name)
+        L.append(f"| {name} | {w} | " + " | ".join(cell(p) for p in ps) + " |")
+    L.append("| **Overall (0 to 10)** | 100 | " + " | ".join(f"**{gs[p]['overall_provisional']}**" for p in ps) + " |")
+    L += head("Counts")
+    for label, f in (("Grid cells correct / wrong / not given", lambda c: "{correct} / {wrong} / {absent}".format(**c["cells"])),
+                     ("Calculated figures correct / wrong / not given", lambda c: "{correct} / {wrong} / {absent}".format(**c["derived"])),
+                     ("Figures matched on an accepted alternative basis", lambda c: c["accepted_alternative_used"]),
+                     ("Traps handled / fallen into / never met", lambda c: "{handled} / {fell_into} / {not_met}".format(**c["traps"])),
+                     ("Citations (distinct sites)", lambda c: f"{c['citations']} ({c['cited_hosts']})")):
+        L.append(f"| {label} | " + " | ".join(str(f(gs[p]["counts"])) for p in ps) + " |")
+    L.append("| Words | " + " | ".join(str(gs[p]["words"]) for p in ps) + " |")
+    L.append("| Grading cost (USD) | " + " | ".join(f"{gs[p]['cost']['usd']:.2f}" if gs[p]["cost"]["usd"] is not None else "n/a" for p in ps) + " |")
+    names = {e["key"]: e["name"] for e in gold["entities"]}
+    L += ["", "## Grid: each product's value against the gold", "", "Blank means the report gave no value. A value in **bold** is wrong.", "",
+          "| Entity | Measure | Gold | " + " | ".join(ps) + " |", "|---|---|---|" + "---|" * len(ps)]
+    for c in gold["cells"]:
+        fid = f"C:{c['entity']}:{c['attribute']}"
+        if fid not in gs[ps[0]]["figures"]:
+            continue
+        show = lambda r: "" if r["label"] == "absent" else (f"**{r['value']}**" if r["label"] == "wrong" else str(r["value"]))
+        L.append(f"| {names[c['entity']][:28]} | {c['attribute']} | {c['value']} | " + " | ".join(show(gs[p]["figures"][fid]) for p in ps) + " |")
+    L += ["", "## Wrong figures, with the passage", ""]
+    for p in ps:
+        bad = [(i, r) for i, r in gs[p]["figures"].items() if r["label"] == "wrong"]
+        L += [f"### {p}", ""] + ([f"- {i}: gave {r['value']} ({r['basis']}), gold {r['gold']} {r['unit']}. \"{r['quote'][:180]}\"" for i, r in bad] or ["- none"]) + [""]
+    L += ["## Traps fallen into", ""] + [f"- {p}: " + (", ".join(i[2:] for i, v in gs[p]["points"].items() if i.startswith("T:") and v["label"] == "wrong") or "none") for p in ps]
+    return "\n".join(L) + "\n"

@@ -1,0 +1,76 @@
+https://docs.wasabi.com/docs/how-does-wasabis-minimum-storage-duration-policy-work
+2026-12-01
+---
+title: "Minimum Storage Duration Policy"
+slug: "how-does-wasabis-minimum-storage-duration-policy-work"
+updated: 2026-11-10T15:44:43Z
+published: 2026-11-10T15:44:43Z
+canonical: "docs.wasabi.com/how-does-wasabis-minimum-storage-duration-policy-work"
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.wasabi.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Minimum Storage Duration Policy
+
+Wasabi has a minimum storage duration policy, stating that if stored objects are deleted before they have been stored with Wasabi for a certain number of days, a Timed Deleted Storage charge equal to the storage charge for the remaining days will be applied. This policy is comparable to the minimum storage duration policies that exist with some AWS and other hyperscaler storage services.
+
+Wasabi applies different minimum storage retention durations depending on the pricing model. Contact your [Wasabi Sales](mailto:sales@wasabi.com) representative or a [Wasabi Customer Support](mailto:support@wasabi.com) representative for details.
+
+To better understand how the minimum storage retention policy works, consider an example using a 90-day policy. The example scenario is:
+
+- An object is stored in Wasabi on Day 1
+- On Day 16, this object is deleted from Wasabi
+
+In this example, you will be billed for:
+
+- 15 days of Timed Active Storage
+- 75 days of Timed Deleted Storage
+
+## Impact of Wasabi’s Minimum Storage Retention Policy on Cost Comparisons With AWS S3
+
+Although some AWS storage classes (for example, AWS Glacier) have similar minimum storage retention policies, AWS S3 Standard does not. The best way to answer this question is to compare the costs when 100 TB is stored in Wasabi and AWS S3.
+
+When compared with the AWS 23-day billing plan retention, if you delete the 100 TB of storage in less than 23 days, Wasabi will be more expensive than AWS S3. However, if you store the 100 TB of data for more than 23 days, Wasabi will be less expensive than AWS S3. After the first year, AWS S3 is approximately 4 times more expensive than Wasabi (and that is before you include the extra charges that AWS applies for egress and API requests).
+
+In summary, if you have data that you only need to keep for short periods of time before deletion, it may be more cost-effective for you to store this data in AWS. However, as shown in this example, if you keep the data for more than 23 days, Wasabi is the more cost-effective solution.
+
+## Changing the Minimum Storage Duration Policy From 90 to 30 Days
+
+As described above, Wasabi’s minimum storage duration policy ensures a minimum billing period for any stored object, even if it is deleted earlier. If an object is removed before meeting its minimum retention duration, a Timed Deleted Storage charge is applied to account for the remaining days.
+
+The following explains what happens when you change your minimum storage duration period from 90 days to 30 days, and how this change affects both existing and newly uploaded data in your Wasabi buckets.
+
+- The new 30-day minimum retention applies only to objects uploaded after the change is made.
+- Objects uploaded before the change will continue to follow the original 90-day retention policy.
+
+> If Wasabi implements the change to your minimum storage retention policy, your current billing cycle will end, and a new billing cycle will begin from the date of the change. As a result, an invoice will be generated for the current usage period up to that point, and your credit card will be charged accordingly.
+> 
+> Wasabi strongly recommends considering this before requesting a retention change, especially if aligning billing cycles is important to your operations.
+
+
+=== https://docs.wasabi.com/docs/how-does-wasabis-monthly-minimum-storage-charge-work ===
+---
+title: "Monthly Minimum Storage Charge"
+slug: "how-does-wasabis-monthly-minimum-storage-charge-work"
+updated: 2026-11-10T15:45:11Z
+published: 2026-11-10T15:45:11Z
+canonical: "docs.wasabi.com/how-does-wasabis-monthly-minimum-storage-charge-work"
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.wasabi.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Monthly Minimum Storage Charge
+
+For customers using Wasabi's Pay as You Go (Pay-Go) pricing model, Wasabi has a minimum monthly charge for active storage. If you store less than the active storage in your account, you will still be charged for storage based on the pricing associated with the storage region you are using. Contact your [Wasabi Sales](mailto:sales@wasabi.com) representative or a [Wasabi Customer Support](mailto:support@wasabi.com) representative for details.
+
+> The policy also means that if you have zero storage in your account, you will still incur the monthly minimum charge. This policy is comparable to cell phone plans with monthly service charges (even if you do not make any calls, there is still a monthly service charge from the cell phone plan provider). If you do not have any storage in your Wasabi account and want to avoid monthly minimum storage charges, you should delete your Wasabi account.
+> 
+> It is not possible to “pause” your Wasabi account for any period of non-use.
+
+## Control Account Versus Standalone Account Accrual of Minimum Storage Charges
+
+For standalone accounts, Minimum Active Storage and Timed Active Storage charges may apply. Control accounts (users of WACM or WACA) with one or more sub-accounts may notice that their Minimum Active Storage charge can exceed these charges. This is because sub-accounts also qualify for the Minimum Active Storage charge if they store less than define amount.

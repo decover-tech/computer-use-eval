@@ -1,0 +1,16 @@
+https://web.archive.org/web/20260617195457/https://wasabi.com/pricing
+2026-12-01
+[Internet Archive capture; relevant lines only]
+Starting at
+$6.99
+TB/month
+Start a Free Trial
+Price increases to $7.99/TB/month on July 1, 2026
+Reserved Capacity Storage
+Purchase in 1, 3, or 5-year increments
+No fees for egress or API requests
+Wasabi Pay as You Go pricing vs. the hyperscalers
+See the incredible savings for yourself. Use our cost calculator to compare our flat-rate (starting at $6.99 per TB/month) Wasabi Hot Cloud Storage against the hyperscalers.
+Our calculator provides an estimate of your overall costs based on current hyperscaler fees for capacity and egress. Your actual fees depend on a number of variables, including actual usage, API requests, and geographic location. 
+Need More Details?
+ Calculate your total cost of ownership

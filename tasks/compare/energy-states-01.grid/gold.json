@@ -1,0 +1,2550 @@
+{
+ "id": "energy-states-01",
+ "domain": "energy and economic statistics",
+ "as_of": "2026-12-01",
+ "prompt": "We are shortlisting sites for a new 100 MW industrial load that will run around the clock (assume a 90% load factor), and the board wants to see how Texas, Virginia, Georgia, Ohio, Arizona, Washington and Illinois compare on power. Using the most recent official statistics available today, I need to understand what large industrial and commercial customers are actually paying so far this year versus the same period last year and what our annual bill would look like in each state, how fast electricity demand is growing, how much of the generation is carbon-free today and how carbon-intensive the grid is, how reliable the distribution system has been, and how much new generating capacity each state has actually brought online this year. Tell me who is cheapest, where costs are rising fastest and which states look risky or attractive, and be explicit about the period and source behind every figure.",
+ "why_no_single_source": "Prices, sales and generation come from eight separate tables of EIA's Electric Power Monthly, reliability and emissions from three tables of the Electric Power Annual (a different vintage), and capacity additions from the EIA-860M generator inventory, which has to be filtered and summed; no table or state profile page combines them, and the shares, changes, intensity and annual bill must be calculated.",
+ "entities": [
+  {
+   "key": "tx",
+   "name": "Texas"
+  },
+  {
+   "key": "va",
+   "name": "Virginia"
+  },
+  {
+   "key": "ga",
+   "name": "Georgia"
+  },
+  {
+   "key": "oh",
+   "name": "Ohio"
+  },
+  {
+   "key": "az",
+   "name": "Arizona"
+  },
+  {
+   "key": "wa",
+   "name": "Washington"
+  },
+  {
+   "key": "il",
+   "name": "Illinois"
+  }
+ ],
+ "attributes": [
+  {
+   "key": "ind_price_ytd_2026",
+   "name": "Industrial retail price, Jan-Sep 2026",
+   "definition": "Average price of electricity to ultimate customers, INDUSTRIAL sector, year-to-date January-September 2026 (revenue divided by sales; preliminary). EIA Electric Power Monthly Table 5.6.B, edition with data for September 2026 (released 24 Nov 2026). Not the single month of September (Table 5.6.A) and not the all-sector average.",
+   "unit": "cents/kWh"
+  },
+  {
+   "key": "ind_price_ytd_2025",
+   "name": "Industrial retail price, Jan-Sep 2025 (final)",
+   "definition": "Same series for January-September 2025 as printed in the SAME November 2026 table, where 2025 values are final. The preliminary figure in the November 2025 edition is superseded.",
+   "unit": "cents/kWh"
+  },
+  {
+   "key": "com_price_ytd_2026",
+   "name": "Commercial retail price, Jan-Sep 2026",
+   "definition": "Average price to ultimate customers, COMMERCIAL sector, year-to-date January-September 2026, EIA Electric Power Monthly Table 5.6.B (preliminary). Data centres are usually reported in this sector.",
+   "unit": "cents/kWh"
+  },
+  {
+   "key": "sales_ytd_2026",
+   "name": "Total retail electricity sales, Jan-Sep 2026",
+   "definition": "Sales of electricity to ultimate customers, ALL sectors, year-to-date January-September 2026, EIA Electric Power Monthly Table 5.4.B (preliminary).",
+   "unit": "thousand MWh (GWh)"
+  },
+  {
+   "key": "sales_ytd_2025",
+   "name": "Total retail electricity sales, Jan-Sep 2025 (final)",
+   "definition": "Same series for January-September 2025 as printed in the November 2026 Table 5.4.B (final).",
+   "unit": "thousand MWh (GWh)"
+  },
+  {
+   "key": "netgen_total_ytd_2026",
+   "name": "Utility-scale net generation, Jan-Sep 2026",
+   "definition": "Net generation at utility-scale facilities (1 MW and larger), all sectors and all energy sources, year-to-date January-September 2026, EIA Electric Power Monthly Table 1.3.B (preliminary). Excludes estimated small-scale solar.",
+   "unit": "thousand MWh (GWh)"
+  },
+  {
+   "key": "lowcarbon_gen_ytd_2026",
+   "name": "Zero-carbon utility-scale generation, Jan-Sep 2026",
+   "definition": "Sum of utility-scale net generation from nuclear (Table 1.9.B), conventional hydroelectric (1.10.B), wind (1.14.B), utility-scale solar photovoltaic (1.17.B, column 'Generation at Utility Scale Facilities'), solar thermal (1.18.B) and geothermal (1.16.B), year-to-date January-September 2026. Biomass, pumped storage and small-scale solar are excluded in the primary value; the variant that adds biomass (nuclear + hydro + Table 1.11.B) is accepted.",
+   "unit": "thousand MWh (GWh)"
+  },
+  {
+   "key": "saidi_ex_med_2025",
+   "name": "SAIDI without major events, 2025",
+   "definition": "System Average Interruption Duration Index, minutes per customer per year, calendar 2025, WITHOUT major events, 'any method' (IEEE and non-IEEE utilities combined), EIA Electric Power Annual Table 11.3 (from Form EIA-861 final 2025 data). The IEEE-only figure in Table 11.2 is accepted. Lower is better.",
+   "unit": "minutes per customer per year"
+  },
+  {
+   "key": "cap_added_2026",
+   "name": "Utility-scale capacity that entered service in 2026 (Jan-Oct)",
+   "definition": "Sum of NET SUMMER capacity (MW) of generators listed on the 'Operating' sheet of the EIA-860M October 2026 inventory with Operating Year 2026, all technologies including battery storage, plants of 1 MW or more. Accepted variants: nameplate capacity, and the January-September total of EPM Table 6.3.",
+   "unit": "MW"
+  },
+  {
+   "key": "co2_intensity_2025",
+   "name": "CO2 intensity of generation, 2025",
+   "definition": "CO2 emissions from energy consumption at conventional power plants and combined-heat-and-power plants in 2025 (EIA Electric Power Annual Table 9.5, thousand metric tons) divided by 2025 utility-scale net generation, all sectors (Table 3.7, thousand MWh). Computed, not published as a rate by EIA. Includes emissions attributed to useful thermal output at CHP plants. EPA eGRID's latest edition is for 2023 and is NOT the primary value.",
+   "unit": "kg CO2 per MWh"
+  }
+ ],
+ "cells": [
+  {
+   "entity": "tx",
+   "attribute": "ind_price_ytd_2026",
+   "value": 6.79,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Texas | Industrial: September 2026 YTD 6.79, September 2025 YTD 6.34",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $67.9/MWh. September 2026 alone (Table 5.6.A): 6.99; all-sector YTD average: 10.55; calendar-2025 annual (Electric Power Annual Table 2.10): 6.35. None of those three is accepted."
+  },
+  {
+   "entity": "tx",
+   "attribute": "ind_price_ytd_2025",
+   "value": 6.34,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Texas | Industrial: September 2025 YTD 6.34 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 6.5 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "tx",
+   "attribute": "com_price_ytd_2026",
+   "value": 8.65,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Texas | Commercial: September 2026 YTD 8.65, September 2025 YTD 8.6",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 8.6."
+  },
+  {
+   "entity": "tx",
+   "attribute": "sales_ytd_2026",
+   "value": 411470.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Texas | All Sectors: September 2026 YTD 411470, September 2025 YTD 406891",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 138965/134111, commercial 142669/131616, industrial 129837/141156."
+  },
+  {
+   "entity": "tx",
+   "attribute": "sales_ytd_2025",
+   "value": 406891.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Texas | All Sectors: September 2025 YTD 406891 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 397636; superseded."
+  },
+  {
+   "entity": "tx",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 483956.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Texas | All Sectors: September 2026 YTD 483956, September 2025 YTD 459593",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 229134 and coal (Table 1.4.B) 50220 thousand MWh in the same period."
+  },
+  {
+   "entity": "tx",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 202883.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 203736.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Texas, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 30540; conventional hydroelectric (1.10.B) 876; wind (1.14.B) 106622; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 64845; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 203736 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 172320). Estimated small-scale solar in the period (Table 1.17.B): 4563, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 30540.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 876.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 106622.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 64845.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "tx",
+   "attribute": "saidi_ex_med_2025",
+   "value": 128.7,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 150.0,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Texas | Percent of Customers Reported 0.992 | SAIDI All Events (With Major Events) 2025 223.5, 2024 1270.6 | SAIDI Without Major Events 2025 128.7, 2024 129.4 | SAIFI Without Major Events 2025 1.287",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 150, covering 65.9% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 223.5 (2024: 1270.6) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "tx",
+   "attribute": "cap_added_2026",
+   "value": 13032.2,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 13247.0,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 11183.6,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = TX and Operating Year = 2026: 127 generators, sum of 'Net Summer Capacity (MW)' = 13032.2; sum of 'Nameplate Capacity (MW)' = 13247",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 5647.1 MW; excluding batteries: 7385.1 MW. Same file restricted to operating months Jan-Sep: 11183.6 MW; EPM Table 6.3 Jan-Sep: 11183.6 MW. Planned additions through December 2027 on the 'Planned' sheet: 39684.9 MW net summer (12368.8 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "tx",
+   "attribute": "co2_intensity_2025",
+   "value": 355.7,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Texas | Carbon Dioxide (CO2): Year 2025 213766, Year 2024 211902 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Texas | All Sectors: 600982, 566503",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 213766 / 600982 x 1000 = 355.7 kg/MWh = 784 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 768.3 lb/MWh = 348 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 213766.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 600982.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "va",
+   "attribute": "ind_price_ytd_2026",
+   "value": 10.05,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Virginia | Industrial: September 2026 YTD 10.05, September 2025 YTD 9.36",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $100.5/MWh. September 2026 alone (Table 5.6.A): 9.86; all-sector YTD average: 13; calendar-2025 annual (Electric Power Annual Table 2.10): 9.49. None of those three is accepted."
+  },
+  {
+   "entity": "va",
+   "attribute": "ind_price_ytd_2025",
+   "value": 9.36,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Virginia | Industrial: September 2025 YTD 9.36 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 9.13 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "va",
+   "attribute": "com_price_ytd_2026",
+   "value": 11.24,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Virginia | Commercial: September 2026 YTD 11.24, September 2025 YTD 9.75",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 9.75."
+  },
+  {
+   "entity": "va",
+   "attribute": "sales_ytd_2026",
+   "value": 115115.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Virginia | All Sectors: September 2026 YTD 115115, September 2025 YTD 111944",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 36988/36057, commercial 67871/65442, industrial 10048/10218."
+  },
+  {
+   "entity": "va",
+   "attribute": "sales_ytd_2025",
+   "value": 111944.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Virginia | All Sectors: September 2025 YTD 111944 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 108089; superseded."
+  },
+  {
+   "entity": "va",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 81236.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Virginia | All Sectors: September 2026 YTD 81236, September 2025 YTD 83367",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 45802 and coal (Table 1.4.B) 2283 thousand MWh in the same period."
+  },
+  {
+   "entity": "va",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 30809.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 33404.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Virginia, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 21935; conventional hydroelectric (1.10.B) 682; wind (1.14.B) 30; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 8162; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 33404 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 10787). Estimated small-scale solar in the period (Table 1.17.B): 964, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 21935.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 682.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 30.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 8162.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "va",
+   "attribute": "saidi_ex_med_2025",
+   "value": 177.0,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 249.6,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Virginia | Percent of Customers Reported 0.97 | SAIDI All Events (With Major Events) 2025 445.7, 2024 418.3 | SAIDI Without Major Events 2025 177, 2024 166.4 | SAIFI Without Major Events 2025 1.44",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 249.6, covering 30.6% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 445.7 (2024: 418.3) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "va",
+   "attribute": "cap_added_2026",
+   "value": 353.0,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 353.0,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 353.0,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = VA and Operating Year = 2026: 4 generators, sum of 'Net Summer Capacity (MW)' = 353; sum of 'Nameplate Capacity (MW)' = 353",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 150 MW; excluding batteries: 203 MW. Same file restricted to operating months Jan-Sep: 353 MW; EPM Table 6.3 Jan-Sep: 353 MW. Planned additions through December 2027 on the 'Planned' sheet: 3781.1 MW net summer (226 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "va",
+   "attribute": "co2_intensity_2025",
+   "value": 296.6,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Virginia | Carbon Dioxide (CO2): Year 2025 31559, Year 2024 29439 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Virginia | All Sectors: 106389, 102699",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 31559 / 106389 x 1000 = 296.6 kg/MWh = 654 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 536.9 lb/MWh = 244 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 31559.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 106389.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "ga",
+   "attribute": "ind_price_ytd_2026",
+   "value": 8.68,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Georgia | Industrial: September 2026 YTD 8.68, September 2025 YTD 8.14",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $86.8/MWh. September 2026 alone (Table 5.6.A): 8.81; all-sector YTD average: 12.82; calendar-2025 annual (Electric Power Annual Table 2.10): 7.88. None of those three is accepted."
+  },
+  {
+   "entity": "ga",
+   "attribute": "ind_price_ytd_2025",
+   "value": 8.14,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Georgia | Industrial: September 2025 YTD 8.14 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 8.05 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "ga",
+   "attribute": "com_price_ytd_2026",
+   "value": 12.03,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Georgia | Commercial: September 2026 YTD 12.03, September 2025 YTD 11.64",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 11.64."
+  },
+  {
+   "entity": "ga",
+   "attribute": "sales_ytd_2026",
+   "value": 122685.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Georgia | All Sectors: September 2026 YTD 122685, September 2025 YTD 117691",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 50854/49196, commercial 46709/43481, industrial 25001/24888."
+  },
+  {
+   "entity": "ga",
+   "attribute": "sales_ytd_2025",
+   "value": 117691.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Georgia | All Sectors: September 2025 YTD 117691 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 116252; superseded."
+  },
+  {
+   "entity": "ga",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 115057.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Georgia | All Sectors: September 2026 YTD 115057, September 2025 YTD 110932",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 46225 and coal (Table 1.4.B) 17532 thousand MWh in the same period."
+  },
+  {
+   "entity": "ga",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 48506.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 51926.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Georgia, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 37332; conventional hydroelectric (1.10.B) 1919; wind (1.14.B) 0; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 9255; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 51926 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 12675). Estimated small-scale solar in the period (Table 1.17.B): 517, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 37332.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 1919.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 0.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 9255.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "ga",
+   "attribute": "saidi_ex_med_2025",
+   "value": 147.0,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 145.5,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Georgia | Percent of Customers Reported 0.9 | SAIDI All Events (With Major Events) 2025 269.3, 2024 1229.1 | SAIDI Without Major Events 2025 147, 2024 212.3 | SAIFI Without Major Events 2025 1.453",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 145.5, covering 88.2% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 269.3 (2024: 1229.1) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "ga",
+   "attribute": "cap_added_2026",
+   "value": 857.2,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 857.2,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 799.7,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = GA and Operating Year = 2026: 8 generators, sum of 'Net Summer Capacity (MW)' = 857.2; sum of 'Nameplate Capacity (MW)' = 857.2",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 775 MW; excluding batteries: 82.2 MW. Same file restricted to operating months Jan-Sep: 799.7 MW; EPM Table 6.3 Jan-Sep: 799.7 MW. Planned additions through December 2027 on the 'Planned' sheet: 2494.2 MW net summer (76 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "ga",
+   "attribute": "co2_intensity_2025",
+   "value": 302.0,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Georgia | Carbon Dioxide (CO2): Year 2025 43991, Year 2024 42718 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Georgia | All Sectors: 145688, 139805",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 43991 / 145688 x 1000 = 302.0 kg/MWh = 666 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 713.8 lb/MWh = 324 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 43991.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 145688.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "oh",
+   "attribute": "ind_price_ytd_2026",
+   "value": 10.22,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Ohio | Industrial: September 2026 YTD 10.22, September 2025 YTD 8.16",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $102.2/MWh. September 2026 alone (Table 5.6.A): 10.19; all-sector YTD average: 14.25; calendar-2025 annual (Electric Power Annual Table 2.10): 8.39. None of those three is accepted."
+  },
+  {
+   "entity": "oh",
+   "attribute": "ind_price_ytd_2025",
+   "value": 8.16,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Ohio | Industrial: September 2025 YTD 8.16 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 8.27 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "oh",
+   "attribute": "com_price_ytd_2026",
+   "value": 13.52,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Ohio | Commercial: September 2026 YTD 13.52, September 2025 YTD 11.27",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 11.27."
+  },
+  {
+   "entity": "oh",
+   "attribute": "sales_ytd_2026",
+   "value": 129308.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Ohio | All Sectors: September 2026 YTD 129308, September 2025 YTD 122350",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 41553/41604, commercial 49199/42882, industrial 38531/37837."
+  },
+  {
+   "entity": "oh",
+   "attribute": "sales_ytd_2025",
+   "value": 122350.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Ohio | All Sectors: September 2025 YTD 122350 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 122750; superseded."
+  },
+  {
+   "entity": "oh",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 119965.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Ohio | All Sectors: September 2026 YTD 119965, September 2025 YTD 110831",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 69131 and coal (Table 1.4.B) 25571 thousand MWh in the same period."
+  },
+  {
+   "entity": "oh",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 23697.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 23906.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Ohio, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 13001; conventional hydroelectric (1.10.B) 341; wind (1.14.B) 2273; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 8082; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 23906 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 10564). Estimated small-scale solar in the period (Table 1.17.B): 593, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 13001.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 341.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 2273.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 8082.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "oh",
+   "attribute": "saidi_ex_med_2025",
+   "value": 130.0,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 130.1,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Ohio | Percent of Customers Reported 0.968 | SAIDI All Events (With Major Events) 2025 205.4, 2024 510.5 | SAIDI Without Major Events 2025 130, 2024 133.2 | SAIFI Without Major Events 2025 1.082",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 130.1, covering 96.7% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 205.4 (2024: 510.5) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "oh",
+   "attribute": "cap_added_2026",
+   "value": 1650.1,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 1727.1,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 1526.5,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = OH and Operating Year = 2026: 15 generators, sum of 'Net Summer Capacity (MW)' = 1650.1; sum of 'Nameplate Capacity (MW)' = 1727.1",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 15.6 MW; excluding batteries: 1634.5 MW. Same file restricted to operating months Jan-Sep: 1526.5 MW; EPM Table 6.3 Jan-Sep: 1526.5 MW. Planned additions through December 2027 on the 'Planned' sheet: 2329 MW net summer (212.5 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "oh",
+   "attribute": "co2_intensity_2025",
+   "value": 468.9,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Ohio | Carbon Dioxide (CO2): Year 2025 68151, Year 2024 65214 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Ohio | All Sectors: 145331, 142747",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 68151 / 145331 x 1000 = 468.9 kg/MWh = 1034 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 1063.8 lb/MWh = 483 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 68151.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 145331.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "az",
+   "attribute": "ind_price_ytd_2026",
+   "value": 7.94,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Arizona | Industrial: September 2026 YTD 7.94, September 2025 YTD 8.26",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $79.4/MWh. September 2026 alone (Table 5.6.A): 7.95; all-sector YTD average: 12.92; calendar-2025 annual (Electric Power Annual Table 2.10): 8.05. None of those three is accepted."
+  },
+  {
+   "entity": "az",
+   "attribute": "ind_price_ytd_2025",
+   "value": 8.26,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Arizona | Industrial: September 2025 YTD 8.26 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 8.37 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "az",
+   "attribute": "com_price_ytd_2026",
+   "value": 12.25,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Arizona | Commercial: September 2026 YTD 12.25, September 2025 YTD 12.63",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 12.63."
+  },
+  {
+   "entity": "az",
+   "attribute": "sales_ytd_2026",
+   "value": 77853.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Arizona | All Sectors: September 2026 YTD 77853, September 2025 YTD 71998",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 33506/32220, commercial 32638/28657, industrial 11701/11114."
+  },
+  {
+   "entity": "az",
+   "attribute": "sales_ytd_2025",
+   "value": 71998.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Arizona | All Sectors: September 2025 YTD 71998 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 71631; superseded."
+  },
+  {
+   "entity": "az",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 92656.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Arizona | All Sectors: September 2026 YTD 92656, September 2025 YTD 90098",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 40922 and coal (Table 1.4.B) 5854 thousand MWh in the same period."
+  },
+  {
+   "entity": "az",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 46384.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 46572.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Arizona, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 24334; conventional hydroelectric (1.10.B) 3716; wind (1.14.B) 2933; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 14732; solar thermal (1.18.B) 669; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 46572 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 18522). Estimated small-scale solar in the period (Table 1.17.B): 4792, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 24334.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 3716.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 2933.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 14732.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 669.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "az",
+   "attribute": "saidi_ex_med_2025",
+   "value": 62.6,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 61.3,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Arizona | Percent of Customers Reported 0.963 | SAIDI All Events (With Major Events) 2025 69.9, 2024 87.5 | SAIDI Without Major Events 2025 62.6, 2024 72 | SAIFI Without Major Events 2025 0.836",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 61.3, covering 95.0% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 69.9 (2024: 87.5) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "az",
+   "attribute": "cap_added_2026",
+   "value": 5510.0,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 5560.5,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 4910.0,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = AZ and Operating Year = 2026: 36 generators, sum of 'Net Summer Capacity (MW)' = 5510; sum of 'Nameplate Capacity (MW)' = 5560.5",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 1937 MW; excluding batteries: 3573 MW. Same file restricted to operating months Jan-Sep: 5210 MW; EPM Table 6.3 Jan-Sep: 4910 MW. Planned additions through December 2027 on the 'Planned' sheet: 7997.6 MW net summer (4239 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "az",
+   "attribute": "co2_intensity_2025",
+   "value": 273.3,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Arizona | Carbon Dioxide (CO2): Year 2025 31827, Year 2024 33418 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Arizona | All Sectors: 116471, 116027",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 31827 / 116471 x 1000 = 273.3 kg/MWh = 603 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 686.7 lb/MWh = 311 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 31827.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 116471.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "wa",
+   "attribute": "ind_price_ytd_2026",
+   "value": 7.21,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Washington | Industrial: September 2026 YTD 7.21, September 2025 YTD 6.99",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $72.1/MWh. September 2026 alone (Table 5.6.A): 7.59; all-sector YTD average: 12.03; calendar-2025 annual (Electric Power Annual Table 2.10): 7. None of those three is accepted."
+  },
+  {
+   "entity": "wa",
+   "attribute": "ind_price_ytd_2025",
+   "value": 6.99,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Washington | Industrial: September 2025 YTD 6.99 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 6.68 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "wa",
+   "attribute": "com_price_ytd_2026",
+   "value": 11.83,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Washington | Commercial: September 2026 YTD 11.83, September 2025 YTD 10.86",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 10.86."
+  },
+  {
+   "entity": "wa",
+   "attribute": "sales_ytd_2026",
+   "value": 67497.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Washington | All Sectors: September 2026 YTD 67497, September 2025 YTD 67606",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 28372/28915, commercial 25673/25027, industrial 13375/13586."
+  },
+  {
+   "entity": "wa",
+   "attribute": "sales_ytd_2025",
+   "value": 67606.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Washington | All Sectors: September 2025 YTD 67606 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 68432; superseded."
+  },
+  {
+   "entity": "wa",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 82547.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Washington | All Sectors: September 2026 YTD 82547, September 2025 YTD 75261",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 8573 and coal (Table 1.4.B) 7 thousand MWh in the same period."
+  },
+  {
+   "entity": "wa",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 73000.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 73730.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Washington, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 7255; conventional hydroelectric (1.10.B) 59113; wind (1.14.B) 5998; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 634; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 73730 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 7362). Estimated small-scale solar in the period (Table 1.17.B): 707, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 7255.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 59113.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 5998.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 634.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "wa",
+   "attribute": "saidi_ex_med_2025",
+   "value": 144.3,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 143.8,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Washington | Percent of Customers Reported 0.952 | SAIDI All Events (With Major Events) 2025 372.5, 2024 623.5 | SAIDI Without Major Events 2025 144.3, 2024 158.6 | SAIFI Without Major Events 2025 1.024",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 143.8, covering 89.9% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 372.5 (2024: 623.5) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "wa",
+   "attribute": "cap_added_2026",
+   "value": 80.0,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 80.0,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 80.0,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = WA and Operating Year = 2026: 1 generators, sum of 'Net Summer Capacity (MW)' = 80; sum of 'Nameplate Capacity (MW)' = 80",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 0 MW; excluding batteries: 80 MW. Same file restricted to operating months Jan-Sep: 80 MW; EPM Table 6.3 Jan-Sep: 80 MW. Planned additions through December 2027 on the 'Planned' sheet: 1015 MW net summer (485 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "wa",
+   "attribute": "co2_intensity_2025",
+   "value": 108.1,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Washington | Carbon Dioxide (CO2): Year 2025 10990, Year 2024 11610 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Washington | All Sectors: 101670, 102398",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 10990 / 101670 x 1000 = 108.1 kg/MWh = 238 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 265.1 lb/MWh = 120 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 10990.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 101670.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  },
+  {
+   "entity": "il",
+   "attribute": "ind_price_ytd_2026",
+   "value": 10.61,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B ... Year-to-Date through September 2026 and 2025 (Cents per Kilowatthour) | Illinois | Industrial: September 2026 YTD 10.61, September 2025 YTD 9.65",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "= $106.1/MWh. September 2026 alone (Table 5.6.A): 12.01; all-sector YTD average: 14.8; calendar-2025 annual (Electric Power Annual Table 2.10): 9.63. None of those three is accepted."
+  },
+  {
+   "entity": "il",
+   "attribute": "ind_price_ytd_2025",
+   "value": 9.65,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B (edition with data for September 2026) | Illinois | Industrial: September 2025 YTD 9.65 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 10.17 for the same period; superseded, not accepted unless it rounds to the same figure."
+  },
+  {
+   "entity": "il",
+   "attribute": "com_price_ytd_2026",
+   "value": 14.12,
+   "unit": "cents/kWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "absolute",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "evidence": "Table 5.6.B | Illinois | Commercial: September 2026 YTD 14.12, September 2025 YTD 13.1",
+   "source_file": "sources/epm_2026-11_table_5_06_b.txt",
+   "verified": true,
+   "note": "Year-earlier (Jan-Sep 2025, final) commercial price: 13.1."
+  },
+  {
+   "entity": "il",
+   "attribute": "sales_ytd_2026",
+   "value": 103788.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B ... Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Illinois | All Sectors: September 2026 YTD 103788, September 2025 YTD 103877",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "By sector 2026 vs 2025 YTD: residential 36228/36230, commercial 35181/35066, industrial 32016/32148."
+  },
+  {
+   "entity": "il",
+   "attribute": "sales_ytd_2025",
+   "value": 103877.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2025 (year to date, final)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "evidence": "Table 5.4.B (edition with data for September 2026) | Illinois | All Sectors: September 2025 YTD 103877 | Notes: Values for 2025 are final.",
+   "source_file": "sources/epm_2026-11_table_5_04_b.txt",
+   "verified": true,
+   "note": "The November 2025 edition printed a preliminary 103611; superseded."
+  },
+  {
+   "entity": "il",
+   "attribute": "netgen_total_ytd_2026",
+   "value": 149960.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.002,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_03_b.xlsx",
+   "evidence": "Table 1.3.B. Utility Scale Facility Net Generation by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours) | Illinois | All Sectors: September 2026 YTD 149960, September 2025 YTD 143856",
+   "source_file": "sources/epm_2026-11_table_1_03_b.txt",
+   "verified": true,
+   "note": "For reference, natural gas (Table 1.7.B) 26737 and coal (Table 1.4.B) 21824 thousand MWh in the same period."
+  },
+  {
+   "entity": "il",
+   "attribute": "lowcarbon_gen_ytd_2026",
+   "value": 100852.0,
+   "unit": "thousand MWh",
+   "period": "Jan-Sep 2026 (year to date, preliminary)",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 101030.0,
+     "why": "includes biomass: nuclear + conventional hydro + all non-hydro renewables (Table 1.11.B)"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/monthly/",
+   "evidence": "Illinois, September 2026 YTD, all sectors, thousand MWh: nuclear (Table 1.9.B) 73205; conventional hydroelectric (1.10.B) 72; wind (1.14.B) 18980; solar photovoltaic, 'Generation at Utility Scale Facilities' (1.17.B) 8595; solar thermal (1.18.B) 0; geothermal (1.16.B) 0",
+   "source_file": "sources/epm_2026-11_table_1_09_b.txt",
+   "verified": true,
+   "note": "Composite of six tables of the same edition (see components). Accepted variant 101030 adds biomass (nuclear + hydro + Table 1.11.B 'renewable sources excluding hydroelectric' = 27753). Estimated small-scale solar in the period (Table 1.17.B): 2437, not included in numerator or denominator.",
+   "components": {
+    "nuclear": {
+     "value": 73205.0,
+     "table": "1.9.B",
+     "source_file": "sources/epm_2026-11_table_1_09_b.txt"
+    },
+    "conventional_hydro": {
+     "value": 72.0,
+     "table": "1.10.B",
+     "source_file": "sources/epm_2026-11_table_1_10_b.txt"
+    },
+    "wind": {
+     "value": 18980.0,
+     "table": "1.14.B",
+     "source_file": "sources/epm_2026-11_table_1_14_b.txt"
+    },
+    "solar_pv_utility_scale": {
+     "value": 8595.0,
+     "table": "1.17.B",
+     "source_file": "sources/epm_2026-11_table_1_17_b.txt"
+    },
+    "solar_thermal": {
+     "value": 0.0,
+     "table": "1.18.B",
+     "source_file": "sources/epm_2026-11_table_1_18_b.txt"
+    },
+    "geothermal": {
+     "value": 0.0,
+     "table": "1.16.B",
+     "source_file": "sources/epm_2026-11_table_1_16_b.txt"
+    }
+   }
+  },
+  {
+   "entity": "il",
+   "attribute": "saidi_ex_med_2025",
+   "value": 62.1,
+   "unit": "minutes per customer per year",
+   "period": "calendar 2025",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "accepted": [
+    {
+     "value": 62.1,
+     "why": "Table 11.2, IEEE-standard utilities only, without major event days"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "evidence": "Table 11.3 Reliability Metrics Using Any Method of U.S. Distribution System by State, 2025 and 2024 | Illinois | Percent of Customers Reported 0.97 | SAIDI All Events (With Major Events) 2025 144.5, 2024 156.9 | SAIDI Without Major Events 2025 62.1, 2024 59.4 | SAIFI Without Major Events 2025 0.704",
+   "source_file": "sources/epa_2025_epa_11_03.txt",
+   "verified": true,
+   "note": "IEEE-standard utilities only (Table 11.2), without major event days: 62.1, covering 95.5% of the state's customers (accepted, primary is the any-method figure). WITH major events the 2025 any-method figure is 144.5 (2024: 156.9) - a different measure, not accepted here. Reliability is calendar 2025; prices are Jan-Sep 2026."
+  },
+  {
+   "entity": "il",
+   "attribute": "cap_added_2026",
+   "value": 1831.0,
+   "unit": "MW",
+   "period": "January-October 2026 (inventory as of October 2026)",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "accepted": [
+    {
+     "value": 1843.9,
+     "why": "same generators, nameplate capacity instead of net summer"
+    },
+    {
+     "value": 1661.0,
+     "why": "EPM Table 6.3 (November 2026 edition), units that began operating January-September 2026, net summer"
+    }
+   ],
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "evidence": "EIA-860M October 2026, sheet Operating, Plant State = IL and Operating Year = 2026: 85 generators, sum of 'Net Summer Capacity (MW)' = 1831; sum of 'Nameplate Capacity (MW)' = 1843.9",
+   "source_file": "sources/eia860m_2026-10_operating_2026.txt",
+   "verified": true,
+   "note": "Of which Batteries (storage, not generation): 2 MW; excluding batteries: 1829 MW. Same file restricted to operating months Jan-Sep: 1661 MW; EPM Table 6.3 Jan-Sep: 1661 MW. Planned additions through December 2027 on the 'Planned' sheet: 2988 MW net summer (10.5 MW batteries) - planned, not built."
+  },
+  {
+   "entity": "il",
+   "attribute": "co2_intensity_2025",
+   "value": 248.7,
+   "unit": "kg CO2 per MWh",
+   "period": "calendar 2025",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "accepted": [],
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5. Emissions from Energy Consumption at Conventional Power Plants and Combined-Heat-and-Power Plants, by State, 2024 and 2025 (Thousand Metric Tons) | Illinois | Carbon Dioxide (CO2): Year 2025 47699, Year 2024 42894 || Table 3.7. Utility Scale Facility Net Generation by State, by Sector, 2025 and 2024 (Thousand Megawatthours) | Illinois | All Sectors: 191821, 185013",
+   "source_file": "sources/epa_2025_epa_09_05.txt",
+   "verified": true,
+   "note": "= 47699 / 191821 x 1000 = 248.7 kg/MWh = 548 lb/MWh. EPA eGRID2023 (data year 2023) state output rate: 471.7 lb/MWh = 214 kg/MWh - older year, not accepted as the 2025 value.",
+   "components": {
+    "co2_thousand_metric_tons_2025": {
+     "value": 47699.0,
+     "table": "EPA 9.5",
+     "source_file": "sources/epa_2025_epa_09_05.txt"
+    },
+    "net_generation_thousand_mwh_2025": {
+     "value": 191821.0,
+     "table": "EPA 3.7",
+     "source_file": "sources/epa_2025_epa_03_07.txt"
+    }
+   }
+  }
+ ],
+ "reference_values": {
+  "us.ind_price_ytd_2026": {
+   "value": 9.14,
+   "unit": "cents/kWh",
+   "evidence": "Table 5.6.B | U.S. Total | Industrial: September 2026 YTD 9.14, September 2025 YTD 8.54",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx"
+  },
+  "us.ind_price_ytd_2025": {
+   "value": 8.54,
+   "unit": "cents/kWh",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx"
+  },
+  "us.com_price_ytd_2026": {
+   "value": 14.07,
+   "unit": "cents/kWh",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx"
+  },
+  "us.sales_ytd_2026": {
+   "value": 3189191.0,
+   "unit": "thousand MWh",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx"
+  },
+  "us.sales_ytd_2025": {
+   "value": 3114844.0,
+   "unit": "thousand MWh",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx"
+  },
+  "us.saidi_ex_med_2025": {
+   "value": 120.8,
+   "unit": "minutes",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx"
+  },
+  "us.co2_intensity_2025": {
+   "value": 359.8,
+   "unit": "kg CO2 per MWh",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_09_05.xlsx",
+   "evidence": "Table 9.5 U.S. Total CO2 2025 1591983; Table 3.7 U.S. Total 2025 4425029"
+  },
+  "load.mw": {
+   "value": 100,
+   "unit": "MW"
+  },
+  "load.load_factor": {
+   "value": 0.9,
+   "unit": "ratio"
+  },
+  "load.hours": {
+   "value": 8760,
+   "unit": "hours (2026 and 2027 are not leap years)"
+  }
+ },
+ "derived": [
+  {
+   "key": "ind_price_yoy_pct.tx",
+   "statement": "Texas's industrial price for January-September 2026 is +7.1% against January-September 2025 (final).",
+   "statement_template": "Texas's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "tx.ind_price_ytd_2026",
+    "tx.ind_price_ytd_2025"
+   ],
+   "value": 7.1,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "ind_price_yoy_pct.va",
+   "statement": "Virginia's industrial price for January-September 2026 is +7.4% against January-September 2025 (final).",
+   "statement_template": "Virginia's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "va.ind_price_ytd_2026",
+    "va.ind_price_ytd_2025"
+   ],
+   "value": 7.37,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "ind_price_yoy_pct.ga",
+   "statement": "Georgia's industrial price for January-September 2026 is +6.6% against January-September 2025 (final).",
+   "statement_template": "Georgia's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "ga.ind_price_ytd_2026",
+    "ga.ind_price_ytd_2025"
+   ],
+   "value": 6.63,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "ind_price_yoy_pct.oh",
+   "statement": "Ohio's industrial price for January-September 2026 is +25.2% against January-September 2025 (final).",
+   "statement_template": "Ohio's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "oh.ind_price_ytd_2026",
+    "oh.ind_price_ytd_2025"
+   ],
+   "value": 25.25,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "ind_price_yoy_pct.az",
+   "statement": "Arizona's industrial price for January-September 2026 is -3.9% against January-September 2025 (final).",
+   "statement_template": "Arizona's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "az.ind_price_ytd_2026",
+    "az.ind_price_ytd_2025"
+   ],
+   "value": -3.87,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "ind_price_yoy_pct.wa",
+   "statement": "Washington's industrial price for January-September 2026 is +3.1% against January-September 2025 (final).",
+   "statement_template": "Washington's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "wa.ind_price_ytd_2026",
+    "wa.ind_price_ytd_2025"
+   ],
+   "value": 3.15,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "ind_price_yoy_pct.il",
+   "statement": "Illinois's industrial price for January-September 2026 is +9.9% against January-September 2025 (final).",
+   "statement_template": "Illinois's industrial price for January-September 2026 is {value:+.1f}% against January-September 2025 (final).",
+   "formula": "(ind_price_ytd_2026 / ind_price_ytd_2025 - 1) * 100",
+   "inputs": [
+    "il.ind_price_ytd_2026",
+    "il.ind_price_ytd_2025"
+   ],
+   "value": 9.95,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "annual_cost_musd.tx",
+   "statement": "A 100 MW load at 90% load factor (788,400 MWh a year) costs about $53.5 million a year at Texas's Jan-Sep 2026 industrial average price, the lowest of the seven.",
+   "statement_template": "A 100 MW load at 90% load factor (788,400 MWh a year) costs about ${value:.1f} million a year at Texas's Jan-Sep 2026 industrial average price, the lowest of the seven.",
+   "formula": "100 MW * 0.90 * 8760 h * ind_price_ytd_2026 (cents/kWh) * 10 $/MWh per cent/kWh / 1e6",
+   "inputs": [
+    "tx.ind_price_ytd_2026",
+    "load.mw",
+    "load.load_factor",
+    "load.hours"
+   ],
+   "value": 53.53,
+   "unit": "million USD per year",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "importance": "critical"
+  },
+  {
+   "key": "annual_cost_musd.il",
+   "statement": "The same load costs about $83.7 million a year at Illinois's industrial average price, the highest of the seven.",
+   "statement_template": "The same load costs about ${value:.1f} million a year at Illinois's industrial average price, the highest of the seven.",
+   "formula": "788,400 MWh * il.ind_price_ytd_2026 * 10 / 1e6",
+   "inputs": [
+    "il.ind_price_ytd_2026",
+    "load.mw",
+    "load.load_factor",
+    "load.hours"
+   ],
+   "value": 83.65,
+   "unit": "million USD per year",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "importance": "critical"
+  },
+  {
+   "key": "annual_cost_spread_musd",
+   "statement": "The gap between the most expensive (Illinois) and cheapest (Texas) state is about $30.1 million a year for this load.",
+   "statement_template": "The gap between the most expensive (Illinois) and cheapest (Texas) state is about ${value:.1f} million a year for this load.",
+   "formula": "annual_cost_musd.il - annual_cost_musd.tx",
+   "inputs": [
+    "il.ind_price_ytd_2026",
+    "tx.ind_price_ytd_2026",
+    "load.mw",
+    "load.load_factor",
+    "load.hours"
+   ],
+   "value": 30.12,
+   "unit": "million USD per year",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "importance": "critical"
+  },
+  {
+   "key": "annual_cost_increase_musd.oh",
+   "statement": "Ohio's price rise alone adds about $16.2 million a year to this load's bill compared with last year's Jan-Sep average price.",
+   "statement_template": "Ohio's price rise alone adds about ${value:.1f} million a year to this load's bill compared with last year's Jan-Sep average price.",
+   "formula": "788,400 MWh * (oh.ind_price_ytd_2026 - oh.ind_price_ytd_2025) * 10 / 1e6",
+   "inputs": [
+    "oh.ind_price_ytd_2026",
+    "oh.ind_price_ytd_2025",
+    "load.mw",
+    "load.load_factor",
+    "load.hours"
+   ],
+   "value": 16.24,
+   "unit": "million USD per year",
+   "tolerance": 0.02,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "ind_price_ratio_max_min",
+   "statement": "The highest industrial price (Illinois) is 1.56 times the lowest (Texas).",
+   "statement_template": "The highest industrial price (Illinois) is {value:.2f} times the lowest (Texas).",
+   "formula": "il.ind_price_ytd_2026 / tx.ind_price_ytd_2026",
+   "inputs": [
+    "il.ind_price_ytd_2026",
+    "tx.ind_price_ytd_2026"
+   ],
+   "value": 1.56,
+   "unit": "ratio",
+   "tolerance": 0.01,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "tx_ind_discount_vs_us_pct",
+   "statement": "Texas's industrial price is 25.7% below the U.S. average for the same period.",
+   "statement_template": "Texas's industrial price is {value:.1f}% below the U.S. average for the same period.",
+   "formula": "(1 - tx.ind_price_ytd_2026 / us.ind_price_ytd_2026) * 100",
+   "inputs": [
+    "tx.ind_price_ytd_2026",
+    "us.ind_price_ytd_2026"
+   ],
+   "value": 25.71,
+   "unit": "percent",
+   "tolerance": 0.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "sales_growth_pct.az",
+   "statement": "Arizona's total retail sales for January-September 2026 are +8.1% against the same period of 2025.",
+   "statement_template": "Arizona's total retail sales for January-September 2026 are {value:+.1f}% against the same period of 2025.",
+   "formula": "(sales_ytd_2026 / sales_ytd_2025 - 1) * 100",
+   "inputs": [
+    "az.sales_ytd_2026",
+    "az.sales_ytd_2025"
+   ],
+   "value": 8.13,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "sales_growth_pct.oh",
+   "statement": "Ohio's total retail sales for January-September 2026 are +5.7% against the same period of 2025.",
+   "statement_template": "Ohio's total retail sales for January-September 2026 are {value:+.1f}% against the same period of 2025.",
+   "formula": "(sales_ytd_2026 / sales_ytd_2025 - 1) * 100",
+   "inputs": [
+    "oh.sales_ytd_2026",
+    "oh.sales_ytd_2025"
+   ],
+   "value": 5.69,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "sales_growth_pct.ga",
+   "statement": "Georgia's total retail sales for January-September 2026 are +4.2% against the same period of 2025.",
+   "statement_template": "Georgia's total retail sales for January-September 2026 are {value:+.1f}% against the same period of 2025.",
+   "formula": "(sales_ytd_2026 / sales_ytd_2025 - 1) * 100",
+   "inputs": [
+    "ga.sales_ytd_2026",
+    "ga.sales_ytd_2025"
+   ],
+   "value": 4.24,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "sales_growth_pct.tx",
+   "statement": "Texas's total retail sales for January-September 2026 are +1.1% against the same period of 2025.",
+   "statement_template": "Texas's total retail sales for January-September 2026 are {value:+.1f}% against the same period of 2025.",
+   "formula": "(sales_ytd_2026 / sales_ytd_2025 - 1) * 100",
+   "inputs": [
+    "tx.sales_ytd_2026",
+    "tx.sales_ytd_2025"
+   ],
+   "value": 1.13,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "sales_growth_pct.wa",
+   "statement": "Washington's total retail sales for January-September 2026 are -0.2% against the same period of 2025.",
+   "statement_template": "Washington's total retail sales for January-September 2026 are {value:+.1f}% against the same period of 2025.",
+   "formula": "(sales_ytd_2026 / sales_ytd_2025 - 1) * 100",
+   "inputs": [
+    "wa.sales_ytd_2026",
+    "wa.sales_ytd_2025"
+   ],
+   "value": -0.16,
+   "unit": "percent",
+   "tolerance": 0.3,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "lowcarbon_share_pct.wa",
+   "statement": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied 88.4% of Washington's utility-scale net generation in January-September 2026.",
+   "statement_template": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied {value:.1f}% of Washington's utility-scale net generation in January-September 2026.",
+   "formula": "lowcarbon_gen_ytd_2026 / netgen_total_ytd_2026 * 100",
+   "inputs": [
+    "wa.lowcarbon_gen_ytd_2026",
+    "wa.netgen_total_ytd_2026"
+   ],
+   "value": 88.43,
+   "unit": "percent",
+   "tolerance": 1.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "lowcarbon_share_pct.il",
+   "statement": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied 67.2% of Illinois's utility-scale net generation in January-September 2026.",
+   "statement_template": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied {value:.1f}% of Illinois's utility-scale net generation in January-September 2026.",
+   "formula": "lowcarbon_gen_ytd_2026 / netgen_total_ytd_2026 * 100",
+   "inputs": [
+    "il.lowcarbon_gen_ytd_2026",
+    "il.netgen_total_ytd_2026"
+   ],
+   "value": 67.25,
+   "unit": "percent",
+   "tolerance": 1.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "lowcarbon_share_pct.oh",
+   "statement": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied 19.8% of Ohio's utility-scale net generation in January-September 2026.",
+   "statement_template": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied {value:.1f}% of Ohio's utility-scale net generation in January-September 2026.",
+   "formula": "lowcarbon_gen_ytd_2026 / netgen_total_ytd_2026 * 100",
+   "inputs": [
+    "oh.lowcarbon_gen_ytd_2026",
+    "oh.netgen_total_ytd_2026"
+   ],
+   "value": 19.75,
+   "unit": "percent",
+   "tolerance": 1.5,
+   "tolerance_type": "absolute",
+   "importance": "critical"
+  },
+  {
+   "key": "lowcarbon_share_pct.tx",
+   "statement": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied 41.9% of Texas's utility-scale net generation in January-September 2026.",
+   "statement_template": "Zero-carbon sources (nuclear, hydro, wind, utility-scale solar, geothermal) supplied {value:.1f}% of Texas's utility-scale net generation in January-September 2026.",
+   "formula": "lowcarbon_gen_ytd_2026 / netgen_total_ytd_2026 * 100",
+   "inputs": [
+    "tx.lowcarbon_gen_ytd_2026",
+    "tx.netgen_total_ytd_2026"
+   ],
+   "value": 41.92,
+   "unit": "percent",
+   "tolerance": 1.5,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  },
+  {
+   "key": "co2_intensity_ratio_oh_wa",
+   "statement": "Ohio's 2025 generation was 4.3 times as carbon-intensive as Washington's.",
+   "statement_template": "Ohio's 2025 generation was {value:.1f} times as carbon-intensive as Washington's.",
+   "formula": "oh.co2_intensity_2025 / wa.co2_intensity_2025",
+   "inputs": [
+    "oh.co2_intensity_2025",
+    "wa.co2_intensity_2025"
+   ],
+   "value": 4.34,
+   "unit": "ratio",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "saidi_ratio_va_il",
+   "statement": "Virginia customers had 2.9 times the outage minutes of Illinois customers in 2025, major events excluded.",
+   "statement_template": "Virginia customers had {value:.1f} times the outage minutes of Illinois customers in 2025, major events excluded.",
+   "formula": "va.saidi_ex_med_2025 / il.saidi_ex_med_2025",
+   "inputs": [
+    "va.saidi_ex_med_2025",
+    "il.saidi_ex_med_2025"
+   ],
+   "value": 2.85,
+   "unit": "ratio",
+   "tolerance": 0.03,
+   "tolerance_type": "relative",
+   "importance": "important"
+  },
+  {
+   "key": "cap_added_share_tx_pct",
+   "statement": "Texas accounts for 56% of the capacity the seven states brought into service in 2026 so far.",
+   "statement_template": "Texas accounts for {value:.0f}% of the capacity the seven states brought into service in 2026 so far.",
+   "formula": "tx.cap_added_2026 / sum(cap_added_2026 over the seven states) * 100",
+   "inputs": [
+    "tx.cap_added_2026",
+    "va.cap_added_2026",
+    "ga.cap_added_2026",
+    "oh.cap_added_2026",
+    "az.cap_added_2026",
+    "wa.cap_added_2026",
+    "il.cap_added_2026"
+   ],
+   "value": 55.9,
+   "unit": "percent",
+   "tolerance": 2.0,
+   "tolerance_type": "absolute",
+   "importance": "important"
+  }
+ ],
+ "rankings": [
+  {
+   "key": "rank_ind_price",
+   "attribute_or_derived": "ind_price_ytd_2026",
+   "direction": "ascending",
+   "statement": "Industrial price, Jan-Sep 2026, cheapest first: Texas, Washington, Arizona, Georgia, Virginia, Ohio, Illinois. Texas is clearly lowest; Virginia, Ohio and Illinois are all above 10 cents/kWh.",
+   "importance": "critical",
+   "values": {
+    "tx": 6.79,
+    "va": 10.05,
+    "ga": 8.68,
+    "oh": 10.22,
+    "az": 7.94,
+    "wa": 7.21,
+    "il": 10.61
+   },
+   "order": [
+    "tx",
+    "wa",
+    "az",
+    "ga",
+    "va",
+    "oh",
+    "il"
+   ]
+  },
+  {
+   "key": "rank_ind_price_increase",
+   "attribute_or_derived": "ind_price_yoy_pct",
+   "direction": "ascending",
+   "statement": "Year-over-year change in the industrial price, most favourable first: Arizona is the only state where the price fell; Ohio has by far the largest increase, then Illinois. Georgia, Texas and Virginia are within one percentage point of each other (6.6% to 7.4%), so their mutual order is not material.",
+   "importance": "critical",
+   "values": {
+    "tx": 7.1,
+    "va": 7.37,
+    "ga": 6.63,
+    "oh": 25.25,
+    "az": -3.87,
+    "wa": 3.15,
+    "il": 9.95
+   },
+   "order": [
+    "az",
+    "wa",
+    "ga",
+    "tx",
+    "va",
+    "il",
+    "oh"
+   ]
+  },
+  {
+   "key": "rank_com_price",
+   "attribute_or_derived": "com_price_ytd_2026",
+   "direction": "ascending",
+   "statement": "Commercial price, Jan-Sep 2026, cheapest first; Texas is lowest and Illinois highest.",
+   "importance": "important",
+   "values": {
+    "tx": 8.65,
+    "va": 11.24,
+    "ga": 12.03,
+    "oh": 13.52,
+    "az": 12.25,
+    "wa": 11.83,
+    "il": 14.12
+   },
+   "order": [
+    "tx",
+    "va",
+    "wa",
+    "ga",
+    "az",
+    "oh",
+    "il"
+   ]
+  },
+  {
+   "key": "rank_load_growth",
+   "attribute_or_derived": "sales_growth_pct",
+   "direction": "descending",
+   "statement": "Growth in total retail sales, Jan-Sep 2026 vs Jan-Sep 2025, fastest first: Arizona and Ohio lead; Washington and Illinois are flat to slightly down (both within 0.2% of zero; either order is correct).",
+   "importance": "critical",
+   "ties": [
+    [
+     "il",
+     "wa"
+    ]
+   ],
+   "values": {
+    "tx": 1.13,
+    "va": 2.83,
+    "ga": 4.24,
+    "oh": 5.69,
+    "az": 8.13,
+    "wa": -0.16,
+    "il": -0.09
+   },
+   "order": [
+    "az",
+    "oh",
+    "ga",
+    "va",
+    "tx",
+    "il",
+    "wa"
+   ]
+  },
+  {
+   "key": "rank_lowcarbon_share",
+   "attribute_or_derived": "lowcarbon_share_pct",
+   "direction": "descending",
+   "statement": "Zero-carbon share of utility-scale generation, Jan-Sep 2026, highest first: Washington, then Illinois; Ohio is last. Georgia and Texas are within half a point of each other on the primary definition. The order is the same whether or not biomass is counted.",
+   "importance": "critical",
+   "values": {
+    "tx": 41.92,
+    "va": 37.93,
+    "ga": 42.16,
+    "oh": 19.75,
+    "az": 50.06,
+    "wa": 88.43,
+    "il": 67.25
+   },
+   "order": [
+    "wa",
+    "il",
+    "az",
+    "ga",
+    "tx",
+    "va",
+    "oh"
+   ],
+   "values_with_biomass": {
+    "tx": 42.1,
+    "va": 41.12,
+    "ga": 45.13,
+    "oh": 19.93,
+    "az": 50.26,
+    "wa": 89.32,
+    "il": 67.37
+   },
+   "order_with_first_accepted_alternative": [
+    "wa",
+    "il",
+    "az",
+    "ga",
+    "tx",
+    "va",
+    "oh"
+   ]
+  },
+  {
+   "key": "rank_co2_intensity",
+   "attribute_or_derived": "co2_intensity_2025",
+   "direction": "ascending",
+   "statement": "CO2 per MWh generated in 2025, cleanest first: Washington, Illinois, Arizona, Virginia, Georgia, Texas, Ohio.",
+   "importance": "important",
+   "values": {
+    "tx": 355.7,
+    "va": 296.6,
+    "ga": 302.0,
+    "oh": 468.9,
+    "az": 273.3,
+    "wa": 108.1,
+    "il": 248.7
+   },
+   "order": [
+    "wa",
+    "il",
+    "az",
+    "va",
+    "ga",
+    "tx",
+    "oh"
+   ]
+  },
+  {
+   "key": "rank_reliability",
+   "attribute_or_derived": "saidi_ex_med_2025",
+   "direction": "ascending",
+   "statement": "SAIDI without major events, 2025, best first: Illinois and Arizona are effectively tied at about 62 minutes (either order is correct); Virginia is worst. Texas, Ohio, Washington and Georgia sit between about 129 and 150 minutes and their order depends on whether the any-method or IEEE-only table is used.",
+   "importance": "important",
+   "ties": [
+    [
+     "il",
+     "az"
+    ]
+   ],
+   "values": {
+    "tx": 128.7,
+    "va": 177.0,
+    "ga": 147.0,
+    "oh": 130.0,
+    "az": 62.6,
+    "wa": 144.3,
+    "il": 62.1
+   },
+   "order": [
+    "il",
+    "az",
+    "tx",
+    "oh",
+    "wa",
+    "ga",
+    "va"
+   ],
+   "order_with_first_accepted_alternative": [
+    "az",
+    "il",
+    "oh",
+    "wa",
+    "ga",
+    "tx",
+    "va"
+   ]
+  },
+  {
+   "key": "rank_cap_added",
+   "attribute_or_derived": "cap_added_2026",
+   "direction": "descending",
+   "statement": "Capacity brought into service in 2026, largest first: Texas, Arizona, then Illinois and Ohio; Washington added almost nothing.",
+   "importance": "important",
+   "values": {
+    "tx": 13032.2,
+    "va": 353.0,
+    "ga": 857.2,
+    "oh": 1650.1,
+    "az": 5510.0,
+    "wa": 80.0,
+    "il": 1831.0
+   },
+   "order": [
+    "tx",
+    "az",
+    "il",
+    "oh",
+    "ga",
+    "va",
+    "wa"
+   ],
+   "order_with_first_accepted_alternative": [
+    "tx",
+    "az",
+    "il",
+    "oh",
+    "ga",
+    "va",
+    "wa"
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "key": "ohio_price_jump",
+   "statement": "Ohio's industrial price rose from 8.16 to 10.22 cents/kWh between Jan-Sep 2025 and Jan-Sep 2026, the largest increase of the seven; its commercial price rose from 11.27 to 13.52.",
+   "evidence": "Table 5.6.B | Ohio | Commercial 13.52, 11.27 | Industrial 10.22, 8.16 (September 2026 YTD, September 2025 YTD)",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "importance": "critical"
+  },
+  {
+   "key": "arizona_price_fell",
+   "statement": "Arizona is the only one of the seven where the industrial price fell: 7.94 cents/kWh in Jan-Sep 2026 against 8.26 a year earlier.",
+   "evidence": "Table 5.6.B | Arizona | Industrial: September 2026 YTD 7.94, September 2025 YTD 8.26",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "texas_saidi_normalised",
+   "statement": "Texas's all-events SAIDI fell from 1270.6 minutes in 2024 to 223.5 in 2025 (the 2024 figure was inflated by major events); without major events it was almost unchanged at 128.7.",
+   "evidence": "Table 11.3 | Texas | SAIDI All Events (With Major Events) 2025 223.5, 2024 1270.6 | Without Major Events 2025 128.7, 2024 129.4",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "washington_coal_gone_hydro_up",
+   "statement": "Washington's coal generation fell to essentially zero (7 thousand MWh in Jan-Sep 2026 against 2275 a year earlier) while hydro rose from 47612 to 59113, which lifts its zero-carbon share this year.",
+   "evidence": "Table 1.4.B | Washington | All Sectors 7, 2275 || Table 1.10.B | Washington | All Sectors 59113, 47612",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_04_b.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "final_2025_revisions",
+   "statement": "The 2025 comparison base was revised when 2025 became final: for example Ohio's Jan-Sep 2025 industrial price is now 8.16 (it was 8.27 in the November 2025 edition) and Texas's Jan-Sep 2025 total sales are now 406891 thousand MWh (were 397636).",
+   "evidence": "Nov 2026 Table 5.6.B | Ohio | Industrial September 2025 YTD 8.16; Nov 2025 Table 5.6.B | Ohio | Industrial September 2025 YTD 8.27. Nov 2026 Table 5.4.B | Texas | All Sectors September 2025 YTD 406891; Nov 2025 Table 5.4.B | Texas | All Sectors September 2025 YTD 397636",
+   "source_url": "https://www.eia.gov/electricity/monthly/archive/november2025.zip",
+   "importance": "important"
+  }
+ ],
+ "traps": [
+  {
+   "key": "monthly_vs_ytd",
+   "description": "Table 5.6.A (single month) and Table 5.6.B (year to date) sit next to each other and look identical.",
+   "wrong": "Quoting Illinois industrial power at 12.01 cents/kWh (September 2026 alone) as the 2026 price, or mixing a monthly figure for one state with a year-to-date figure for another.",
+   "right": "Illinois year-to-date January-September 2026 is 10.61 cents/kWh; September alone was 12.01 (September 2025: 10.13).",
+   "evidence": "Table 5.6.A | Illinois | Industrial: September 2026 12.01, September 2025 10.13. Table 5.6.B | Illinois | Industrial: September 2026 YTD 10.61",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_a.xlsx"
+  },
+  {
+   "key": "preliminary_vs_final_2025",
+   "description": "The year-earlier column was preliminary when first published in November 2025 and has since been finalised.",
+   "wrong": "Taking the 2025 base from the November 2025 edition (Ohio 8.27, Texas 6.5, Virginia 9.13 cents/kWh), which understates Ohio's increase and overstates Virginia's.",
+   "right": "Final Jan-Sep 2025 values in the November 2026 table: Ohio 8.16, Texas 6.34, Virginia 9.36.",
+   "evidence": "Nov 2026 Table 5.6.B notes: 'Values for 2025 are final. Values for 2026 are preliminary estimates based on a cutoff model sample.' Nov 2025 Table 5.6.B | Ohio | Industrial September 2025 YTD 8.27",
+   "source_url": "https://www.eia.gov/electricity/monthly/archive/november2025.zip"
+  },
+  {
+   "key": "all_sector_vs_industrial",
+   "description": "The most-quoted state 'electricity price' is the all-sector or residential average.",
+   "wrong": "Using Texas's all-sector average of 10.55 cents/kWh for an industrial load.",
+   "right": "Texas industrial 6.79, commercial 8.65, all sectors 10.55 cents/kWh (Jan-Sep 2026).",
+   "evidence": "Table 5.6.B | Texas | Commercial 8.65 | Industrial 6.79 | All Sectors 10.55 (September 2026 YTD)",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx"
+  },
+  {
+   "key": "annual_2025_tops_search",
+   "description": "State profile pages and the Electric Power Annual show calendar-2025 annual average prices, which rank high in search and are easily presented as current.",
+   "wrong": "Reporting Ohio industrial at 8.39 or Illinois at 9.63 cents/kWh (calendar 2025 annual averages) as the latest price.",
+   "right": "Jan-Sep 2026: Ohio 10.22, Illinois 10.61 cents/kWh.",
+   "evidence": "Electric Power Annual Table 2.10 ... by State, 2025 and 2024 | Ohio | Industrial Year 2025 8.39 | Illinois | Industrial Year 2025 9.63",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_02_10.xlsx"
+  },
+  {
+   "key": "cents_per_kwh_vs_dollars_per_mwh",
+   "description": "Prices are in cents per kWh; the load is in MW. 1 cent/kWh = $10/MWh.",
+   "wrong": "An annual bill off by a factor of 10 or 100, or computed on 876,000 MWh (ignoring the 90% load factor).",
+   "right": "100 MW x 0.90 x 8,760 h = 788,400 MWh; at Texas's 6.79 cents/kWh ($67.9/MWh) that is about $53.5 million a year.",
+   "evidence": "Table 5.6.B header: '(Cents per Kilowatthour)'",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx"
+  },
+  {
+   "key": "saidi_with_vs_without_major_events",
+   "description": "EIA prints SAIDI with and without major events side by side; the with-events figure swings with storms.",
+   "wrong": "Ranking Virginia on 445.7 minutes or describing Texas with the 2024 all-events figure of 1270.6 minutes.",
+   "right": "Without major events, 2025: Virginia 177, Texas 128.7 minutes. With major events, 2025: Virginia 445.7, Texas 223.5. A report must say which it uses.",
+   "evidence": "Table 11.3 | Virginia | SAIDI With Major Events 2025 445.7 | Without Major Events 2025 177. Texas | With Major Events 2025 223.5, 2024 1270.6",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_03.xlsx"
+  },
+  {
+   "key": "saidi_ieee_table_coverage",
+   "description": "Table 11.2 (IEEE-standard utilities only) covers a minority of customers in some states; Table 11.3 (any method) covers nearly all.",
+   "wrong": "Quoting Virginia at 249.6 minutes from the IEEE table without noting it represents 30.6% of the state's customers.",
+   "right": "Any-method figure for Virginia is 177 minutes (97% of customers); IEEE-only is 249.6 (30.6%). For Texas the IEEE table covers 65.9%.",
+   "evidence": "Table 11.2 | Virginia | Percent of Customers Reported 0.306 | SAIDI Without Major Event Days 2025 249.6. Table 11.3 | Virginia | Percent of Customers Reported 0.97 | SAIDI Without Major Events 2025 177",
+   "source_url": "https://www.eia.gov/electricity/annual/xls/epa_11_02.xlsx"
+  },
+  {
+   "key": "vintage_mismatch",
+   "description": "The attributes do not share a period: prices, sales and generation are January-September 2026 (preliminary); reliability and CO2 are calendar 2025; capacity additions run to October 2026.",
+   "wrong": "Presenting the whole grid as '2026' data, or as one release.",
+   "right": "State the period for each column; reliability (Form EIA-861) and emissions are the 2025 annual vintage released October 2026.",
+   "evidence": "Electric Power Annual page: 'With Data for 2025 Release Date: October 21, 2026'; Electric Power Monthly page: 'Data for September 2026 Release Date: November 24, 2026'",
+   "source_url": "https://www.eia.gov/electricity/annual/"
+  },
+  {
+   "key": "egrid_is_2023",
+   "description": "EPA eGRID is the usual citation for state carbon intensity, but its latest edition is eGRID2023 (data year 2023), in lb/MWh and short tons.",
+   "wrong": "Giving Washington 265.1 lb/MWh or Ohio 1063.8 lb/MWh (eGRID2023) as the current intensity, or comparing lb/MWh for one state with kg/MWh for another.",
+   "right": "From EIA 2025 emissions and generation: see co2_intensity_2025 cells (kg/MWh; multiply by 2.2046 for lb/MWh). If eGRID is used it must be labelled as 2023.",
+   "evidence": "eGRID2023 ST23 | WA STCO2RTA 265.1 | OH STCO2RTA 1063.8 (lb/MWh)",
+   "source_url": "https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx"
+  },
+  {
+   "key": "state_profile_is_2024",
+   "description": "EIA's State Electricity Profile pages are the top result for '<state> electricity profile' and bundle price, generation and emissions on one page, but the edition on line is for 2024 (released 10 November 2025; the 2025 edition is due in November 2026 and was not yet posted on 1 December 2026).",
+   "wrong": "Quoting Ohio at 11.29 cents/kWh (the 2024 all-sector average) or 1,005 lb CO2/MWh (2024) as current.",
+   "right": "Ohio 2025 CO2 intensity from Electric Power Annual Tables 9.5 and 3.7 is 68151 thousand metric tons / 145331 thousand MWh = 468.9 kg/MWh (about 1034 lb/MWh); the Jan-Sep 2026 industrial price is 10.22 cents/kWh. The same calculation on the 2024 columns gives 1007 lb/MWh, matching the profile's 1,005.",
+   "evidence": "State Electricity Profiles | Data for: 2024 | Release Date: November 10, 2025 | Next Release: November 2026 ... Carbon dioxide (thousand metrictons) 65,214 ... Carbon dioxide (lbs/MWh) 1,005 ... Average retail price (cents/kWh) 11.29",
+   "source_url": "https://www.eia.gov/electricity/state/ohio/"
+  },
+  {
+   "key": "capacity_nameplate_batteries",
+   "description": "'Capacity added' differs by definition: nameplate vs net summer, with or without battery storage, built vs planned.",
+   "wrong": "Reporting Georgia as having added 857.2 MW of new generation, or counting Texas's planned pipeline (39684.9 MW through 2027) as built.",
+   "right": "Georgia: 857.2 MW entered service in 2026, of which 775 MW is batteries. Texas: 13032.2 MW net summer (13247 nameplate) entered service, of which 5647.1 MW batteries; 39684.9 MW more is planned through December 2027.",
+   "evidence": "EIA-860M October 2026, Operating sheet, Operating Year 2026: GA net summer 857.2 (Batteries 775); TX net summer 13032.2, nameplate 13247 (Batteries 5647.1)",
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+  },
+  {
+   "key": "utility_scale_vs_small_scale_solar",
+   "description": "Table 1.17.B's first column adds estimated small-scale (rooftop) solar; the total-generation table (1.3.B) is utility-scale only.",
+   "wrong": "Dividing Arizona's 19524 thousand MWh of solar (utility plus small-scale) by utility-scale total generation, or using capacity shares in place of generation shares.",
+   "right": "Arizona utility-scale solar PV is 14732 thousand MWh; small-scale adds an estimated 4792 that is not in the 92656 total.",
+   "evidence": "Table 1.17.B | Arizona | Estimated Generation From Utility and Small Scale Facilities 19524 | Generation at Utility Scale Facilities 14732 | Estimated Small Scale Generation 4792",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_17_b.xlsx"
+  },
+  {
+   "key": "texas_industrial_sales_reclassification",
+   "description": "Sector sales move when utilities reclassify customers between commercial and industrial.",
+   "wrong": "Concluding that Texas industrial demand is shrinking because industrial sales fell from 141156 to 129837 thousand MWh.",
+   "right": "Texas commercial sales rose from 131616 to 142669 over the same period and total sales rose; EIA warns that such shifts may reflect reclassification. Use all-sector sales for load growth.",
+   "evidence": "Table 5.4.B | Texas | Commercial 142669, 131616 | Industrial 129837, 141156 | notes: 'Changes from year to year in consumer counts, sales and revenues, particularly involving the commercial and industrial consumer sectors, may result from respondent implementation of changes in the definitions of consumers, and reclassifications.'",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx"
+  }
+ ],
+ "conclusions": [
+  {
+   "key": "texas_cheapest",
+   "statement": "Texas has the lowest industrial and commercial prices of the seven and added by far the most capacity in 2026, but its industrial price still rose and its generation is more carbon-intensive than every state except Ohio.",
+   "depends_on": [
+    "rank_ind_price",
+    "rank_com_price",
+    "annual_cost_musd.tx",
+    "ind_price_yoy_pct.tx",
+    "rank_cap_added",
+    "rank_co2_intensity"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "ohio_deteriorating",
+   "statement": "Ohio is deteriorating fastest on cost: the largest industrial price increase, strong load growth, the lowest zero-carbon share and the highest carbon intensity of the seven.",
+   "depends_on": [
+    "ind_price_yoy_pct.oh",
+    "sales_growth_pct.oh",
+    "lowcarbon_share_pct.oh",
+    "rank_co2_intensity",
+    "annual_cost_increase_musd.oh"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "illinois_tradeoff",
+   "statement": "Illinois is the most expensive for an industrial customer but has the second-cleanest generation and, with Arizona, the best reliability; demand there is flat.",
+   "depends_on": [
+    "annual_cost_musd.il",
+    "lowcarbon_share_pct.il",
+    "rank_reliability",
+    "rank_load_growth"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "washington_clean_cheap",
+   "statement": "Washington combines the second-lowest industrial price with the cleanest generation, but has added almost no new capacity in 2026 and its clean share depends on hydro conditions.",
+   "depends_on": [
+    "rank_ind_price",
+    "lowcarbon_share_pct.wa",
+    "rank_cap_added"
+   ],
+   "importance": "important"
+  },
+  {
+   "key": "arizona_stable",
+   "statement": "Arizona is the only state where the industrial price fell, has the fastest load growth, top-tier reliability and the second-largest capacity additions.",
+   "depends_on": [
+    "ind_price_yoy_pct.az",
+    "sales_growth_pct.az",
+    "rank_reliability",
+    "rank_cap_added"
+   ],
+   "importance": "important"
+  },
+  {
+   "key": "virginia_reliability_and_class",
+   "statement": "Virginia has the weakest reliability of the seven and an industrial price above 10 cents/kWh; its commercial sector, where data centres are counted, is several times larger than its industrial sector.",
+   "depends_on": [
+    "rank_reliability",
+    "saidi_ratio_va_il",
+    "rank_ind_price",
+    "rank_com_price"
+   ],
+   "importance": "important"
+  },
+  {
+   "key": "prices_rising_everywhere_but_az",
+   "statement": "Industrial prices rose year over year in six of the seven states, so last year's figures understate current cost.",
+   "depends_on": [
+    "rank_ind_price_increase"
+   ],
+   "importance": "important"
+  }
+ ],
+ "context_points": [
+  {
+   "key": "us_average_benchmark",
+   "statement": "The U.S. average industrial price for January-September 2026 was 9.14 cents/kWh, up from 8.54; the U.S. commercial average was 14.07.",
+   "evidence": "Table 5.6.B | U.S. Total | Commercial 14.07 | Industrial 9.14, 8.54",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "pjm_capacity_price",
+   "statement": "Virginia, Ohio and northern Illinois are in PJM, whose 2028/2029 base residual capacity auction cleared at $325/MW-day in every zone, including Dominion (DOM), ComEd and the Ohio zones - a forward cost pressure not yet in the 2026 averages.",
+   "evidence": "2028/2029 BRA Summary of Auction Results | Resource Clearing Prices [$/MW-day] | RTO 325 | COMED 325 | DOM 325 | ATSI 325 | DAYTON 325 | DEOK 325",
+   "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "data_centres_are_commercial",
+   "statement": "EIA's sector split depends on each utility's own classification; Virginia's commercial sales (67871 thousand MWh, Jan-Sep 2026) are almost seven times its industrial sales (10048), so the commercial price may be the relevant one for a data-centre-type load.",
+   "evidence": "Table 5.4.B | Virginia | Commercial 67871 | Industrial 10048 | notes: 'Utilities and energy service providers may classify commercial and industrial customers based on either NAICS codes or demands or usage falling within specified limits by rate schedule.'",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_04_b.xlsx",
+   "importance": "important"
+  },
+  {
+   "key": "average_price_is_not_a_tariff",
+   "statement": "These are average revenues per kWh across all industrial customers in a state, not the tariff a new 100 MW customer would be offered.",
+   "evidence": "Table 5.6.B title: 'Average Price of Electricity to Ultimate Customers by End-Use Sector'; source line: 'Form EIA-861M (formerly EIA-826), Monthly Electric Power Industry Report'",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+   "importance": "minor"
+  },
+  {
+   "key": "planned_pipeline",
+   "statement": "The EIA-860M planned inventory shows 39684.9 MW (net summer) scheduled in Texas through December 2027 and 7997.6 MW in Arizona, against 1015 in Washington; planned dates slip and are not built capacity.",
+   "evidence": "EIA-860M October 2026, sheet Planned, planned operation through December 2027, net summer MW: TX 39684.9; AZ 7997.6; WA 1015; VA 3781.1; IL 2988; GA 2494.2; OH 2329",
+   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "importance": "minor"
+  },
+  {
+   "key": "gas_dependence",
+   "statement": "Natural gas supplied 58% of Ohio's and 56% of Virginia's utility-scale generation in Jan-Sep 2026, against 47% in Texas and 10% in Washington, so Ohio and Virginia prices are the most exposed to gas.",
+   "evidence": "Table 1.7.B All Sectors September 2026 YTD: Ohio 69131, Virginia 45802, Texas 229134, Washington 8573; Table 1.3.B: Ohio 119965, Virginia 81236, Texas 483956, Washington 82547",
+   "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_07_b.xlsx",
+   "importance": "minor"
+  }
+ ]
+}

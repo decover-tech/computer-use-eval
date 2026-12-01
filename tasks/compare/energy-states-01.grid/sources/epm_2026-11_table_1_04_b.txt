@@ -1,0 +1,26 @@
+https://www.eia.gov/electricity/monthly/xls/table_1_04_b.xlsx
+2026-12-01
+EIA Electric Power Monthly, data for September 2026, released 2026-11-24, Table 1.4.B
+Also contained in https://www.eia.gov/electricity/monthly/current_month/november2026.zip
+File: Table_1_04_B.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 1.4.B. Utility Scale Facility Net Generation from Coal
+by State, by Sector, Year-to-Date through September 2026 and 2025 (Thousand Megawatthours)
+	All Sectors			Electric Power Sector				Commercial Sector		Industrial Sector
+				Electric Utilities		Independent Power Producers
+	Generation at Utility Scale Facilities			Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities		Generation at Utility Scale Facilities
+Census Division and State	September 2026 YTD	September 2025 YTD	Percentage Change	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD	September 2026 YTD	September 2025 YTD
+Illinois	21824	23175	-0.058	1144	1200	19946	21284	11	12	723	679
+Ohio	25571	27922	-0.084	3971	4182	21600	23740	0	0	0	0
+Georgia	17532	15601	0.124	17506	15524	0	0	0	0	NM	77
+Virginia	2283	2270	0.006	2210	2200	0	0	0	0	73	70
+Texas	50220	52514	-0.044	16325	17995	33895	34519	0	0	0	0
+Arizona	5854	6715	-0.128	5854	6715	0	0	0	0	0	0
+Washington	7	2275	-0.997	0	0	0	2261	0	0	7	14
+U.S. Total	522894	560330	-0.067	408574	437448	111188	119468	142	155	2990	3260
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+NM = Not meaningful due to large relative standard error or excessive percentage change.
+Notes: See Glossary for definitions. Values for 2026 are preliminary. Values for 2025 are final. See Technical Notes for a discussion of the sample design for the Form EIA-923.
+Negative generation denotes that electric power consumed for plant use exceeds gross generation.
+Totals may not equal sum of components because of independent rounding. Percentage change is calculated before rounding.
+Source: U.S. Energy Information Administration, Form EIA-923, Power Plant Operations Report.

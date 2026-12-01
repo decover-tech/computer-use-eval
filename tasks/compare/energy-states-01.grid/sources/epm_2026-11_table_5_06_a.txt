@@ -1,0 +1,26 @@
+https://www.eia.gov/electricity/monthly/xls/table_5_06_a.xlsx
+2026-12-01
+EIA Electric Power Monthly, data for September 2026, released 2026-11-24, Table 5.6.A
+Also contained in https://www.eia.gov/electricity/monthly/current_month/november2026.zip
+File: Table_5_06_A.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 5.6.A. Average Price of Electricity to Ultimate Customers by End-Use Sector,
+by State, September 2026 and 2025 (Cents per Kilowatthour)
+	Residential		Commercial		Industrial		Transportation		All Sectors
+Census Division and State	September 2026	September 2025	September 2026	September 2025	September 2026	September 2025	September 2026	September 2025	September 2026	September 2025
+Illinois	19.14	19.01	14.64	14.03	12.01	10.13	11.09	9.03	15.52	14.32
+Ohio	19.09	17.53	12.82	11.98	10.19	8.63	11.82	10.45	13.96	12.54
+Georgia	16.27	15.28	12.19	11.25	8.81	7.53	16.86	7.84	13.29	12.08
+Virginia	17.74	16.61	11.5	10.35	9.86	9.73	13.12	10.73	13.16	12.01
+Texas	15.91	15.77	8.96	8.63	6.99	6.56	6.77	3.75	11	10.38
+Arizona	14.92	15.26	12.02	12.57	7.95	8.18	9.31	11.9	12.78	13.19
+Washington	15	13.8	11.6	11	7.59	7.33	13.26	12.32	11.99	11.27
+U.S. Total	18.17	18.05	14.27	13.92	9.52	8.9	14.97	15.31	14.62	14.13
+See Technical notes for additional information on the Commercial, Industrial, and Transportation sectors.
+Displayed values of zero may represent small values that round to zero.  The Excel version of this table provides additional precision which may be accessed by selecting individual cells.
+Notes: - See Glossary for definitions. - Values for 2025 are final. Values for 2026 are preliminary estimates based on a cutoff model sample.
+See Technical Notes for a discussion of the sample design for the Form EIA-826.
+Utilities and energy service providers may classify commercial and industrial customers based on either NAICS codes or demands or usage falling within specified limits by rate schedule.
+Changes from year to year in consumer counts, sales and revenues, particularly involving the commercial and industrial consumer sectors, may result from respondent implementation of changes in the definitions of consumers, and reclassifications.
+Totals may not equal sum of components because of independent rounding.
+Source: U.S. Energy Information Administration, Form EIA-861M (formerly EIA-826), Monthly Electric Power Industry Report.

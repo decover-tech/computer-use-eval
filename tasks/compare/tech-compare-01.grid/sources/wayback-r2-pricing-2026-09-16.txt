@@ -1,0 +1,24 @@
+https://web.archive.org/web/20260916101344/https://developers.cloudflare.com/r2/pricing/
+2026-12-01
+[Internet Archive capture; relevant lines only]
+| Storage
+ | Class A Operations
+ | Class B Operations
+ | Egress (data transfer to Internet)
+ | Storage
+ | 10 GB-month / month
+ | Class A Operations
+ | 1 million requests / month
+ | Class B Operations
+ | 10 million requests / month
+ | Egress (data transfer to Internet)
+ | Storage class
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations

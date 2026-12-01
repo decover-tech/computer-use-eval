@@ -1,0 +1,24 @@
+https://web.archive.org/web/20261031171946/https://developers.cloudflare.com/r2/pricing/
+2026-12-01
+[Internet Archive capture; relevant lines only]
+| Storage
+ | Class A Operations
+ | Class B Operations
+ | Egress (data transfer to Internet)
+ | Buckets per account
+ | First 100,000 included + $0.10 per additional bucket per month
+ | First 100,000 included + $0.10 per additional bucket per month
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Egress (data transfer to Internet)
+ | Storage class
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations

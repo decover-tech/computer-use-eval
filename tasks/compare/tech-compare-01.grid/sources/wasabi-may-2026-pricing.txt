@@ -1,0 +1,89 @@
+https://docs.wasabi.com/docs/may-2026-wasabi-pricing
+2026-12-01
+---
+title: "May 2026: Wasabi Pricing"
+slug: "may-2026-wasabi-pricing"
+description: "Wasabi Hot Cloud Storage pricing changes (effective July 1, 2026) include new Pay-Go and Reserved Capacity Storage (RCS) pricing."
+updated: 2026-08-12T22:12:00Z
+published: 2026-08-12T22:12:00Z
+canonical: "docs.wasabi.com/may-2026-wasabi-pricing"
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.wasabi.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# May 2026: Wasabi Pricing
+
+## Wasabi Hot Cloud Storage Pricing Change Notice
+
+This notice covers pricing changes to Wasabi Hot Cloud Storage services that will take effect on July 1, 2026. These adjustments reflect broader shifts in the global infrastructure landscape, including increased costs for storage hardware, energy, and data center operations driven by growing demand and supply constraints. Wasabi has worked to absorb as many of these increases as possible while continuing to invest in service expansion, performance improvements, and data protection capabilities. A summary of the changes is provided below. Customers can refer to additional details in the [Wasabi Pricing FAQs](https://docs.wasabi.com/docs/may-2026-wasabi-pricing-faqs). Partners (including MSPs, VARs, and Distributors) should refer to additional partner-specific details in the [Wasabi Partner Portal](https://partnerportal.wasabi.com/engage/suggested-messaging-for-wasabi-price-increase/).
+
+## New Wasabi Pay as You Go (Pay-Go) Pricing
+
+- [Wasabi Hot Cloud Storage](https://wasabi.com/pricing#three-info)—Pay-Go pricing for all regions (North America, EMEA, APAC) will be $7.99/USD/TB/Mo.
+
+## New Wasabi Reserved Capacity Storage (RCS) Pricing
+
+- [Wasabi Hot Cloud Storage](https://wasabi.com/cloud-storage-pricing/)—RCS pricing for all regions will be based on the $7.99 USD/TB/Mo price with discounts for term and capacity as of July 1, 2026. This increase also impacts RCS pricing for all Dell SKUs.
+
+## Affected Accounts
+
+- All current Wasabi Pay-Go and new accounts that start a Wasabi trial or become a paid account on (or after) July 1, 2026.
+- Wasabi RCS accounts that start or renew a new contract on (or after) July 1, 2026.
+
+## Excluded Accounts
+
+The following accounts are not affected by this pricing change:
+
+- Wasabi RCS accounts that have an existing RCS contract that was in place prior to July 1, 2026. (RCS contract renewals will renew at the new price starting July 1, 2026, and any RCS overages will be billed at the new pricing effective July 1, 2026).
+- Wasabi accounts with contracted pricing, including Pay-Go Flex accounts.
+
+
+=== https://docs.wasabi.com/docs/may-2026-wasabi-pricing-faqs ===
+---
+title: "May 2026: Wasabi Pricing FAQs"
+slug: "may-2026-wasabi-pricing-faqs"
+description: "Do you have questions about Wasabi pricing changes (effective July 1, 2026)? Review our pricing FAQs."
+updated: 2026-05-11T12:45:04Z
+published: 2026-05-11T12:45:04Z
+canonical: "docs.wasabi.com/may-2026-wasabi-pricing-faqs"
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.wasabi.com/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# May 2026: Wasabi Pricing FAQs
+
+### How do I find out what Pay-Go pricing plan I'm currently on?
+
+You can do this by viewing your most recent invoice from the Wasabi Management Console and following the [Billing for Wasabi Hot Cloud Storage](https://docs.wasabi.com/docs/billing) instructions. Alternatively, you can contact Wasabi Support or your Wasabi Sales representative.
+
+### If the new pricing is not compatible with my use case or business needs, what can I do?
+
+If you are a Pay-Go pricing customer, you may qualify for discounts via the Reserved Capacity Storage (RCS) pricing model or Pay-Go Flex model.
+
+### Does this pricing change affect Wasabi's free egress or free API requests policy?
+
+No. This pricing change does not affect Wasabi’s free egress or free API requests.
+
+Egress and API requests remain free (subject to [Wasabi's fair use policies](https://wasabi.com/pricing/faq)).
+
+### How does this pricing change affect Wasabi's claim of “80% less than AWS”?
+
+To better explain this comparison statement, consider a simple example for 1 TB of storage and 20% of this storage downloaded per month (100 GB):
+
+AWS S3 = [$.023/GB/mo(storage)*1024 GB/TB] + [$.09/GB(egress) * 200 GB] = **$41.98**
+
+Wasabi = $7.99/TB/mo(storage)+ $0/GB(egress) = **$7.99**
+
+Wasabi’s total charges of $7.99 are ~81% less than AWS S3’s total charge of $41.98
+
+### If I am an existing Pay-Go customer on the $6.99/TB/month pricing plan, when do I see the impact of the new price change on my monthly invoice?
+
+The new pricing plan will apply to all current customers and will be reflected on your invoice for the first billing cycle on or after July 1, 2026. These pricing updates and FAQs supersede any previously issued pricing policies or pricing-related FAQs.
+
+### If I purchased Wasabi through a Value Added Reseller (VAR) or Managed Services Provider (MSP), how does this price change affect me?
+
+Please contact the VAR or MSP directly where you purchased Wasabi for their pricing information related to your account.

@@ -1,0 +1,118 @@
+https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx
+2026-12-01
+[Service Level Agreement for Microsoft Online Services, December 1, 2026 (docx linked from https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services). Storage Accounts section]
+Trusted 0/87777777*
+Volume
+Licensing
+Service Level Agreement for
+Microsoft Online Services
+December 1, 2026
+...[Storage Accounts section]...
+Table of Contents / Definitions
+Storage Accounts
+Additional Definitions:
+“Archive Access Tier” is a tier optimized for storing data that is rarely accessed, and that has flexible latency requirements, on the order of hours.
+“Average Error Rate” for an Applicable Period is the sum of Error Rates for each hour in the Applicable Period divided by the total number of hours in the Applicable Period.
+“Blob Storage Account” is a storage account specialized for storing data as blobs and provides the ability to specify an access tier indicating how frequently the data in that account is accessed.
+“Block Blob Storage Account” is a storage account specialized for storing data as block or append blobs on solid-state drives.
+“Cold Access Tier” is an attribute of a blob or account indicating it is rarely accessed and has a lower availability service level than blobs in Hot Access Tier.
+“Cool Access Tier” is an attribute of a blob, file share, or account indicating it is infrequently accessed and has a lower availability service level than blobs in Hot Access Tier.
+“Hot Access Tier” is an attribute of a blob, file share, or account indicating it is frequently accessed.
+“Excluded Transactions” are storage transactions that do not count toward either Total Storage Transactions or Failed Storage Transactions. Excluded Transactions include pre-authentication failures; authentication failures; attempted transactions for storage accounts over their prescribed quotas; creation or deletion of containers, file shares, tables, or queues; clearing of queues; and copying blobs or files between storage accounts.
+“Error Rate” is the total number of Failed Storage Transactions divided by the Total Storage Transactions during a set time interval (currently set at one hour). If the Total Storage Transactions in a given one-hour interval is zero, the error rate for that interval is 0%.
+“Failed Storage Transactions” is the set of all storage transactions within Total Storage Transactions that are not completed within the Maximum Processing Time associated with their respective transaction type, as specified in the table below. Maximum Processing Time includes only the time spent processing a transaction request within the Storage Service and does not include any time spent transferring the request to or from the Storage Service.
+Transaction Types
+ | Maximum Processing Time
+ | PutBlob and GetBlob (includes blocks and pages)
+Get Valid Page Blob Ranges
+ | Two (2) seconds multiplied by the number of MBs transferred in the course of processing the request
+ | PutFile and GetFile
+ | Two (2) seconds multiplied by the number of MBs transferred in the course of processing the request
+ | Copy Blob
+ | Ninety (90) seconds (where the source and destination blobs are within the same storage account)
+ | Copy File
+ | Ninety (90) seconds (where the source and destination files are within the same storage account)
+ | PutBlockList
+GetBlockList
+ | Sixty (60) seconds
+ | Table Query
+List Operations
+Find Operations
+ | Ten (10) seconds (to complete processing or return a continuation)
+ | Batch Table Operations
+ | Thirty (30) seconds
+ | All Single Entity Table Operations
+All other Blob, File, and Message Operations
+ | Two (2) seconds
+ | These figures represent maximum processing times. Actual and average times are expected to be much lower.
+Failed Storage Transactions do not include:
+Transaction requests that are throttled by the Storage Service due to a failure to obey appropriate back-off principles.
+Transaction requests having timeouts set lower than the respective Maximum Processing Times specified above.
+Read transactions requests to RA-GRS and RA-GZRS Accounts for which you did not attempt to execute the request against Secondary Region associated with the storage account if the request to the Primary Region was not successful.
+Read transaction requests to RA-GRS and RA-GZRS Accounts that fail due to Geo-Replication Lag.
+“Geo Replication Lag” for GRS, GZRS, RA-GRS, and RA-GZRS Accounts is the time it takes for data stored in the Primary Region of the storage account to replicate to the Secondary Region of the storage account. Because GRS, GZRS, RA-GRS, and RA-GZRS Accounts are replicated asynchronously to the Secondary Region, data written to the Primary Region of the storage account will not be immediately available in the Secondary Region. You can query the Geo Replication Lag for a storage account, but Microsoft does not provide any guarantees as to the length of any Geo Replication Lag under this SLA. “Geo Redundant Storage (GRS) Account” is a storage account for which data is replicated synchronously within a Primary Region and then replicated asynchronously to a Secondary Region. You cannot directly read data from or write data to the Secondary Region associated with GRS Accounts.
+“Locally Redundant Storage (LRS) Account” is a storage account for which data is replicated synchronously only within a Primary Region.
+“Primary Region” is a geographical region in which data within a storage account is located, as selected by you when creating the storage account. You may execute write requests only against data stored within the Primary Region associated with storage accounts.
+“Read Access Geo Redundant Storage (RA-GRS) Account” is a storage account for which data is replicated synchronously within a Primary Region and then replicated asynchronously to a Secondary Region. You can directly read data from, but cannot write data to, the Secondary Region associated with RA-GRS Accounts.
+“Secondary Region” is a geographical region in which data within a GRS or RA-GRS Account is replicated and stored, as assigned by Microsoft Azure based on the Primary Region associated with the storage account. You cannot specify the Secondary Region associated with storage accounts.
+“Total Storage Transactions” is the set of all storage transactions, other than Excluded Transactions, attempted within a one-hour interval across all storage accounts in the Storage Service in a given subscription.
+“Transaction Optimized Access Tier” is an attribute of an Azure file share indicating it is accessed frequently.
+“Zone Redundant Storage (ZRS) Account” is a storage account for which data is replicated across multiple facilities. These facilities may be within the same geographical region or across two geographical regions.
+“Geo Zone Redundant Storage (GZRS) Account” is a storage account for which data is replicated across multiple facilities. These facilities may be within the same geographical region or across two geographical regions. Data is also replicated synchronously within a Primary Region and then replicated asynchronously to a Secondary Region. You cannot directly read data from or write data to the Secondary Region associated with GZRS Accounts.
+“Read Access Geo Zone Redundant Storage (RA-GZRS) Account” is a storage account for which data is replicated across multiple facilities. These facilities may be within the same geographical region or across two geographical regions. Data is also replicated synchronously within a Primary Region and then replicated asynchronously to a Secondary Region. You can directly read data from, but cannot write data to, the Secondary Region associated with RA-GZRS Accounts.
+Uptime Percentage: Uptime Percentage is calculated using the following formula:
+100%-Average Error Rate
+Hot, and Transaction Optimized Access Tiers
+Service Credit –LRS, ZRS, GRS, GZRS, RA-GRS, and RA-GZRS (write requests) for Hot, and Transaction Optimized Access Tiers:
+Uptime Percentage
+ | Service Credit
+ | < 99.9%
+ | 10%
+ | < 99%
+ | 25%
+ | Service Credit –RA-GRS and RA-GZRS (read requests) for Hot, and Transaction Optimized Access Tiers
+Uptime Percentage
+ | Service Credit
+ | < 99.99%
+ | 10%
+ | < 99%
+ | 25%
+ | Service Credit – LRS, ZRS, GRS and GZRS (read requests) for Hot, and Transaction Optimized Access Tiers
+Uptime Percentage
+ | Service Credit
+ | < 99.9%
+ | 10%
+ | < 99%
+ | 25%
+ | Cool, Cold, and Archive Tiers
+Service Credit – LRS, ZRS, GRS, GZRS, RA-GRS, & RA-GZRS (write requests) for Cool, Cold, and Archive Access Tiers
+Uptime Percentage
+ | Service Credit
+ | < 99%
+ | 10%
+ | < 98%
+ | 25%
+ | Service Credit – RA-GRS & RA-GZRS (read requests) Cool, Cold, and Archive Access Tiers
+Uptime Percentage
+ | Service Credit
+ | < 99.9%
+ | 10%
+ | < 98%
+ | 25%
+ | Service Credit – LRS, ZRS, GRS, GZRS (read requests) for Cool, Cold, and Archive Access Tiers
+Uptime Percentage
+ | Service Credit
+ | < 99.9%
+ | 10%
+ | < 98%
+ | 25%
+ | Service Exceptions: Cool, Cold and Archive SLA are applicable only to storage account types that support Cool, Cold and Archive tier.
+Table of Contents / Definitions
+StorSimple
+Additional Definitions:
+“Backup” is the process of backing up data stored on a registered StorSimple device to one or more associated cloud storage accounts within Microsoft Azure.
+“Cloud Tiering” is the process of transferring data from a registered StorSimple device to one or more associated cloud storage accounts within Microsoft Azure.
+“Failure” means the inability to fully complete a properly configured Backup, Tiering, or Restoring operation due to unavailability of the StorSimple Service.
+“Managed Item” refers to a volume that has been configured to Backup to the cloud storage accounts using the StorSimple Service.
+“Restoring” is the process of copying data to a registered StorSimple device from its associated cloud storage account(s).
+Uptime Calculation and Service Levels for StorSimple

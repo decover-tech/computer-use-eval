@@ -247,6 +247,25 @@ def cmd_compare(a):
     from .compare import run as crun
     from .compare.task import load_compare_task
     root = Path(a.root).resolve()
+    grid_file = root / "tasks/compare" / f"{a.task}.grid" / "gold.json"
+    if grid_file.exists():   # a grid task: exact figures, graded by harness/compare/grid.py
+        from .compare import grid
+        task, task_dir = grid.load_grid(grid_file), root / "runs/compare" / a.task
+        (task_dir / "_inbox").mkdir(parents=True, exist_ok=True)
+        (task_dir / "_inbox" / "PROMPT.txt").write_text(task["gold"]["prompt"] + "\n")
+        if a.action == "check":
+            print(f"{a.task}: {len(task['figures'])} figures, {len(task['points'])} rankings, conclusions, traps and context points")
+            return 0
+        if a.action in ("grade", "all"):
+            panel, _ = load_panel(root / a.judges)
+            judge = next((j for j in panel if j.id == a.judge), None) if a.judge else panel[0]
+            for g in grid.grade_grid_folder(task, task_dir, judge, a.force, a.passes):
+                c = json.loads(g.read_text())
+                print(f"graded {g.relative_to(root)}: overall {c['overall_provisional']}, {c['cost']['judge_calls']} judge calls, ${c['cost']['usd'] or 0:.2f}")
+        text = grid.grid_scorecard(task, task_dir)
+        (task_dir / "scorecard.md").write_text(text)
+        print(text)
+        return 0
     task = load_compare_task(root / "tasks/compare" / f"{a.task}.yaml")
     problems = task.problems()
     if a.action == "check" or problems:

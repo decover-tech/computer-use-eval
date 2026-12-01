@@ -1,0 +1,39 @@
+https://clinicaltrials.gov/api/v2/studies/NCT05869903
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT05869903 | Acronym: ATTAIN-1
+Brief title: A Study of Orforglipron (LY3502970) in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities
+Official title: A Phase 3, Randomized, Double-Blind Study to Investigate the Efficacy and Safety of Once-Daily Oral Orforglipron Compared With Placebo in Adult Participants With Obesity or Overweight With Weight-Related Comorbidities (ATTAIN-1)
+Enrollment: 3127 (ACTUAL)
+Phase: ['PHASE3'] | Masking: DOUBLE
+Results first posted: 2026-08-14 | Last update posted: 2026-08-14
+Arms: Placebo; 6 mg Orforglipron; 12 mg Orforglipron; 36 mg Orforglipron
+Eligibility (start): Inclusion Criteria: * Have a BMI * ≥30.0 kilogram/square meter (kg/m²), * ≥27.0 kg/m² and presence of at least 1 of the following weight-related comorbidities (treated or untreated) at screening: * Hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease (for example, ischemic cardiovascular disease, New York Heart Association Functional Class I-III heart failure). * Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight. Exclusion Criteria: * Have Type 1 diabetes, Type 2 diabetes, or any other types of diabetes, history of ketoacidosis, or hyperosmolar state/coma * Have a self-reported change in body weight \>5 kg (11 pounds) within 90 days prior to screening. * Have family (first-degree relative) or personal history of medullary thyroid cancer (MTC) or multiple endocrine neoplasia (MEN)2 syndrome. * Have had a history of chronic or
+PARTICIPANT FLOW pre-assignment: This study was designed with two treatment periods. The Primary Treatment Period (Week 0 to Week 72) enrolled participants with normoglycemia or prediabetes at randomization. The Additional Treatment Period (Week 72 to Week 176) is limited to the subset of participants who had prediabetes at randomization and completed the Primary Treatment Period.
+FLOW [Overall Study] STARTED: Placebo = 949; 6 mg Orforglipron = 723; 12 mg Orforglipron = 725; 36 mg Orforglipron = 730
+FLOW [Overall Study] Received at Least One Dose of Study Drug: Placebo = 948; 6 mg Orforglipron = 723; 12 mg Orforglipron = 724; 36 mg Orforglipron = 728
+FLOW [Overall Study] Participants With Normoglycemia at Randomization: Placebo = 605; 6 mg Orforglipron = 465; 12 mg Orforglipron = 465; 36 mg Orforglipron = 465
+FLOW [Overall Study] Participants With Prediabetes at Randomization: Placebo = 344; 6 mg Orforglipron = 258; 12 mg Orforglipron = 260; 36 mg Orforglipron = 265
+FLOW [Overall Study] COMPLETED: Placebo = 768; 6 mg Orforglipron = 625; 12 mg Orforglipron = 630; 36 mg Orforglipron = 639
+FLOW [Overall Study] NOT COMPLETED: Placebo = 181; 6 mg Orforglipron = 98; 12 mg Orforglipron = 95; 36 mg Orforglipron = 91
+FLOW [Overall Study] not completed - Withdrawal by Subject: Placebo = 89; 6 mg Orforglipron = 38; 12 mg Orforglipron = 44; 36 mg Orforglipron = 34
+FLOW [Overall Study] not completed - Lost to Follow-up: Placebo = 26; 6 mg Orforglipron = 14; 12 mg Orforglipron = 13; 36 mg Orforglipron = 22
+FLOW [Overall Study] not completed - Adverse Event: Placebo = 10; 6 mg Orforglipron = 8; 12 mg Orforglipron = 13; 36 mg Orforglipron = 16
+FLOW [Overall Study] not completed - Site Terminated By Sponsor: Placebo = 12; 6 mg Orforglipron = 15; 12 mg Orforglipron = 6; 36 mg Orforglipron = 8
+FLOW [Overall Study] not completed - Protocol Deviation: Placebo = 9; 6 mg Orforglipron = 12; 12 mg Orforglipron = 10; 36 mg Orforglipron = 8
+FLOW [Overall Study] not completed - Lack of Efficacy: Placebo = 26; 6 mg Orforglipron = 2; 12 mg Orforglipron = 1; 36 mg Orforglipron = 0
+FLOW [Overall Study] not completed - Pregnancy: Placebo = 3; 6 mg Orforglipron = 5; 12 mg Orforglipron = 6; 36 mg Orforglipron = 1
+FLOW [Overall Study] not completed - Other - as reported by the investigator: Placebo = 2; 6 mg Orforglipron = 3; 12 mg Orforglipron = 0; 36 mg Orforglipron = 1
+FLOW [Overall Study] not completed - Physician Decision: Placebo = 3; 6 mg Orforglipron = 0; 12 mg Orforglipron = 1; 36 mg Orforglipron = 1
+FLOW [Overall Study] not completed - Death: Placebo = 1; 6 mg Orforglipron = 1; 12 mg Orforglipron = 1; 36 mg Orforglipron = 0
+OUTCOME [PRIMARY] Percent Change From Baseline in Body Weight (Primary Treatment Period) | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: percent change
+ population: All randomized participants who had evaluable data for this specific outcome were included. Data points obtained during the treatment period, defined as at or after baseline up to the earliest date of discontinuation of study drug or initiation of prohibited weight management treatments, were included in the analysis.
+ value: Placebo = -0.87 (spread 0.247); 6 mg Orforglipron = -7.82 (spread 0.302); 12 mg Orforglipron = -9.27 (spread 0.335); 36 mg Orforglipron = -12.35 (spread 0.364)
+ ANALYSIS Placebo vs 6 mg Orforglipron: LS Mean Difference (Net) = -6.95 (95% CI -7.71 to -6.18); p <.001; 
+ ANALYSIS Placebo vs 12 mg Orforglipron: LS Mean Difference (Net) = -8.40 (95% CI -9.22 to -7.58); p <.001; 
+ ANALYSIS Placebo vs 36 mg Orforglipron: LS Mean Difference (Net) = -11.48 (95% CI -12.35 to -10.61); p <.001; 
+ADVERSE EVENTS time frame: Baseline Up to Week 74
+ADVERSE EVENT (other, non-serious) Constipation: Placebo = 88/948; 6 mg Orforglipron = 156/723; 12 mg Orforglipron = 216/724; 36 mg Orforglipron = 185/728
+ADVERSE EVENT (other, non-serious) Diarrhoea: Placebo = 91/948; 6 mg Orforglipron = 152/723; 12 mg Orforglipron = 165/724; 36 mg Orforglipron = 168/728
+ADVERSE EVENT (other, non-serious) Nausea: Placebo = 99/948; 6 mg Orforglipron = 209/723; 12 mg Orforglipron = 260/724; 36 mg Orforglipron = 245/728
+ADVERSE EVENT (other, non-serious) Vomiting: Placebo = 33/948; 6 mg Orforglipron = 94/723; 12 mg Orforglipron = 155/724; 36 mg Orforglipron = 175/728

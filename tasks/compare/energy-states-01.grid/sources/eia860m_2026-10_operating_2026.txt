@@ -1,0 +1,306 @@
+https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+2026-12-01
+EIA Preliminary Monthly Electric Generator Inventory (Form EIA-860M), October 2026 file, released 2026-11-24. Sheet 'Operating': Inventory of Operating Generators as of October 2026
+Rows below: every generator in the seven states whose 'Operating Year' is 2026 (began commercial operation January-October 2026).
+
+Entity Name	Plant Name	Plant State	Generator ID	Nameplate Capacity (MW)	Net Summer Capacity (MW)	Technology	Operating Month	Operating Year	Status
+Georgia Power Co	Hammond	GA	5	57.5	57.5	Batteries	10	2026	(OP) Operating
+City of Waterloo - (IL)	Waterloo	IL	14	8	7.5	Natural Gas Fired Combustion Turbine	1	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE13	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE14	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE15	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE16	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE17	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+Salt River Project	Coolidge Generation Station	AZ	COE18	49.5	42	Natural Gas Fired Combustion Turbine	6	2026	(OP) Operating
+RWE Americas, LLC	Arlington Valley Solar Energy I	AZ	AVSE1	127	125	Solar Photovoltaic	4	2026	(OP) Operating
+Salt River Project	Copper Crossing Energy and Research Cent	AZ	CXS01	17.6	16.5	Solar Photovoltaic	3	2026	(OP) Operating
+Salt River Project	Copper Crossing Energy and Research Cent	AZ	CXS02	17.6	16.4	Solar Photovoltaic	3	2026	(OP) Operating
+Salt River Project	Copper Crossing Energy and Research Cent	AZ	CXS03	19.2	18	Solar Photovoltaic	3	2026	(OP) Operating
+Tejas Power Generation LLC	Friendswood Energy	TX	GT-2	47.9	42	Natural Gas Fired Combustion Turbine	5	2026	(OP) Operating
+Tejas Power Generation LLC	Friendswood Energy	TX	GT-3	47.9	42	Natural Gas Fired Combustion Turbine	5	2026	(OP) Operating
+Tejas Power Generation LLC	Friendswood Energy	TX	GT-4	47.9	42	Natural Gas Fired Combustion Turbine	5	2026	(OP) Operating
+Georgia Power Co	Robins Air Force Base Solar	GA	2	128	128	Batteries	3	2026	(OP) Operating
+Georgia Power Co	Moody Air Force Base Solar	GA	2	49.5	49.5	Batteries	4	2026	(OP) Operating
+174 Power Global Corp.	Atlas	AZ	ATL01	300	300	Solar Photovoltaic	9	2026	(OP) Operating
+Vistra Zero LLC	Oak Hill - Dry Creek	TX	PV1	200	200	Solar Photovoltaic	3	2026	(OP) Operating
+RWE Americas, LLC	Big Star Solar, LLC (Hybrid)	TX	BGSTB	80	80	Batteries	9	2026	(OP) Operating
+MN8 Energy LLC	Prairie Solar LLC	IL	KOV4A	135	135	Solar Photovoltaic	1	2026	(OP) Operating
+IPX Power USA, LLC	IP Radian, LLC	TX	RADBA	160	160	Batteries	5	2026	(OP) Operating
+Naturgy Solar Operation USA LLC	Mark Center Solar	OH	MRC1	94	94	Solar Photovoltaic	9	2026	(OP) Operating
+RWE Americas, LLC	Union Ridge Solar	OH	UNIS1	108	108	Solar Photovoltaic	10	2026	(OP) Operating
+Vistra Corp	Newton Solar BESS LLC	IL	BA	2	2	Batteries	4	2026	(OP) Operating
+Vistra Corp	Newton Solar BESS LLC	IL	PV	51.8	51.8	Solar Photovoltaic	3	2026	(OP) Operating
+HEN Infrastructure, L.L.C.	Olney	TX	OLNYD	9.9	9.9	Petroleum Liquids	4	2026	(OP) Operating
+Engie North America	Desna	TX	DESNA	200	200	Batteries	6	2026	(OP) Operating
+Yaupon Solar, LLC	Yaupon Solar Project (Hybrid)	TX	SOL	200	200	Solar Photovoltaic	9	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G11	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G12	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G13	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G14	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G15	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G16	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G17	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G18	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G19	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Lower Colorado River Authority	Timmerman Power Plant	TX	G20	18.8	18.6	Natural Gas Internal Combustion Engine	4	2026	(OP) Operating
+Sunraycer Assets I LLC	Gaia Hybrid	TX	GAIAB	76.8	76.8	Batteries	7	2026	(OP) Operating
+Sunraycer Assets I LLC	Gaia Hybrid	TX	GAIAS	152.7	152.7	Solar Photovoltaic	7	2026	(OP) Operating
+Appalachian Power Co	Grover Hill Wind, LLC	OH	GHW	140.3	140.3	Onshore Wind Turbine	5	2026	(OP) Operating
+Cypress Creek Renewables	Ostrea Solar, LLC	WA	GEN1	80	80	Solar Photovoltaic	6	2026	(OP) Operating
+Bexar ESS, LLC	Bexar ESS	TX	OCBEX	100	100	Batteries	3	2026	(OP) Operating
+Catalyze Pasadena 10585 Red Bluff Road Microgrid, LLC	TX Pasadena 10585 Red Bluff Road Solar	TX	19503	2.4	2.4	Solar Photovoltaic	5	2026	(OP) Operating
+NRG THW GT LLC	NRG THW GT Electric Generating Station	TX	GT61	188.7	204	Natural Gas Fired Combustion Turbine	5	2026	(OP) Operating
+NRG THW GT LLC	NRG THW GT Electric Generating Station	TX	GT62	188.7	204	Natural Gas Fired Combustion Turbine	5	2026	(OP) Operating
+Entergy Texas Inc.	Orange County Advanced Power Station	TX	1A	453	396.6	Natural Gas Fired Combined Cycle	10	2026	(OP) Operating
+Entergy Texas Inc.	Orange County Advanced Power Station	TX	1B	453	396.6	Natural Gas Fired Combined Cycle	10	2026	(OP) Operating
+Entergy Texas Inc.	Orange County Advanced Power Station	TX	1C	400	365	Natural Gas Fired Combined Cycle	10	2026	(OP) Operating
+Seven Flags BESS LLC	Seven Flags BESS LLC	TX	7FLAG	100	100	Batteries	2	2026	(OP) Operating
+Leeward Asset Management, LLC	Morrow Lake Solar	TX	MLPV	200	200	Solar Photovoltaic	1	2026	(OP) Operating
+Marion County Solar Project, LLC	Marion County Solar Project	OH	USMNC	100	100	Solar Photovoltaic	3	2026	(OP) Operating
+Sunraycer Assets I LLC	Midpoint Solar, LLC	TX	MIDBA	50	50	Batteries	6	2026	(OP) Operating
+Sunraycer Assets I LLC	Midpoint Solar, LLC	TX	MIDPV	97.5	97.5	Solar Photovoltaic	3	2026	(OP) Operating
+Myrtle Storage, LLC	Myrtle Storage	TX	MYRST	150	150	Batteries	3	2026	(OP) Operating
+Danish Fields Storage, LLC	Danish Fields Storage	TX	DANST	150	150	Batteries	3	2026	(OP) Operating
+Clean Energy Future - Trumbull, LLC.	Trumbull Energy Center	OH	GT11	308.7	275.6	Natural Gas Fired Combined Cycle	4	2026	(OP) Operating
+Clean Energy Future - Trumbull, LLC.	Trumbull Energy Center	OH	GT12	308.7	275.6	Natural Gas Fired Combined Cycle	4	2026	(OP) Operating
+Clean Energy Future - Trumbull, LLC.	Trumbull Energy Center	OH	STG	360	349.2	Natural Gas Fired Combined Cycle	4	2026	(OP) Operating
+Grimes County Solar Project, LLC	Grimes County Solar	TX	GS1	210	210	Solar Photovoltaic	1	2026	(OP) Operating
+Beehive Energy Storage, LLC	Beehive Energy Storage	AZ	BHV1	250	250	Batteries	4	2026	(OP) Operating
+City of Columbus - (OH)	Jackson Pike WWTP Cogen Engines	OH	1	1.4	1.4	Other Waste Biomass	3	2026	(OP) Operating
+City of Columbus - (OH)	Jackson Pike WWTP Cogen Engines	OH	2	1.4	1.4	Other Waste Biomass	3	2026	(OP) Operating
+Freestone Power Generation LLC	Pin Oak Creek Energy Center, LLC	TX	GT5	222	212	Natural Gas Fired Combustion Turbine	4	2026	(OP) Operating
+Freestone Power Generation LLC	Pin Oak Creek Energy Center, LLC	TX	GT6	222	212	Natural Gas Fired Combustion Turbine	4	2026	(OP) Operating
+Cypress Creek Renewables	Destiny Storage	TX	DESTS	200	200	Batteries	7	2026	(OP) Operating
+Bypass BESS LLC	Bypass BESS	TX	1	200	200	Batteries	2	2026	(OP) Operating
+Compadre Solar, LLC	Compadre Solar	TX	5191	150	150	Solar Photovoltaic	1	2026	(OP) Operating
+Babacomari Solar, LLC	Babacomari Solar	AZ	BS	160	160	Solar Photovoltaic	3	2026	(OP) Operating
+Clenera LLC	Roadrunner Solar and BESS	AZ	RRBES	235	235	Batteries	1	2026	(OP) Operating
+Liberty 1 Solar LLC	Liberty Hybrid Solar and Storage Project	TX	LIB2	65	65	Batteries	3	2026	(OP) Operating
+HEN Infrastructure, L.L.C.	Poteet	TX	POTEB	9.9	9.9	Batteries	1	2026	(OP) Operating
+Cooks Mill PV I, LLC	Cooks Mill PV I	IL	CKML	99	99	Solar Photovoltaic	4	2026	(OP) Operating
+Crooked Creek PV I, LLC	Crooked Creek PV I	IL	CRDCK	99	99	Solar Photovoltaic	4	2026	(OP) Operating
+Elevate Renewables, LLC	Prospect Power BESS	VA	PPB	150	150	Batteries	5	2026	(OP) Operating
+Montpelier Solar, LLC	Montpelier Solar Project	OH	MPLR	49	49	Solar Photovoltaic	4	2026	(OP) Operating
+Prologis Logistics Services Incorporated	Addison 11-SLCHI404	IL	CH404	1.6	1.6	Solar Photovoltaic	10	2026	(OP) Operating
+Prologis Logistics Services Incorporated	Des Plaines 11-SLCHI211	IL	CH211	1.6	1.6	Solar Photovoltaic	10	2026	(OP) Operating
+Prologis Logistics Services Incorporated	Northlake 3-SLCHI303	IL	CH303	1.6	1.6	Solar Photovoltaic	9	2026	(OP) Operating
+Raven Storage, LLC	Raven Storage	TX	RAVEB	100	100	Batteries	10	2026	(OP) Operating
+Lotus Wind, LLC	Lotus Wind	IL	LOTUS	200	200	Onshore Wind Turbine	3	2026	(OP) Operating
+Rocky Forge Wind, LLC	Rocky Forge Wind	VA	ROCKY	78	78	Onshore Wind Turbine	9	2026	(OP) Operating
+Old 300 Storage Center, LLC	Old 300 Storage Center	TX	8681	250	250	Batteries	4	2026	(OP) Operating
+Madison Energy Investments LLC	IL2 - W109	IL	IL2PV	4.9	4.9	Solar Photovoltaic	10	2026	(OP) Operating
+311SV 8me, LLC	Catclaw Solar	AZ	CC8	200	200	Solar Photovoltaic	6	2026	(OP) Operating
+311SV 8me, LLC	Catclaw Solar	AZ	SV	250	250	Batteries	6	2026	(OP) Operating
+AES Clean Energy	Keydet Solar Center	VA	KEYDT	120	120	Solar Photovoltaic	3	2026	(OP) Operating
+Cadence Solar Energy LLC	Cadence Solar Energy Center	OH	CADNC	240	240	Solar Photovoltaic	1	2026	(OP) Operating
+Blue Summit II Storage, LLC	Blue Summit II Storage	TX	BSIIS	150	150	Batteries	2	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFB1	89	89	Batteries	6	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFB2	89	89	Batteries	7	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFB3	89	89	Batteries	9	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFPV1	166.7	166.7	Solar Photovoltaic	6	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFPV2	166.7	166.7	Solar Photovoltaic	7	2026	(OP) Operating
+Copia Power	Centennial Flats	AZ	CFPV3	166.7	166.7	Solar Photovoltaic	9	2026	(OP) Operating
+Pediment BESS I LLC	Pediment BESS I	AZ	1	250	250	Batteries	4	2026	(OP) Operating
+Sun Pond, LLC	Sun Pond	AZ	GEN01	85	85	Solar Photovoltaic	4	2026	(OP) Operating
+Sun Pond, LLC	Sun Pond	AZ	GEN02	85	85	Batteries	4	2026	(OP) Operating
+RWE Americas, LLC	Crowned Heron 1 - Storage, LLC	TX	CWHBA	150	150	Batteries	6	2026	(OP) Operating
+RWE Americas, LLC	Crowned Heron 2 - Storage, LLC	TX	CWH2	150	150	Batteries	9	2026	(OP) Operating
+Georgia Power Co	McGrau Ford Battery Storage Facility	GA	1	265	265	Batteries	8	2026	(OP) Operating
+Georgia Power Co	McGrau Ford Battery Storage Facility	GA	2	265	265	Batteries	8	2026	(OP) Operating
+Pineview Solar, LLC	Pineview Solar, LLC	GA	PNVW1	80	80	Solar Photovoltaic	5	2026	(OP) Operating
+Lydian Energy	Headcamp BESS	TX	MHB	150	150	Batteries	6	2026	(OP) Operating
+Lydian Energy	Mendoza Trail BESS	TX	MTB	200	200	Batteries	9	2026	(OP) Operating
+Lydian Energy	Pintail BESS	TX	PPB	200	200	Batteries	9	2026	(OP) Operating
+Origis Energy USA, Inc	Rockhound A	TX	OERHA	245	245	Solar Photovoltaic	9	2026	(OP) Operating
+Origis Energy USA, Inc	Rockhound C	TX	OERHC	61	61	Solar Photovoltaic	9	2026	(OP) Operating
+Origis Energy USA, Inc	Rockhound D	TX	OERHD	28	28	Solar Photovoltaic	9	2026	(OP) Operating
+Tierra Seca BESS, LLC	Tierra Seca	TX	TS	100	100	Batteries	2	2026	(OP) Operating
+USS Beard Solar LLC	USS Beard Solar	IL	USBRD	3.5	3.5	Solar Photovoltaic	1	2026	(OP) Operating
+Catalyze Chicago S Western Avenue 2 Microgrid, LLC	IL Chicago 2635 S Western Ave. (West)	IL	20421	1.8	1.8	Solar Photovoltaic	4	2026	(OP) Operating
+Repsol Renewables NA	Hecate Energy Longhorn Solar LLC	TX	RRPS	650	650	Solar Photovoltaic	4	2026	(OP) Operating
+1000 Mile Solar, LLC	1000 Mile Solar	TX	PV1	300	300	Solar Photovoltaic	9	2026	(OP) Operating
+Bell 1 Solar, LLC	Hermes Solar PV	TX	HSPV1	100.4	100	Solar Photovoltaic	10	2026	(OP) Operating
+Bell 1 Storage, LLC	Hermes Storage BESS	TX	HSBE1	100.4	100	Batteries	10	2026	(OP) Operating
+Padua 2	Padua 2	TX	12342	150	150	Batteries	6	2026	(OP) Operating
+Padua 3	Padua 3	TX	12343	200	200	Batteries	10	2026	(OP) Operating
+Ferdinand Grid, LLC	Ferdinand Energy Center	TX	1	200	200	Batteries	6	2026	(OP) Operating
+Birch Creek Development	Ruby Solar, LLC	IL	RUBY	50	50	Solar Photovoltaic	10	2026	(OP) Operating
+Tucson Electric Power Co	Roadrunner Reserve Phase 2	AZ	RDR2	200	200	Batteries	6	2026	(OP) Operating
+Moseley Hermon Solar	Moseley Hermon Solar	VA	39302	5	5	Solar Photovoltaic	3	2026	(OP) Operating
+Ridge Farm Renewables LLC PV	Ridge Farm Renewables LLC PV	IL	13359	4	4	Solar Photovoltaic	7	2026	(OP) Operating
+Ashley Solar LLC PV	Ashley Solar LLC PV	IL	13526	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Hubbard Wind II, LLC	Hubbard Wind II	TX	5111	304.5	304.5	Onshore Wind Turbine	8	2026	(OP) Operating
+Joppa BESS LLC	Pulaski Solar	IL	PLSKI	417.4	405	Solar Photovoltaic	9	2026	(OP) Operating
+Big Creek Solar (IL), LLC	Big Creek Solar (IL) (CSG)	IL	BC25	5	5	Solar Photovoltaic	3	2026	(OP) Operating
+Platinum Energy Storage LLC	Platinum Storage	TX	PLAT	348	300	Batteries	2	2026	(OP) Operating
+Pivot Energy	ILL060-Sangamon-Atchison	IL	IL60	2	2	Solar Photovoltaic	8	2026	(OP) Operating
+ATLAS SOLAR IV, LLC	ATLAS SOLAR IV	AZ	ALTS4	300	300	Solar Photovoltaic	10	2026	(OP) Operating
+Southern Power Co	Millers Branch Solar	TX	MLB01	200	200	Solar Photovoltaic	2	2026	(OP) Operating
+Southern Power Co	Millers Branch Solar	TX	MLB02	180	180	Solar Photovoltaic	8	2026	(OP) Operating
+Wizard Energy Storage LLC	Wizard Energy Storage	TX	WZRD	150	150	Batteries	4	2026	(OP) Operating
+SV CSG Paloma Solar LLC	SV CSG Paloma Solar	IL	PALOM	4.4	4.4	Solar Photovoltaic	6	2026	(OP) Operating
+Carambola BESS LLC	Carambola BESS	TX	CRBLA	98.4	98.4	Batteries	6	2026	(OP) Operating
+ESTX-PLD-HOUSTON2, LLC	SAHARA BESS (SOHO BESS)	TX	SOHO1	204.4	204.4	Batteries	7	2026	(OP) Operating
+ESTX-PLD-HOUSTON2, LLC	SAHARA BESS (SOHO BESS)	TX	SOHO2	204.3	204.3	Batteries	7	2026	(OP) Operating
+Generate Capital	KA361	IL	11220	2	2	Solar Photovoltaic	1	2026	(OP) Operating
+Generate Capital	KE109	IL	11203	3.5	3.5	Solar Photovoltaic	7	2026	(OP) Operating
+Generate Capital	KN07	IL	11227	5	5	Solar Photovoltaic	7	2026	(OP) Operating
+Generate Capital	Thoroman	IL	11219	2.5	2.5	Solar Photovoltaic	7	2026	(OP) Operating
+Sunset Road Solar 3, LLC	Sunset Road Solar 3 Community Solar	IL	SR3	5	5	Solar Photovoltaic	4	2026	(OP) Operating
+Sunset Road Solar 4, LLC	Sunset Road Solar 4 Community Solar	IL	SR4	2.5	2.5	Solar Photovoltaic	4	2026	(OP) Operating
+CleanAmps AssetCo LLC	Meadow Park Energy Center	TX	MPBA1	9.9	9.9	Batteries	4	2026	(OP) Operating
+ATLAS Solar V, LLC	ATLAS Solar V, LLC	AZ	ATL5	200	200	Solar Photovoltaic	7	2026	(OP) Operating
+ATLAS Solar VI, LLC	ATLAS Solar VI, LLC	AZ	ATL6	100	100	Solar Photovoltaic	9	2026	(OP) Operating
+Cottonwood Bayou Storage, LLC	Cottonwood Bayou Storage	TX	CTWST	150	150	Batteries	1	2026	(OP) Operating
+Wilmot Energy Center II, LLC	Wilmot Energy Center II	AZ	WIL2B	100	100	Batteries	4	2026	(OP) Operating
+Wilmot Energy Center II, LLC	Wilmot Energy Center II	AZ	WIL2S	100	100	Solar Photovoltaic	4	2026	(OP) Operating
+Vertus Energy Storage, LLC	Vertus Energy Storage Plant	TX	VESP1	200	200	Batteries	9	2026	(OP) Operating
+RE Papago PV LLC	Papago PV	AZ	PPAPV	150	150	Solar Photovoltaic	5	2026	(OP) Operating
+Ellomay USA Inc	Mexia Solar Project	TX	MEXA1	4	4	Solar Photovoltaic	4	2026	(OP) Operating
+Ellomay USA Inc	Mexia Solar Project	TX	MEXA2	4	4	Solar Photovoltaic	4	2026	(OP) Operating
+RPC Merchant, LLC	Cedarvale Gas	TX	CDRV1	2.5	2.5	Natural Gas Internal Combustion Engine	3	2026	(OP) Operating
+RPC Merchant, LLC	Cedarvale Gas	TX	CDRV2	2.5	2.5	Natural Gas Internal Combustion Engine	3	2026	(OP) Operating
+RPC Merchant, LLC	Cedarvale Gas	TX	CDRV3	2.5	2.5	Natural Gas Internal Combustion Engine	3	2026	(OP) Operating
+RPC Merchant, LLC	Cedarvale Gas	TX	CDRV4	2.5	2.5	Natural Gas Internal Combustion Engine	3	2026	(OP) Operating
+RPC Merchant, LLC	Pyote Gas	TX	PYOT1	2.5	2.5	Natural Gas Internal Combustion Engine	7	2026	(OP) Operating
+RPC Merchant, LLC	Pyote Gas	TX	PYOT2	2.5	2.5	Natural Gas Internal Combustion Engine	7	2026	(OP) Operating
+RPC Merchant, LLC	Pyote Gas	TX	PYOT3	2.5	2.5	Natural Gas Internal Combustion Engine	7	2026	(OP) Operating
+RPC Merchant, LLC	Pyote Gas	TX	PYOT4	2.5	2.5	Natural Gas Internal Combustion Engine	7	2026	(OP) Operating
+Three W Solar LLC	Three W Solar	TX	TWPV1	110.9	110.9	Solar Photovoltaic	9	2026	(OP) Operating
+Project Lynx - Giga Texas Energy	Project Lynx	TX	LYNX	125	125	Batteries	8	2026	(OP) Operating
+RE Desert Bloom LLC	Desert Bloom	AZ	DSBLM	150	150	Batteries	9	2026	(OP) Operating
+Grenergy USA LLC	BESS La Feria	TX	LFBA1	10	10	Batteries	2	2026	(OP) Operating
+Grenergy USA LLC	BESS Stadium	TX	STBA1	10	10	Batteries	3	2026	(OP) Operating
+Esmen Solar 1, LLC	NL IL - Esmen East CSG	IL	ESMNE	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Elm St Infra LLC	Elm Street BESS	TX	ELMST	9.9	9.9	Batteries	7	2026	(OP) Operating
+Hwy 6 Infra LLC	Highway 6 BESS	TX	HWY6	9.9	9.9	Batteries	6	2026	(OP) Operating
+Buda Infra LLC	Buda BESS	TX	BUDA	9.9	9.9	Batteries	7	2026	(OP) Operating
+BT Smith Storage LLC	TE Smith Storage	TX	SMITH	125	125	Batteries	1	2026	(OP) Operating
+Regis Escondido LLC	Regis Escondido	TX	ESCON	9.9	9.9	Batteries	8	2026	(OP) Operating
+Regis Hidden Valley LLC	Regis Hidden Valley	TX	HIDD	9.9	9.9	Batteries	2	2026	(OP) Operating
+Regis Gears Harris LLC	Regis Gears Harris	TX	GEARS	9.9	9.9	Batteries	2	2026	(OP) Operating
+Regis Laureles LLC	Regis Laureles	TX	LAURE	9.9	9.9	Batteries	2	2026	(OP) Operating
+Regis Leakey LLC	Regis Leakey	TX	LEAKY	9.9	9.9	Batteries	10	2026	(OP) Operating
+Regis Lyssy LLC	Regis Lyssy	TX	LYSSY	9.9	9.9	Batteries	2	2026	(OP) Operating
+Regis Medina Lake LLC	Regis Medina Lake	TX	MEDLA	9.9	9.9	Batteries	4	2026	(OP) Operating
+Regis Milton LLC	Regis Milton	TX	MILT	9.9	9.9	Batteries	3	2026	(OP) Operating
+Regis Utopia LLC	Regis Utopia	TX	UTOP	9.9	9.9	Batteries	5	2026	(OP) Operating
+Barrett Solar Project LLC (RE)	Barrett Solar Project	TX	BARS1	125	117	Solar Photovoltaic	5	2026	(OP) Operating
+Bynum Solar Project LLC (RE)	Bynum Solar Project	TX	BAYS1	56	55	Solar Photovoltaic	5	2026	(OP) Operating
+Distributed Generation Solutions LLC	DGS Five Points	TX	FPBAT	9.9	9.9	Batteries	5	2026	(OP) Operating
+DGSP2 LLC	Plaza Street	TX	PSBAT	9.9	9.9	Batteries	5	2026	(OP) Operating
+SMT Dallas III LLC	SMT Dallas III BESS	TX	SMTD3	10	10	Batteries	1	2026	(OP) Operating
+Geronimo Power	Blevins Solar & Storage	TX	BSLR2	132	132	Solar Photovoltaic	6	2026	(OP) Operating
+Geronimo Power	Blevins Solar & Storage	TX	BSLR3	138	138	Solar Photovoltaic	6	2026	(OP) Operating
+DGI Rattler LLC	Aggreko MSR Grid PC2	TX	PC2	10	10	Batteries	4	2026	(OP) Operating
+DGI Rattler LLC	Aggreko MSR Grid PC5	TX	PC5	10	10	Batteries	4	2026	(OP) Operating
+DGI Rattler LLC	Aggreko MSR Grid PC7	TX	PC7	10	10	Batteries	4	2026	(OP) Operating
+County Rd Infra LLC	County Road BESS	TX	CTRD	9.9	9.9	Batteries	7	2026	(OP) Operating
+Bocanova Power II LLC	Bocanova Energy Storage II	TX	BCNV2	150	150	Batteries	9	2026	(OP) Operating
+Southwestern Public Service Co	Plant X Solar	TX	PLXS	150	150	Solar Photovoltaic	4	2026	(OP) Operating
+Prologis Logistics Services Incorporated	Prologis Portside 2509 - SLSAV502	GA	SA502	2.2	2.2	Solar Photovoltaic	6	2026	(OP) Operating
+AES Clean Energy	West Camp Wind Farm	AZ	WCAMP	500	500	Onshore Wind Turbine	4	2026	(OP) Operating
+On Energy Storage	Alamo Clean Energy Center (BESS)	TX	ALBA1	10.1	10.1	Batteries	2	2026	(OP) Operating
+On Energy Storage	Fort Stockton Clean Energy Center (BESS)	TX	FSBA1	10.1	10.1	Batteries	2	2026	(OP) Operating
+On Energy Storage	Mesquite Clean Energy Center (BESS)	TX	MEBA1	10.1	10.1	Batteries	9	2026	(OP) Operating
+On Energy Storage	North Pecos Clean Energy Center (BESS)	TX	NPBA1	10.1	10	Batteries	2	2026	(OP) Operating
+Strata Clean Energy	Justice Energy Storage	AZ	JES1	150	150	Batteries	5	2026	(OP) Operating
+Public Service Co of Oklahoma	Lazbuddie Wind Energy LLC	TX	LZBDE	265	265	Onshore Wind Turbine	8	2026	(OP) Operating
+Marubeni Power International, Inc.	Cotulla BESS 1	TX	COTUL	9.9	9.9	Batteries	7	2026	(OP) Operating
+Marubeni Power International, Inc.	Palmview BESS	TX	PALMV	9.9	9.9	Batteries	7	2026	(OP) Operating
+Marubeni Power International, Inc.	SE Edinburg BESS	TX	SEEDI	9.9	9.9	Batteries	7	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH1	61.4	61.4	Solar Photovoltaic	6	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH2	53.3	53.3	Solar Photovoltaic	6	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH3	36.9	36.9	Solar Photovoltaic	6	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH4	24.6	24.6	Solar Photovoltaic	6	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH5	49.2	49.2	Solar Photovoltaic	6	2026	(OP) Operating
+Archtop Property Management LLC	Archtop Solar	IL	ARCH6	61.4	61.4	Solar Photovoltaic	6	2026	(OP) Operating
+RWE Americas, LLC	Casey Fork Solar, LLC	IL	CFSPV	150	150	Solar Photovoltaic	9	2026	(OP) Operating
+RWE Americas, LLC	Honey Mesquite Wind, LLC	TX	HMWT	180.5	180.5	Onshore Wind Turbine	10	2026	(OP) Operating
+Heritage Energy Holdings, LLC	Lone Wolfe Phase One	TX	LW1	1.1	1.1	Solar Photovoltaic	2	2026	(OP) Operating
+Kaufman Solar, LLC	Kaufman Solar	TX	5568	200	200	Solar Photovoltaic	9	2026	(OP) Operating
+The Medical Center Company	MCCo BESS Generating Facility	OH	1	3.9	3.9	Batteries	10	2026	(OP) Operating
+The Medical Center Company	MCCo BESS Generating Facility	OH	2	3.9	3.9	Batteries	10	2026	(OP) Operating
+The Medical Center Company	MCCo BESS Generating Facility	OH	3	3.9	3.9	Batteries	10	2026	(OP) Operating
+The Medical Center Company	MCCo BESS Generating Facility	OH	4	3.9	3.9	Batteries	10	2026	(OP) Operating
+Bexar Corrilla LLC	Bexar Corrilla BESS	TX	CORR1	9.9	9.9	Batteries	6	2026	(OP) Operating
+United States Solar Corporation	USS Lyndon Solar LLC	IL	USLYN	1	1	Solar Photovoltaic	10	2026	(OP) Operating
+Big Muddy Solar Project, LLC	Big Muddy Solar	IL	BIGM1	95	95	Solar Photovoltaic	10	2026	(OP) Operating
+Elawan Pitts Dudik Solar II, LLC	Pitts Dudik Solar II	TX	PDII	30.4	30.4	Solar Photovoltaic	7	2026	(OP) Operating
+Maricopa Solar	Maricopa Solar	AZ	70124	550	550	Solar Photovoltaic	7	2026	(OP) Operating
+Cobb Electric Membership Corporation	Allatoona Substation #10	GA	BES02	10	10	Batteries	6	2026	(OP) Operating
+King Mountain Solar, LLC	King Mountain Solar	TX	5568	175	175	Solar Photovoltaic	9	2026	(OP) Operating
+Standard Solar	AC IL - Hillsboro CSG	IL	HILLS	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Standard Solar	SPG IL Valley Run CSG	IL	VARUN	2.3	2.3	Solar Photovoltaic	6	2026	(OP) Operating
+Standard Solar	SPG IL Green River CSG	IL	GREEN	2.8	2.8	Solar Photovoltaic	5	2026	(OP) Operating
+Dimension Energy LLC	Kanesolar01 LLC	IL	KANE1	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	Paris Solar, LLC (CSG)	IL	PARIS	5	5	Solar Photovoltaic	7	2026	(OP) Operating
+Dimension Energy LLC	Gracy Solar 1, LLC	IL	GRACY	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	CVE US IL Ridge Farm 324 LLC (CSG)	IL	RIDGF	2.5	2.5	Solar Photovoltaic	7	2026	(OP) Operating
+Dimension Energy LLC	Bluestar Solar Project, LLC	IL	BLUST	5	5	Solar Photovoltaic	9	2026	(OP) Operating
+Dimension Energy LLC	Wild Cat Solar 22 LLC	IL	WILD2	2.3	2.3	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	Horseshoe Solar Project, LLC (CSG)	IL	HORSE	5	5	Solar Photovoltaic	10	2026	(OP) Operating
+Dimension Energy LLC	CVE US IL TAMAROA 316 LLC	IL	TAMAR	3.6	3.6	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	Gerstenschlager Family Solar 1, LLC (CSG)	IL	GRST1	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	Spillertown CSG 2 LLC	IL	SPIL2	5	5	Solar Photovoltaic	8	2026	(OP) Operating
+Dimension Energy LLC	Spillertown CSG 1 LLC	IL	SPIL1	5	5	Solar Photovoltaic	8	2026	(OP) Operating
+Dimension Energy LLC	Corfee Solar LLC	IL	CORFE	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	Blue Iris Solar, LLC CSG	IL	BLUIR	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Dimension Energy LLC	Salvia Solar, LLC	IL	SALVI	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Dimension Energy LLC	McCray Solar 1, LLC	IL	MCCR1	5	5	Solar Photovoltaic	9	2026	(OP) Operating
+Generate Capital	Allium	IL	11135	5	5	Solar Photovoltaic	8	2026	(OP) Operating
+2065 George St Solar, LLC	2065 George St Community Solar	IL	PV1	3.2	3.2	Solar Photovoltaic	4	2026	(OP) Operating
+IL Solar Bradley Project1, LLC	IL - ForeFront CS (BBCHS 1) Community Solar	IL	BCHS1	5	5	Solar Photovoltaic	3	2026	(OP) Operating
+IL Solar Bradley Project2, LLC	IL - ForeFront CS (BBCHS 2) Community Solar	IL	BCHS2	2	2	Solar Photovoltaic	3	2026	(OP) Operating
+Nautilus Solar Solutions	Clover - (IL) CSG	IL	16877	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Standard Solar	NL IL Kane Rd CSG	IL	KNERD	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Standard Solar	NL IL Bastian CSG	IL	BASTN	5	5	Solar Photovoltaic	6	2026	(OP) Operating
+Standard Solar	OER IL - Groundhog	IL	GNDHG	2	2	Solar Photovoltaic	9	2026	(OP) Operating
+Ferrovial Energy US	Misae Solar IV LLC	TX	LEON	209	209	Solar Photovoltaic	8	2026	(OP) Operating
+Kewanee Renewables, LLC	IL - Nexamp Kewanee	IL	KWNEE	5	5	Solar Photovoltaic	5	2026	(OP) Operating
+Percy Renewables 1, LLC	IL - Nexamp Percy (CSG)	IL	PERCY	5	5	Solar Photovoltaic	2	2026	(OP) Operating
+Steger Road Solar 1 LLC	Steger	IL	PV1	2	2	Solar Photovoltaic	10	2026	(OP) Operating
+11601 Copenhagen Ct, LLC	Copenhagen Ct	IL	PV1	3.5	3.5	Solar Photovoltaic	9	2026	(OP) Operating
+Freeport Solar North, LLC	IL - Ameresco - Freeport North	IL	FRPTN	2.7	2.7	Solar Photovoltaic	6	2026	(OP) Operating
+Freeport Solar South, LLC	IL - Ameresco - Freeport South	IL	FRPTS	3.9	3.9	Solar Photovoltaic	5	2026	(OP) Operating
+1150th Sun, LLC	1150th Sun	IL	14591	2	2	Solar Photovoltaic	6	2026	(OP) Operating
+IL Solar St Joseph Project1, LLC	IL-Forefront Ameren-St. Joseph 1	IL	JOE01	2	2	Solar Photovoltaic	4	2026	(OP) Operating
+IL Solar St Joseph Project2, LLC	IL-Forefront-Ameren-St. Joseph 2	IL	JOE02	2	2	Solar Photovoltaic	4	2026	(OP) Operating
+SolAmerica Energy / Stephenson County IL S1, LLC	Stephenson County IL S1 (CSG)	IL	S1	2	2	Solar Photovoltaic	10	2026	(OP) Operating
+Generate Capital	Peony	IL	11131	4.9	4.9	Solar Photovoltaic	8	2026	(OP) Operating
+Argenta Renewables, LLC	IL - Nexamp Argenta	IL	ARGEN	5	5	Solar Photovoltaic	2	2026	(OP) Operating
+Generate Capital	Cottonwood - IL	IL	11131	4.9	4.9	Solar Photovoltaic	8	2026	(OP) Operating
+555 W 167th St Solar, LLC	W 167th St	IL	PV1	1.5	1.5	Solar Photovoltaic	10	2026	(OP) Operating
+Dragon's Breath Solar LLC PV	Dragon's Breath Solar LLC PV	IL	33699	5	5	Solar Photovoltaic	9	2026	(OP) Operating
+Ember Sun LLC PV	Ember Sun LLC PV	IL	45629	3	3	Solar Photovoltaic	9	2026	(OP) Operating
+Keithsburg North Solar, LLC PV	Keithsburg North Solar LLC PV	IL	22258	2	2	Solar Photovoltaic	10	2026	(OP) Operating
+9100 W Belmont Ave, LLC	W Belmont Ave	IL	PV1	1.4	1.4	Solar Photovoltaic	10	2026	(OP) Operating
+Nautilus Solar Solutions	Granite City Solar	IL	14233	4	4	Solar Photovoltaic	6	2026	(OP) Operating
+Nautilus Solar Solutions	Lily Creek Solar	IL	17491	5	5	Solar Photovoltaic	4	2026	(OP) Operating
+Nautilus Solar Solutions	LI77	IL	16057	4.5	4.5	Solar Photovoltaic	7	2026	(OP) Operating
+Madison Energy Investments LLC	Rock Run	IL	SP449	2	2	Solar Photovoltaic	10	2026	(OP) Operating
+Nautilus Solar Solutions	St. Jacob	IL	14240	4	4	Solar Photovoltaic	1	2026	(OP) Operating
+
+TOTALS computed from the rows above (Operating Year = 2026):
+TX: 127 generators; nameplate 13247.0 MW; net summer 13032.2 MW; of which Batteries 5647.1 MW net summer; operating month Jan-Sep only 11183.6 MW net summer
+VA: 4 generators; nameplate 353.0 MW; net summer 353.0 MW; of which Batteries 150.0 MW net summer; operating month Jan-Sep only 353.0 MW net summer
+GA: 8 generators; nameplate 857.2 MW; net summer 857.2 MW; of which Batteries 775.0 MW net summer; operating month Jan-Sep only 799.7 MW net summer
+OH: 15 generators; nameplate 1727.1 MW; net summer 1650.1 MW; of which Batteries 15.6 MW net summer; operating month Jan-Sep only 1526.5 MW net summer
+AZ: 36 generators; nameplate 5560.5 MW; net summer 5510.0 MW; of which Batteries 1937.0 MW net summer; operating month Jan-Sep only 5210.0 MW net summer
+WA: 1 generators; nameplate 80.0 MW; net summer 80.0 MW; of which Batteries 0.0 MW net summer; operating month Jan-Sep only 80.0 MW net summer
+IL: 85 generators; nameplate 1843.9 MW; net summer 1831.0 MW; of which Batteries 2.0 MW net summer; operating month Jan-Sep only 1661.0 MW net summer
+
+Sheet 'Planned': Inventory of Planned Generators as of October 2026 - totals for units with planned operation month/year up to December 2027:
+TX: 244 planned generators; net summer 39684.9 MW; of which Batteries 12368.8 MW
+VA: 33 planned generators; net summer 3781.1 MW; of which Batteries 226.0 MW
+GA: 18 planned generators; net summer 2494.2 MW; of which Batteries 76.0 MW
+OH: 16 planned generators; net summer 2329.0 MW; of which Batteries 212.5 MW
+AZ: 51 planned generators; net summer 7997.6 MW; of which Batteries 4239.0 MW
+WA: 6 planned generators; net summer 1015.0 MW; of which Batteries 485.0 MW
+IL: 135 planned generators; net summer 2988.0 MW; of which Batteries 10.5 MW
+
+NOTES (from the file): NOTES:
+Capacity from facilities with a total generator nameplate capacity less than 1 MW are excluded from this report.  This exclusion may represent a significant portion of capacity for some technologies such as solar photovoltaic generation.
+Links to Google Map and Bing Map were set up to connect to these sites at the time of publication of this inventory.  The links may may not properly function if these sites update their protocl for accessing maps.
+
+Sources: U.S. Energy Information Administration, Form EIA-860, 'Annual Electric Generator Report' and Form EIA-860M, 'Monthly Update to the Annual Electric Generator Report.'

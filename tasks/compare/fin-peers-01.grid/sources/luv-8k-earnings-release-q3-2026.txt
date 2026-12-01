@@ -1,0 +1,40 @@
+https://www.sec.gov/Archives/edgar/data/92380/000009238026000104/er-9302026xerdoc.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Southwest Airlines Form 8-K (Item 2.02) Exhibit 99.1, third-quarter 2026 earnings release. Accession 0000092380-26-000104, filed 2026-10-21.
+
+HEADLINE (columns: 3Q26 | 3Q25)
+Operating revenues | 8,422 | 6,949
+Operating income (GAAP) | 379 | 35
+Operating income, excluding special items | 452 | 42
+Net income (GAAP) | 270 | 54
+Net income, excluding special items | 328 | 58
+Diluted EPS (GAAP) | $0.55 | $0.10
+Diluted EPS, excluding special items | $0.66 | $0.11
+Liquidity, total | about $5.6B (cash and cash equivalents 3,624 plus revolving credit line 2,000)
+Total debt, including finance leases (period end) | 5,887
+Gross leverage (adjusted debt / adjusted EBITDAR) | 1.9x
+Capital expenditures (cash flow statement) | 1,006 | 735
+Dividends paid | 176 | 189
+Share repurchases | 0 | 250
+
+OPERATING STATISTICS (columns: 3Q26 | 3Q25)
+Revenue passengers carried (000s) | 33,467 | 34,581
+Revenue passenger miles (millions) | 36,214 | 36,362
+Available seat miles (millions) | 45,393 | 45,567
+Load factor | 79.8% | 79.8%
+Passenger revenue yield per RPM (cents) | 21.41 | 17.36
+RASM (cents) | 18.55 | 15.25
+PRASM (cents) | 17.08 | 13.85
+CASM (cents) | 17.72 | 15.17
+CASM, excluding fuel (cents) | 12.98 | 12.25
+CASM-X, excluding fuel, special items, and profit sharing (cents) | 12.68 | 12.21
+Fuel consumed (millions of gallons) | 548 | 554
+Fuel cost per gallon, including fuel tax | $3.92 | $2.40
+
+SPECIAL ITEMS (columns: 3Q26 | 3Q25)
+Impairment of long-lived assets | 30 | --
+Litigation accruals | 13 | --
+Severance and related costs | 30 | --
+Transformation costs | -- | 7
+Total special items in operating expenses | 73 | 7

@@ -1,0 +1,21 @@
+https://web.archive.org/web/20261005222607/https://developers.cloudflare.com/r2/pricing/
+2026-12-01
+[Internet Archive capture; relevant lines only]
+| Storage
+ | Class A Operations
+ | Class B Operations
+ | Egress (data transfer to Internet)
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Egress (data transfer to Internet)
+ | Storage class
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations
+ | Storage
+ | Class A Operations
+ | Class B Operations

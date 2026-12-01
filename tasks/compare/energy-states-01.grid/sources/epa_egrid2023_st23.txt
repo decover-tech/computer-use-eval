@@ -1,0 +1,12 @@
+https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx
+2026-12-01
+US EPA eGRID2023 (data year 2023), revision 2 file dated June 2025, sheet ST23. Listed on https://www.epa.gov/egrid/detailed-data as the current edition when read; no eGRID2024 or eGRID2025 file was listed.
+
+PSTATABB	STNGENAN (MWh)	STCO2AN (short tons)	STCO2RTA (lb/MWh)
+AZ	111820945.514	38393040.736	686.688
+GA	129220273.258	46120743.102	713.831
+IL	177690286.567	41908695.063	471.705
+OH	133121090.814	70809976.727	1063.843
+TX	544038647.008	208997061.398	768.317
+VA	91024103.437	24433203.526	536.851
+WA	102953150.197	13647438.613	265.119

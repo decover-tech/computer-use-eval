@@ -1,0 +1,86 @@
+https://azure.microsoft.com/en-us/pricing/details/bandwidth/
+2026-12-01
+|
+ $0.08 per GB
+ | From South America to other continents
+ |
+ $0.16 per GB
+Internet Egress (routed via Microsoft Premium Global Network)
+ | Source Continent
+ | First 100 GB/Month
+ | Next 10 TB/Month
+ | Next 40 TB/Month
+ | Next 100 TB/Month
+ | Next 350 TB/Month
+ | From North America, Europe to any destination
+ |
+Free
+ |
+$0.087 per GB
+ |
+$0.083 per GB
+ |
+$0.07 per GB
+ |
+$0.05 per GB
+ | From Asia (China excluded), Australia, MEA to any destination
+ |
+Free
+ |
+$0.12 per GB
+ |
+$0.085 per GB
+ |
+$0.082 per GB
+ |
+$0.08 per GB
+ | From South America to any destination
+ |
+Free
+ |
+$0.181 per GB
+ |
+$0.175 per GB
+ |
+$0.17 per GB
+ |
+$0.16 per GB
+Note: 1 TB = 1,000 GB
+*Contact us for over 500 TB
+Internet Egress (Routed via Routing preference transit ISP network)
+ | Source Continent
+ | First 100 GB/Month
+ | Next 10 TB/Month
+ | Next 40 TB/Month
+ | Next 100 TB/Month
+ | Next 350 TB/Month
+ | From North America, Europe to any destination
+ |
+Free
+ |
+$0.08 per GB
+ |
+$0.065 per GB
+ |
+$0.06 per GB
+ |
+$0.04 per GB
+ | From Asia (China excluded), Australia, MEA to any destination
+ |
+Free
+ |
+$0.11 per GB
+ |
+$0.075 per GB
+ |
+$0.07 per GB
+ |
+$0.06 per GB
+ | From South America to any destination
+ |
+...
+Frequently asked questions
+ Frequently asked questions about Azure pricing
+ What data transfer fees are applied when moving all data off Azure?
+Azure offers free egress for customers leaving Azure when taking their data out of the Azure infrastructure via the internet to switch to another cloud provider or an on-premises data center. Azure already offers the first 100 GB/month of egressed data for free to all customers in all Azure regions around the world (see Internet Egress table above). If you need to egress more than 100 GB/month, please follow these steps to claim your credit.
+ Is Availability Zone different from Zone?

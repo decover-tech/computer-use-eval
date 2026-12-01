@@ -1,0 +1,43 @@
+https://clinicaltrials.gov/api/v2/studies/NCT03548935
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT03548935 | Acronym: STEP 1
+Brief title: STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity
+Official title: Effect and Safety of Semaglutide 2.4 mg Once-weekly in Subjects With Overweight or Obesity
+Enrollment: 1961 (ACTUAL)
+Phase: ['PHASE3'] | Masking: QUADRUPLE
+Results first posted: 2021-08-11 | Last update posted: 2021-11-19
+Arms: Semaglutide s.c. 2.4 mg once weekly; Semaglutide placebo
+Eligibility (start): Inclusion Criteria: Main phase: * Male or female, age greater than or equal to 18 years at the time of signing informed consent * Body mass index (BMI) greater than or equal to 30.0 kg/sqm or greater than or equal to 27.0 kg/sqm with the presence of at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease * History of at least one self-reported unsuccessful dietary effort to lose body weight Extension phase: * Informed consent for the extension phase obtained before any trial related activities for the extension phase * On randomised treatment on the target dose at week 68, i.e. treated with 2.4 mg semaglutide once-weekly or semaglutide placebo Exclusion Criteria: Main phase: * Glycated haemoglobin (HbA1C) greater than or equal to 48 mmol/mol (6.5%) as measured by the central laborat
+PARTICIPANT FLOW pre-assignment: The trial included an initial 16-week dose-escalation period and a 52-week dose maintenance period. Participants were randomized in 2:1 ratio either to receive semaglutide 2.4 mg or placebo. The treatment is an adjunct to reduced-calorie diet and increased physical activity.
+FLOW [Overall Study] STARTED: Semaglutide 2.4 mg = 1306; Placebo = 655
+FLOW [Overall Study] Full Analysis Set (FAS): Semaglutide 2.4 mg = 1306; Placebo = 655
+FLOW [Overall Study] Safety Analysis Set (SAS): Semaglutide 2.4 mg = 1306; Placebo = 655
+FLOW [Overall Study] COMPLETED: Semaglutide 2.4 mg = 1240; Placebo = 609
+FLOW [Overall Study] NOT COMPLETED: Semaglutide 2.4 mg = 66; Placebo = 46
+FLOW [Overall Study] not completed - Withdrawal by Subject: Semaglutide 2.4 mg = 26; Placebo = 17
+FLOW [Overall Study] not completed - Lost to Follow-up: Semaglutide 2.4 mg = 39; Placebo = 28
+FLOW [Overall Study] not completed - Death: Semaglutide 2.4 mg = 1; Placebo = 1
+OUTCOME [PRIMARY] Change in Body Weight (%) | time frame: Baseline (week 0) to week 68 | MEAN (Standard Deviation) | unit: Percentage point
+ population: Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.
+ In-trial observation period: Semaglutide 2.4 mg = -15.6 (spread 10.1); Placebo = -2.8 (spread 6.5)
+ On-treatment observation period: Semaglutide 2.4 mg = -16.9 (spread 9.4); Placebo = -3.1 (spread 6.4)
+ ANALYSIS Semaglutide 2.4 mg vs Placebo: Treatment difference = -12.44 (95% CI -13.37 to -11.51); p <.0001; 
+ ANALYSIS Semaglutide 2.4 mg vs Placebo: Treatment difference = -14.42 (95% CI -15.29 to -13.55); p <0.0001; 
+OUTCOME [PRIMARY] Participants Who Achieve 5 or More Percent Body Weight Reduction (Yes/no) | time frame: After week 68 | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: Overall number of participants analyzed = full analysis set (FAS) which comprised all randomized participants. Number Analyzed = number of participants with available data.
+ In-trial observation period / Yes: Semaglutide 2.4 mg = 1047; Placebo = 182
+ In-trial observation period / No: Semaglutide 2.4 mg = 165; Placebo = 395
+ On-treatment observation period / Yes: Semaglutide 2.4 mg = 978; Placebo = 165
+ On-treatment observation period / No: Semaglutide 2.4 mg = 81; Placebo = 334
+ ANALYSIS Semaglutide 2.4 mg vs Placebo: Odds Ratio (OR) = 11.22 (95% CI 8.88 to 14.19); p <0.0001; 
+ ANALYSIS Semaglutide 2.4 mg vs Placebo: Odds Ratio (OR) = 37.03 (95% CI 28.02 to 48.95); p <0.0001; 
+OUTCOME [SECONDARY] Subjects Who Achieve 10 or More Percent Body Weight Reduction (Yes/no) | time frame: Week 68 | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: FAS included all randomized participants. 'Overall Number of Participants Analyzed' = participants with available data.
+ Yes: Semaglutide 2.4 mg = 838; Placebo = 69
+ No: Semaglutide 2.4 mg = 374; Placebo = 508
+ADVERSE EVENTS time frame: week 0 to week 75 Results are based on the SAS which included all participants who received at least one dose of Semaglutide or placebo.
+ADVERSE EVENT (other, non-serious) Constipation: Sema 2.4 mg = 305/1306; Placebo = 62/655
+ADVERSE EVENT (other, non-serious) Diarrhoea: Sema 2.4 mg = 411/1306; Placebo = 104/655
+ADVERSE EVENT (other, non-serious) Nausea: Sema 2.4 mg = 576/1306; Placebo = 114/655
+ADVERSE EVENT (other, non-serious) Vomiting: Sema 2.4 mg = 321/1306; Placebo = 43/655

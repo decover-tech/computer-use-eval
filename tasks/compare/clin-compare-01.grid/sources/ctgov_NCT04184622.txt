@@ -1,0 +1,117 @@
+https://clinicaltrials.gov/api/v2/studies/NCT04184622
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT04184622 | Acronym: SURMOUNT-1
+Brief title: A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight
+Official title: Efficacy and Safety of Tirzepatide Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Are Overweight With Weight- Related Comorbidities: A Randomized, Double-Blind, Placebo-Controlled Trial (SURMOUNT-1)
+Enrollment: 2539 (ACTUAL)
+Phase: ['PHASE3'] | Masking: DOUBLE
+Results first posted: 2023-04-24 | Last update posted: 2025-07-24
+Arms: Placebo; 5 mg Tirzepatide; 10 mg Tirzepatide; 15 mg Tirzepatide
+Eligibility (start): Inclusion Criteria: * Body mass Index (BMI) ≥30 kilograms per square meter (kg/m²), or ≥27 kg/m² and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease * History of at least one unsuccessful dietary effort to lose body weight Exclusion Criteria: * Diabetes mellitus * Change in body weight greater than 5 kg within 3 months prior to starting study * Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity * History of pancreatitis * Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2) * History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years * Any lifetime history of a suicide attempt
+PARTICIPANT FLOW pre-assignment: 
+FLOW [Primary Treatment Period] STARTED: Placebo = 643; 5 mg Tirzepatide = 630; 10 mg Tirzepatide = 636; 15 mg Tirzepatide = 630
+FLOW [Primary Treatment Period] Received at Least One Dose of Study Drug: Placebo = 643; 5 mg Tirzepatide = 630; 10 mg Tirzepatide = 636; 15 mg Tirzepatide = 630
+FLOW [Primary Treatment Period] Participants With Normoglycemia at Randomization: Placebo = 373; 5 mg Tirzepatide = 383; 10 mg Tirzepatide = 374; 15 mg Tirzepatide = 377
+FLOW [Primary Treatment Period] Participants With Prediabetes at Randomization: Placebo = 270; 5 mg Tirzepatide = 247; 10 mg Tirzepatide = 262; 15 mg Tirzepatide = 253
+FLOW [Primary Treatment Period] COMPLETED: Placebo = 509; 5 mg Tirzepatide = 569; 10 mg Tirzepatide = 566; 15 mg Tirzepatide = 575
+FLOW [Primary Treatment Period] NOT COMPLETED: Placebo = 134; 5 mg Tirzepatide = 61; 10 mg Tirzepatide = 70; 15 mg Tirzepatide = 55
+FLOW [Primary Treatment Period] not completed - Adverse Event: Placebo = 6; 5 mg Tirzepatide = 4; 10 mg Tirzepatide = 8; 15 mg Tirzepatide = 6
+FLOW [Primary Treatment Period] not completed - Death: Placebo = 4; 5 mg Tirzepatide = 4; 10 mg Tirzepatide = 2; 15 mg Tirzepatide = 1
+FLOW [Primary Treatment Period] not completed - Lost to Follow-up: Placebo = 41; 5 mg Tirzepatide = 17; 10 mg Tirzepatide = 15; 15 mg Tirzepatide = 13
+FLOW [Primary Treatment Period] not completed - Other - as reported by the investigator: Placebo = 21; 5 mg Tirzepatide = 7; 10 mg Tirzepatide = 6; 15 mg Tirzepatide = 12
+FLOW [Primary Treatment Period] not completed - Physician Decision: Placebo = 0; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 3; 15 mg Tirzepatide = 1
+FLOW [Primary Treatment Period] not completed - Pregnancy: Placebo = 4; 5 mg Tirzepatide = 3; 10 mg Tirzepatide = 4; 15 mg Tirzepatide = 1
+FLOW [Primary Treatment Period] not completed - Withdrawal by Subject: Placebo = 58; 5 mg Tirzepatide = 26; 10 mg Tirzepatide = 32; 15 mg Tirzepatide = 21
+FLOW [Additional Treatment Period] STARTED: Placebo = 213; 5 mg Tirzepatide = 227; 10 mg Tirzepatide = 229; 15 mg Tirzepatide = 232
+FLOW [Additional Treatment Period] COMPLETED: Placebo = 182; 5 mg Tirzepatide = 201; 10 mg Tirzepatide = 211; 15 mg Tirzepatide = 217
+FLOW [Additional Treatment Period] NOT COMPLETED: Placebo = 31; 5 mg Tirzepatide = 26; 10 mg Tirzepatide = 18; 15 mg Tirzepatide = 15
+FLOW [Additional Treatment Period] not completed - Adverse Event: Placebo = 1; 5 mg Tirzepatide = 2; 10 mg Tirzepatide = 1; 15 mg Tirzepatide = 0
+FLOW [Additional Treatment Period] not completed - Death: Placebo = 0; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 1; 15 mg Tirzepatide = 1
+FLOW [Additional Treatment Period] not completed - Lost to Follow-up: Placebo = 6; 5 mg Tirzepatide = 4; 10 mg Tirzepatide = 8; 15 mg Tirzepatide = 6
+FLOW [Additional Treatment Period] not completed - Other - as reported by the investigator: Placebo = 2; 5 mg Tirzepatide = 5; 10 mg Tirzepatide = 2; 15 mg Tirzepatide = 0
+FLOW [Additional Treatment Period] not completed - Physician Decision: Placebo = 0; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 1; 15 mg Tirzepatide = 0
+FLOW [Additional Treatment Period] not completed - Pregnancy: Placebo = 0; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 0; 15 mg Tirzepatide = 1
+FLOW [Additional Treatment Period] not completed - Protocol deviation: Placebo = 0; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 1; 15 mg Tirzepatide = 0
+FLOW [Additional Treatment Period] not completed - Site closed: Placebo = 1; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 1; 15 mg Tirzepatide = 0
+FLOW [Additional Treatment Period] not completed - Withdrawal by Subject: Placebo = 21; 5 mg Tirzepatide = 15; 10 mg Tirzepatide = 3; 15 mg Tirzepatide = 7
+FLOW [Safety Follow-up Period] STARTED: Placebo = 478; 5 mg Tirzepatide = 543; 10 mg Tirzepatide = 548; 15 mg Tirzepatide = 560
+FLOW [Safety Follow-up Period] Entered From Primary Treatment Period: Placebo = 328; 5 mg Tirzepatide = 362; 10 mg Tirzepatide = 355; 15 mg Tirzepatide = 367
+FLOW [Safety Follow-up Period] Entered From Additional Treatment Period: Placebo = 150; 5 mg Tirzepatide = 181; 10 mg Tirzepatide = 193; 15 mg Tirzepatide = 193
+FLOW [Safety Follow-up Period] COMPLETED: Placebo = 421; 5 mg Tirzepatide = 508; 10 mg Tirzepatide = 514; 15 mg Tirzepatide = 518
+FLOW [Safety Follow-up Period] NOT COMPLETED: Placebo = 57; 5 mg Tirzepatide = 35; 10 mg Tirzepatide = 34; 15 mg Tirzepatide = 42
+FLOW [Safety Follow-up Period] not completed - Adverse Event: Placebo = 6; 5 mg Tirzepatide = 8; 10 mg Tirzepatide = 9; 15 mg Tirzepatide = 16
+FLOW [Safety Follow-up Period] not completed - Lost to Follow-up: Placebo = 4; 5 mg Tirzepatide = 4; 10 mg Tirzepatide = 10; 15 mg Tirzepatide = 3
+FLOW [Safety Follow-up Period] not completed - Missing Weight at Week 176: Placebo = 3; 5 mg Tirzepatide = 2; 10 mg Tirzepatide = 2; 15 mg Tirzepatide = 2
+FLOW [Safety Follow-up Period] not completed - Other - as reported by the investigator: Placebo = 10; 5 mg Tirzepatide = 5; 10 mg Tirzepatide = 6; 15 mg Tirzepatide = 5
+FLOW [Safety Follow-up Period] not completed - Physician Decision: Placebo = 1; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 0; 15 mg Tirzepatide = 1
+FLOW [Safety Follow-up Period] not completed - Pregnancy: Placebo = 1; 5 mg Tirzepatide = 3; 10 mg Tirzepatide = 0; 15 mg Tirzepatide = 6
+FLOW [Safety Follow-up Period] not completed - Protocol deviation: Placebo = 1; 5 mg Tirzepatide = 0; 10 mg Tirzepatide = 0; 15 mg Tirzepatide = 0
+FLOW [Safety Follow-up Period] not completed - Withdrawal by Subject: Placebo = 31; 5 mg Tirzepatide = 13; 10 mg Tirzepatide = 7; 15 mg Tirzepatide = 9
+OUTCOME [PRIMARY] Percent Change From Baseline in Body Weight (Primary Treatment Period) | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline body weight value, excluding data after prematurely stopping study drug.
+ value: Placebo = -2.4 (spread 0.40); 5 mg Tirzepatide = -16.0 (spread 0.39); 10 mg Tirzepatide = -21.4 (spread 0.39); 15 mg Tirzepatide = -22.5 (spread 0.39)
+ ANALYSIS Placebo vs 5 mg Tirzepatide: Least Square (LS) Mean Difference (Net) = -13.5 (95% CI -14.6 to -12.5); p <0.001; 
+ ANALYSIS Placebo vs 10 mg Tirzepatide: LS Mean Difference (Net) = -18.9 (95% CI -20.0 to -17.8); p <0.001; 
+ ANALYSIS Placebo vs 15 mg Tirzepatide: LS Mean Difference (Net) = -20.1 (95% CI -21.2 to -19.0); p <0.001; 
+OUTCOME [PRIMARY] Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period) | time frame: Week 72 | NUMBER (None) | unit: Percentage of Participants
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline value for ≥5% Body Weight Reduction, excluding data after prematurely stopping study drug.
+ value: Placebo = 27.87; 5 mg Tirzepatide = 89.41; 10 mg Tirzepatide = 96.18; 15 mg Tirzepatide = 96.32
+ ANALYSIS Placebo vs 5 mg Tirzepatide: Odds Ratio (OR) = 23.99 (95% CI 17.43 to 33.02); p <0.001; 
+ ANALYSIS Placebo vs 10 mg Tirzepatide: Odds Ratio (OR) = 73.63 (95% CI 46.98 to 115.39); p <0.001; 
+ ANALYSIS Placebo vs 15 mg Tirzepatide: Odds Ratio (OR) = 75.48 (95% CI 47.86 to 119.03); p <0.001; 
+OUTCOME [SECONDARY] Change From Baseline in Body Weight (Pooled Doses of Tirzepatide 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 20 | LEAST_SQUARES_MEAN (Standard Error) | unit: kilograms
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline body weight value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 10 mg and 15 mg tirzepatide.
+ value: Placebo = -2.5 (spread 0.22); Pooled 10 mg/15 mg Tirzepatide = -13.2 (spread 0.16)
+ ANALYSIS Placebo vs Pooled 10 mg/15 mg Tirzepatide: LS Mean Difference (Net) = -10.7 (95% CI -11.2 to -10.1); p <0.001; 
+OUTCOME [SECONDARY] Percentage of Participants Who Achieve ≥10% Body Weight Reduction (Primary Treatment Period) | time frame: Week 72 | NUMBER (None) | unit: Percentage of Participants
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline value for ≥10% Body Weight Reduction, excluding data after prematurely stopping study drug.
+ value: Placebo = 13.54; 5 mg Tirzepatide = 73.35; 10 mg Tirzepatide = 85.85; 15 mg Tirzepatide = 90.08
+ ANALYSIS Placebo vs 5 mg Tirzepatide: Odds Ratio (OR) = 19.03 (95% CI 14.15 to 25.60); p <0.001; 
+ ANALYSIS Placebo vs 10 mg Tirzepatide: Odds Ratio (OR) = 44.17 (95% CI 31.75 to 61.45); p <.001; 
+ ANALYSIS Placebo vs 15 mg Tirzepatide: Odds Ratio (OR) = 65.64 (95% CI 45.94 to 93.77); p <.001; 
+OUTCOME [SECONDARY] Change From Baseline in Short Form Survey-36 Version 2 (SF-36v2) Acute Form Physical Functioning Domain Score at Week 72 (Pooled Doses of Tirzepatide 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: score on a scale
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline SF-36v2 value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 10 mg and 15 mg tirzepatide.
+ value: Placebo = 1.7 (spread 0.27); Pooled 10 mg/15 mg Tirzepatide = 4.0 (spread 0.18)
+ ANALYSIS Placebo vs Pooled 10 mg/15 mg Tirzepatide: LS Mean Difference (Net) = 2.3 (95% CI 1.6 to 2.9); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Triglycerides (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had a baseline and at least one post-baseline triglyceride value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -6.3 (spread 1.55); Pooled 5 mg/10 mg/15 mg Tirzepatide = -27.6 (spread 0.66)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -22.7 (95% CI -25.6 to -19.8); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Total Cholesterol (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline total cholesterol value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -1.11 (spread 0.695); Pooled 5 mg/10 mg/15 mg Tirzepatide = -5.97 (spread 0.364)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -4.91 (95% CI -6.40 to -3.41); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in High-Density Lipoprotein (HDL) Cholesterol at Week 72 (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline total cholesterol HDL value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = 0.25 (spread 0.757); Pooled 5 mg/10 mg/15 mg Tirzepatide = 7.92 (spread 0.447)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = 7.65 (95% CI 5.85 to 9.49); p <0.001; 
+OUTCOME [SECONDARY] Change From Baseline in Systolic Blood Pressure (SBP) (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: millimeter of mercury (mmHg)
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline SBP value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -1.3 (spread 0.48); Pooled 5 mg/10 mg/15 mg Tirzepatide = -8.1 (spread 0.27)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: LS Mean Difference (Net) = -6.8 (95% CI -7.9 to -5.7); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Fasting Insulin (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had a baseline and at least one post-baseline fasting insulin value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -9.7 (spread 2.60); Pooled 5 mg/10 mg/15 mg Tirzepatide = -46.9 (spread 0.83)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -41.2 (95% CI -44.9 to -37.3); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Low-Density Lipoprotein (LDL) Cholesterol (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had a baseline and at least one post-baseline LDL value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -0.85 (spread 1.076); Pooled 5 mg/10 mg/15 mg Tirzepatide = -6.86 (spread 0.555)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -6.06 (95% CI -8.32 to -3.75); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Very Low-Density Lipoprotein (VLDL) Cholesterol (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline VLDL value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -5.6 (spread 1.55); Pooled 5 mg/10 mg/15 mg Tirzepatide = -27.6 (spread 0.65)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -23.3 (95% CI -26.1 to -20.4); p <0.001; 
+OUTCOME [SECONDARY] Percent Change From Baseline in Free Fatty Acids (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | MEAN (Standard Error) | unit: percent change
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline free fatty acids value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = 6.1 (spread 2.65); Pooled 5 mg/10 mg/15 mg Tirzepatide = -5.9 (spread 1.28)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: Estimate Difference = -11.3 (95% CI -16.1 to -6.2); p <0.001; 
+OUTCOME [SECONDARY] Change From Baseline in Diastolic Blood Pressure (DBP) (Pooled Doses of Tirzepatide 5 mg, 10 mg and 15 mg) - Primary Treatment Period | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: mmHg
+ population: All participants who received at least one dose of study drug and had baseline and at least one post-baseline DBP value, excluding data after prematurely stopping study drug. This analysis was planned to measure the outcome for pooled 5 mg, 10 mg and 15 mg tirzepatide.
+ value: Placebo = -1.0 (spread 0.35); Pooled 5 mg/10 mg/15 mg Tirzepatide = -5.3 (spread 0.19)
+ ANALYSIS Placebo vs Pooled 5 mg/10 mg/15 mg Tirzepatide: LS Mean Difference (Net) = -4.2 (95% CI -5.0 to -3.5); p <0.001; 
+ADVERSE EVENTS time frame: Baseline up to Week 193
+ADVERSE EVENT (other, non-serious) Constipation: Placebo = 38/643; 5 mg Tirzepatide = 113/630; 10 mg Tirzepatide = 117/636; 15 mg Tirzepatide = 80/630
+ADVERSE EVENT (other, non-serious) Diarrhoea: Placebo = 51/643; 5 mg Tirzepatide = 128/630; 10 mg Tirzepatide = 143/636; 15 mg Tirzepatide = 149/630
+ADVERSE EVENT (other, non-serious) Nausea: Placebo = 63/643; 5 mg Tirzepatide = 160/630; 10 mg Tirzepatide = 217/636; 15 mg Tirzepatide = 201/630
+ADVERSE EVENT (other, non-serious) Vomiting: Placebo = 12/643; 5 mg Tirzepatide = 58/630; 10 mg Tirzepatide = 74/636; 15 mg Tirzepatide = 81/630

@@ -1,0 +1,55 @@
+https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+United Airlines Holdings, Inc. Form 10-Q, quarter ended September 30, 2026. Accession 0000100517-26-000186, filed 2026-10-21. (UAL Holdings statements, not United Airlines, Inc.)
+
+STATEMENTS OF CONSOLIDATED OPERATIONS (columns: 3M Sep 30 2026 | 3M Sep 30 2025 | 9M 2026 | 9M 2025)
+Passenger revenue | 16,241 | 13,815 | 45,507 | 39,512
+Cargo revenue | 529 | 431 | 1,478 | 1,290
+Other operating revenue | 1,106 | 979 | 3,170 | 2,872
+Total operating revenue | 17,875 | 15,225 | 50,156 | 43,673
+Aircraft fuel | 4,843 | 2,997 (3M)
+Special charges (credits) | (215) | (73) | (749) | 266
+Total operating expense | 16,429 | 13,830 | 46,617 | 40,345
+Operating income | 1,446 | 1,395 | 3,539 | 3,328
+Income before income taxes | 1,311 | 1,255 | 3,208 | 2,981
+Net income | 1,029 | 949 | 2,533 | 2,309
+Earnings per share, basic | 3.17 | 2.93 | 7.80 | 7.10
+Earnings per share, diluted | 3.14 | 2.90 | 7.74 | 7.02
+Basic weighted-average shares outstanding (millions) | 324.9 | 323.7 | 324.5 | 325.3
+Diluted weighted-average shares outstanding (millions) | 327.4 | 326.9 | 326.9 | 329.0
+
+CONSOLIDATED BALANCE SHEETS (columns: September 30, 2026 | December 31, 2025)
+Cash and cash equivalents | 6,648 | 5,942
+Short-term investments | 8,005 | 6,298
+Receivables, net | 2,636 | 2,391
+Aircraft fuel, spare parts and supplies, net | 1,954 | 1,556
+Prepaid expenses and other | 746 | 671
+Total current assets | 19,988 | 16,857
+Operating lease right-of-use assets | 6,992 | 4,958
+Total assets | 85,120 | 76,448
+Current maturities of long-term debt, finance leases, and other financial liabilities | 1,848 | 4,426
+Current maturities of operating leases | 934 | 631
+Long-term debt, finance leases, and other financial liabilities | 24,550 | 20,562
+Long-term obligations under operating leases | 6,962 | 5,417
+Total stockholders' equity | 17,754 | 15,282
+
+CONDENSED STATEMENTS OF CONSOLIDATED CASH FLOWS (columns: 9M Sep 30 2026 | 9M Sep 30 2025) -- year to date only
+Net cash provided by operating activities | 6,874 | 7,145
+Capital expenditures, net of flight equipment purchase deposit returns | (5,154) | (3,984)
+Purchases of short-term and other investments | (7,583) | (6,454)
+Proceeds from sale of short-term and other investments | 5,779 | 5,654
+Proceeds from sale of property and equipment | 54 | 63
+Other, net | (289) | (64)
+Net cash used in investing activities | (7,192) | (4,785)
+Proceeds from issuance of debt and other financial liabilities, net of discounts and fees | 6,698 | 485
+Payments of long-term debt, finance leases and other financial liabilities | (5,541) | (4,196)
+Repurchases of common stock | (27) | (610)
+Other, net | (98) | (114)
+Net cash provided by (used in) financing activities | 1,031 | (4,436)
+Cash, cash equivalents and restricted cash at end of the period | 6,794 | 6,871
+Reconciliation: Cash and cash equivalents 6,648 | 6,730; Restricted cash in Investments in affiliates and other, net 146 | 141
+
+NOTES (as relayed by the fetch tool)
+Note 3: the Company "did not make any repurchases in the three months ended September 30, 2026." Nine months: 0.3 million shares for $27 million. As of October 15, 2026, $755 million remained under the program.
+[The fetch tool's copy of this page ended before Item 2 (MD&A); operating statistics were taken from the 8-K earnings release, see ual-8k-earnings-release-q3-2026.txt.]

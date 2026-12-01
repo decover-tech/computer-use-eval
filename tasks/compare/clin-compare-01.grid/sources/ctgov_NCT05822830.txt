@@ -1,0 +1,35 @@
+https://clinicaltrials.gov/api/v2/studies/NCT05822830
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT05822830 | Acronym: SURMOUNT-5
+Brief title: A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight With Weight Related Comorbidities
+Official title: A Phase 3b, Randomized Controlled Study to Evaluate the Efficacy and Safety of Tirzepatide Compared to Semaglutide in Adults Who Have Obesity or Overweight With Weight Related Comorbidities
+Enrollment: 751 (ACTUAL)
+Phase: ['PHASE3'] | Masking: NONE
+Results first posted: 2025-11-26 | Last update posted: 2025-11-26
+Arms: 15 mg or MTD - Tirzepatide; 2.4 mg or MTD - Semaglutide
+Eligibility (start): Inclusion Criteria: * Have a body mass index (BMI) of ≥30 kilogram per square meter (kg/m²) or ≥27 kg/m² and previously diagnosed with at least one of the following weight related comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease * Have a history of at least 1 unsuccessful dietary effort to lose body weight Exclusion Criteria: * Diabetes mellitus * Change in body weight greater than 5 kg within 3 months prior to starting study * Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity * History of pancreatitis * Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2) * History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+PARTICIPANT FLOW pre-assignment: 
+FLOW [Overall Study] STARTED: 15 mg or MTD - Tirzepatide = 375; 2.4 mg or MTD - Semaglutide = 376
+FLOW [Overall Study] Received At Least One Dose of Study Drug: 15 mg or MTD - Tirzepatide = 374; 2.4 mg or MTD - Semaglutide = 376
+FLOW [Overall Study] COMPLETED: 15 mg or MTD - Tirzepatide = 319; 2.4 mg or MTD - Semaglutide = 319
+FLOW [Overall Study] NOT COMPLETED: 15 mg or MTD - Tirzepatide = 56; 2.4 mg or MTD - Semaglutide = 57
+FLOW [Overall Study] not completed - Adverse Event: 15 mg or MTD - Tirzepatide = 6; 2.4 mg or MTD - Semaglutide = 6
+FLOW [Overall Study] not completed - Assigned Treatment by Mistake: 15 mg or MTD - Tirzepatide = 5; 2.4 mg or MTD - Semaglutide = 3
+FLOW [Overall Study] not completed - Lost to Follow-up: 15 mg or MTD - Tirzepatide = 16; 2.4 mg or MTD - Semaglutide = 18
+FLOW [Overall Study] not completed - Non-Compliance With Study Drug: 15 mg or MTD - Tirzepatide = 1; 2.4 mg or MTD - Semaglutide = 1
+FLOW [Overall Study] not completed - Participant was Out of the Country: 15 mg or MTD - Tirzepatide = 0; 2.4 mg or MTD - Semaglutide = 1
+FLOW [Overall Study] not completed - Pregnancy: 15 mg or MTD - Tirzepatide = 1; 2.4 mg or MTD - Semaglutide = 2
+FLOW [Overall Study] not completed - Withdrawal by Subject: 15 mg or MTD - Tirzepatide = 27; 2.4 mg or MTD - Semaglutide = 26
+OUTCOME [PRIMARY] Percent Change From Baseline in Body Weight | time frame: Baseline, Week 72 | LEAST_SQUARES_MEAN (Standard Error) | unit: Percent change
+ population: All participants who received at least one dose of study drug and had evaluable data for this outcome.
+ value: 15 mg or MTD - Tirzepatide = -20.2 (spread 0.59); 2.4 mg or MTD - Semaglutide = -13.7 (spread 0.59)
+ ANALYSIS 15 mg or MTD - Tirzepatide vs 2.4 mg or MTD - Semaglutide: LS Mean Difference = -6.5 (95% CI -8.1 to -4.9); p None; 
+OUTCOME [SECONDARY] Percentage of Participants Who Achieve ≥10% Body Weight Reduction | time frame: Week 72 | NUMBER (None) | unit: Percentage of participants
+ population: All participants who received at least one dose of study drug and had evaluable data for this outcome.
+ value: 15 mg or MTD - Tirzepatide = 87.7; 2.4 mg or MTD - Semaglutide = 66.7
+ADVERSE EVENTS time frame: Baseline Up To 72 Weeks
+ADVERSE EVENT (other, non-serious) Constipation: 15 mg or MTD - Tirzepatide = 101/374; 2.4 mg or MTD - Semaglutide = 107/376
+ADVERSE EVENT (other, non-serious) Diarrhoea: 15 mg or MTD - Tirzepatide = 88/374; 2.4 mg or MTD - Semaglutide = 88/376
+ADVERSE EVENT (other, non-serious) Nausea: 15 mg or MTD - Tirzepatide = 163/374; 2.4 mg or MTD - Semaglutide = 167/376
+ADVERSE EVENT (other, non-serious) Vomiting: 15 mg or MTD - Tirzepatide = 56/374; 2.4 mg or MTD - Semaglutide = 80/376

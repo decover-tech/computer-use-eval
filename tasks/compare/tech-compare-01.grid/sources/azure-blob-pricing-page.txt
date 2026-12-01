@@ -1,0 +1,10 @@
+https://azure.microsoft.com/en-us/pricing/details/storage/blobs/
+2026-12-01
+[Unit definition note. In the page HTML the exponents are superscript: 1 GB = 2^30 bytes, 1 TB = 2^40 bytes]
+Important—The price in R$ is merely a reference; this is an international transaction and the final price is subject to exchange rates and the inclusion of IOF taxes. An eNF will not be issued.
+US government entities are eligible to purchase Azure Government services from a licensing solution provider with no upfront financial commitment, or directly through a pay-as-you-go online subscription.
+Learn more
+Important—The price in R$ is merely a reference; this is an international transaction and the final price is subject to exchange rates and the inclusion of IOF taxes. An eNF will not be issued.
+Azure Blob Storage usage is calculated in binary Gigabytes (GB), where 1 GB = 230 bytes. This unit of measurement is also known as Gibibyte (GiB), defined by the International Electrotechnical Commission (IEC). Similarly, 1 TB is 240 bytes, i.e. 1,024 GBs.
+ Recommended
+ Blob only

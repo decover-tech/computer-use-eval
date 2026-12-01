@@ -1,0 +1,358 @@
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33567185,35658024,40934115,40960239,26132939,40961952,40353578&rettype=abstract&retmode=text
+2026-12-01
+NOTE: Abstracts of the primary publications (author and collaborator lists removed). Used only for traps and accepted alternative values, never as the primary value of a cell.
+1. N Engl J Med. 2021 Mar 18;384(11):989-1002. doi: 10.1056/NEJMoa2032183. Epub 
+2021 Feb 10.
+Once-Weekly Semaglutide in Adults with Overweight or Obesity.
+BACKGROUND: Obesity is a global health challenge with few pharmacologic options. 
+Whether adults with obesity can achieve weight loss with once-weekly semaglutide 
+at a dose of 2.4 mg as an adjunct to lifestyle intervention has not been 
+confirmed.
+METHODS: In this double-blind trial, we enrolled 1961 adults with a body-mass 
+index (the weight in kilograms divided by the square of the height in meters) of 
+30 or greater (≥27 in persons with ≥1 weight-related coexisting condition), who 
+did not have diabetes, and randomly assigned them, in a 2:1 ratio, to 68 weeks 
+of treatment with once-weekly subcutaneous semaglutide (at a dose of 2.4 mg) or 
+placebo, plus lifestyle intervention. The coprimary end points were the 
+percentage change in body weight and weight reduction of at least 5%. The 
+primary estimand (a precise description of the treatment effect reflecting the 
+objective of the clinical trial) assessed effects regardless of treatment 
+discontinuation or rescue interventions.
+RESULTS: The mean change in body weight from baseline to week 68 was -14.9% in 
+the semaglutide group as compared with -2.4% with placebo, for an estimated 
+treatment difference of -12.4 percentage points (95% confidence interval [CI], 
+-13.4 to -11.5; P<0.001). More participants in the semaglutide group than in the 
+placebo group achieved weight reductions of 5% or more (1047 participants 
+[86.4%] vs. 182 [31.5%]), 10% or more (838 [69.1%] vs. 69 [12.0%]), and 15% or 
+more (612 [50.5%] vs. 28 [4.9%]) at week 68 (P<0.001 for all three comparisons 
+of odds). The change in body weight from baseline to week 68 was -15.3 kg in the 
+semaglutide group as compared with -2.6 kg in the placebo group (estimated 
+treatment difference, -12.7 kg; 95% CI, -13.7 to -11.7). Participants who 
+received semaglutide had a greater improvement with respect to cardiometabolic 
+risk factors and a greater increase in participant-reported physical functioning 
+from baseline than those who received placebo. Nausea and diarrhea were the most 
+common adverse events with semaglutide; they were typically transient and 
+mild-to-moderate in severity and subsided with time. More participants in the 
+semaglutide group than in the placebo group discontinued treatment owing to 
+gastrointestinal events (59 [4.5%] vs. 5 [0.8%]).
+CONCLUSIONS: In participants with overweight or obesity, 2.4 mg of semaglutide 
+once weekly plus lifestyle intervention was associated with sustained, 
+clinically relevant reduction in body weight. (Funded by Novo Nordisk; STEP 1 
+ClinicalTrials.gov number, NCT03548935).
+
+Copyright © 2021 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2032183
+PMID: 33567185 [Indexed for MEDLINE]
+
+=====
+
+2. N Engl J Med. 2022 Jul 21;387(3):205-216. doi: 10.1056/NEJMoa2206038. Epub
+2022  Jun 4.
+Tirzepatide Once Weekly for the Treatment of Obesity.
+BACKGROUND: Obesity is a chronic disease that results in substantial global 
+morbidity and mortality. The efficacy and safety of tirzepatide, a novel 
+glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 
+receptor agonist, in people with obesity are not known.
+METHODS: In this phase 3 double-blind, randomized, controlled trial, we assigned 
+2539 adults with a body-mass index (BMI; the weight in kilograms divided by the 
+square of the height in meters) of 30 or more, or 27 or more and at least one 
+weight-related complication, excluding diabetes, in a 1:1:1:1 ratio to receive 
+once-weekly, subcutaneous tirzepatide (5 mg, 10 mg, or 15 mg) or placebo for 72 
+weeks, including a 20-week dose-escalation period. Coprimary end points were the 
+percentage change in weight from baseline and a weight reduction of 5% or more. 
+The treatment-regimen estimand assessed effects regardless of treatment 
+discontinuation in the intention-to-treat population.
+RESULTS: At baseline, the mean body weight was 104.8 kg, the mean BMI was 38.0, 
+and 94.5% of participants had a BMI of 30 or higher. The mean percentage change 
+in weight at week 72 was -15.0% (95% confidence interval [CI], -15.9 to -14.2) 
+with 5-mg weekly doses of tirzepatide, -19.5% (95% CI, -20.4 to -18.5) with 
+10-mg doses, and -20.9% (95% CI, -21.8 to -19.9) with 15-mg doses and -3.1% (95% 
+CI, -4.3 to -1.9) with placebo (P<0.001 for all comparisons with placebo). The 
+percentage of participants who had weight reduction of 5% or more was 85% (95% 
+CI, 82 to 89), 89% (95% CI, 86 to 92), and 91% (95% CI, 88 to 94) with 5 mg, 10 
+mg, and 15 mg of tirzepatide, respectively, and 35% (95% CI, 30 to 39) with 
+placebo; 50% (95% CI, 46 to 54) and 57% (95% CI, 53 to 61) of participants in 
+the 10-mg and 15-mg groups had a reduction in body weight of 20% or more, as 
+compared with 3% (95% CI, 1 to 5) in the placebo group (P<0.001 for all 
+comparisons with placebo). Improvements in all prespecified cardiometabolic 
+measures were observed with tirzepatide. The most common adverse events with 
+tirzepatide were gastrointestinal, and most were mild to moderate in severity, 
+occurring primarily during dose escalation. Adverse events caused treatment 
+discontinuation in 4.3%, 7.1%, 6.2%, and 2.6% of participants receiving 5-mg, 
+10-mg, and 15-mg tirzepatide doses and placebo, respectively.
+CONCLUSIONS: In this 72-week trial in participants with obesity, 5 mg, 10 mg, or 
+15 mg of tirzepatide once weekly provided substantial and sustained reductions 
+in body weight. (Supported by Eli Lilly; SURMOUNT-1 ClinicalTrials.gov number, 
+NCT04184622.).
+
+Copyright © 2022 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2206038
+PMID: 35658024 [Indexed for MEDLINE]
+
+=====
+
+3. N Engl J Med. 2025 Sep 18;393(11):1077-1087. doi: 10.1056/NEJMoa2500969.
+Oral Semaglutide at a Dose of 25 mg in Adults with Overweight or Obesity.
+BACKGROUND: Oral semaglutide at a dose of 25 mg may provide an alternative 
+treatment option to injectable semaglutide (2.4 mg) and higher-dose oral 
+semaglutide (50 mg) for persons with overweight or obesity.
+METHODS: In a 71-week, double-blind, randomized, placebo-controlled trial 
+conducted at 22 sites in four countries, we enrolled persons without diabetes 
+who had a body-mass index (BMI; the weight in kilograms divided by the square of 
+the height in meters) of 30 or higher or a BMI of 27 or higher with at least one 
+obesity-related complication. The participants were randomly assigned in a 2:1 
+ratio to receive oral semaglutide (25 mg) or placebo once daily, plus lifestyle 
+interventions. The coprimary end points at week 64 were the percent change in 
+body weight and a reduction of 5% or more in body weight; confirmatory secondary 
+end points included reductions in body weight of 10% or more, 15% or more, and 
+20% or more and the change in the Impact of Weight on Quality of Life-Lite 
+Clinical Trials Version (IWQOL-Lite-CT) Physical Function score.
+RESULTS: A total of 205 participants were randomly assigned to receive oral 
+semaglutide, and 102 to receive placebo. The estimated mean change in body 
+weight from baseline to week 64 was -13.6% in the oral semaglutide group and 
+-2.2% in the placebo group (estimated difference, -11.4 percentage points; 95% 
+confidence interval, -13.9 to -9.0; P<0.001). Participants in the oral 
+semaglutide group were significantly more likely than those in the placebo group 
+to have body-weight reductions of 5% or more, 10% or more, 15% or more, and 20% 
+or more (P<0.001 for all comparisons) and to have an improved IWQOL-Lite-CT 
+Physical Function score (P<0.001). Gastrointestinal adverse events were more 
+common with oral semaglutide than with placebo (74.0% vs. 42.2%).
+CONCLUSIONS: Oral semaglutide at a dose of 25 mg once daily resulted in a 
+greater mean reduction in body weight than placebo in participants with 
+overweight or obesity. (Funded by Novo Nordisk; OASIS 4 ClinicalTrials.gov 
+number, NCT05564117.).
+
+Copyright © 2025 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2500969
+PMID: 40934115 [Indexed for MEDLINE]
+
+=====
+
+4. N Engl J Med. 2025 Nov 6;393(18):1796-1806. doi: 10.1056/NEJMoa2511774. Epub 
+2025 Sep 16.
+Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity 
+Treatment.
+BACKGROUND: Orforglipron, a small-molecule, nonpeptide oral glucagon-like 
+peptide-1 (GLP-1) receptor agonist, is being investigated as a treatment for 
+obesity.
+METHODS: In this phase 3, multinational, randomized, double-blind trial, we 
+examined the safety and efficacy of once-daily orforglipron at doses of 6 mg, 12 
+mg, or 36 mg, as compared with placebo (assigned in a 3:3:3:4 ratio) as an 
+adjunct to healthy diet and physical activity for 72 weeks. All the patients had 
+obesity without diabetes mellitus. The primary end point was the percent change 
+in body weight from baseline to week 72, as assessed according to the 
+treatment-regimen estimand in the intention-to-treat population.
+RESULTS: A total of 3127 patients underwent randomization. The mean change in 
+body weight from baseline to week 72 was -7.5% (95% confidence interval [CI], 
+-8.2 to -6.8) with 6 mg of orforglipron, -8.4% (95% CI, -9.1 to -7.7) with 12 mg 
+of orforglipron, and -11.2% (95% CI, -12.0 to -10.4) with 36 mg of orforglipron, 
+as compared with -2.1% (95% CI, -2.8 to -1.4) with placebo (P<0.001 for all 
+comparisons with placebo). Among the patients in the orforglipron 36-mg group, 
+54.6% had a reduction of 10% or more, 36.0% had a reduction of 15% or more, and 
+18.4% had a reduction of 20% or more, as compared with 12.9%, 5.9%, and 2.8% of 
+the patients, respectively, in the placebo group. Waist circumference, systolic 
+blood pressure, triglyceride levels, and non-HDL cholesterol levels 
+significantly improved with orforglipron treatment as compared with placebo. 
+Adverse events resulted in treatment discontinuation in 5.3 to 10.3% of the 
+patients in the orforglipron groups and in 2.7% of those in the placebo group. 
+The most common adverse events with orforglipron were gastrointestinal effects, 
+which were mostly mild to moderate.
+CONCLUSIONS: In adults with obesity, 72-week treatment with orforglipron led to 
+significantly greater reductions in body weight than placebo; the adverse-event 
+profile was consistent with that of other GLP-1 receptor agonists. (Funded by 
+Eli Lilly; ATTAIN-1 ClinicalTrials.gov number, NCT05869903.).
+
+Copyright © 2025 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2511774
+PMID: 40960239 [Indexed for MEDLINE]
+
+=====
+
+5. N Engl J Med. 2015 Jul 2;373(1):11-22. doi: 10.1056/NEJMoa1411892.
+A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management.
+BACKGROUND: Obesity is a chronic disease with serious health consequences, but 
+weight loss is difficult to maintain through lifestyle intervention alone. 
+Liraglutide, a glucagon-like peptide-1 analogue, has been shown to have 
+potential benefit for weight management at a once-daily dose of 3.0 mg, injected 
+subcutaneously.
+METHODS: We conducted a 56-week, double-blind trial involving 3731 patients who 
+did not have type 2 diabetes and who had a body-mass index (BMI; the weight in 
+kilograms divided by the square of the height in meters) of at least 30 or a BMI 
+of at least 27 if they had treated or untreated dyslipidemia or hypertension. We 
+randomly assigned patients in a 2:1 ratio to receive once-daily subcutaneous 
+injections of liraglutide at a dose of 3.0 mg (2487 patients) or placebo (1244 
+patients); both groups received counseling on lifestyle modification. The 
+coprimary end points were the change in body weight and the proportions of 
+patients losing at least 5% and more than 10% of their initial body weight.
+RESULTS: At baseline, the mean (±SD) age of the patients was 45.1±12.0 years, 
+the mean weight was 106.2±21.4 kg, and the mean BMI was 38.3±6.4; a total of 
+78.5% of the patients were women and 61.2% had prediabetes. At week 56, patients 
+in the liraglutide group had lost a mean of 8.4±7.3 kg of body weight, and those 
+in the placebo group had lost a mean of 2.8±6.5 kg (a difference of -5.6 kg; 95% 
+confidence interval, -6.0 to -5.1; P<0.001, with 
+last-observation-carried-forward imputation). A total of 63.2% of the patients 
+in the liraglutide group as compared with 27.1% in the placebo group lost at 
+least 5% of their body weight (P<0.001), and 33.1% and 10.6%, respectively, lost 
+more than 10% of their body weight (P<0.001). The most frequently reported 
+adverse events with liraglutide were mild or moderate nausea and diarrhea. 
+Serious events occurred in 6.2% of the patients in the liraglutide group and in 
+5.0% of the patients in the placebo group.
+CONCLUSIONS: In this study, 3.0 mg of liraglutide, as an adjunct to diet and 
+exercise, was associated with reduced body weight and improved metabolic 
+control. (Funded by Novo Nordisk; SCALE Obesity and Prediabetes NN8022-1839 
+ClinicalTrials.gov number, NCT01272219.).
+
+DOI: 10.1056/NEJMoa1411892
+PMID: 26132939 [Indexed for MEDLINE]
+
+=====
+
+6. Lancet Diabetes Endocrinol. 2025 Nov;13(11):949-963. doi: 
+10.1016/S2213-8587(25)00226-8. Epub 2025 Sep 14.
+Once-weekly semaglutide 7·2 mg in adults with obesity (STEP UP): a randomised, 
+controlled, phase 3b trial.
+BACKGROUND: Once-weekly subcutaneous semaglutide 2·4 mg is approved for weight 
+management in people with obesity and related complications; however, some 
+individuals do not reach their therapeutic goals with this dose. We aimed to 
+test the efficacy and safety of a higher dose of semaglutide (7·2 mg) in people 
+with obesity.
+METHODS: STEP UP was a phase 3b, randomised, double-blind, placebo-controlled 
+and active-controlled trial conducted across 95 hospitals, specialist clinics, 
+and medical centres in 11 countries in adults with BMI 30 kg/m2 or greater, 
+without diabetes. Participants were randomly assigned (5:1:1) to receive 
+once-weekly subcutaneous semaglutide 7·2 mg, 2·4 mg, or placebo, with a 
+lifestyle intervention, for 72 weeks. Coprimary endpoints were percentage change 
+in bodyweight and the proportion of participants with a bodyweight reduction of 
+5% or greater for semaglutide 7·2 mg versus placebo from baseline to week 72 
+(treatment policy estimand). Confirmatory secondary endpoints were percentage 
+change in bodyweight with 7·2 mg versus 2·4 mg, change in waist circumference 
+(cm), and proportion of participants with bodyweight reductions of 10% or 
+greater, 15% or greater, 20% or greater, and 25% or greater versus placebo, and 
+20% or greater and 25% or greater versus 2·4 mg. Safety was assessed in all 
+participants who received at least one dose of the trial product. This trial is 
+registered with ClinicalTrials.gov (NCT05646706) and is now completed.
+FINDINGS: Between Jan 1, 2023, and Nov 26, 2024, 1407 participants were randomly 
+assigned to semaglutide 7·2 mg (n=1005), semaglutide 2·4 mg (n=201), or placebo 
+(n=201). 1037 (73·7%) of 1407 participants were female, the mean age was 47 (SD 
+12) years, mean bodyweight was 113·0 (24·1) kg, and mean BMI was 39·9 (7·1) 
+kg/m2. The mean change in bodyweight was greater with semaglutide 7·2 mg versus 
+2·4 mg (-18·7% [SE 0·4] vs -15·6% [0·7]; estimated treatment difference [ETD] 
+-3·1% [95% CI -4·7 to -1·6]; p<0·0001) and with semaglutide 7·2 mg versus 
+placebo (-18·7% [0·4] vs -3·9% [0·6]; -14·8% [-16·2 to -13·4]; p<0·0001). 
+Participants in the semaglutide 7·2 mg group were more likely than those in the 
+placebo group to reach bodyweight reductions of 5% or greater (odds ratio 12·1 
+[95% CI 8·3 to 17·6]; p<0·0001), 10% or greater (14·5 [9·6 to 21·9]; p<0·0001), 
+15% or greater (20·3 [11·2 to 36·8]; p<0·0001), 20% or greater (27·3 [10·9 to 
+68·0]; p<0·0001), and 25% or greater (127·4 [36·8 to 441·4]; p<0·0001); and more 
+likely than those in the 2·4 mg group to reach bodyweight reductions of 20% or 
+greater (1·8 [1·3 to 2·4]; p=0·0006) and 25% or greater (2·4 [1·6 to 3·5]; 
+p<0·0001). Improvements in waist circumference were observed with semaglutide 
+7·2 mg versus placebo (ETD -11·7 cm [95% CI -13·0 to -10·4]; p<0·0001). 
+Gastrointestinal adverse events were more common with semaglutide 7·2 mg (711 
+[70·8%] of 1004) versus 2·4 mg (123 [61·2%] of 201) or placebo (86 [42·8%] of 
+201), as was dysaesthesia (230 [22·9%], 12 [6·0%], and one [0·5%], 
+respectively). Serious adverse events were reported by 68 (6·8%) of 1004 
+participants with semaglutide 7·2 mg, 22 (10·9%) of 201 with semaglutide 2·4 mg, 
+and 11 (5·5%) of 201 with placebo.
+INTERPRETATION: Semaglutide 7·2 mg was superior to placebo and 2·4 mg for 
+bodyweight reduction in adults with obesity, while retaining a favourable 
+risk-benefit profile.
+FUNDING: Novo Nordisk.
+TRANSLATIONS: For the German and Greek translations of the abstract see 
+Supplementary Materials section.
+
+Copyright © 2025 Elsevier Ltd. All rights reserved, including those for text and 
+data mining, AI training, and similar technologies.
+
+DOI: 10.1016/S2213-8587(25)00226-8
+PMID: 40961952 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests SW has received payment 
+or honoraria from AstraZeneca, Bausch Health Canada, Boehringer Ingelheim, Eli 
+Lilly, Metsera, Neurogastrix, Novo Nordisk, and Regeneron for academic talks to 
+colleagues; has been provided with medical writing support from AstraZeneca, 
+Boehringer Ingelheim, Bausch Health Canada, Eli Lilly, and Novo Nordisk; and has 
+an unpaid leadership role in The Obesity Society, and Obesity Canada. PF has 
+received payment or honoraria from Amryt, Bial; Boehringer Ingelheim, FaesFarma, 
+Janssen, Lilly, Merck, Novartis, NovoNordisk, Pronokal, and Sanofi, along with 
+support to attend meetings from Bial, Medinfar, NovoNordisk, and Sanofi. JH has 
+received payment or honoraria from Novo Nordisk, Eli Lilly, VIVUS, and 
+AstraZeneca; and has received fees to participate on a data safety monitoring 
+board or advisory board for Novo Nordisk, Eli Lilly, and VIVUS. MK is a 
+full-time employee of, and holds shares in, Novo Nordisk; and is named on a US 
+patent for semaglutide (“Semaglutide in Medical Therapy”, Patent Number: US 
+12,029,779 B2). KK is a full-time employee of, and holds shares in, Novo 
+Nordisk. IL has received grants from Boehringer Ingelheim, Dexcom, Eli Lilly, 
+Novo Nordisk, Roche, and Pfizer, with all payments made to her institution; has 
+received payment or honoraria from AbbVie, Altimmune, Alveus Therapeutics, 
+Amgen, Antag Therapeutics, AstraZeneca, Bayer, Betagenon, Bioio, Biomea, 
+Boehringer Ingelheim, Carmot, Cytoki Pharma, Eli Lilly, Intercept, Janssen/J&J, 
+Juvena, Keros Therapeutic, Mediflix, Merck, Metsera, Neurocrine, Novo Nordisk, 
+Pharmaventures, Pfizer, Regeneron, Roche, Sanofi, Shionogi, Source Bio, 
+Structure Therapeutics, TARGET RWE, Terns Pharma, The Comm Group, Verdiva Bio, 
+WebMD, and Zealand Pharma; and has received support to attend meetings from 
+AstraZeneca, Boehringer Ingelheim, Novo Nordisk, and Eli Lilly. MDLAQ-P is a 
+full-time employee of Novo Nordisk and holds shares in Novo Nordisk, Eli Lilly, 
+and Genmab. JR has received research grants from Amgen, Applied Therapeutics, 
+AstraZeneca, Biomea Fusion, Boehringer Ingelheim, Carmot, Corcept, Eli Lilly, 
+Hanmi, Merck, Novartis, Novo Nordisk, Oramed, Regeneron, Pfizer, Sanofi, 
+Structure Therapeutics and Terns; and has served on scientific advisory boards 
+and received honorarium or consulting fees from Amgen, Applied Therapeutics, 
+Biomea Fusion, Eli Lilly, Hanmi, Novo Nordisk, Oramed, Regeneron, Regor, Roche, 
+Sanofi, Structure Therapeutics, and Terns; and received honoraria for lectures 
+from Eli Lilly, Novo Nordisk, and Sanofi. WTG has received grants as a principal 
+investigator from Novo Nordisk, Eli Lilly & Co, Pfizer, Epitomee, Neurovalens, 
+Zealand, Carmot/Roche, Terns Pharmaceuticals, Viking Therapeutics, and Pfizer, 
+and for research from the UAB Diabetes Research Center (DK079626) funded by the 
+US National Institutes of Health and National Institute of Diabetes and 
+Digestive and Kidney Diseases, with all payments made to his institution; has 
+received consulting fees as an advisory board member from Boehringer Ingelheim, 
+Eli Lilly, Novo Nordisk, Pfizer, Fractyl Health, Alnylam Pharmaceuticals, 
+Inogen, Zealand, Allurion, Carmot/Roche, Terns Pharmaceuticals, Neurocrine, 
+KEROS Therapeutics, Gan & Lee, NodThera, and Regereron; has received fees to 
+participate on a data safety monitoring board or advisory board for Boehringer 
+Ingelheim and Eli Lilly; and is an unpaid member of the The Lancet Diabetes & 
+Endocrinology Commission on definition and diagnostic criteria of clinical 
+obesity, American Association of Clinical Endocrinology (AACE) update of obesity 
+treatment algorithm, American Diabetes Association (ADA) nutrition 
+recommendations update, and ADA Standards of Care for Obesity.
+
+=====
+
+7. N Engl J Med. 2025 Jul 3;393(1):26-36. doi: 10.1056/NEJMoa2416394. Epub 2025
+May  11.
+Tirzepatide as Compared with Semaglutide for the Treatment of Obesity.
+BACKGROUND: Tirzepatide and semaglutide are highly effective medications for 
+obesity management. The efficacy and safety of tirzepatide as compared with 
+semaglutide in adults with obesity but without type 2 diabetes is unknown.
+METHODS: In this phase 3b, open-label, controlled trial, adult participants with 
+obesity but without type 2 diabetes were randomly assigned in a 1:1 ratio to 
+receive the maximum tolerated dose of tirzepatide (10 mg or 15 mg) or the 
+maximum tolerated dose of semaglutide (1.7 mg or 2.4 mg) subcutaneously once 
+weekly for 72 weeks. The primary end point was the percent change in weight from 
+baseline to week 72. Key secondary end points included weight reductions of at 
+least 10%, 15%, 20%, and 25% and a change in waist circumference from baseline 
+to week 72.
+RESULTS: A total of 751 participants underwent randomization. The least-squares 
+mean percent change in weight at week 72 was -20.2% (95% confidence interval 
+[CI], -21.4 to -19.1) with tirzepatide and -13.7% (95% CI, -14.9 to -12.6) with 
+semaglutide (P<0.001). The least-squares mean change in waist circumference was 
+-18.4 cm (95% CI, -19.6 to -17.2) with tirzepatide and -13.0 cm (95% CI, -14.3 
+to -11.7) with semaglutide (P<0.001). Participants in the tirzepatide group were 
+more likely than those in the semaglutide group to have weight reductions of at 
+least 10%, 15%, 20%, and 25%. The most common adverse events in both treatment 
+groups were gastrointestinal, and most were mild to moderate in severity and 
+occurred primarily during dose escalation.
+CONCLUSIONS: Among participants with obesity but without diabetes, treatment 
+with tirzepatide was superior to treatment with semaglutide with respect to 
+reduction in body weight and waist circumference at week 72. (Funded by Eli 
+Lilly; SURMOUNT-5 ClinicalTrials.gov number, NCT05822830.).
+
+Copyright © 2025 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa2416394
+PMID: 40353578 [Indexed for MEDLINE]

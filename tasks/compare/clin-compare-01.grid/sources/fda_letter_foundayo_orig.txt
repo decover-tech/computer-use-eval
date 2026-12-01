@@ -1,0 +1,101 @@
+https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s000ltr.pdf
+2026-12-01
+NOTE: Text of the first pages of the approval letter PDF. The letter date sits in the electronic signature block, which did not extract; the action date is taken from Drugs@FDA.
+ 
+NDA 220934 
+NDA APPROVAL 
+Eli Lilly and Company 
+Attention: Ingrid Hensley, PhD 
+Executive Director, Global Regulatory Affairs – Americas Region 
+Lilly Corporate Center, Drop Code 2543 
+Indianapolis, IN 46285 
+Dear Dr. Hensley: 
+Please refer to your new drug application (NDA) received January 20, 2026, and your 
+amendments, submitted under section 505(b) of the Federal Food, Drug, and Cosmetic 
+Act (FDCA) for Foundayo (orforglipron) tablets. 
+This NDA provides for the use of Foundayo (orforglipron) tablets in combination with a 
+reduced calorie diet and increased physical activity to reduce excess body weight and 
+maintain weight reduction long term in adults with obesity or adults with overweight in 
+the presence of at least one weight-related comorbid condition. 
+APPROVAL & LABELING 
+We have completed our review of this application, as amended. It is approved, effective 
+on the date of this letter, for use as recommended in the enclosed agreed-upon 
+labeling. 
+As soon as possible, but no later than 14 days from the date of this letter, submit the 
+content of labeling [21 CFR 314.50(l)] in structured product labeling (SPL) format using 
+the FDA automated drug registration and listing system (eLIST), as described at 
+FDA.gov.1 Content of labeling must be identical to the enclosed labeling (text for the 
+Prescribing Information, and Medication Guide) as well as annual reportable changes 
+not included in the enclosed labeling. Information on submitting SPL files using eLIST 
+may be found in the guidance for industry SPL Standard for Content of Labeling 
+Technical Qs and As.2 
+The SPL will be accessible via publicly available labeling repositories. 
+1 http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/default.htm 
+2 We update guidances periodically. For the most recent version of a guidance, check the FDA Guidance 
+Documents Database https://www.fda.gov/RegulatoryInformation/Guidances/default.htm. 
+Reference ID: 5773652 
+NDA 220934 
+Page 2 
+CARTON AND CONTAINER LABELING 
+Submit final printed carton and container labeling that are identical to the enclosed 
+carton and container labeling, as soon as they are available, but no more than 30 days 
+after they are printed. Please submit these labeling electronically according to the 
+guidance for industry SPL Standard for Content of Labeling Technical Qs & As. For 
+administrative purposes, designate this submission “Final Printed Carton and 
+Container Labeling for approved NDA 220934.” Approval of this submission by FDA 
+is not required before the labeling is used. 
+DATING PERIOD 
+Based on the stability data submitted to date, the expiry dating period for Foundayo 
+(orforglipron) tablets shall be 24 months from the date of manufacture when stored at 
+20°C to 25°C. 
+Results of ongoing stability studies should be submitted throughout the dating period in 
+your annual report , as they become available, including the results of stability studies 
+from the first three production lots. 
+ADVISORY COMMITTEE 
+Your application for Foundayo was not referred to an FDA advisory committee because 
+there were no controversial issues that would benefit from advisory committee 
+discussion 
+REQUIRED PEDIATRIC ASSESSMENTS 
+Under the Pediatric Research Equity Act (PREA) (21 U.S.C. 355c), all applications for 
+new active ingredients (which includes new salts and new fixed combinations), new 
+indications, new dosage forms, new dosing regimens, or new routes of administration 
+are required to contain an assessment of the safety and effectiveness of the product for 
+the claimed indication in pediatric patients unless this requirement is waived, deferred, 
+or inapplicable. 
+We are waiving the pediatric study requirement for ages birth to less than 6 years for 
+orforglipron because the product does not represent a meaningful therapeutic benefit 
+over existing therapies for pediatric patients in this age group and is not likely to be 
+used in a substantial number of pediatric patients in this group. Because of growth and 
+development requirements in children under the age of 2, weight loss is not 
+recommended in the 0- to 2-year-old age group. In children 2 to 6 years of age, 
+pharmacological treatment of obesity does not represent a meaningful therapeutic 
+benefit over existing non-pharmacological therapies (such as diet and lifestyle) and is 
+therefore not likely to be used in a substantial number of patients. This is in line with 
+draft guidance for industry Obesity and Overweight: Developing Drugs and Biological 
+U.S. Food and Drug Administration
+Silver Spring, MD 20993 
+www.fda.gov 
+Reference ID: 5773652 
+NDA 220934 
+Page 3 
+Products for Weight Reduction, which recommends that pediatric trials should include 
+subjects aged 6 years and older. 
+We are deferring submission of your pediatric studies for ages 6 to 11 years inclusive 
+and 12 to 17 years inclusive because this product is ready for approval for use in adults 
+and the pediatric studies have not been completed. 
+Your deferred pediatric studies required under section 505B(a) of the FDCA are 
+required postmarketing studies. The status of these postmarketing studies must be 
+reported annually according to 21 CFR 314.81 and section 505B(a)(4)(C) of the FDCA. 
+These required studies are listed below. 
+4977-1 Complete the ongoing 72-week, randomized, double-blind, placebo-
+controlled, multicenter, parallel-arm study J4M-MC-PW01 (ADVANCE-
+ATTAIN-ADOLESCENTS) to evaluate the safety and efficacy of 
+orforglipron as an adjunct to lifestyle intervention to reduce excess body 
+weight and maintain weight reduction long term in a cohort of pediatric 
+patients aged 12 to less than 18 years with obesity. 
+Study Completion: March 2028 
+Final Report Submission: December 2028 
+4977-2 Conduct an 84-week, randomized, double-blind, placebo-controlled, 
+multicenter, parallel-arm study J4M-MC-PW03 to evaluate the 
+pharmacokinetics, safety, and efficacy of orforglipron as an adjunct to 
+lifestyle intervention to re

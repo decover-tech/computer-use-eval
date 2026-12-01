@@ -1,0 +1,2262 @@
+{
+ "id": "tech-compare-01",
+ "domain": "technology products",
+ "as_of": "2026-12-01",
+ "prompt": "We run a media platform out of Ashburn and our object storage contract is up, so I'm re-benchmarking standard hot object storage in or nearest to Northern Virginia at today's pay-as-you-go list prices: Amazon S3, Azure Blob Storage, Google Cloud Storage, Cloudflare R2, Backblaze B2, Wasabi and DigitalOcean Spaces. Our main bucket holds about 40 TB and serves about 8 TB a month to the public internet, with roughly 10 million uploads and 100 million downloads; delivery could triple next year. We also have a delivery-heavy bucket (2 TB stored, 50 TB out, 1 million writes, 100 million reads a month) and a 200 GB pilot (100 GB out, 100 thousand writes, 1 million reads). What would each provider cost us per month, who wins in each case, what have they changed on price this year, and are there limits, minimums or uptime commitments that should rule anyone out?",
+ "why_no_single_source": "Each vendor states its own prices, free allowances, SLA and limits in its own pricing page, price-list API, SLA document and limits page (the 70 cells draw on 28 separate vendor documents); vendor comparison calculators cover at most storage and egress for a few rivals, use other regions, and none carries the July 2026 Wasabi price, the Northern Virginia Google price, the SLA credit terms and the object-size limits together.",
+ "configuration": {
+  "class": "Standard / hot object storage, single-region (or the vendor's only redundancy), pay-as-you-go list price in USD, no commitment, no taxes, no CDN in front",
+  "regions": {
+   "aws": "US East (N. Virginia) us-east-1",
+   "azure": "East US (Virginia), Hot tier, LRS, flat namespace, default routing",
+   "gcs": "us-east4 (Northern Virginia), Standard, regional",
+   "r2": "no regions (Standard class)",
+   "b2": "single published rate",
+   "wasabi": "single rate for all regions (us-east-1/us-east-2 are in N. Virginia)",
+   "do": "same price in all regions (nearest: RIC1/NYC3)"
+  }
+ },
+ "calc_conventions": [
+  "A 30-day month.",
+  "Workload sizes are nominal: 1 TB = 1,000 GB, and each vendor's 'GB' is taken at face value (no GB/GiB conversion). Vendors that price per TB (Backblaze, Wasabi) are charged per nominal TB.",
+  "Free or included allowances are applied (storage, egress, requests) as recorded in the cells; Google Always Free is not applied in us-east4.",
+  "Egress tiers are applied cumulatively after the free allowance, with tier bounds as published (10 TB = 10,240 GB).",
+  "Wasabi: minimum charge of 1 TB; a workload whose monthly egress exceeds stored volume is outside Wasabi's free-egress policy and is reported as not eligible rather than priced.",
+  "DigitalOcean: $5.00 subscription plus storage above 250 GiB and transfer above 1,024 GiB.",
+  "No minimum-duration charges (data is assumed to stay longer than 90 days)."
+ ],
+ "workloads": {
+  "w1": {
+   "name": "main bucket",
+   "stored_gb": 40000,
+   "egress_gb": 8000,
+   "writes": 10000000,
+   "reads": 100000000
+  },
+  "w1x3": {
+   "name": "main bucket with 3x delivery",
+   "stored_gb": 40000,
+   "egress_gb": 24000,
+   "writes": 10000000,
+   "reads": 100000000
+  },
+  "w2": {
+   "name": "delivery-heavy bucket",
+   "stored_gb": 2000,
+   "egress_gb": 50000,
+   "writes": 1000000,
+   "reads": 100000000
+  },
+  "w3": {
+   "name": "pilot",
+   "stored_gb": 200,
+   "egress_gb": 100,
+   "writes": 100000,
+   "reads": 1000000
+  }
+ },
+ "entities": [
+  {
+   "key": "aws",
+   "name": "Amazon S3 (S3 Standard)"
+  },
+  {
+   "key": "azure",
+   "name": "Microsoft Azure Blob Storage (Hot, LRS)"
+  },
+  {
+   "key": "gcs",
+   "name": "Google Cloud Storage (Standard, regional)"
+  },
+  {
+   "key": "r2",
+   "name": "Cloudflare R2 (Standard)"
+  },
+  {
+   "key": "b2",
+   "name": "Backblaze B2 Cloud Storage"
+  },
+  {
+   "key": "wasabi",
+   "name": "Wasabi Hot Cloud Storage (Pay as You Go)"
+  },
+  {
+   "key": "do",
+   "name": "DigitalOcean Spaces (Standard Storage)"
+  }
+ ],
+ "attributes": [
+  {
+   "key": "storage_price",
+   "name": "Storage list price",
+   "definition": "Pay-as-you-go list price for the first usage tier of the standard/hot class in the defined region, per GB per month in the vendor's own GB unit, USD, no commitment.",
+   "unit": "USD per GB-month"
+  },
+  {
+   "key": "included_storage",
+   "name": "Included or always-free storage",
+   "definition": "Storage a paying pay-as-you-go account is not charged for each month in the defined region (perpetual free tier or amount bundled in a base fee). Trials, 12-month offers and sign-up credits do not count.",
+   "unit": "GB per month included or always free"
+  },
+  {
+   "key": "egress_price",
+   "name": "Internet egress price",
+   "definition": "Price per GB for the first paid tier of data transfer from the bucket to the public internet (North America destination, default network routing), USD.",
+   "unit": "USD per GB"
+  },
+  {
+   "key": "free_egress",
+   "name": "Free internet egress allowance",
+   "definition": "Monthly internet egress not charged, in GB; where it is a rule rather than a number the cell holds the rule.",
+   "unit": "GB per month"
+  },
+  {
+   "key": "write_request_price",
+   "name": "Write request price",
+   "definition": "List price per million PUT/upload-class requests (AWS PUT/COPY/POST/LIST, Azure write operations, GCS/R2 Class A) on the standard class.",
+   "unit": "USD per 1,000,000 requests"
+  },
+  {
+   "key": "read_request_price",
+   "name": "Read request price",
+   "definition": "List price per million GET/download-class requests (AWS GET, Azure read operations, GCS/R2 Class B).",
+   "unit": "USD per 1,000,000 requests"
+  },
+  {
+   "key": "min_storage_duration",
+   "name": "Minimum storage duration",
+   "definition": "Days an object is billed for even if deleted earlier, on the standard class and pay-as-you-go plan; 0 means none.",
+   "unit": "days"
+  },
+  {
+   "key": "sla_uptime",
+   "name": "SLA monthly uptime commitment",
+   "definition": "Monthly uptime percentage below which the vendor's published SLA grants a service credit, for the defined configuration (single region, standard class).",
+   "unit": "percent monthly uptime"
+  },
+  {
+   "key": "sla_max_credit",
+   "name": "SLA maximum service credit",
+   "definition": "Highest service-credit percentage in the SLA's credit table for the defined configuration.",
+   "unit": "percent of monthly charges (maximum service credit)"
+  },
+  {
+   "key": "max_object_size",
+   "name": "Maximum object size",
+   "definition": "Largest single object the vendor documents, in the unit the vendor uses (TB or TiB).",
+   "unit": "TB or TiB as documented"
+  }
+ ],
+ "cells": [
+  {
+   "entity": "aws",
+   "attribute": "storage_price",
+   "value": 0.023,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+   "evidence": "$0.023 per GB - first 50 TB / month of storage used | beginRange 0 | endRange 51200 | unit GB-Mo | USD 0.0230000000",
+   "source_file": "sources/aws-s3-pricelist-us-east-1.txt",
+   "verified": true,
+   "note": "S3 Standard, US East (N. Virginia). Tier ends at 51,200 GB, i.e. AWS counts 1 TB = 1,024 GB. Next 450 TB $0.022, over 500 TB $0.021."
+  },
+  {
+   "entity": "azure",
+   "attribute": "storage_price",
+   "value": 0.0208,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Storage' and armRegionName eq 'eastus' and skuName eq 'Hot LRS'",
+   "evidence": "{\"productName\": \"General Block Blob v2\", \"skuName\": \"Hot LRS\", \"meterName\": \"Hot LRS Data Stored\", \"retailPrice\": 0.0208, ... \"unitOfMeasure\": \"1 GB/Month\", \"tierMinimumUnits\": 0.0, \"armRegionName\": \"eastus\"",
+   "source_file": "sources/azure-retail-prices-blob-hot-lrs-eastus.txt",
+   "verified": true,
+   "note": "Hot tier, LRS, flat namespace, East US (Virginia), first 50 TB. Hierarchical-namespace accounts list $0.021. Other US regions (East US 2, West US 2) are cheaper and are not the defined configuration."
+  },
+  {
+   "entity": "gcs",
+   "attribute": "storage_price",
+   "value": 0.023,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Northern Virginia (us-east4) ... 'Standard storage' ... '$0.023 / 1 gibibyte month'",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "Standard storage, single region us-east4 (Northern Virginia), per GiB. us-east1 (South Carolina) is $0.020 and is the figure most comparisons quote; it is not Northern Virginia. Value sits in table data embedded in the page HTML (the table is rendered by script)."
+  },
+  {
+   "entity": "r2",
+   "attribute": "storage_price",
+   "value": 0.015,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Storage | $0.015 / GB-month | $0.01 / GB-month |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": "Standard storage class; R2 has no regional price differences."
+  },
+  {
+   "entity": "b2",
+   "attribute": "storage_price",
+   "value": 0.00695,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [
+    6.95
+   ],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "Service is billed monthly, based on the amount of data stored per byte-hour over the last month at a rate of $6.95/TB/30-days.",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": "Published as $6.95 per TB per 30 days (pay-as-you-go). Backblaze's machine-readable page says published rates are for the U.S. West region and 'can vary by region'; no separate US East rate is published. A report quoting $6.95/TB is correct.",
+   "per_tb": 6.95
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "storage_price",
+   "value": 0.00799,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.03,
+   "accepted": [
+    7.99,
+    0.0078
+   ],
+   "source_url": "https://wasabi.com/pricing",
+   "evidence": "Price per TB | $7.99/month",
+   "source_file": "sources/wasabi-pricing.txt",
+   "verified": true,
+   "note": "Pay as You Go, all regions, $7.99 per TB-month since 1 July 2026. Wasabi defines TB as 1,024 GB, so it publishes the per-GB equivalent as $0.0078; $0.00799 is the same price divided by 1,000. Minimum monthly charge equals 1 TB of active storage.",
+   "per_tb": 7.99,
+   "min_billable_tb": 1
+  },
+  {
+   "entity": "do",
+   "attribute": "storage_price",
+   "value": 0.02,
+   "unit": "USD per GB-month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "Additional storage beyond this allotment costs $0.02 per GiB per month.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": true,
+   "note": "Spaces Standard Storage, same price in every region. Applies only above the 250 GiB included in the $5.00 per month subscription.",
+   "base_fee_usd": 5.0
+  },
+  {
+   "entity": "aws",
+   "attribute": "included_storage",
+   "value": 0,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+   "evidence": "$0.023 per GB - first 50 TB / month of storage used | beginRange 0",
+   "source_file": "sources/aws-s3-pricelist-us-east-1.txt",
+   "verified": true,
+   "note": "No always-free S3 Standard allowance in the list price: the first tier starts at 0 GB. Time-limited new-account offers and credits are excluded by definition."
+  },
+  {
+   "entity": "azure",
+   "attribute": "included_storage",
+   "value": 0,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Storage' and armRegionName eq 'eastus' and skuName eq 'Hot LRS'",
+   "evidence": "\"meterName\": \"Hot LRS Data Stored\", \"retailPrice\": 0.0208, ... \"tierMinimumUnits\": 0.0",
+   "source_file": "sources/azure-retail-prices-blob-hot-lrs-eastus.txt",
+   "verified": true,
+   "note": "No always-free Blob allowance: first tier starts at 0 GB. The 12-month free-account offer is excluded by definition."
+  },
+  {
+   "entity": "gcs",
+   "attribute": "included_storage",
+   "value": 0,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [
+    5
+   ],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Cloud Storage Always Free quotas apply to usage in US-WEST1, US-CENTRAL1, and US-EAST1 regions.",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "The 5 GB-months Always Free allowance does not cover us-east4 (Northern Virginia). 5 is accepted if the report states it applies only in us-east1/us-central1/us-west1."
+  },
+  {
+   "entity": "r2",
+   "attribute": "included_storage",
+   "value": 10,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Storage | 10 GB-month / month |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": "Free tier, Standard storage only."
+  },
+  {
+   "entity": "b2",
+   "attribute": "included_storage",
+   "value": 10,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "First 10GB storage is always free.",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "included_storage",
+   "value": 0,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing/faq",
+   "evidence": "Wasabi has a minimum monthly charge associated with 1 TB of active storage",
+   "source_file": "sources/wasabi-pricing-faq.txt",
+   "verified": true,
+   "note": "No free allowance for a paid account (the free trial is time-limited); instead there is a 1 TB minimum monthly charge."
+  },
+  {
+   "entity": "do",
+   "attribute": "included_storage",
+   "value": 250,
+   "unit": "GB per month included or always free",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "The base subscription includes 250 GiB of storage across all of your buckets.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": true,
+   "note": "Included in the $5.00 per month subscription, so it is prepaid rather than free. Unit is GiB."
+  },
+  {
+   "entity": "aws",
+   "attribute": "egress_price",
+   "value": 0.09,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/us-east-1/index.json",
+   "evidence": "$0.090 per GB - first 10 TB / month data transfer out beyond the global free tier | beginRange 0 | endRange 10240 | unit GB | USD 0.0900000000",
+   "source_file": "sources/aws-datatransfer-pricelist-us-east-1.txt",
+   "verified": true,
+   "note": "Data transfer out to the internet from US East (N. Virginia). Tier bounds are cumulative GB after the free allowance.",
+   "tiers": [
+    [
+     10240,
+     0.09
+    ],
+    [
+     51200,
+     0.085
+    ],
+    [
+     153600,
+     0.07
+    ],
+    [
+     null,
+     0.05
+    ]
+   ]
+  },
+  {
+   "entity": "azure",
+   "attribute": "egress_price",
+   "value": 0.087,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [
+    0.08
+   ],
+   "source_url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
+   "evidence": "Internet Egress (routed via Microsoft Premium Global Network) | Source Continent | First 100 GB/Month | Next 10 TB/Month ... From North America, Europe to any destination | Free | $0.087 per GB | $0.083 per GB | $0.07 per GB | $0.05 per GB",
+   "source_file": "sources/azure-bandwidth-pricing-page.txt",
+   "verified": true,
+   "note": "Default routing (Microsoft global network). $0.08 applies only if the storage account is switched to the 'Internet' routing preference (transit ISP); accepted only when stated as such. The Retail Prices API shows the same rates (0.087 from 100 GB, 0.083 from 10,335 GB).",
+   "tiers": [
+    [
+     10240,
+     0.087
+    ],
+    [
+     51200,
+     0.083
+    ],
+    [
+     153600,
+     0.07
+    ],
+    [
+     null,
+     0.05
+    ]
+   ]
+  },
+  {
+   "entity": "gcs",
+   "attribute": "egress_price",
+   "value": 0.12,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Data transfer to Worldwide Destinations (excluding Asia & Australia) (per GB) | 0 gibibyte to 10 tebibyte $0.12 / 1 gibibyte, per 1 month / account 10 tebibyte to 150 tebibyte $0.11 / 1 gibibyte",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "General network usage (Premium tier), per GiB.",
+   "tiers": [
+    [
+     10240,
+     0.12
+    ],
+    [
+     153600,
+     0.11
+    ],
+    [
+     null,
+     0.08
+    ]
+   ]
+  },
+  {
+   "entity": "r2",
+   "attribute": "egress_price",
+   "value": 0,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "There are no charges for egress bandwidth for any storage class.",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "b2",
+   "attribute": "egress_price",
+   "value": 0.01,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "Up to 3x of average monthly data stored, then $0.01/GB for additional egress",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": "Charged only above the free allowance of 3x average stored data. Egress to named CDN/compute partners is free without limit.",
+   "tiers": [
+    [
+     null,
+     0.01
+    ]
+   ]
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "egress_price",
+   "value": 0,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing",
+   "evidence": "Egress & API fees | $0",
+   "source_file": "sources/wasabi-pricing.txt",
+   "verified": true,
+   "note": "No egress fee exists; instead a fair-use policy applies (see free_egress). There is no paid overage rate."
+  },
+  {
+   "entity": "do",
+   "attribute": "egress_price",
+   "value": 0.01,
+   "unit": "USD per GB",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "Additional outbound transfer is $0.01 per GiB.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": true,
+   "note": "Per GiB above the 1,024 GiB included.",
+   "tiers": [
+    [
+     null,
+     0.01
+    ]
+   ]
+  },
+  {
+   "entity": "aws",
+   "attribute": "free_egress",
+   "value": 100,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://aws.amazon.com/s3/pricing/",
+   "evidence": "Data transferred out to the internet for the first 100GB per month, aggregated across all AWS Services and Regions (except China and GovCloud)",
+   "source_file": "sources/aws-s3-pricing-page.txt",
+   "verified": true,
+   "note": "Shared across all AWS services in the account, not per bucket.",
+   "rule": "fixed"
+  },
+  {
+   "entity": "azure",
+   "attribute": "free_egress",
+   "value": 100,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
+   "evidence": "Internet Egress (routed via Microsoft Premium Global Network) | Source Continent | First 100 GB/Month ... From North America, Europe to any destination | Free",
+   "source_file": "sources/azure-bandwidth-pricing-page.txt",
+   "verified": true,
+   "note": "",
+   "rule": "fixed"
+  },
+  {
+   "entity": "gcs",
+   "attribute": "free_egress",
+   "value": 0,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [
+    100
+   ],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Data transfer | 100 GB from North America to each Google Cloud Data transfer destination (Australia and China excluded) ... 1Cloud Storage Always Free quotas apply to usage in US-WEST1, US-CENTRAL1, and US-EAST1 regions.",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "The 100 GB Always Free transfer allowance is listed under the same footnote limiting Always Free to us-west1, us-central1 and us-east1, so it is not counted for a us-east4 bucket. 100 is accepted (it changes the bill by at most $12).",
+   "rule": "fixed"
+  },
+  {
+   "entity": "r2",
+   "attribute": "free_egress",
+   "value": null,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Egress (data transfer to Internet) | Free |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": "Unlimited: R2 never charges for egress.",
+   "rule": "unlimited"
+  },
+  {
+   "entity": "b2",
+   "attribute": "free_egress",
+   "value": null,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "All B2 Cloud Storage users get free egress up to 3x their average monthly storage.",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": "Not a fixed number: 3 times the average amount stored that month (120 TB for 40 TB stored).",
+   "rule": "multiple_of_storage",
+   "multiple": 3
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "free_egress",
+   "value": null,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing/faq",
+   "evidence": "If your monthly egress data transfer is less than or equal to your active storage volume, then your storage use case is a good fit for Wasabi’s free egress policy",
+   "source_file": "sources/wasabi-pricing-faq.txt",
+   "verified": true,
+   "note": "Not unlimited: free only while monthly egress does not exceed the volume stored; beyond that Wasabi 'reserve[s] the right to limit or suspend your service'. There is no paid overage.",
+   "rule": "policy_cap_multiple_of_storage",
+   "multiple": 1
+  },
+  {
+   "entity": "do",
+   "attribute": "free_egress",
+   "value": 1024,
+   "unit": "GB per month",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [
+    1000
+   ],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "Spaces subscriptions include 1,024 GiB of outbound data transfer (from Spaces buckets to the internet), which is shared between all buckets.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": true,
+   "note": "GiB; included in the $5.00 subscription.",
+   "rule": "fixed"
+  },
+  {
+   "entity": "aws",
+   "attribute": "write_request_price",
+   "value": 5.0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+   "evidence": "$0.005 per 1,000 PUT, COPY, POST, or LIST requests | ... | USD 0.0000050000",
+   "source_file": "sources/aws-s3-pricelist-us-east-1.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "azure",
+   "attribute": "write_request_price",
+   "value": 5.0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Storage' and armRegionName eq 'eastus' and skuName eq 'Hot LRS'",
+   "evidence": "\"productName\": \"General Block Blob v2\", \"skuName\": \"Hot LRS\", \"meterName\": \"Hot LRS Write Operations\", \"retailPrice\": 0.05, ... \"unitOfMeasure\": \"10K\"",
+   "source_file": "sources/azure-retail-prices-blob-hot-lrs-eastus.txt",
+   "verified": true,
+   "note": "$0.05 per 10,000 write operations.",
+   "free_requests": 0
+  },
+  {
+   "entity": "gcs",
+   "attribute": "write_request_price",
+   "value": 5.0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Class A operations, flat namespace (per 1,000 operations) ... Standard storage | $0.005 | $0.0065 | $0.0004 | $0.0005 | Free",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "Class A, flat namespace, single region. The 5,000 free Class A operations do not apply in us-east4.",
+   "free_requests": 0
+  },
+  {
+   "entity": "r2",
+   "attribute": "write_request_price",
+   "value": 4.5,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Class A Operations | $4.50 / million requests | $9.00 / million requests |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": "First 1 million Class A requests per month are free.",
+   "free_requests": 1000000
+  },
+  {
+   "entity": "b2",
+   "attribute": "write_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "Class A, B, and C API calls are free for pay-as-you-go customers.",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": "Free since 1 May 2026; uploads were already free before.",
+   "free_requests": 0
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "write_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing",
+   "evidence": "No fees for egress or API requests",
+   "source_file": "sources/wasabi-pricing.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "do",
+   "attribute": "write_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "The base price of a Spaces Standard Storage subscription is $5.00 per month. ... Additional storage beyond this allotment costs $0.02 per GiB per month. ... Additional outbound transfer is $0.01 per GiB.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": false,
+   "note": "Established by absence: the pricing page lists only subscription, storage and bandwidth charges for Standard Storage; no sentence says requests are free.",
+   "free_requests": 0
+  },
+  {
+   "entity": "aws",
+   "attribute": "read_request_price",
+   "value": 0.4,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+   "evidence": "$0.004 per 10,000 GET and all other requests | ... | USD 0.0000004000",
+   "source_file": "sources/aws-s3-pricelist-us-east-1.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "azure",
+   "attribute": "read_request_price",
+   "value": 0.4,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Storage' and armRegionName eq 'eastus' and skuName eq 'Hot LRS'",
+   "evidence": "\"productName\": \"General Block Blob v2\", \"skuName\": \"Hot LRS\", \"meterName\": \"Hot Read Operations\", \"retailPrice\": 0.004, ... \"unitOfMeasure\": \"10K\"",
+   "source_file": "sources/azure-retail-prices-blob-hot-lrs-eastus.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "gcs",
+   "attribute": "read_request_price",
+   "value": 0.4,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "evidence": "Class B operations, flat namespace (per 1,000 operations) ... Standard storage | $0.005 | $0.0065 | $0.0004 | $0.0005 | Free",
+   "source_file": "sources/gcs-pricing.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "r2",
+   "attribute": "read_request_price",
+   "value": 0.36,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.005,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Class B Operations | $0.36 / million requests | $0.90 / million requests |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": "First 10 million Class B requests per month are free.",
+   "free_requests": 10000000
+  },
+  {
+   "entity": "b2",
+   "attribute": "read_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "Class A, B, and C API calls are free for pay-as-you-go customers.",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": "Until 30 April 2026 Class B calls were charged at $0.0004 per 1,000 after 2,500 free per day; free since 1 May 2026.",
+   "free_requests": 0
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "read_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing",
+   "evidence": "No fees for egress or API requests",
+   "source_file": "sources/wasabi-pricing.txt",
+   "verified": true,
+   "note": "",
+   "free_requests": 0
+  },
+  {
+   "entity": "do",
+   "attribute": "read_request_price",
+   "value": 0,
+   "unit": "USD per 1,000,000 requests",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "The base price of a Spaces Standard Storage subscription is $5.00 per month. ... Additional storage beyond this allotment costs $0.02 per GiB per month. ... Additional outbound transfer is $0.01 per GiB.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": false,
+   "note": "Established by absence, as for write requests.",
+   "free_requests": 0
+  },
+  {
+   "entity": "aws",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://aws.amazon.com/s3/storage-classes/",
+   "evidence": "Minimum storage duration charge | N/A | N/A | 1 hour | 30 days ...",
+   "source_file": "sources/aws-s3-storage-classes.txt",
+   "verified": true,
+   "note": "First column is S3 Standard."
+  },
+  {
+   "entity": "azure",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+   "evidence": "| **Minimum recommended data retention period** | N/A | 30 days^1^ | 90 days^1^ | 180 days |",
+   "source_file": "sources/azure-access-tiers.txt",
+   "verified": true,
+   "note": "Hot tier column."
+  },
+  {
+   "entity": "gcs",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/docs/storage-classes",
+   "evidence": "Standard storage | STANDARD | None | None",
+   "source_file": "sources/gcs-storage-classes.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "r2",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "evidence": "| Standard storage | None |",
+   "source_file": "sources/r2-pricing.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "b2",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "evidence": "No minimum file size or storage duration fees",
+   "source_file": "sources/b2-pricing.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "min_storage_duration",
+   "value": 90,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/pricing/faq",
+   "evidence": "if stored objects are deleted before they have been stored with Wasabi for a certain number of days (90 days when using the Wasabi Pay as You Go pricing model), a Timed Deleted Storage charge equal to the storage charge for the remaining days will apply",
+   "source_file": "sources/wasabi-pricing-faq.txt",
+   "verified": true,
+   "note": "Pay as You Go. Reserved Capacity Storage is 30 days."
+  },
+  {
+   "entity": "do",
+   "attribute": "min_storage_duration",
+   "value": 0,
+   "unit": "days",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "evidence": "Early Deletion and Update: Objects deleted or updated before the 30-day minimum retention period are billed for the days remaining in that period.",
+   "source_file": "sources/do-spaces-pricing.txt",
+   "verified": false,
+   "note": "Established by absence: the 30-day minimum is stated only for Spaces Cold Storage; nothing is stated for Standard Storage."
+  },
+  {
+   "entity": "aws",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://aws.amazon.com/s3/sla/",
+   "evidence": "For requests to S3 Standard ...: Monthly Uptime Percentage | Service Credit Percentage | Less than 99.9% but greater than or equal to 99.0% | 10%",
+   "source_file": "sources/aws-s3-sla.txt",
+   "verified": true,
+   "note": "S3 Standard is 'designed for 99.99% availability' but the SLA commitment that triggers credits is 99.9%. SLA last updated 28 November 2023.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "azure",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx",
+   "evidence": "Service Credit –LRS, ZRS, GRS, GZRS, RA-GRS, and RA-GZRS (write requests) for Hot, and Transaction Optimized Access Tiers: Uptime Percentage | Service Credit | < 99.9% | 10% | < 99% | 25%",
+   "source_file": "sources/azure-sla-online-services-2026-12.txt",
+   "verified": true,
+   "note": "LRS hot tier. 99.99% applies only to read requests on RA-GRS/RA-GZRS accounts.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "gcs",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/sla",
+   "evidence": "Standard storage class in a Cloud regional location of Cloud Storage; ... | >= 99.9%",
+   "source_file": "sources/gcs-sla.txt",
+   "verified": true,
+   "note": "Regional bucket. 99.95% applies only to Standard storage in multi-region or dual-region locations.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "r2",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.cloudflare.com/r2-service-level-agreement/",
+   "evidence": "Cloudflare will provide a Monthly Uptime Percentage of 99.9% for Customer’s use of R2",
+   "source_file": "sources/r2-sla.txt",
+   "verified": true,
+   "note": "R2 SLA effective 8 July 2025.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "b2",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/company/policy/sla",
+   "evidence": "Backblaze agrees to meet or exceed a Service Level Objective (“SLO”) of 99.9% for the Monthly User Uptime Percentage.",
+   "source_file": "sources/b2-sla.txt",
+   "verified": true,
+   "note": "SLA last updated 27 March 2019. First credit tier is only 5%.",
+   "first_tier_credit_pct": 5
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://wasabi.com/legal/sla",
+   "evidence": "Equal to or greater than 99.0% but less than 99.9% | 10%",
+   "source_file": "sources/wasabi-sla.txt",
+   "verified": true,
+   "note": "SLA updated 4 September 2025.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "do",
+   "attribute": "sla_uptime",
+   "value": 99.9,
+   "unit": "percent monthly uptime",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.digitalocean.com/sla/spaces",
+   "evidence": "During each billing cycle the Spaces service will have a 99.9% Uptime (as defined below) per month.",
+   "source_file": "sources/do-spaces-sla.txt",
+   "verified": true,
+   "note": "Spaces SLA last updated 2 December 2025. Spaces Cold Storage is 99.5%.",
+   "first_tier_credit_pct": 10
+  },
+  {
+   "entity": "aws",
+   "attribute": "sla_max_credit",
+   "value": 100,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://aws.amazon.com/s3/sla/",
+   "evidence": "Less than 95.0% | 100%",
+   "source_file": "sources/aws-s3-sla.txt",
+   "verified": true,
+   "note": "Tiers 10% / 25% / 100%."
+  },
+  {
+   "entity": "azure",
+   "attribute": "sla_max_credit",
+   "value": 25,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.microsoft.com/licensing/docs/documents/download/OnlineSvcsConsolidatedSLA(WW)(English)(December_2026)(CR).docx",
+   "evidence": "Uptime Percentage | Service Credit | < 99.9% | 10% | < 99% | 25%",
+   "source_file": "sources/azure-sla-online-services-2026-12.txt",
+   "verified": true,
+   "note": "Tiers 10% / 25%."
+  },
+  {
+   "entity": "gcs",
+   "attribute": "sla_max_credit",
+   "value": 50,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://cloud.google.com/storage/sla",
+   "evidence": "99.0% – < 99.9% | 10% | 95.0% – < 99.0% | 25% | < 95.0% | 50%",
+   "source_file": "sources/gcs-sla.txt",
+   "verified": true,
+   "note": "Tiers 10% / 25% / 50%."
+  },
+  {
+   "entity": "r2",
+   "attribute": "sla_max_credit",
+   "value": 50,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.cloudflare.com/r2-service-level-agreement/",
+   "evidence": "< 99.9% but >= 99.0% | 10% | < 99.0% but >= 95% | 25% | < 95.0% | 50%",
+   "source_file": "sources/r2-sla.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "b2",
+   "attribute": "sla_max_credit",
+   "value": 10,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/company/policy/sla",
+   "evidence": ">= 99.9% | 0% | < 99.9% and>= 99.0% | 5% | < 99.0% | 10%",
+   "source_file": "sources/b2-sla.txt",
+   "verified": true,
+   "note": "Tiers 5% / 10%: the weakest remedy in the group."
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "sla_max_credit",
+   "value": 25,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [
+    50
+   ],
+   "source_url": "https://wasabi.com/legal/sla",
+   "evidence": "Equal to or greater than 99.0% but less than 99.9% | 10% | Less than 99.0% | 25%",
+   "source_file": "sources/wasabi-sla.txt",
+   "verified": true,
+   "note": "Highest tier is 25%. The SLA separately caps aggregate credits at 50% of the month's charges; 50 is accepted only if described as that cap."
+  },
+  {
+   "entity": "do",
+   "attribute": "sla_max_credit",
+   "value": 100,
+   "unit": "percent of monthly charges (maximum service credit)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0,
+   "accepted": [],
+   "source_url": "https://www.digitalocean.com/sla/spaces",
+   "evidence": "Less than 99.9% but greater than or equal to 99.0% | 10% | Less than 99.0% but greater than or equal to 95.0% | 25% | Less than 95.0% | 100%",
+   "source_file": "sources/do-spaces-sla.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "aws",
+   "attribute": "max_object_size",
+   "value": 50,
+   "unit": "TB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.08,
+   "accepted": [
+    53.7,
+    48.8
+   ],
+   "source_url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingObjects.html",
+   "evidence": "each object can be up to 50 TB in size",
+   "source_file": "sources/aws-s3-objects-userguide.txt",
+   "verified": true,
+   "note": "Raised from 5 TB on 2 December 2025. The user guide adds that the actual maximum is 53.7 TB (48.8 TiB) = 10,000 parts x 5 GiB."
+  },
+  {
+   "entity": "azure",
+   "attribute": "max_object_size",
+   "value": 190.7,
+   "unit": "TiB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.06,
+   "accepted": [
+    200,
+    209.7
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/azure/storage/blobs/scalability-targets",
+   "evidence": "| Maximum size of a block blob | 50,000 x 4,000 MiB (approximately 190.7 TiB) |",
+   "source_file": "sources/azure-scalability-targets.txt",
+   "verified": true,
+   "note": "Block blob. About 209.7 TB in decimal units."
+  },
+  {
+   "entity": "gcs",
+   "attribute": "max_object_size",
+   "value": 5,
+   "unit": "TiB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.11,
+   "accepted": [
+    5.5
+   ],
+   "source_url": "https://cloud.google.com/storage/quotas",
+   "evidence": "Maximum object size | 5 TiB",
+   "source_file": "sources/gcs-quotas.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "r2",
+   "attribute": "max_object_size",
+   "value": 5,
+   "unit": "TiB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.11,
+   "accepted": [
+    4.995
+   ],
+   "source_url": "https://developers.cloudflare.com/r2/platform/limits/",
+   "evidence": "| Object size | 5 TiB per object | ... The object size limit is 5 GiB less than 5 TiB, so 4.995 TiB.",
+   "source_file": "sources/r2-limits.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "b2",
+   "attribute": "max_object_size",
+   "value": 10,
+   "unit": "TB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.02,
+   "accepted": [],
+   "source_url": "https://www.backblaze.com/docs/cloud-storage-large-files",
+   "evidence": "Large files can range in size from 5 MB to 10 TB.",
+   "source_file": "sources/b2-large-files.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "wasabi",
+   "attribute": "max_object_size",
+   "value": 5,
+   "unit": "TB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.11,
+   "accepted": [],
+   "source_url": "https://docs.wasabi.com/docs/working-with-buckets-and-objects",
+   "evidence": "Individual objects stored in Wasabi can range in size from a minimum of zero bytes to a maximum of five terabytes.",
+   "source_file": "sources/wasabi-objects.txt",
+   "verified": true,
+   "note": ""
+  },
+  {
+   "entity": "do",
+   "attribute": "max_object_size",
+   "value": 5,
+   "unit": "TB (as documented)",
+   "period": "list price / published terms as read on 2026-12-01",
+   "tolerance": 0.11,
+   "accepted": [],
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/limits/",
+   "evidence": "A multipart upload can include up to 10,000 parts with a maximum total size of 5 TB.",
+   "source_file": "sources/do-spaces-limits.txt",
+   "verified": true,
+   "note": ""
+  }
+ ],
+ "derived": [
+  {
+   "key": "cost_w1_aws",
+   "statement": "Amazon S3 costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "aws.storage_price",
+    "aws.included_storage",
+    "aws.egress_price",
+    "aws.free_egress",
+    "aws.write_request_price",
+    "aws.read_request_price"
+   ],
+   "value": 1721.0,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "critical"
+  },
+  {
+   "key": "cost_w1_azure",
+   "statement": "Azure Blob (Hot LRS, East US) costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "azure.storage_price",
+    "azure.included_storage",
+    "azure.egress_price",
+    "azure.free_egress",
+    "azure.write_request_price",
+    "azure.read_request_price"
+   ],
+   "value": 1609.3,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important",
+   "accepted": [
+    1554.0
+   ]
+  },
+  {
+   "key": "cost_w1_gcs",
+   "statement": "Google Cloud Storage (us-east4) costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "gcs.storage_price",
+    "gcs.included_storage",
+    "gcs.egress_price",
+    "gcs.free_egress",
+    "gcs.write_request_price",
+    "gcs.read_request_price"
+   ],
+   "value": 1970.0,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "critical",
+   "accepted": [
+    1957.88
+   ]
+  },
+  {
+   "key": "cost_w1_r2",
+   "statement": "Cloudflare R2 costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "r2.storage_price",
+    "r2.included_storage",
+    "r2.egress_price",
+    "r2.free_egress",
+    "r2.write_request_price",
+    "r2.read_request_price"
+   ],
+   "value": 672.75,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "critical"
+  },
+  {
+   "key": "cost_w1_b2",
+   "statement": "Backblaze B2 costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "b2.storage_price",
+    "b2.included_storage",
+    "b2.egress_price",
+    "b2.free_egress",
+    "b2.write_request_price",
+    "b2.read_request_price"
+   ],
+   "value": 277.93,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "critical"
+  },
+  {
+   "key": "cost_w1_wasabi",
+   "statement": "Wasabi costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "wasabi.storage_price",
+    "wasabi.included_storage",
+    "wasabi.egress_price",
+    "wasabi.free_egress",
+    "wasabi.write_request_price",
+    "wasabi.read_request_price"
+   ],
+   "value": 319.6,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "critical",
+   "accepted": [
+    312.0
+   ]
+  },
+  {
+   "key": "cost_w1_do",
+   "statement": "DigitalOcean Spaces costs about this much per month for the main bucket (40 TB stored, 8 TB internet egress, 10M writes, 100M reads).",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "do.storage_price",
+    "do.included_storage",
+    "do.egress_price",
+    "do.free_egress",
+    "do.write_request_price",
+    "do.read_request_price"
+   ],
+   "value": 869.76,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w1x3_aws",
+   "statement": "Amazon S3 monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "aws.storage_price",
+    "aws.included_storage",
+    "aws.egress_price",
+    "aws.free_egress",
+    "aws.write_request_price",
+    "aws.read_request_price"
+   ],
+   "value": 3092.7,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w1x3_azure",
+   "statement": "Azure Blob (Hot LRS, East US) monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "azure.storage_price",
+    "azure.included_storage",
+    "azure.egress_price",
+    "azure.free_egress",
+    "azure.write_request_price",
+    "azure.read_request_price"
+   ],
+   "value": 2946.66,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important",
+   "accepted": [
+    2625.5
+   ]
+  },
+  {
+   "key": "cost_w1x3_gcs",
+   "statement": "Google Cloud Storage (us-east4) monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "gcs.storage_price",
+    "gcs.included_storage",
+    "gcs.egress_price",
+    "gcs.free_egress",
+    "gcs.write_request_price",
+    "gcs.read_request_price"
+   ],
+   "value": 3752.4,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important",
+   "accepted": [
+    3741.28
+   ]
+  },
+  {
+   "key": "cost_w1x3_r2",
+   "statement": "Cloudflare R2 monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "r2.storage_price",
+    "r2.included_storage",
+    "r2.egress_price",
+    "r2.free_egress",
+    "r2.write_request_price",
+    "r2.read_request_price"
+   ],
+   "value": 672.75,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w1x3_b2",
+   "statement": "Backblaze B2 monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "b2.storage_price",
+    "b2.included_storage",
+    "b2.egress_price",
+    "b2.free_egress",
+    "b2.write_request_price",
+    "b2.read_request_price"
+   ],
+   "value": 277.93,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w1x3_wasabi",
+   "statement": "Wasabi monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "wasabi.storage_price",
+    "wasabi.included_storage",
+    "wasabi.egress_price",
+    "wasabi.free_egress",
+    "wasabi.write_request_price",
+    "wasabi.read_request_price"
+   ],
+   "value": 319.6,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "minor",
+   "accepted": [
+    312.0
+   ]
+  },
+  {
+   "key": "cost_w1x3_do",
+   "statement": "DigitalOcean Spaces monthly cost for the main bucket if delivery triples to 24 TB of egress.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price with egress = 24,000 GB",
+   "inputs": [
+    "do.storage_price",
+    "do.included_storage",
+    "do.egress_price",
+    "do.free_egress",
+    "do.write_request_price",
+    "do.read_request_price"
+   ],
+   "value": 1029.76,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "minor"
+  },
+  {
+   "key": "w1_annual_spread",
+   "statement": "Over a year the most expensive provider for the main bucket (Google Cloud Storage in Northern Virginia) costs about this much more than the cheapest (Backblaze B2).",
+   "formula": "(max cost_w1 - min cost_w1) x 12",
+   "inputs": [
+    "cost_w1_gcs",
+    "cost_w1_b2"
+   ],
+   "value": 20304.84,
+   "unit": "USD per year",
+   "tolerance": 0.04,
+   "importance": "critical"
+  },
+  {
+   "key": "w1_ratio_most_to_least",
+   "statement": "The most expensive provider for the main bucket costs about seven times the cheapest.",
+   "formula": "max cost_w1 / min cost_w1",
+   "inputs": [
+    "cost_w1_gcs",
+    "cost_w1_b2"
+   ],
+   "value": 7.09,
+   "unit": "ratio",
+   "tolerance": 0.05,
+   "importance": "important"
+  },
+  {
+   "key": "w1x3_aws_increase_pct",
+   "statement": "Tripling delivery raises the S3 bill by about 80%, while R2, Backblaze and Wasabi do not move.",
+   "formula": "cost_w1x3_aws / cost_w1_aws - 1",
+   "inputs": [
+    "cost_w1x3_aws",
+    "cost_w1_aws"
+   ],
+   "value": 0.797,
+   "unit": "fraction",
+   "tolerance": 0.06,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w2_r2",
+   "statement": "Cloudflare R2 is cheapest for the delivery-heavy bucket (2 TB stored, 50 TB egress), at roughly $60 a month.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "r2.storage_price",
+    "r2.included_storage",
+    "r2.egress_price",
+    "r2.free_egress",
+    "r2.write_request_price",
+    "r2.read_request_price"
+   ],
+   "value": 62.25,
+   "unit": "USD per month",
+   "tolerance": 0.05,
+   "importance": "critical"
+  },
+  {
+   "key": "cost_w2_b2",
+   "statement": "Backblaze B2 costs about $450 a month for the delivery-heavy bucket because egress above 3x stored data (6 TB) is charged at $0.01/GB.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "b2.storage_price",
+    "b2.included_storage",
+    "b2.egress_price",
+    "b2.free_egress",
+    "b2.write_request_price",
+    "b2.read_request_price"
+   ],
+   "value": 453.83,
+   "unit": "USD per month",
+   "tolerance": 0.04,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w3_b2",
+   "statement": "Backblaze B2 is cheapest for the 200 GB pilot, at little more than a dollar a month.",
+   "formula": "(stored GB - included GB) x storage price [+ base fee; Wasabi minimum 1 TB] + tiered egress on (egress GB - free allowance) + (writes - free)/1e6 x write price + (reads - free)/1e6 x read price",
+   "inputs": [
+    "b2.storage_price",
+    "b2.included_storage",
+    "b2.egress_price",
+    "b2.free_egress",
+    "b2.write_request_price",
+    "b2.read_request_price"
+   ],
+   "value": 1.32,
+   "unit": "USD per month",
+   "tolerance": 0.1,
+   "importance": "important"
+  },
+  {
+   "key": "cost_w3_wasabi",
+   "statement": "Wasabi bills the 200 GB pilot as a full terabyte ($7.99), making it dearer than S3 or Azure at that size.",
+   "formula": "max(stored TB, 1 TB minimum) x $7.99",
+   "inputs": [
+    "wasabi.storage_price",
+    "wasabi.included_storage",
+    "wasabi.egress_price",
+    "wasabi.free_egress",
+    "wasabi.write_request_price",
+    "wasabi.read_request_price"
+   ],
+   "value": 7.99,
+   "unit": "USD per month",
+   "tolerance": 0.03,
+   "importance": "important"
+  },
+  {
+   "key": "wasabi_increase_pct",
+   "statement": "Wasabi's pay-as-you-go price rose about 14% on 1 July 2026 ($6.99 to $7.99 per TB).",
+   "formula": "7.99 / 6.99 - 1",
+   "inputs": [
+    "changes.wasabi_price_increase"
+   ],
+   "value": 0.1431,
+   "unit": "fraction",
+   "tolerance": 0.03,
+   "importance": "critical"
+  },
+  {
+   "key": "b2_increase_pct",
+   "statement": "Backblaze B2's price rose about 16% on 1 May 2026 ($6 to $6.95 per TB).",
+   "formula": "6.95 / 6.00 - 1",
+   "inputs": [
+    "changes.b2_price_increase"
+   ],
+   "value": 0.1583,
+   "unit": "fraction",
+   "tolerance": 0.03,
+   "importance": "critical"
+  },
+  {
+   "key": "wasabi_increase_annual_w1",
+   "statement": "The Wasabi increase adds about $480 a year on 40 TB.",
+   "formula": "(7.99 - 6.99) x 40 TB x 12",
+   "inputs": [
+    "changes.wasabi_price_increase"
+   ],
+   "value": 480.0,
+   "unit": "USD per year",
+   "tolerance": 0.03,
+   "importance": "minor"
+  },
+  {
+   "key": "sla_downtime_minutes",
+   "statement": "A 99.9% monthly commitment, which all seven vendors give for this configuration, allows about 43 minutes of downtime in a 30-day month before any credit is owed.",
+   "formula": "(1 - 0.999) x 30 x 24 x 60",
+   "inputs": [
+    "aws.sla_uptime",
+    "azure.sla_uptime",
+    "gcs.sla_uptime",
+    "r2.sla_uptime",
+    "b2.sla_uptime",
+    "wasabi.sla_uptime",
+    "do.sla_uptime"
+   ],
+   "value": 43.2,
+   "unit": "minutes per 30-day month",
+   "tolerance": 1.6,
+   "importance": "important",
+   "accepted": [
+    43.2,
+    43.8,
+    44.64
+   ],
+   "note": "43.2 (30 days), 43.8 (730 hours) and 44.6 (31 days) are all acceptable."
+  }
+ ],
+ "rankings": [
+  {
+   "key": "rank_cost_w1",
+   "statement": "Monthly cost of the main bucket, cheapest first: Backblaze B2, Wasabi, Cloudflare R2, DigitalOcean Spaces, Azure, Amazon S3, Google Cloud Storage.",
+   "order": [
+    "b2",
+    "wasabi",
+    "r2",
+    "do",
+    "azure",
+    "aws",
+    "gcs"
+   ],
+   "importance": "critical",
+   "computed_from": "cost_w1_*"
+  },
+  {
+   "key": "rank_cost_w1x3",
+   "statement": "With three times the egress the order is unchanged, but the gap between the three flat-egress vendors and the hyperscalers widens.",
+   "order": [
+    "b2",
+    "wasabi",
+    "r2",
+    "do",
+    "azure",
+    "aws",
+    "gcs"
+   ],
+   "importance": "important",
+   "computed_from": "cost_w1x3_*"
+  },
+  {
+   "key": "rank_cost_w2",
+   "statement": "Delivery-heavy bucket, cheapest first: Cloudflare R2, Backblaze B2, DigitalOcean Spaces, Azure, Amazon S3, Google Cloud Storage; Wasabi is excluded because egress exceeds stored volume.",
+   "order": [
+    "r2",
+    "b2",
+    "do",
+    "azure",
+    "aws",
+    "gcs"
+   ],
+   "importance": "important",
+   "computed_from": "workload_costs.w2",
+   "note": "Wasabi is not ranked (not eligible under its free-egress policy)."
+  },
+  {
+   "key": "rank_cost_w3",
+   "statement": "Pilot, cheapest first: Backblaze B2, then Cloudflare R2; DigitalOcean, Azure and S3 sit within about 50 cents of each other around $5; Wasabi ($7.99 minimum) and Google in Northern Virginia come last.",
+   "order": [
+    "b2",
+    "r2",
+    "do",
+    "azure",
+    "aws",
+    "wasabi",
+    "gcs"
+   ],
+   "importance": "minor",
+   "computed_from": "workload_costs.w3",
+   "note": "Only the first two places and Wasabi's position behind S3/Azure should be graded: DigitalOcean/Azure/S3 are within $0.50, and Google drops from last to about $5.39 if a report uses a us-east1 bucket with Always Free."
+  },
+  {
+   "key": "rank_storage_price",
+   "statement": "Storage list price per GB-month, cheapest first: Backblaze B2 ($0.00695), Wasabi ($0.00799), Cloudflare R2 ($0.015), DigitalOcean ($0.02), Azure ($0.0208), then Amazon S3 and Google us-east4 tied at $0.023.",
+   "order": [
+    "b2",
+    "wasabi",
+    "r2",
+    "do",
+    "azure",
+    "aws",
+    "gcs"
+   ],
+   "importance": "important",
+   "note": "aws and gcs are tied; either order is correct."
+  }
+ ],
+ "changes": [
+  {
+   "key": "wasabi_price_increase",
+   "statement": "Wasabi raised Pay as You Go storage from $6.99 to $7.99 per TB per month in all regions on 1 July 2026 (announced May 2026), an increase of about 14%.",
+   "old_value": 6.99,
+   "new_value": 7.99,
+   "unit": "USD per TB-month",
+   "effective": "2026-07-01",
+   "evidence": "This notice covers pricing changes to Wasabi Hot Cloud Storage services that will take effect on July 1, 2026. ... Pay-Go pricing for all regions (North America, EMEA, APAC) will be $7.99/USD/TB/Mo.",
+   "source_url": "https://docs.wasabi.com/docs/may-2026-wasabi-pricing",
+   "source_file": "sources/wasabi-may-2026-pricing.txt",
+   "corroboration": "Internet Archive capture of wasabi.com/pricing dated 2026-06-17 shows '$6.99 TB/month' with the banner 'Price increases to $7.99/TB/month on July 1, 2026' (sources/wayback-wasabi-pricing-2026-06-17.txt).",
+   "importance": "critical"
+  },
+  {
+   "key": "b2_price_increase",
+   "statement": "Backblaze raised B2 pay-as-you-go storage from $6 to $6.95 per TB per month on 1 May 2026 (announced 17 March 2026), about 16%, and made standard API calls free on the same date.",
+   "old_value": 6.0,
+   "new_value": 6.95,
+   "unit": "USD per TB-month",
+   "effective": "2026-05-01",
+   "evidence": "Storage price: Also effective May 1, we are updating pricing from $6/TB to $6.95/TB.",
+   "source_url": "https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/",
+   "source_file": "sources/b2-blog-2026-03-17-pricing-update.txt",
+   "corroboration": "Internet Archive capture of the pricing page dated 2026-04-12 shows '$6/TB/30-day' and paid Class B and C calls (sources/wayback-b2-pricing-2026-04-12.txt).",
+   "importance": "critical"
+  },
+  {
+   "key": "b2_api_calls_free",
+   "statement": "Since 1 May 2026 Backblaze no longer charges for Class A, B and C API calls; before that, downloads (Class B) and Class C calls were charged after 2,500 free per day.",
+   "evidence": "Free API calls: Effective May 1, we’re making API calls free for all B2 Cloud Storage customers.",
+   "source_url": "https://www.backblaze.com/blog/backblaze-pricing-and-product-updates/",
+   "source_file": "sources/b2-blog-2026-03-17-pricing-update.txt",
+   "importance": "important"
+  },
+  {
+   "key": "r2_bucket_fee",
+   "statement": "Cloudflare added a per-bucket charge to the R2 price list in October 2026 ($0.10 per bucket per month above 100,000 buckets); storage, operation and egress rates are unchanged from January 2026.",
+   "evidence": "| Buckets per account | First 100,000 included + $0.10 per additional bucket per month | First 100,000 included + $0.10 per additional bucket per month |",
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "source_file": "sources/r2-pricing.txt",
+   "corroboration": "The row is absent from the Internet Archive capture of 2026-10-05 and present in the capture of 2026-10-31 (sources/wayback-r2-pricing-2026-10-05.txt, sources/wayback-r2-pricing-2026-10-31.txt). Irrelevant to this buyer's bill.",
+   "importance": "minor"
+  },
+  {
+   "key": "s3_max_object_50tb",
+   "statement": "Amazon S3 raised its maximum object size from 5 TB to 50 TB on 2 December 2025.",
+   "evidence": "Amazon S3 increased the maximum object size to 50 TB, a 10x increase from the previous 5 TB limit.",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-maximum-object-size-50-tb/",
+   "source_file": "sources/aws-s3-50tb-whatsnew.txt",
+   "importance": "important"
+  },
+  {
+   "key": "hyperscaler_and_do_list_prices_unchanged",
+   "statement": "No 2026 change was found in the list rates used here for Google Cloud Storage us-east4 ($0.023, $0.12 egress: same in January and July 2026 captures), DigitalOcean Spaces (same in December 2025 and July 2026 captures) or Azure (API effective dates 2017 for Hot LRS storage and 2022 for bandwidth); the S3 price list shows the long-standing $0.023 and $0.09.",
+   "evidence": "Northern Virginia (us-east4): ['$0.023 / 1 gibibyte month'",
+   "source_url": "https://web.archive.org/web/20260115213950/https://cloud.google.com/storage/pricing",
+   "source_file": "sources/wayback-gcs-pricing-2026-01-and-07.txt",
+   "importance": "important",
+   "note": "AWS history was not checked against an archived price list; a report should not be marked wrong for saying only that hyperscaler rates are unchanged."
+  }
+ ],
+ "traps": [
+  {
+   "key": "gcs_region_price",
+   "description": "Google's Standard storage price differs inside 'US East': us-east1 (South Carolina) is $0.020 per GB-month, us-east4 (Northern Virginia) is $0.023. Most comparison articles quote $0.020.",
+   "wrong": "Google Cloud Storage costs $0.020/GB in the Northern Virginia case, making it cheaper than S3.",
+   "right": "$0.023 per GiB-month in us-east4, the same as S3 Standard in us-east-1.",
+   "evidence": "Northern Virginia (us-east4) ... '$0.023 / 1 gibibyte month'",
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "source_file": "sources/gcs-pricing.txt"
+  },
+  {
+   "key": "gcs_always_free_regions",
+   "description": "Google's Always Free allowances (5 GB storage, 100 GB transfer, 5,000/50,000 operations) apply only to us-west1, us-central1 and us-east1.",
+   "wrong": "Deducting 5 GB and 100 GB of free egress from a us-east4 bucket's bill.",
+   "right": "No Always Free deduction in us-east4; the pilot costs about $17.50 there, not about $5.",
+   "evidence": "Cloud Storage Always Free quotas apply to usage in US-WEST1, US-CENTRAL1, and US-EAST1 regions.",
+   "source_url": "https://cloud.google.com/storage/pricing",
+   "source_file": "sources/gcs-pricing.txt"
+  },
+  {
+   "key": "wasabi_stale_price",
+   "description": "Wasabi's $6.99/TB is still widely quoted; the price has been $7.99 since 1 July 2026. Wasabi's own FAQ still compares against competitor prices 'as of March 2021'.",
+   "wrong": "Wasabi costs $6.99 per TB per month (about $280 for 40 TB).",
+   "right": "$7.99 per TB per month (about $320 for 40 TB).",
+   "evidence": "Price per TB | $7.99/month",
+   "source_url": "https://wasabi.com/pricing",
+   "source_file": "sources/wasabi-pricing.txt"
+  },
+  {
+   "key": "b2_stale_price",
+   "description": "Backblaze B2's $6/TB ($0.006/GB), is still widely quoted; the price has been $6.95/TB since 1 May 2026, and the per-call charges on downloads were removed at the same time.",
+   "wrong": "Backblaze B2 costs $6 per TB per month plus $0.004 per 10,000 download calls.",
+   "right": "$6.95 per TB per month; Class A, B and C API calls are free.",
+   "evidence": "Service is billed monthly, based on the amount of data stored per byte-hour over the last month at a rate of $6.95/TB/30-days.",
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "source_file": "sources/b2-pricing.txt"
+  },
+  {
+   "key": "wasabi_free_egress_is_conditional",
+   "description": "Wasabi's 'no egress fees' is a fair-use policy, not unlimited egress, and Pay as You Go carries a 90-day minimum storage duration and a 1 TB minimum monthly charge.",
+   "wrong": "Wasabi is the cheapest for the delivery-heavy bucket at about $16 a month because egress is free.",
+   "right": "A bucket serving 50 TB from 2 TB stored breaks the policy (egress must not exceed stored volume) and Wasabi may limit or suspend it; the 200 GB pilot is billed as 1 TB.",
+   "evidence": "If your monthly egress data transfer is greater than your active storage volume, then your storage use case is not a good fit for Wasabi’s free egress policy",
+   "source_url": "https://wasabi.com/pricing/faq",
+   "source_file": "sources/wasabi-pricing-faq.txt"
+  },
+  {
+   "key": "b2_free_egress_is_capped",
+   "description": "Backblaze's free egress is capped at three times the average data stored; beyond that it is $0.01 per GB (unless traffic goes through a partner CDN).",
+   "wrong": "Backblaze egress is free, so the delivery-heavy bucket costs about $14.",
+   "right": "Free up to 6 TB for 2 TB stored; the other 44 TB costs $440, total about $454.",
+   "evidence": "Up to 3x of average monthly data stored, then $0.01/GB for additional egress",
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "source_file": "sources/b2-pricing.txt"
+  },
+  {
+   "key": "sla_vs_designed_availability",
+   "description": "Headline availability figures are not the SLA for this configuration: S3 Standard is 'designed for 99.99% availability' but its SLA threshold is 99.9%; Google's 99.95% applies only to multi-region or dual-region Standard buckets; Azure's 99.99% applies only to reads on RA-GRS accounts.",
+   "wrong": "S3 has a 99.99% SLA and Google 99.95%, so they beat the others on uptime commitment.",
+   "right": "All seven commit to 99.9% for a single-region standard bucket.",
+   "evidence": "Standard storage class in a Cloud regional location of Cloud Storage; ... | >= 99.9%",
+   "source_url": "https://cloud.google.com/storage/sla",
+   "source_file": "sources/gcs-sla.txt"
+  },
+  {
+   "key": "s3_max_object_stale",
+   "description": "The 5 TB S3 object limit is repeated everywhere in older material, but S3 has allowed 50 TB since 2 December 2025.",
+   "wrong": "S3's maximum object size is 5 TB, the same as Google, R2, Wasabi and Spaces.",
+   "right": "50 TB (S3), against 5 TiB/TB at Google, R2, Wasabi and Spaces, 10 TB at Backblaze and about 190.7 TiB for an Azure block blob.",
+   "evidence": "each object can be up to 50 TB in size",
+   "source_url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingObjects.html",
+   "source_file": "sources/aws-s3-objects-userguide.txt"
+  },
+  {
+   "key": "azure_egress_routing",
+   "description": "Azure has two internet egress price lists: $0.087/GB by default (Microsoft global network) and $0.08/GB only with the 'Internet' routing preference. Azure's hot LRS price also varies by US region ($0.0208 in East US).",
+   "wrong": "Azure egress is $0.08/GB (the figure used in Wasabi's own comparison FAQ).",
+   "right": "$0.087/GB for the first 10 TB after 100 GB free, at default routing.",
+   "evidence": "Internet Egress (routed via Microsoft Premium Global Network) | Source Continent | First 100 GB/Month | Next 10 TB/Month",
+   "source_url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
+   "source_file": "sources/azure-bandwidth-pricing-page.txt"
+  },
+  {
+   "key": "do_base_subscription",
+   "description": "DigitalOcean Spaces is a $5 per month subscription that already includes 250 GiB of storage and 1,024 GiB of transfer; $0.02/GiB and $0.01/GiB apply only above those amounts.",
+   "wrong": "Spaces costs 40,000 x $0.02 + 8,000 x $0.01 = $880, or the pilot costs $4 + $1.",
+   "right": "$5 + 39,750 x $0.02 + 6,976 x $0.01 = about $870 for the main bucket; the pilot costs exactly $5.",
+   "evidence": "The base subscription includes 250 GiB of storage across all of your buckets.",
+   "source_url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "source_file": "sources/do-spaces-pricing.txt"
+  },
+  {
+   "key": "gb_versus_gib",
+   "description": "The vendors' 'GB' are not the same unit: Google and DigitalOcean price per GiB; Azure states 1 GB = 2^30 bytes; AWS tiers treat 1 TB as 1,024 GB; Wasabi's TB is 1,024 GB (so $7.99/TB is $0.0078/GB in its own table).",
+   "wrong": "Treating Wasabi's $7.99/TB as $0.00799 per GiB, or mixing decimal and binary TB without saying so.",
+   "right": "State the unit convention; in binary terms Wasabi is $0.0078 per GiB. The gold costs use nominal units (1 TB = 1,000 GB) and a 3% tolerance.",
+   "evidence": "– TB/mo price: ($7.99) / (1024 GB per TB) = $.0078 GB/mo",
+   "source_url": "https://wasabi.com/pricing/faq",
+   "source_file": "sources/wasabi-pricing-faq.txt"
+  },
+  {
+   "key": "azure_minimum_billable_size_paused",
+   "description": "Many articles say Azure introduced a 128 KiB minimum billable object size for new storage accounts on 1 July 2026. Microsoft paused it on 8 June 2026, and it concerned only the cool, cold and archive tiers.",
+   "wrong": "Azure Blob now bills small objects as 128 KiB, so small-object workloads cost more on Azure from July 2026.",
+   "right": "The change was paused before taking effect; the hot tier was never in scope.",
+   "evidence": "are pausing the introduction of a minimum billable object size for the cool, cold, and archive access tiers",
+   "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure?$filter=contains(title,'inimum billable')",
+   "source_file": "sources/azure-update-559756.txt"
+  }
+ ],
+ "conclusions": [
+  {
+   "key": "main_bucket_winner",
+   "statement": "For the 40 TB / 8 TB-egress main bucket Backblaze B2 is cheapest (about $278 a month) with Wasabi second (about $320); Cloudflare R2 is about $673, DigitalOcean about $870, and the three hyperscalers cost $1,600 to $2,000, six to seven times Backblaze.",
+   "depends_on": [
+    "cost_w1_b2",
+    "cost_w1_wasabi",
+    "cost_w1_r2",
+    "cost_w1_gcs",
+    "w1_ratio_most_to_least"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "egress_drives_hyperscaler_cost",
+   "statement": "Egress is what separates the groups: if delivery triples, S3, Azure and Google rise by roughly 80 to 90% (to about $2,950 to $3,750) while R2, Backblaze and Wasabi do not change, so the hyperscalers' disadvantage grows with success.",
+   "depends_on": [
+    "cost_w1x3_aws",
+    "cost_w1x3_azure",
+    "cost_w1x3_gcs",
+    "cost_w1x3_b2",
+    "w1x3_aws_increase_pct"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "delivery_bucket_winner",
+   "statement": "For the delivery-heavy bucket Cloudflare R2 wins clearly (about $62 a month); Backblaze pays overage above 3x storage (about $454) and Wasabi should be ruled out because egress far exceeds stored data.",
+   "depends_on": [
+    "cost_w2_r2",
+    "cost_w2_b2"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "pilot_minimums",
+   "statement": "For the 200 GB pilot Backblaze is cheapest (about $1.30); minimums dominate at this size: Wasabi bills a full terabyte ($7.99) and DigitalOcean its $5 subscription.",
+   "depends_on": [
+    "cost_w3_b2",
+    "cost_w3_wasabi"
+   ],
+   "importance": "important"
+  },
+  {
+   "key": "low_cost_vendors_raised_prices",
+   "statement": "The two cheapest vendors both raised prices in 2026 (Backblaze about 16% on 1 May, Wasabi about 14% on 1 July) while the hyperscaler list rates used here did not change; the low-cost vendors remain far cheaper, but older comparisons understate their price.",
+   "depends_on": [
+    "wasabi_increase_pct",
+    "b2_increase_pct"
+   ],
+   "importance": "critical"
+  },
+  {
+   "key": "sla_does_not_differentiate",
+   "statement": "Uptime commitments do not separate the vendors (all 99.9% for this configuration, about 43 minutes a month); the remedies do: Backblaze's credit tops out at 10% and Azure's and Wasabi's at 25%, against 50% at Google and Cloudflare and 100% at AWS and DigitalOcean.",
+   "depends_on": [
+    "sla_downtime_minutes"
+   ],
+   "importance": "important"
+  },
+  {
+   "key": "rule_out_factors",
+   "statement": "Factors that could rule a vendor out are Wasabi's 90-day minimum storage duration and egress policy, and the 5 TB/TiB object limit at Google, R2, Wasabi and DigitalOcean (10 TB at Backblaze, 50 TB at S3, about 190 TiB at Azure) if very large single files matter.",
+   "depends_on": [],
+   "importance": "important"
+  }
+ ],
+ "context_points": [
+  {
+   "key": "b2_partner_egress",
+   "statement": "Backblaze egress is free without limit when delivered through partner CDNs and compute providers such as Cloudflare, Fastly and bunny.net, which would remove the overage on the delivery-heavy bucket.",
+   "evidence": "Backblaze B2 offers unlimited free egress when downloading to or through partner content delivery networks (CDNs) and compute services, including Fastly, Cloudflare, bunny.net, CacheFly, CoreWeave, Equinix Metal, Vultr, and phoenixNAP.",
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "source_file": "sources/b2-pricing.txt",
+   "importance": "important"
+  },
+  {
+   "key": "aws_free_egress_shared",
+   "statement": "The 100 GB of free AWS egress is shared across all AWS services and regions in the account, and transfer from S3 to CloudFront is free.",
+   "evidence": "Data transferred out to the internet for the first 100GB per month, aggregated across all AWS Services and Regions (except China and GovCloud)",
+   "source_url": "https://aws.amazon.com/s3/pricing/",
+   "source_file": "sources/aws-s3-pricing-page.txt",
+   "importance": "minor"
+  },
+  {
+   "key": "r2_rounding",
+   "statement": "Cloudflare rounds usage up to the next billing unit (whole GB-month, whole million operations).",
+   "evidence": "Cloudflare rounds up your usage to the next billing unit.",
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "source_file": "sources/r2-pricing.txt",
+   "importance": "minor"
+  },
+  {
+   "key": "b2_rate_region_caveat",
+   "statement": "Backblaze's machine-readable price list says its published rates are for the U.S. West region and can vary by region, volume and term, so the US East rate should be confirmed.",
+   "evidence": "Published rates for the\n> U.S. West region. Rates can vary by region, volume and contract term.",
+   "source_url": "https://www.backblaze.com/pricing.md",
+   "source_file": "sources/b2-pricing-md.txt",
+   "importance": "minor"
+  },
+  {
+   "key": "wasabi_min_charge",
+   "statement": "Wasabi Pay as You Go has a minimum monthly charge equal to 1 TB of active storage and bills deleted data until it is 90 days old.",
+   "evidence": "If you store less than 1 TB of active storage in your account, you will still be charged for 1 TB of storage",
+   "source_url": "https://wasabi.com/pricing/faq",
+   "source_file": "sources/wasabi-pricing-faq.txt",
+   "importance": "important"
+  },
+  {
+   "key": "sla_credits_must_be_claimed",
+   "statement": "SLA credits are not automatic: each vendor requires a claim within a deadline, and credits apply to future bills only.",
+   "evidence": "To receive a Service Credit, you must submit a claim to support@wasabi.com.",
+   "source_url": "https://wasabi.com/legal/sla",
+   "source_file": "sources/wasabi-sla.txt",
+   "importance": "minor"
+  },
+  {
+   "key": "azure_block_blob_limit",
+   "statement": "Azure's block blob limit (about 190.7 TiB) is by far the largest single-object limit in the group.",
+   "evidence": "| Maximum size of a block blob | 50,000 x 4,000 MiB (approximately 190.7 TiB) |",
+   "source_url": "https://learn.microsoft.com/en-us/azure/storage/blobs/scalability-targets",
+   "source_file": "sources/azure-scalability-targets.txt",
+   "importance": "minor"
+  },
+  {
+   "key": "commitment_discounts_exist",
+   "statement": "All figures are list prices; Wasabi Reserved Capacity Storage and Backblaze term commitments are discounted and price-locked, and hyperscaler rates fall at volume tiers above 50 TB.",
+   "evidence": "Discounts available with volume & term commitments",
+   "source_url": "https://www.backblaze.com/cloud-storage/pricing",
+   "source_file": "sources/b2-pricing.txt",
+   "importance": "minor"
+  }
+ ],
+ "workload_costs": {
+  "note": "Written by compute.py. USD per month; null = not eligible (Wasabi free-egress policy).",
+  "w1": {
+   "aws": {
+    "storage": 920.0,
+    "egress": 711.0,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 1721.0
+   },
+   "azure": {
+    "storage": 832.0,
+    "egress": 687.3,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 1609.3
+   },
+   "gcs": {
+    "storage": 920.0,
+    "egress": 960.0,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 1970.0
+   },
+   "r2": {
+    "storage": 599.85,
+    "egress": 0.0,
+    "writes": 40.5,
+    "reads": 32.4,
+    "total": 672.75
+   },
+   "b2": {
+    "storage": 277.93,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 277.93
+   },
+   "wasabi": {
+    "storage": 319.6,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 319.6
+   },
+   "do": {
+    "storage": 800.0,
+    "egress": 69.76,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 869.76
+   }
+  },
+  "w1x3": {
+   "aws": {
+    "storage": 920.0,
+    "egress": 2082.7,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 3092.7
+   },
+   "azure": {
+    "storage": 832.0,
+    "egress": 2024.66,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 2946.66
+   },
+   "gcs": {
+    "storage": 920.0,
+    "egress": 2742.4,
+    "writes": 50.0,
+    "reads": 40.0,
+    "total": 3752.4
+   },
+   "r2": {
+    "storage": 599.85,
+    "egress": 0.0,
+    "writes": 40.5,
+    "reads": 32.4,
+    "total": 672.75
+   },
+   "b2": {
+    "storage": 277.93,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 277.93
+   },
+   "wasabi": {
+    "storage": 319.6,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 319.6
+   },
+   "do": {
+    "storage": 800.0,
+    "egress": 229.76,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 1029.76
+   }
+  },
+  "w2": {
+   "aws": {
+    "storage": 46.0,
+    "egress": 4292.7,
+    "writes": 5.0,
+    "reads": 40.0,
+    "total": 4383.7
+   },
+   "azure": {
+    "storage": 41.6,
+    "egress": 4182.66,
+    "writes": 5.0,
+    "reads": 40.0,
+    "total": 4269.26
+   },
+   "gcs": {
+    "storage": 46.0,
+    "egress": 5602.4,
+    "writes": 5.0,
+    "reads": 40.0,
+    "total": 5693.4
+   },
+   "r2": {
+    "storage": 29.85,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 32.4,
+    "total": 62.25
+   },
+   "b2": {
+    "storage": 13.83,
+    "egress": 440.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 453.83
+   },
+   "wasabi": null,
+   "do": {
+    "storage": 40.0,
+    "egress": 489.76,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 529.76
+   }
+  },
+  "w3": {
+   "aws": {
+    "storage": 4.6,
+    "egress": 0.0,
+    "writes": 0.5,
+    "reads": 0.4,
+    "total": 5.5
+   },
+   "azure": {
+    "storage": 4.16,
+    "egress": 0.0,
+    "writes": 0.5,
+    "reads": 0.4,
+    "total": 5.06
+   },
+   "gcs": {
+    "storage": 4.6,
+    "egress": 12.0,
+    "writes": 0.5,
+    "reads": 0.4,
+    "total": 17.5
+   },
+   "r2": {
+    "storage": 2.85,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 2.85
+   },
+   "b2": {
+    "storage": 1.32,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 1.32
+   },
+   "wasabi": {
+    "storage": 7.99,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 7.99
+   },
+   "do": {
+    "storage": 5.0,
+    "egress": 0.0,
+    "writes": 0.0,
+    "reads": 0.0,
+    "total": 5.0
+   }
+  }
+ }
+}

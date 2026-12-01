@@ -1,0 +1,25 @@
+https://www.eia.gov/electricity/annual/xls/epa_11_04.xlsx
+2026-12-01
+EIA Electric Power Annual, data for 2025, released 2026-10-21, Table 11.4
+Also contained in https://www.eia.gov/electricity/annual/xls/epa.zip
+File: epa_11_04.xlsx  (values shown at the table's displayed precision; rows for the seven states and U.S. Total; header rows and footnotes complete)
+
+Table 11.4 SAIDI Values (Minutes Per Year) of U.S. Distribution System by State, 2015 - 2025
+	IEEE																																	Any Method
+	All Events (With Major Event Days)											Without Major Event Days											Loss of Supply Removed											All Events (With Major Event Days)											Without Major Event Days
+Census Division and State	2025	2024	2023	2022	2021	2020	2019	2018	2017	2016	2015	2025	2024	2023	2022	2021	2020	2019	2018	2017	2016	2015	2025	2024	2023	2022	2021	2020	2019	2018	2017	2016	2015	2025	2024	2023	2022	2021	2020	2019	2018	2017	2016	2015	2025	2024	2023	2022	2021	2020	2019	2018	2017	2016	2015
+Illinois	145.8	158	210.4	90.8	127.3	335.6	116.3	143.8	120	136.1	170.9	62.1	59.1	56.2	59.1	63.6	57.1	73.8	72.5	72.8	80.7	88.4	135.2	154.7	209.9	89.2	125.6	333.9	110.3	140.5	117.1	133	168.1	144.5	156.9	208.2	90.4	127	331.1	116.2	142.9	119.7	134.9	169.3	62.1	59.4	56.2	59	63.5	57.1	73.9	72.6	73.3	80.8	88.8
+Ohio	205.5	511	366.6	413.6	244.9	283.6	303.8	240.3	246.8	169.5	167.5	130.1	133.3	127.1	144.1	136	129.2	145.2	150.1	141.8	127.1	139.4	187.5	500.3	336	318.9	191.7	261.5	277.4	210.4	225.1	142.1	149.8	205.4	510.5	366.2	413.2	244.2	283.4	305.2	242	248.4	174.1	172.1	130	133.2	127	144	135.9	129.2	146	151.5	143.4	128.9	141
+Georgia	268.9	1208.1	342.7	212.4	140.5	521.7	149.8	230.7	1030.8	424	248.2	145.5	211.4	133.4	129.3	123.8	130.5	125.8	118.8	115.2	120.6	108.5	236.4	768	300.3	185.2	122.9	509.8	117.2	238.9	906.4	177.8	355.1	269.3	1229.1	349.2	264.3	145.8	509.9	152.3	373.2	1049.2	424.4	243.7	147	212.3	136.8	134.6	129.4	133.3	127.7	122.5	122.1	134.5	109.1
+Virginia	763.1	962.1	292.8	1108.2	798.2	337.7	478	1133.7	279.2	317.6	249	249.6	245.1	239.9	342.3	262.7	250.6	285.4	307.8	218	219.7	208.5	735.7	911.2	280.6	1103.6	793.3	308.6	439.2	1099.9	232.1	302.8	231.8	445.7	418.3	221.1	593.9	434.4	308.6	309	507.4	192.9	237.7	203.5	177	166.4	159.3	187.5	164.9	165.3	182.1	187.8	142.2	164.8	148
+Texas	211.1	1614.3	583.1	204.6	1496.4	419.4	254.8	170.4	486.8	216.8	279.8	150	153.4	150.3	153.7	174.7	132.7	141.4	130.2	135.1	132.7	143	203.7	1724.6	604.3	202.6	683.7	426.3	248.4	165.9	457.5	208.7	270.2	223.5	1270.6	496.2	212	1175.3	432.7	290.7	167.2	477.6	210.8	271.7	128.7	129.4	124.7	127.5	147.4	163.7	121.8	113.7	133.8	129.3	139.1
+Arizona	68.7	83.6	103.8	136.9	101.9	70.6	83.3	111.6	89.5	86.9	89.6	61.3	69.8	66.9	69.1	69.3	62	64	57.6	50.8	67.9	66	69.2	75.8	88.7	103.7	91	65	71.6	94.3	82.9	85.9	87.4	69.9	87.5	106.8	139.7	106.2	71.9	85.8	114.6	90.7	86.3	90.9	62.6	72	69.3	72.3	71.7	63.6	67.2	61.1	51.4	67.5	66
+Washington	381.6	643.5	153.8	403.6	554.5	268.6	310.9	265.3	311.3	258	620.9	143.8	157.3	129.8	153.5	151.1	126.9	105.8	115.5	135.8	121.3	120	328.3	587.2	113.4	345.6	468.6	237.8	292.2	244.2	301.3	236.7	417.2	372.5	623.5	151.7	395.3	527.3	261.6	300	270.4	269.5	226	646.3	144.3	158.6	130.6	154.9	150.4	127	105.6	114	129.9	109.3	110.9
+U.S. Total	269.2	662.6	366.6	333	475.8	456.1	295.5	349.2	505.9	268.4	209	125.3	131.6	123.9	131.1	125.7	116	122.2	121.4	117	119.8	117	246.8	646.1	357.7	324.7	404.5	460.5	289.1	338.5	489.6	257	198.2	262.6	611.3	342	335.5	440	491.9	284.6	346.4	473.1	249.2	205	120.8	126	118.4	125.7	121.5	119	118.6	117.2	114.4	116.9	113.1
+SAIDI = System Average Interruption Duration Index. It is the minutes of non-momentary electric interruptions, per year, the average customer experienced.
+IEEE refers to the IEEE 1366-2003 or the IEEE 1366-2012 standard. Any method combines data from utilities that use IEEE standard with data from utilities that do not.
+For utilities using the IEEE method, a Major Event Day is any day that exceeds a daily SAIDI threshold called Tmed.  Tmed is a duration statistic calculated from 
+daily SAIDI values from the past five years. For utilities not using IEEE methods, Major Events are self-determined by the reporting utility.
+Loss of Supply Removed excludes outages due to loss of supply from the high-voltage/bulk power system.
+For a five minute video explanation of these metrics, go to https://youtu.be/oVH9L0fCMTU.
+Source: U.S. Energy Information Administration, Form EIA-861, Annual Electric Power Industry Report.

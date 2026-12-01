@@ -1,0 +1,51 @@
+https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm
+Read 2026-12-01
+[Rows as returned by the fetch tool: label | columns in the order stated. USD millions unless stated. Parentheses = negative.]
+Delta Air Lines Form 8-K (Item 2.02) Exhibit 99.1, "Delta Air Lines Announces September Quarter 2026 Financial Results". Accession 0000027904-26-000035, filed 2026-10-09.
+
+GAAP (columns: 3Q26 | 3Q25)
+Operating revenue | 20,186 | 16,673
+Operating income | 1,454 | 1,684
+Operating margin | 7.2% | 10.1%
+Pre-tax income | 1,074 | 1,777
+Diluted EPS ($) | 1.15 | 2.17
+Operating cash flow | 1,713 | 1,847
+Capital expenditures | 1,413 | 1,160
+Liquidity | 6,900 (incl. 3,100 undrawn revolver)
+
+NON-GAAP (adjusted) (columns: 3Q26 | 3Q25)
+Operating revenue | 17,585 | 15,197
+Operating income | 1,662 | 1,688
+Operating margin | 9.4% | 11.1%
+Pre-tax income | 1,497 | 1,477
+Diluted EPS ($) | 1.72 | 1.70
+Free cash flow | 463 | 833
+Gross capital expenditures | 1,408 | 1,113
+Adjusted net debt | 13,350 | 15,586
+
+RECONCILIATIONS (columns: 3Q26 | 3Q25)
+Operating revenue | 20,186 | 16,673
+Third-party refinery sales | (2,601) | (1,476)
+Operating revenue, adjusted | 17,585 | 15,197
+Operating income | 1,454 | 1,684
+MTM adjustments and settlements on hedges | 208 | 5
+Operating income, adjusted | 1,662 | 1,688
+GAAP pre-tax income | 1,074 | 1,777
+MTM adjustments on investments | 218 | (311)
+MTM adjustments and settlements on hedges | 208 | 5
+Gain/loss on extinguishment of debt | (2) | 6
+Non-GAAP pre-tax income | 1,497 | 1,477
+
+STATISTICAL SUMMARY (columns: 3Q26 | 3Q25)
+Revenue passenger miles (millions) | 68,133 | 67,621
+Available seat miles (millions) | 79,288 | 79,054
+Passenger load factor | 86% | 86%
+Passenger mile yield (cents) | 22.80 | 19.97
+PRASM (cents) | 19.59 | 17.08
+TRASM (cents) | 25.46 | 21.09
+TRASM, adjusted (cents) | 22.18 | 19.22
+CASM (cents) | 23.63 | 18.96
+CASM-Ex (cents) | 14.03 | 13.08
+Fuel gallons consumed (millions) | 1,146 | 1,138
+Average fuel price per gallon ($) | 3.80 | 2.26
+Average fuel price per gallon, adjusted ($) | 3.61 | 2.25

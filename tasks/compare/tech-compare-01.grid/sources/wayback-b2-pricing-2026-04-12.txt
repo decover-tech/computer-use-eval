@@ -1,0 +1,40 @@
+https://web.archive.org/web/20260412180048/https://www.backblaze.com/cloud-storage/pricing
+2026-12-01
+[Internet Archive capture; relevant lines only]
+Starts at
+ $6
+ / TB / mo
+Get Quote
+Start Free
+Pay as you go monthly or for capacity annually
+Discounts available with volume & term commitments
+Free egress up to 3x storage
+Backblaze B2 Overdrive
+Designed to accelerate performance-critical workloads in AI/ML, HPC, research & life sciences, and more.
+Starts at
+ $15
+ / TB / mo
+Get Quote
+Built on the Backblaze B2 foundation, plus:
+Terabit speed at exabyte scale
+(TB/month)
+$6
+$26
+$20
+$23
+
+Free API calls
+ 
+API calls are free for B2 Reserve customers. For pay-as-you-go customers, Class A calls are free, and Class B and C calls are free for the first 2,500/day/class, after which they are charged at $0.0004/1,000 calls/day and $0.004/1,000 calls/day, respectively. Click the link for details.
+
+
+Support
+How is pay-as-you-go storage billed?
+ Service is billed monthly, based on the amount of data stored per byte-hour over the last month at a rate of $6/TB/30-day.
+How can I get unlimited free egress?
+Backblaze B2 offers unlimited free egress when downloading to or through partner content delivery networks (CDNs) and compute services, including Fastly, Cloudflare, bunny.net, CacheFly, CoreWeave, Equinix Metal, Vultr, and phoenixNAP. Additionally, B2 Overdrive includes unlimited free egress to any destinations, supporting throughput-intensive workloads.
+How does Backblaze's 3x free egress work?
+All B2 Cloud Storage users get free egress up to 3x their average monthly storage. Your monthly average is calculated based on byte hours over the billing cycle. Egress beyond 3x is just $0.01/GB—no surprise fees, no penalties. B2 Overdrive also provides unlimited free egress to any destination in the world.
+How accurate are your rate comparisons?
+The comparison charts are accurate based on published rates and select assumptions at the time of the publication. Of course, every business’ scenario is a little different so it is wise of you to apply further diligence based on your data set, workflow, and needs.
+Which is better for me—pay-as-you-go or an annual capacity bundle?

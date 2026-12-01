@@ -1,0 +1,40 @@
+https://clinicaltrials.gov/api/v2/studies/NCT05564117
+2026-12-01
+NOTE: Rendered from the ClinicalTrials.gov v2 API JSON (fields copied unchanged; primary outcomes, >=10% responder outcome, participant flow and selected adverse events only).
+NCT ID: NCT05564117 | Acronym: OASIS 4
+Brief title: Research Study Looking at How Well Semaglutide Tablets Taken Once Daily Work in People Who Have a Body Weight Above the Healthy Range
+Official title: Efficacy and Safety of Oral Semaglutide 25 mg Once Daily in Adults With Overweight or Obesity
+Enrollment: 307 (ACTUAL)
+Phase: ['PHASE3'] | Masking: QUADRUPLE
+Results first posted: 2026-02-25 | Last update posted: 2026-02-25
+Arms: Oral semaglutide 25 mg; Oral semaglutide placebo
+Eligibility (start): Inclusion Criteria: * Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study, including activities to determine suitability for the study * Male or female, age greater than or equal to 18 years at the time of signing informed consent * Body mass index (BMI) of * Greater than or equal to 27.0 kg/m\^2 with the presence of at least one of the following weight-related complications (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular (CV) disease OR * Greater than or equal to 30.0 kg/m\^2 * History of at least one self-reported unsuccessful dietary effort to lose body weight Exclusion Criteria: * A self-reported change in body weight greater than 5 kg (11 pound \[lbs\]) within 90 days before screening irrespective of medical records * HbA1c greater than or 
+PARTICIPANT FLOW pre-assignment: Participants were randomised in 2:1 ratio to receive once daily oral semaglutide 25 milligram (mg) or placebo matched to semaglutide. The trial had a 64-week treatment period (12 weeks of dose escalation period and 52 weeks of maintenance period) followed by a 7-week follow-up period.
+FLOW [Overall Study] STARTED: Oral Semaglutide 25 mg = 205; Placebo = 102
+FLOW [Overall Study] Full Analysis Set: Oral Semaglutide 25 mg = 205; Placebo = 102
+FLOW [Overall Study] Safety Analysis Set: Oral Semaglutide 25 mg = 204; Placebo = 102
+FLOW [Overall Study] COMPLETED: Oral Semaglutide 25 mg = 196; Placebo = 94
+FLOW [Overall Study] NOT COMPLETED: Oral Semaglutide 25 mg = 9; Placebo = 8
+FLOW [Overall Study] not completed - Withdrawal by Subject: Oral Semaglutide 25 mg = 1; Placebo = 1
+FLOW [Overall Study] not completed - Lost to Follow-up: Oral Semaglutide 25 mg = 7; Placebo = 7
+FLOW [Overall Study] not completed - Physician Decision: Oral Semaglutide 25 mg = 1; Placebo = 0
+OUTCOME [PRIMARY] Percentage Change in Body Weight | time frame: Baseline (week 0), end of treatment (week 64) | MEAN (Standard Deviation) | unit: Percentage change in body weight
+ population: FAS included all randomised participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = participants with available data for this outcome measure.
+ value: Oral Semaglutide 25 mg = -14.4 (spread 10.5); Placebo = -2.5 (spread 7.9)
+ ANALYSIS Oral Semaglutide 25 mg vs Placebo: Treatment difference = -11.43 (95% CI -13.88 to -8.98); p <0.0001; 
+ ANALYSIS Oral Semaglutide 25 mg vs Placebo: Treatment difference = -13.87 (95% CI -16.53 to -11.21); p <0.0001; 
+OUTCOME [PRIMARY] Number of Participants Who Achieved Body Weight Reduction Greater Than or Equal to (≥) 5% (Yes/No) | time frame: At end of treatment (week 64) | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: FAS included all randomised participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = participants with available data for this outcome measure.
+ Yes: Oral Semaglutide 25 mg = 152; Placebo = 28
+ No: Oral Semaglutide 25 mg = 40; Placebo = 62
+ ANALYSIS Oral Semaglutide 25 mg vs Placebo: Treatment odds ratio = 7.34 (95% CI 4.22 to 12.76); p <0.0001; 
+ ANALYSIS Oral Semaglutide 25 mg vs Placebo: Treatment odds ratio = 25.23 (95% CI 13.24 to 48.07); p <0.0001; 
+OUTCOME [SECONDARY] Number of Participants Who Achieved Body Weight Reduction ≥ 10% (Yes/No) | time frame: At end of treatment (week 64) | COUNT_OF_PARTICIPANTS (None) | unit: Participants
+ population: FAS included all randomised participants. Participants were analysed according to the randomised treatment. Overall number of participants analyzed = participants with available data for this outcome measure.
+ Yes: Oral Semaglutide 25 mg = 121; Placebo = 13
+ No: Oral Semaglutide 25 mg = 71; Placebo = 77
+ADVERSE EVENTS time frame: From week 0 to week 71
+ADVERSE EVENT (other, non-serious) Constipation: Oral Semaglutide 25 mg = 41/204; Placebo = 10/102
+ADVERSE EVENT (other, non-serious) Diarrhoea: Oral Semaglutide 25 mg = 36/204; Placebo = 9/102
+ADVERSE EVENT (other, non-serious) Nausea: Oral Semaglutide 25 mg = 95/204; Placebo = 19/102
+ADVERSE EVENT (other, non-serious) Vomiting: Oral Semaglutide 25 mg = 63/204; Placebo = 6/102
