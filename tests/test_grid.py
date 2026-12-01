@@ -65,3 +65,20 @@ def test_perfect_report_scores_ten_and_a_damaged_one_is_caught():
     assert (g["counts"]["cells"]["wrong"], g["counts"]["cells"]["absent"]) == (5, 10)
     assert g["counts"]["traps"]["handled"] == 0 and g["counts"]["traps"]["fell_into"] == len(t["gold"]["traps"])
     assert g["overall_provisional"] < 8.5
+
+
+def test_ranking_requirement_is_short_and_sources_are_classified(tmp_path, monkeypatch):
+    t = grid.load_grid(next(f for f in TASKS if "fin-peers" in str(f)))
+    r = next(p for p in t["points"] if p["id"].startswith("R:"))
+    assert len(r["must"].split()) < 45 and " first and " in r["must"] and r["detail"].startswith("Full order:")
+    monkeypatch.setattr(grid.rp, "snapshot", lambda url, d, timeout=0: {"url": url, "access": "ok" if "blog" in url else "blocked", "text": "A blog post about airlines."})
+
+    class J(Stub):
+        def complete(self, system, user):
+            return json.dumps({"kind": "secondary"}) if user.startswith("Classify this web page") else super().complete(system, user)
+
+    md = "Delta revenue was high. [10-Q](https://www.sec.gov/Archives/x.htm)\n\nUnited did well too. [post](https://blog.example/a)\n\nMore here. [gone](https://dead.example/b)\n"
+    g = grid.grade_grid(t, md, J(), passes=1, snap_dir=tmp_path)
+    assert g["counts"]["citations_by_kind"] == {"primary": 1, "official": 0, "secondary": 1, "other": 0, "unknown": 1}
+    q = next(c for c in g["criteria"] if c["name"] == "Source quality")
+    assert (q["passed"], q["total"]) == (1, 2)   # the unreadable page is left out, not counted as bad

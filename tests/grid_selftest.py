@@ -25,18 +25,18 @@ def report(change=(), drop=None):
     if change or drop:   # the damaged copy carries the grid only: the other sections restate true values in passing
         return "\n".join(out) + "\n"
     out += ["## Calculated", ""] + [f"- {d['statement']} Value: {d['value']} {d.get('unit', '')}" for d in g["derived"]]
-    out += ["", "## Rankings and conclusions", ""] + [f"- {r['statement']}" for r in g.get("rankings", []) + g.get("conclusions", [])]
+    out += ["", "## Rankings and conclusions", ""] + [f"- {r['statement']}" + (" Order: " + ", ".join(names[k] for k in r["order"]) + "." if r.get("order") else "") for r in g.get("rankings", [])] + [f"- {r['statement']}" for r in g.get("conclusions", [])]
     out += ["", "## Cautions", ""] + [f"- {x['right']}" for x in g["traps"]] + ["", "## Changes and context", ""] + [f"- {x['statement']}" for x in g.get("changes", []) + g.get("context_points", [])]
     return "\n".join(out) + "\n"
 
 num = [c for c in g["cells"] if isinstance(c.get("value"), (int, float)) and c["value"] and c.get("verified", True)]
-change = {(c["entity"], c["attribute"]) for c in num[3::9][:6]}
 drop = g["attributes"][-1]["key"]
+change = {(c["entity"], c["attribute"]) for c in [c for c in num if c["attribute"] != drop][3::9][:6]}
 dropped = sum(1 for c in g["cells"] if c["attribute"] == drop and c.get("value") is not None and c.get("verified", True) and (c["entity"], c["attribute"]) not in change)
 ok = True
 for name, md, want in (("reference", report(), (0, 0)), ("damaged", report(change, drop), (len(change), dropped))):
     r = grid.grade_grid(t, md, judge, passes=1); c = r["counts"]
-    good = (c["cells"]["wrong"], c["cells"]["absent"]) == want and (name != "damaged" or c["derived"]["absent"] == len(g["derived"])) and (name != "reference" or (c["derived"]["wrong"] + c["derived"]["absent"] == 0 and c["traps"]["fell_into"] == 0))
+    good = (c["cells"]["wrong"], c["cells"]["absent"]) == want and (name != "damaged" or c["derived"]["correct"] == 0) and (name != "reference" or (c["derived"]["wrong"] + c["derived"]["absent"] == 0 and c["traps"]["fell_into"] == 0))
     ok &= good
     if name == "reference":
         print("   criteria below full marks:", [(x["name"], x["passed"], x["total"]) for x in r["criteria"] if x["score"] is not None and x["score"] < 0.999],

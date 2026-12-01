@@ -16,16 +16,54 @@ from .collect import collect
 from .grade import _need, ask, cost_since
 from .points import LABELS, POINT_INSTRUCTIONS
 
-GRID_VERSION = "1"
+GRID_VERSION = "2"
 BATCH = 14
 W = {"critical": 3.0, "important": 1.0, "minor": 0.5}
-CRITERIA = (("Figures correct, of the whole grid", 30), ("Accuracy of the figures it gives", 20), ("Calculated figures", 20),
-            ("Rankings and conclusions", 15), ("Traps handled", 10), ("What changed, and context", 5))
+CRITERIA = (("Figures correct, of the whole grid", 25), ("Accuracy of the figures it gives", 20), ("Calculated figures", 20),
+            ("Rankings and conclusions", 15), ("Traps handled", 10), ("What changed, and context", 5), ("Source quality", 5))
+
+SOURCE_INSTRUCTIONS = """Classify this web page, cited by a research report, from its content and not from the site name.
+- "primary": the original record itself: a regulatory filing or its data, a trial registry record, an official product label, a statistical agency's table or data file, a court or legislative text, or a vendor's own pricing page, documentation, service agreement or release notes.
+- "official": other material published by the body responsible (a press release, an investor presentation, an agency summary or explainer).
+- "secondary": news, analysis, a comparison or review site, a blog, an encyclopedia, a data aggregator.
+- "other": no real content, an error page, or unrelated.
+Return {"kind": "primary" | "official" | "secondary" | "other"}."""
+KINDS = ("primary", "official", "secondary", "other")
+# Well-known publishers of news, reference and commentary. Used only when the page itself cannot be read.
+SECONDARY_HOSTS = ("wikipedia.org", "reuters.com", "bloomberg.com", "cnbc.com", "wsj.com", "ft.com", "nytimes.com", "forbes.com", "yahoo.com", "marketwatch.com",
+                   "seekingalpha.com", "investopedia.com", "fool.com", "barrons.com", "businessinsider.com", "techcrunch.com", "theverge.com", "medium.com",
+                   "reddit.com", "substack.com", "statista.com", "macrotrends.net", "stockanalysis.com", "healthline.com", "webmd.com", "goodrx.com",
+                   "drugs.com", "medscape.com", "statnews.com", "fiercepharma.com", "utilitydive.com", "canarymedia.com", "g2.com", "stackoverflow.com")
+host = lambda u: re.sub(r"^https?://(www\.)?([^/:]+).*", r"\2", u).lower()
+
+
+def source_pass(judge, gold: dict, cites: list[dict], snap_dir: Path, workers: int = 6, limit: int = 80) -> dict:
+    """Kind of each distinct cited page. A page on a site the gold itself was built from is primary without reading it,
+    which also covers primary sites that refuse automated readers."""
+    known = {host(x["source_url"]) for k in ("cells", "changes", "traps", "context_points") for x in gold.get(k, []) if x.get("source_url")}
+    urls = list(dict.fromkeys(c["url"] for c in cites))[:limit]
+
+    def one(url):
+        if host(url) in known:
+            return url, "primary", "gold_site"
+        snap = rp.snapshot(url, snap_dir)
+        if snap["access"] != "ok" or not snap["text"].strip():
+            known_secondary = any(host(url) == h or host(url).endswith("." + h) for h in SECONDARY_HOSTS)
+            return url, ("secondary" if known_secondary else "unknown"), ("known_publisher" if known_secondary else snap["access"])
+        obj = ask(judge, SOURCE_INSTRUCTIONS, {"url": url}, "page", snap["text"][:16_000], lambda o: [] if o.get("kind") in KINDS else ["need `kind`"])
+        return url, obj["kind"], "read"
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        res = list(pool.map(one, urls))
+    kind = {u: k for u, k, _ in res}
+    per_cite = [kind.get(c["url"], "unknown") for c in cites]
+    return {"pages": [{"url": u, "kind": k, "basis": b} for u, k, b in res], "citations_by_kind": {k: per_cite.count(k) for k in (*KINDS, "unknown")}}
 
 VALUE_INSTRUCTIONS = """For each requested figure, find the value the report gives for exactly that entity, measure and period.
 - Return it as a number converted to the requested `unit` (for example 20.2 billion USD is 20200 when the unit is USD millions; 7.2 cents/kWh stays 7.2; a fraction 0.072 is 7.2 when the unit is percent). For a text item (an identifier, a date as YYYY-MM-DD) return the text.
 - The measure must match the `definition`. A figure on a different basis (another period, adjusted instead of reported, another unit of population) still goes in `value`, and you say so in `basis`; do not silently treat it as the requested one.
 - If the report gives no value for it, return "found": false. Do not calculate a value the report does not state.
+- Report the value the report gives even if it looks implausible or wrong; judging it is not your job.
 Give `quote`: the passage copied from the report that contains the value ("" when not found).
 Return {"figures": [{"id": "...", "found": true|false, "value": number or text or null, "basis": "as requested" or a few words on how it differs, "quote": "..."}]} with one entry per figure."""
 
@@ -43,7 +81,15 @@ def load_grid(path: Path) -> dict:
     for d in g["derived"]:
         figs.append({"id": f"D:{d['key']}", "kind": "derived", "entity": "", "measure": d["statement"], "definition": d.get("formula", ""), "unit": d.get("unit", ""),
                      "period": "", "gold": d, "weight": W.get(d.get("importance"), 1.0), "verified": True})
-    pts = ([{"id": f"R:{r['key']}", "group": "rank", "must": r["statement"], "importance": r.get("importance", "important")} for r in g.get("rankings", [])]
+    def rank_must(r):
+        order = r.get("order") or []
+        if len(order) < 2 or not all(k in names for k in order):
+            return {"must": r["statement"]}
+        short = lambda k: re.split(r"[,(]| - ", names[k])[0].strip()
+        what = re.split(r"[:.(]", r["statement"])[0].strip()
+        return {"must": f"{what}: places {short(order[0])} first and {short(order[-1])} last (or says the same in other words, such as highest and lowest).",
+                "detail": "Full order: " + ", ".join(short(k) for k in order) + ". " + r["statement"]}
+    pts = ([{"id": f"R:{r['key']}", "group": "rank", **rank_must(r), "importance": r.get("importance", "important")} for r in g.get("rankings", [])]
            + [{"id": f"K:{c['key']}", "group": "rank", "must": c["statement"], "importance": c.get("importance", "important")} for c in g.get("conclusions", [])]
            + [{"id": f"T:{t['key']}", "group": "trap", "must": f"Gets this right or warns about it: {t['right']}", "detail": t["description"], "wrong_versions": [t["wrong"]], "importance": "important"} for t in g.get("traps", [])]
            + [{"id": f"H:{c['key']}", "group": "context", "must": c["statement"], "importance": c.get("importance", "important")} for c in g.get("changes", [])]
@@ -94,8 +140,15 @@ def extract(judge, figs: list[dict], md: str, workers: int = 8) -> dict:
                 out[r["id"]] = {"found": ok, "value": r.get("value") if ok else None, "basis": r.get("basis", "") if ok else "", "quote": r.get("quote", "") if ok else ""}
         return out
 
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        return {k: v for res in pool.map(one, [figs[i:i + BATCH] for i in range(0, len(figs), BATCH)]) for k, v in res.items()}
+    def sweep(fs):
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            return {k: v for res in pool.map(one, [fs[i:i + BATCH] for i in range(0, len(fs), BATCH)]) for k, v in res.items()}
+
+    got = sweep(figs)
+    # a second look at whatever was not found: a missed figure is the judge's commonest slip, and a real gap stays a gap
+    again = [f for f in figs if not got.get(f["id"], {}).get("found")]
+    got.update({k: v for k, v in sweep(again).items() if v["found"]} if again else {})
+    return got
 
 
 def label_points(judge, pts: list[dict], md: str, passes: int, workers: int = 8) -> dict:
@@ -117,7 +170,7 @@ def label_points(judge, pts: list[dict], md: str, passes: int, workers: int = 8)
     return out
 
 
-def grade_grid(task: dict, md: str, judge, passes: int = 3) -> dict:
+def grade_grid(task: dict, md: str, judge, passes: int = 3, snap_dir: Path | None = None) -> dict:
     start = len(getattr(judge, "usage", []))
     figs = [f for f in task["figures"] if f["verified"]]
     got = extract(judge, figs, md)
@@ -133,7 +186,13 @@ def grade_grid(task: dict, md: str, judge, passes: int = 3) -> dict:
     grp = lambda g: [p for p in task["points"] if p["group"] == g]
     pw = lambda ps, lab=None: sum(W.get(p["importance"], 1.0) for p in ps if lab is None or pl[p["id"]]["label"] == lab)
     traps = grp("trap")
+    cites = rp.citations(md)
+    src = source_pass(judge, task["gold"], cites, snap_dir) if snap_dir and cites else {"pages": [], "citations_by_kind": {}}
+    by = src["citations_by_kind"]
+    read = sum(v for k, v in by.items() if k != "unknown")
     measures = {
+        # share of citations that go to the original record or its publisher; unreadable pages are left out. No citations at all scores zero.
+        "Source quality": (by.get("primary", 0) + by.get("official", 0), read) if cites else (0, 1 if snap_dir else 0),
         "Figures correct, of the whole grid": (n(cells, "correct"), len(cells)),
         "Accuracy of the figures it gives": (n(cells, "correct") + n(derived, "correct"), len(figs) - n(figs, "absent")),
         "Calculated figures": (round(wsum(derived, "correct"), 1), round(wsum(derived), 1)),
@@ -144,15 +203,15 @@ def grade_grid(task: dict, md: str, judge, passes: int = 3) -> dict:
     }
     crit = [{"name": k, "weight": w, "passed": measures[k][0], "total": measures[k][1], "score": (measures[k][0] / measures[k][1]) if measures[k][1] else None} for k, w in CRITERIA]
     scored = [c for c in crit if c["score"] is not None]
-    cites = rp.citations(md)
     return {"grid_version": GRID_VERSION, "task": task["gold"]["id"], "judge": judge.version(), "passes": passes, "gold_sha256": sha256_bytes(json.dumps(task["gold"], sort_keys=True).encode()),
             "report_sha256": sha256_bytes(md.encode()), "words": rp.words(md), "criteria": crit,
             "overall_provisional": round(10 * sum(c["weight"] * c["score"] for c in scored) / sum(c["weight"] for c in scored), 2) if scored else None,
             "counts": {"cells": {l: n(cells, l) for l in ("correct", "wrong", "absent")}, "derived": {l: n(derived, l) for l in ("correct", "wrong", "absent")},
                        "accepted_alternative_used": sum(rows[f["id"]]["match"] == "accepted" for f in figs),
                        "traps": {"handled": measures["Traps handled"][0], "fell_into": sum(pl[p["id"]]["label"] == "wrong" for p in traps), "not_met": sum(pl[p["id"]]["label"] == "absent" for p in traps)},
-                       "citations": len(cites), "cited_hosts": len({re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", c["url"]) for c in cites})},
-            "figures": rows, "points": pl, "cost": cost_since(judge, start)}
+                       "citations": len(cites), "cited_hosts": len({host(c["url"]) for c in cites}), "citations_by_kind": by,
+                       "figures_with_a_link_in_the_same_passage": sum(bool(r["found"]) and any(rp.norm(c["claim"])[:60] in rp.norm(r["quote"]) or rp.norm(r["quote"])[:60] in rp.norm(c["claim"]) for c in cites if c["claim"]) for r in rows.values())},
+            "figures": rows, "points": pl, "sources": src["pages"], "cost": cost_since(judge, start)}
 
 
 def grade_grid_folder(task: dict, task_dir: Path, judge, force: bool = False, passes: int = 3) -> list[Path]:
@@ -161,7 +220,7 @@ def grade_grid_folder(task: dict, task_dir: Path, judge, force: bool = False, pa
         collect(run_dir)
         rep, out = run_dir / "report.md", run_dir / "grade.json"
         if rep.exists() and (force or not out.exists()):
-            g = grade_grid(task, rep.read_text(), judge, passes)
+            g = grade_grid(task, rep.read_text(), judge, passes, task_dir / "_snapshots")
             out.write_text(json.dumps({"product": run_dir.parent.name, "run": run_dir.name, **g}, indent=2, ensure_ascii=False))
             done.append(out)
     return done
@@ -186,7 +245,9 @@ def grid_scorecard(task: dict, task_dir: Path) -> str:
                      ("Calculated figures correct / wrong / not given", lambda c: "{correct} / {wrong} / {absent}".format(**c["derived"])),
                      ("Figures matched on an accepted alternative basis", lambda c: c["accepted_alternative_used"]),
                      ("Traps handled / fallen into / never met", lambda c: "{handled} / {fell_into} / {not_met}".format(**c["traps"])),
-                     ("Citations (distinct sites)", lambda c: f"{c['citations']} ({c['cited_hosts']})")):
+                     ("Citations (distinct sites)", lambda c: f"{c['citations']} ({c['cited_hosts']})"),
+                     ("Citations to primary / official / secondary / other / unreadable pages", lambda c: " / ".join(str(c.get("citations_by_kind", {}).get(k, 0)) for k in (*KINDS, "unknown"))),
+                     ("Figures given with a link in the same passage", lambda c: c.get("figures_with_a_link_in_the_same_passage", 0))):
         L.append(f"| {label} | " + " | ".join(str(f(gs[p]["counts"])) for p in ps) + " |")
     L.append("| Words | " + " | ".join(str(gs[p]["words"]) for p in ps) + " |")
     L.append("| Grading cost (USD) | " + " | ".join(f"{gs[p]['cost']['usd']:.2f}" if gs[p]["cost"]["usd"] is not None else "n/a" for p in ps) + " |")
