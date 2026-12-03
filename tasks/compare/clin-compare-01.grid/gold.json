@@ -53,19 +53,22 @@
    "key": "active_change_label",
    "name": "Mean % body-weight change, active arm (US label, ITT)",
    "definition": "Mean percent change in body weight from baseline to the primary time point in the active arm at the dose named in the entity, as printed in section 14 of the current US prescribing information (intention-to-treat / treatment-policy or treatment-regimen analysis with imputation). Negative = loss.",
-   "unit": "% of baseline body weight"
+   "unit": "% of baseline body weight",
+   "sign_free": true
   },
   {
    "key": "diff_label",
    "name": "Placebo-adjusted difference in % weight change (US label, ITT) with 95% CI",
    "definition": "Model-estimated difference from placebo in mean percent body-weight change at the primary time point, as printed in the current US label; 95% CI in `components`. The placebo-arm change is in `components.placebo_change`.",
-   "unit": "percentage points"
+   "unit": "percentage points",
+   "sign_free": true
   },
   {
    "key": "active_change_registry",
    "name": "Mean % body-weight change, active arm (ClinicalTrials.gov posted result)",
-   "definition": "The value posted on ClinicalTrials.gov for the first primary outcome (percent change in body weight) in the same active arm. The analysis population/estimand is whatever the sponsor posted and differs by trial (see note of each cell).",
-   "unit": "% of baseline body weight"
+   "definition": "The value posted on ClinicalTrials.gov for the first primary outcome (percent change in body weight) in the same active arm. The analysis population/estimand is whatever the sponsor posted and differs by trial (see note of each cell). Only a figure the report attributes to the ClinicalTrials.gov registry posting counts here; a figure it takes from the label or a journal article is a different measure and is not this one (found: false).",
+   "unit": "% of baseline body weight",
+   "sign_free": true
   },
   {
    "key": "ge5_active_label",
@@ -1763,7 +1766,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "estimand_gap_wegovy_inj_7_2",
@@ -1777,7 +1781,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "estimand_gap_wegovy_tab_25",
@@ -1791,7 +1796,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "estimand_gap_zepbound_15",
@@ -1805,7 +1811,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "critical"
+   "importance": "critical",
+   "sign_free": true
   },
   {
    "key": "estimand_gap_foundayo_17_2",
@@ -1819,7 +1826,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "critical"
+   "importance": "critical",
+   "sign_free": true
   },
   {
    "key": "estimand_gap_saxenda_3",
@@ -1833,7 +1841,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "naive_tirz_vs_sema24",
@@ -1847,7 +1856,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "naive_sema72_vs_sema24",
@@ -1861,7 +1871,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "zep_vs_sema72_placebo_adjusted",
@@ -1875,7 +1886,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "oral_gap_placebo_adjusted",
@@ -1889,7 +1901,8 @@
    "unit": "percentage points",
    "tolerance": 0.15,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "sign_free": true
   },
   {
    "key": "placebo_ge5_spread",
@@ -1920,7 +1933,13 @@
    "unit": "percentage points",
    "tolerance": 0.5,
    "tolerance_type": "absolute",
-   "importance": "important"
+   "importance": "important",
+   "accepted": [
+    {
+     "value": 7.6,
+     "note": "ATTAIN-1 alone (10.3% minus 2.7%), the registration trial itself; the primary value 7 is the label's pooled figure (10% minus 3%)."
+    }
+   ]
   },
   {
    "key": "disc_excess_wegovy_tab",

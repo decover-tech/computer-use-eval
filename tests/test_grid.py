@@ -46,15 +46,30 @@ class Stub:
                 out.append({"id": f["id"], "found": bool(m), "value": json.loads(m.group(1)) if m else None, "basis": "as requested", "quote": m.group(0) if m else ""})
             return json.dumps({"figures": out})
         line = body.splitlines()[0]
+        if "rankings" in payload:   # the order is read off a line `id = [keys]`, like any other figure
+            out = []
+            for r in payload["rankings"]:
+                m = re.search(rf"^{re.escape(r['id'])} = (.+)$", body, re.M)
+                out.append({"id": r["id"], "found": bool(m), "order": json.loads(m.group(1)) if m else [], "quote": m.group(0) if m else ""})
+            return json.dumps({"rankings": out})
         return json.dumps({"points": [{"id": p["id"], "label": "wrong" if p["id"].startswith("T:") and "TRAPPED" in body else "stated", "quote": line} for p in payload["points"]]})
 
 
 def test_perfect_report_scores_ten_and_a_damaged_one_is_caught():
     t = grid.load_grid(TASKS[0])
     figs = [f for f in t["figures"] if f["verified"]]
-    perfect = "A report with every figure.\n" + "\n".join(f"{f['id']} = {json.dumps(f['gold']['value'])}" for f in figs) + "\n"
+    ranks = [p for p in t["points"] if p.get("order")]
+    perfect = ("A report with every figure.\n" + "\n".join(f"{f['id']} = {json.dumps(f['gold']['value'])}" for f in figs) + "\n"
+               + "\n".join(f"{p['id']} = {json.dumps(p['order'])}" for p in ranks) + "\n")
     g = grid.grade_grid(t, perfect, Stub(), passes=1)
     assert g["overall_provisional"] == 10.0 and g["counts"]["cells"]["wrong"] == 0
+    # a ranking with the ends swapped is wrong, one that places only the top three is not yet a ranking, and a missing one is absent
+    a, b, c = ranks[:3]
+    swapped = perfect.replace(f"{a['id']} = {json.dumps(a['order'])}", f"{a['id']} = {json.dumps(a['order'][::-1])}")
+    swapped = swapped.replace(f"{b['id']} = {json.dumps(b['order'])}", f"{b['id']} = {json.dumps(b['order'][:3])}").replace(f"{c['id']} = {json.dumps(c['order'])}\n", "")
+    pl = grid.grade_grid(t, swapped, Stub(), passes=1)["points"]
+    assert (pl[a["id"]]["label"], pl[b["id"]]["label"], pl[c["id"]]["label"]) == ("wrong", "absent", "absent")
+    assert all(pl[p["id"]]["label"] == "stated" for p in ranks[3:])
     cells = [f for f in figs if f["kind"] == "cell" and isinstance(f["gold"]["value"], (int, float))]
     lines = perfect.splitlines()
     for f in cells[:5]:    # five wrong numbers

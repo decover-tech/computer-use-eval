@@ -242,3 +242,26 @@ def test_collector_picks_the_memo_and_links_numbered_citations(tmp_path):
     assert (rec["numbered_citations_linked"], rec["numbered_citations_without_a_source"]) == (60, 1)
     cites = rp.citations(md)
     assert cites[0]["claim"].startswith("The injury suit") and cites[1]["claim"] == cites[0]["claim"]
+
+
+def test_saved_chat_page_becomes_the_report_with_links_and_tables(tmp_path):
+    from harness.compare.collect import collect
+    words = " ".join(["figure"] * 160)
+    (tmp_path / "chat.html").write_text(f"""<html><body><nav>Chats</nav>
+      <div data-message-author-role="user">my question</div>
+      <div data-message-author-role="assistant">an earlier short reply</div>
+      <div data-message-author-role="assistant"><h2>Answer</h2><p>Delta earned 756 <a href="https://www.sec.gov/x.htm?utm_source=chatgpt.com">10-Q</a>. {words}</p>
+        <table><tr><th>Carrier</th><th>Revenue</th></tr><tr><td>Delta</td><td>20,186</td></tr></table></div>
+      <script>var a = 1</script></body></html>""")
+    assert collect(tmp_path) == "chat.html"
+    md = (tmp_path / "report.md").read_text()
+    assert "[10-Q](https://www.sec.gov/x.htm)" in md and "| Delta | 20,186 |" in md and "## Answer" in md
+    assert "my question" not in md and "earlier short reply" not in md and "var a" not in md and "Chats" not in md
+
+
+def test_decover_engine_markers_become_links_and_only_the_source_list_is_cut():
+    from harness.compare.collect import resolve_numbered
+    md = "## A\n\nRates held [E4.2][E7].\n\n## Sources\n\n- [E4] Fed — https://fed.gov/a\n- [E7] BLS — https://bls.gov/b\n\n## What could not be verified\n\n- Nothing [12].\n"
+    out, done, left = resolve_numbered(md, md)
+    assert "[E4.2](https://fed.gov/a)[E7](https://bls.gov/b)" in out and (done, left) == (2, 1)
+    assert "## Sources" not in out and "## What could not be verified" in out

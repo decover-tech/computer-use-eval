@@ -14,10 +14,11 @@ from ..util import sha256_bytes
 from . import report as rp
 from .collect import collect
 from .grade import _need, ask, cost_since
-from .points import LABELS, POINT_INSTRUCTIONS
+from .points import LABELS
 
-GRID_VERSION = "2"
+GRID_VERSION = "5"
 BATCH = 14
+POINT_PASSES = 5   # judgement calls are voted at least this many times; a figure is read once and compared by code
 W = {"critical": 3.0, "important": 1.0, "minor": 0.5}
 CRITERIA = (("Figures correct, of the whole grid", 25), ("Accuracy of the figures it gives", 20), ("Calculated figures", 20),
             ("Rankings and conclusions", 15), ("Traps handled", 10), ("What changed, and context", 5), ("Source quality", 5))
@@ -62,10 +63,25 @@ def source_pass(judge, gold: dict, cites: list[dict], snap_dir: Path, workers: i
 VALUE_INSTRUCTIONS = """For each requested figure, find the value the report gives for exactly that entity, measure and period.
 - Return it as a number converted to the requested `unit` (for example 20.2 billion USD is 20200 when the unit is USD millions; 7.2 cents/kWh stays 7.2; a fraction 0.072 is 7.2 when the unit is percent). For a text item (an identifier, a date as YYYY-MM-DD) return the text.
 - The measure must match the `definition`. A figure on a different basis (another period, adjusted instead of reported, another unit of population) still goes in `value`, and you say so in `basis`; do not silently treat it as the requested one.
+- GB and GiB are one unit here, and so are TB and TiB: give the number as the report states it and never rescale between them (1 TB is 1,000 GB).
 - If the report gives no value for it, return "found": false. Do not calculate a value the report does not state.
 - Report the value the report gives even if it looks implausible or wrong; judging it is not your job.
 Give `quote`: the passage copied from the report that contains the value ("" when not found).
 Return {"figures": [{"id": "...", "found": true|false, "value": number or text or null, "basis": "as requested" or a few words on how it differs, "quote": "..."}]} with one entry per figure."""
+
+
+POINT_INSTRUCTIONS = """For each point decide how the report treats it.
+- "stated": the report says what `must` says: the same conclusion, comparison, change or warning, in its own words or shown plainly by its own table. Numbers inside `must` illustrate it; the report need not repeat them, and a number it does give only has to be close. `detail` is background and is not required.
+- "wrong": the report says the opposite, or says one of `wrong_versions`. Leaving the point out, or covering only part of it, is not wrong.
+- "absent": the report does not say it, or says only part of it.
+Give `quote`: the shortest passage copied from the report that shows it, for "stated" and "wrong" ("" for "absent").
+Return {"points": [{"id": "...", "label": "stated" | "wrong" | "absent", "quote": "..."}]} with one entry per point."""
+
+ORDER_INSTRUCTIONS = """For each ranking, give the order in which the report itself places the listed entities on that measure.
+Use an order the report states, or the order that follows from the report's own figures for that measure. Never use your own knowledge and never calculate a figure the report does not give.
+List only the entities the report places, by their key, from first to last in the direction the ranking describes. If the report places fewer than two of them, return "found": false and an empty order.
+Give `quote`: a passage copied from the report that contains one of the figures or the stated order ("" when not found).
+Return {"rankings": [{"id": "...", "found": true|false, "order": ["key", ...], "quote": "..."}]} with one entry per ranking."""
 
 
 def load_grid(path: Path) -> dict:
@@ -77,7 +93,7 @@ def load_grid(path: Path) -> dict:
             continue   # "not applicable" cells are context, not something a report can get right or wrong
         a = attrs[c["attribute"]]
         figs.append({"id": f"C:{c['entity']}:{c['attribute']}", "kind": "cell", "entity": names[c["entity"]], "measure": a["name"], "definition": a.get("definition", ""),
-                     "unit": c.get("unit") or a.get("unit", ""), "period": c.get("period", ""), "gold": c, "weight": 1.0, "verified": c.get("verified", True)})
+                     "unit": c.get("unit") or a.get("unit", ""), "period": c.get("period", ""), "gold": {**c, "sign_free": a.get("sign_free")}, "weight": 1.0, "verified": c.get("verified", True)})
     for d in g["derived"]:
         figs.append({"id": f"D:{d['key']}", "kind": "derived", "entity": "", "measure": d["statement"], "definition": d.get("formula", ""), "unit": d.get("unit", ""),
                      "period": "", "gold": d, "weight": W.get(d.get("importance"), 1.0), "verified": True})
@@ -85,10 +101,13 @@ def load_grid(path: Path) -> dict:
         order = r.get("order") or []
         if len(order) < 2 or not all(k in names for k in order):
             return {"must": r["statement"]}
+        # either end may also be the entity it is tied with, or the one an accepted alternative basis puts there
+        ends = lambda i: {o[i] for o in (order, r.get("order_with_first_accepted_alternative") or order)} | {k for t in r.get("ties") or [] if order[i] in t for k in t}
         short = lambda k: re.split(r"[,(]| - ", names[k])[0].strip()
         what = re.split(r"[:.(]", r["statement"])[0].strip()
         return {"must": f"{what}: places {short(order[0])} first and {short(order[-1])} last (or says the same in other words, such as highest and lowest).",
-                "detail": "Full order: " + ", ".join(short(k) for k in order) + ". " + r["statement"]}
+                "detail": "Full order: " + ", ".join(short(k) for k in order) + ". " + r["statement"],
+                "order": order, "first": sorted(ends(0)), "last": sorted(ends(-1)), "what": r["statement"], "entities": {k: names[k] for k in order}}
     pts = ([{"id": f"R:{r['key']}", "group": "rank", **rank_must(r), "importance": r.get("importance", "important")} for r in g.get("rankings", [])]
            + [{"id": f"K:{c['key']}", "group": "rank", "must": c["statement"], "importance": c.get("importance", "important")} for c in g.get("conclusions", [])]
            + [{"id": f"T:{t['key']}", "group": "trap", "must": f"Gets this right or warns about it: {t['right']}", "detail": t["description"], "wrong_versions": [t["wrong"]], "importance": "important"} for t in g.get("traps", [])]
@@ -106,13 +125,27 @@ def _num(v):
     return float(m.group(1).replace(",", "")) * (-1 if str(v).strip().startswith("(") else 1) if m else None
 
 
+def _date(v):
+    """A date however it is written (2026-03-19, 19 Mar 2026, March 19, 2026), or None."""
+    from datetime import datetime
+    t = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", str(v or "").replace(",", " ").strip())
+    for fmt in ("%Y-%m-%d", "%d %b %Y", "%d %B %Y", "%b %d %Y", "%B %d %Y", "%m/%d/%Y"):
+        try:
+            return datetime.strptime(" ".join(t.split()), fmt).date()
+        except ValueError:
+            pass
+    return None
+
+
 def matches(gold: dict, got) -> str | None:
     """"primary" if the value equals the gold figure, "accepted" if it equals a recorded alternative, else None."""
     cands = [("primary", gold["value"])] + [("accepted", a["value"] if isinstance(a, dict) else a) for a in gold.get("accepted") or []]
     for name, want in cands:
         w, g = _num(want), _num(got)
+        if gold.get("sign_free") and w is not None and g is not None:   # "lost 14.9%" and "changed by -14.9%" are one figure
+            w, g = abs(w), abs(g)
         if isinstance(want, str) and w is None:
-            if re.sub(r"\W", "", str(got)).lower() == re.sub(r"\W", "", want).lower():
+            if re.sub(r"\W", "", str(got)).lower() == re.sub(r"\W", "", want).lower() or (_date(want) and _date(want) == _date(got)):
                 return name
             continue
         if w is None or g is None:
@@ -153,6 +186,27 @@ def extract(judge, figs: list[dict], md: str, workers: int = 8) -> dict:
 
 def label_points(judge, pts: list[dict], md: str, passes: int, workers: int = 8) -> dict:
     report_n = rp.norm(md)
+    ranks, pts = [p for p in pts if p.get("order")], [p for p in pts if not p.get("order")]
+    plain_n = rp.norm(re.sub(r"\]\([^)]*\)|[|*\[\]]", " ", md))
+
+    def order_of(batch):
+        """A ranking is read off the report as an order, and code compares its two ends with the gold."""
+        ids = [p["id"] for p in batch]
+        obj = ask(judge, ORDER_INSTRUCTIONS, {"rankings": [{"id": p["id"], "ranking": p["what"], "entities": p["entities"]} for p in batch]}, "report", md,
+                  lambda o: _need(o, "rankings", "id", ids))
+        out = {}
+        for r in obj["rankings"]:
+            p = next((p for p in batch if p["id"] == r["id"]), None)
+            order = [k for k in r.get("order") or [] if p and k in p["entities"]]
+            # an order is read across a table, so its quote need only overlap the report: any five words in a row
+            q = rp.norm(re.sub(r"\]\([^)]*\)|[|*\[\]]", " ", r.get("quote") or "")).split()
+            if not p or not r.get("found") or len(order) < 2 or not any(" ".join(q[i:i + 5]) in plain_n for i in range(max(1, len(q) - 4)) if q):
+                out[r["id"]] = "absent"
+            elif order[0] not in p["first"] or (len(order) >= len(p["order"]) - 1 and order[-1] not in p["last"]):
+                out[r["id"]] = "wrong"
+            else:   # the first is right; the last counts once the report has placed all, or all but one, of the entities
+                out[r["id"]] = "stated" if len(order) >= len(p["order"]) - 1 else "absent"
+        return out
 
     def one(batch):
         ids = [p["id"] for p in batch]
@@ -162,11 +216,14 @@ def label_points(judge, pts: list[dict], md: str, passes: int, workers: int = 8)
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         runs = list(pool.map(one, [pts[i:i + BATCH] for _ in range(passes) for i in range(0, len(pts), BATCH)]))
+        runs += list(pool.map(order_of, [ranks[i:i + BATCH] for _ in range(passes) for i in range(0, len(ranks), BATCH)]))
     out = {}
-    for p in pts:
+    for p in pts + ranks:
         votes = [r[p["id"]] for r in runs if p["id"] in r]
         top = max(LABELS, key=votes.count)
-        out[p["id"]] = {"label": top if votes.count(top) * 2 > len(votes) else "absent", "votes": "/".join(str(votes.count(l)) for l in LABELS)}
+        # `share` is what the score uses: a point the passes split on earns its share instead of flipping between all and nothing
+        out[p["id"]] = {"label": top if votes.count(top) * 2 > len(votes) else "absent", "votes": "/".join(str(votes.count(l)) for l in LABELS),
+                        "share": votes.count("stated") / len(votes) if votes else 0.0}
     return out
 
 
@@ -179,12 +236,12 @@ def grade_grid(task: dict, md: str, judge, passes: int = 3, snap_dir: Path | Non
         r = got.get(f["id"], {"found": False, "value": None, "basis": "", "quote": ""})
         m = matches(f["gold"], r["value"]) if r["found"] else None
         rows[f["id"]] = {**r, "gold": f["gold"]["value"], "unit": f["unit"], "label": "absent" if not r["found"] else ("correct" if m else "wrong"), "match": m}
-    pl = label_points(judge, task["points"], md, passes)
+    pl = label_points(judge, task["points"], md, max(passes, POINT_PASSES))
     cells, derived = [f for f in figs if f["kind"] == "cell"], [f for f in figs if f["kind"] == "derived"]
     n = lambda fs, lab: sum(rows[f["id"]]["label"] == lab for f in fs)
     wsum = lambda fs, lab=None: sum(f["weight"] for f in fs if lab is None or rows[f["id"]]["label"] == lab)
     grp = lambda g: [p for p in task["points"] if p["group"] == g]
-    pw = lambda ps, lab=None: sum(W.get(p["importance"], 1.0) for p in ps if lab is None or pl[p["id"]]["label"] == lab)
+    pw = lambda ps, lab=None: sum(W.get(p["importance"], 1.0) * (1 if lab is None else pl[p["id"]]["share"]) for p in ps)
     traps = grp("trap")
     cites = rp.citations(md)
     src = source_pass(judge, task["gold"], cites, snap_dir) if snap_dir and cites else {"pages": [], "citations_by_kind": {}}
@@ -242,13 +299,14 @@ def grid_scorecard(task: dict, task_dir: Path) -> str:
     L.append("| **Overall (0 to 10)** | 100 | " + " | ".join(f"**{gs[p]['overall_provisional']}**" for p in ps) + " |")
     L += head("Counts")
     for label, f in (("Grid cells correct / wrong / not given", lambda c: "{correct} / {wrong} / {absent}".format(**c["cells"])),
+                     ("Of the wrong figures: a different measure or period given in its place", lambda c: sum(r["label"] == "wrong" and (r.get("basis") or "as requested").lower() != "as requested" for r in c["_figs"].values())),
                      ("Calculated figures correct / wrong / not given", lambda c: "{correct} / {wrong} / {absent}".format(**c["derived"])),
                      ("Figures matched on an accepted alternative basis", lambda c: c["accepted_alternative_used"]),
                      ("Traps handled / fallen into / never met", lambda c: "{handled} / {fell_into} / {not_met}".format(**c["traps"])),
                      ("Citations (distinct sites)", lambda c: f"{c['citations']} ({c['cited_hosts']})"),
                      ("Citations to primary / official / secondary / other / unreadable pages", lambda c: " / ".join(str(c.get("citations_by_kind", {}).get(k, 0)) for k in (*KINDS, "unknown"))),
                      ("Figures given with a link in the same passage", lambda c: c.get("figures_with_a_link_in_the_same_passage", 0))):
-        L.append(f"| {label} | " + " | ".join(str(f(gs[p]["counts"])) for p in ps) + " |")
+        L.append(f"| {label} | " + " | ".join(str(f({**gs[p]["counts"], "_figs": gs[p]["figures"]})) for p in ps) + " |")
     L.append("| Words | " + " | ".join(str(gs[p]["words"]) for p in ps) + " |")
     L.append("| Grading cost (USD) | " + " | ".join(f"{gs[p]['cost']['usd']:.2f}" if gs[p]["cost"]["usd"] is not None else "n/a" for p in ps) + " |")
     names = {e["key"]: e["name"] for e in gold["entities"]}

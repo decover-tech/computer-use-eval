@@ -90,14 +90,16 @@ Use "partial" only when the claim states a number, date, deadline or condition t
 
 
 def _complete(judge, user: str, waits=(5, 15, 45, 90)) -> str:
-    """Judge call that waits out rate limits and upstream outages; any other error is raised at once."""
+    """Judge call that waits out rate limits, upstream outages and empty replies; any other error is raised at once."""
     for wait in (*waits, None):
         try:
-            return judge.complete(SYSTEM, user)
+            out = judge.complete(SYSTEM, user)
+            if out or wait is None:   # an empty reply is an upstream hiccup: wait and ask again
+                return out or ""
         except JudgeError as e:
             if wait is None or not re.match(r"HTTP (429|5\d\d)", str(e)):
                 raise
-            time.sleep(wait)
+        time.sleep(wait)
 
 
 def ask(judge, instructions: str, payload: dict, body_tag: str, body: str, check) -> dict:
