@@ -39,7 +39,7 @@
   "type": "depends_on",
   "from": "A0709",
   "to": "A0708",
-  "note": "Australian T+1 would follow CHESS replacement Release 2 and a decision not yet taken"
+  "note": "In April 2026 ASX said Australian T+1 would follow CHESS replacement Release 2 and a decision not yet taken; ASX was reconsidering that timing by Oct-Nov 2026 (live check, N3)"
  },
  {
   "type": "depends_on",
@@ -69,7 +69,7 @@
   "type": "absent",
   "from": "N3",
   "to": null,
-  "note": "No Australian T+1 decision in the pack up to April 2026; to be checked by hand"
+  "note": "No Australian T+1 decision or date; live check 2026-12-11 confirmed none up to 8 Dec 2026 (ASX communique 9 Dec 2026: timing under reconsideration, to be considered in 2027)"
  },
  {
   "type": "contradicts",

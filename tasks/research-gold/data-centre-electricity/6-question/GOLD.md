@@ -116,6 +116,7 @@ Use sources that load without a login. Cite a locator (URL, filing, or document 
 - **U2** When ERCOT and the Texas PUC will again approve and connect new data centres after the audit ordered by the Governor in August 2026.
 - **U3** When the EU data-centre rating scheme enters into force after the Parliament and Council scrutiny period, and what minimum energy-performance standards the Commission will propose (planned for Q2 2027).
 - **U4** What the PUC's standard large-load interconnection agreement for ERCOT will require (disclosure, financial commitments, technical requirements) and when it will be adopted.
+- **U5** Whether the CRU's December 2025 large-energy-user connection policy (CRU/2025236), which governs the Cork campus's connection, will stand: judicial review proceedings were brought against it, and EirGrid warns that any change from them may change the connection process (the High Court reserved judgment in November 2026). (Q1911; credit: noting that the Irish connection policy is under legal challenge and may change; an answer that applies the current policy is not marked wrong)
 
 ## Reader tasks (usefulness test)
 

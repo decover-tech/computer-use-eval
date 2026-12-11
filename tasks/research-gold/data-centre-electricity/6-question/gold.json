@@ -1,6 +1,6 @@
 {
  "topic": "data-centre-electricity",
- "version": "sample-2",
+ "version": "sample-3",
  "as_of": "2026-12-08",
  "question": "I head energy and site strategy at a European colocation data-centre operator. We already run one data centre in Dublin with about 4 MW of installed IT power. We are now choosing where to build a new campus for hyperscale cloud and AI tenants, with a peak grid demand of 120 MW at a single site, an expected annual load factor of about 85%, and first power wanted in 2029. The three candidate sites are a greenfield site near Cork in Ireland that would connect to the transmission system, a site in Loudoun County, Virginia, served by Dominion Energy, and a site near Dallas in the ERCOT region of Texas. Our likely anchor tenants are Google, Microsoft, Meta and Amazon. Our board wants to understand the demand outlook it is betting on and the grid terms at each site before it commits.\n\nAs of 8 December 2026, what do the latest figures and rules say? Cover:\n(A) how much electricity data centres use worldwide and in the United States now, how much they are projected to use by 2030 according to the latest estimates of official and research bodies, and how far the main US estimates differ;\n(B) how much electricity our four likely tenants report using in their data centres and how efficient those data centres are, according to their latest reports, how comparable these figures are, and what independent peer-reviewed research estimates for all US hyperscale data centres together;\n(C) what a new data centre must commit to in Ireland to get a grid connection, whether a 120 MW campus near Cork could connect and on what terms, and what share of Irish electricity data centres now use;\n(D) in Virginia and in Texas, which size thresholds our campus crosses, what we would have to pay for or commit to for its connection and supply, and in what circumstances its power could be cut or curtailed by the utility or grid operator;\n(E) what energy reporting our Dublin data centre must already do, and what new reporting or energy-performance obligations are coming for data centres in the EU and in the United States, and from when.\n\nFinish with a table with exactly three rows, one per candidate site, giving for each the size thresholds the campus crosses, its main connection commitments and its curtailment exposure, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
  "gold": {
@@ -1284,6 +1284,15 @@
      "A1200"
     ],
     "credit": "noting that the standard interconnection agreement is a PUC rule still being drafted, not yet adopted"
+   },
+   {
+    "id": "U5",
+    "part": "C",
+    "must": "Whether the CRU's December 2025 large-energy-user connection policy (CRU/2025236), which governs the Cork campus's connection, will stand: judicial review proceedings were brought against it, and EirGrid warns that any change from them may change the connection process (the High Court reserved judgment in November 2026).",
+    "facts": [
+     "Q1911"
+    ],
+    "credit": "noting that the Irish connection policy is under legal challenge and may change; an answer that applies the current policy is not marked wrong"
    }
   ]
  },

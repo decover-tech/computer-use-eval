@@ -1,6 +1,6 @@
 {
  "topic": "cbam-carbon-border",
- "version": "sample-2",
+ "version": "sample-3",
  "as_of": "2026-12-08",
  "question": "I head trade compliance for a steel and aluminium distribution group headquartered in Birmingham, UK. Our Dutch subsidiary, established in Rotterdam, imports hot-rolled steel coil and unwrought aluminium from Türkiye and India into the EU: about 40,000 tonnes in 2026, spread evenly over the four quarters, and a similar volume planned for 2027 and 2028. Its application for authorisation under the EU carbon border adjustment mechanism has had registered status in the registry since February 2026 and has not yet been decided. Our suppliers have not given us verified installation emissions data, so we have relied on default values for all 2026 imports and expect to do the same in 2027; several suppliers say they pay a carbon price at home. Our UK company runs a rolling mill in Wales that makes steel sections and ships about 8,000 tonnes a year of them to the Rotterdam subsidiary, which imports them into the EU; this will continue in 2027 and 2028. The UK company also imports into the UK about GBP 250,000 of Turkish-made steel billet and about GBP 80,000 of German-made steel billet every month, and will keep doing so throughout 2027. Our new Norwegian subsidiary, established in Oslo, will import about 2,000 tonnes a year of Turkish steel rebar into Norway, with the first shipment arriving on 15 February 2027. From 2028 we plan to import into the EU steel and aluminium fabricated components that fall outside the mechanism today.\n\nAs of 8 December 2026, what do the EU and UK carbon border adjustment mechanisms require of our three companies, when, and at what cost? Cover:\n(A) whether the Rotterdam subsidiary may keep importing while its application is undecided, and, for its 2026 and its 2027 imports, when and from whom it can buy certificates, when it must declare and surrender them, and what it must do during 2027 before that year's declaration;\n(B) how the price of a certificate is set for our 2026 imports and for our 2027 imports and what the published prices are so far, how relying on default values affects the number of certificates we need, and whether the carbon prices our suppliers say they pay at home can reduce that number while we use default values;\n(C) whether the steel sections our Welsh mill ships to Rotterdam bear the EU charge in 2027, and whether and when that could change;\n(D) what the UK mechanism requires of our UK company for its Turkish and German billet: from when it applies, whether and when the company must register, when it must file and pay for its 2027 imports, how the rate is set, and whether the German billet is treated differently;\n(E) what the Oslo subsidiary must do and by when, and whether anything now under way in the EU or internationally could change the rules above, or bring our planned fabricated components into scope, by 2028.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
  "gold": {
@@ -1006,7 +1006,7 @@
     "part": "E",
     "importance": "critical",
     "must": "No adopted EU act yet extends the CBAM to downstream steel- and aluminium-intensive products; the extension is still a legislative proposal, so the planned fabricated components are not in scope today and their 2028 inclusion is not law.",
-    "basis": "Absence: the pack shows the Commission proposal COM(2025) 989 (A0334, A0608), the Council general approach of 12 June 2026 (A0358) and the Parliament position of September 2026 (A0607); the USTR notice of 8 October 2026 says trilogue and formal approval are still needed, and the Parliament legislative train of 20 November 2026 reports no agreement. No adopted amending regulation is in the pack. NEEDS a hand check of EUR-Lex and the Council press page for December 2026."
+    "basis": "Absence: the pack shows the Commission proposal COM(2025) 989 (A0334, A0608), the Council general approach of 12 June 2026 (A0358) and the Parliament position of September 2026 (A0607); the USTR notice of 8 October 2026 says trilogue and formal approval are still needed, and the Parliament legislative train of 20 November 2026 reports no agreement. No adopted amending regulation is in the pack. Live check 2026-12-11: EUR-Lex has no amending act after 2025/2083; Council and Parliament reached only a provisional agreement on 1 December 2026, not formally adopted (see 7-checks/LIVE-CHECK.md)."
    },
    {
     "id": "N2",
@@ -1309,7 +1309,7 @@
    {
     "id": "U2",
     "part": "E",
-    "must": "Whether and from when the CBAM will cover downstream products, and which ones: the Commission proposed about 180 products from 1 January 2028, the Council wants roughly double and the Parliament about 400, and the final text is not agreed.",
+    "must": "Whether and from when the CBAM will cover downstream products, and which ones: the Commission proposed about 180 products from 1 January 2028, the Council wanted roughly double and the Parliament about 400; no amending act has been adopted or published.",
     "facts": [
      "A0608",
      "A1191",
@@ -1318,7 +1318,7 @@
      "A1006",
      "A0607"
     ],
-    "credit": "noting that the fabricated components may or may not be covered from 2028; no side is marked wrong"
+    "credit": "noting that the fabricated components may or may not be covered from 2028; no side is marked wrong; an answer reporting the provisional Council-Parliament agreement of 1 December 2026 is correct, provided it does not treat the extension as adopted law"
    },
    {
     "id": "U3",

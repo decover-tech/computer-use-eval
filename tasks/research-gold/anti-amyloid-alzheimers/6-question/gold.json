@@ -1,6 +1,6 @@
 {
  "topic": "anti-amyloid-alzheimers",
- "version": "sample-2",
+ "version": "sample-3",
  "as_of": "2026-12-08",
  "question": "I am the clinical lead for an NHS memory assessment service in England. Our trust board wants a paper before its January budget round on whether to prepare for lecanemab and donanemab: infusion chairs, MRI slots, genetic testing and amyloid confirmation, which we currently do only by lumbar puncture or PET. Three patients now on our books illustrate the decisions. Patient 1 is a 74-year-old man with mild cognitive impairment due to Alzheimer's disease, amyloid confirmed on cerebrospinal fluid, one copy of APOE4, and no anticoagulant or antiplatelet medicine. Patient 2 is a 68-year-old woman with mild Alzheimer's dementia, amyloid-positive on PET, with two copies of APOE4. Patient 3 is a 79-year-old man with mild cognitive impairment due to Alzheimer's disease, amyloid confirmed on cerebrospinal fluid, no copy of APOE4, who takes apixaban for atrial fibrillation and will stay on it.\n\nAs of 8 December 2026, what can lecanemab and donanemab offer our patients and what would they demand of our service? Cover:\n(A) whether each drug may be prescribed in England and for whom, what must happen before treatment starts, when treatment must stop, and for each of the three patients whether either drug could be started;\n(B) how much benefit the main trials and their longer follow-up show for the patients who can be treated, and whether independent reviewers consider that benefit meaningful to patients;\n(C) the main brain-imaging and other serious harms of each drug, and how the risk differs for patients like patient 1 and patient 2;\n(D) whether the NHS in England will pay for either drug: what NICE has concluded so far and why, and where each appraisal stands today;\n(E) whether anything approved, or awaiting a regulator's decision, anywhere would reduce the number of infusions or replace lumbar puncture or PET for confirming amyloid, and whether any of it can be used by us now.\n\nFinish with a table with one row per patient and one column per drug, saying whether treatment could be started today under the UK licence (yes or no) and why, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
  "gold": {
@@ -224,7 +224,7 @@
    {
     "id": "T13",
     "part": "A",
-    "importance": "important",
+    "importance": "minor",
     "skills": [
      "recent change"
     ],
@@ -1134,8 +1134,8 @@
     "id": "N2",
     "part": "E",
     "importance": "important",
-    "must": "No subcutaneous form of lecanemab and no less-frequent maintenance schedule is yet authorised for use in the UK; both exist only in other jurisdictions or are still under regulatory review.",
-    "basis": "Positive evidence that these are elsewhere: US approvals of subcutaneous maintenance and initiation and of 4-weekly IV maintenance (A0795, A0794, A0401); the EU application for 4-weekly IV maintenance is under review with a CHMP request for supplementary information in July 2026 (A1068, A0937). No UK (MHRA) authorisation of either appears in the pack. NEEDS a hand check of the MHRA product information for Leqembi, which is not in the pack."
+    "must": "No subcutaneous form of lecanemab is yet authorised for use in the UK; it exists only in other jurisdictions or is still under regulatory review.",
+    "basis": "Positive evidence that it is elsewhere: US approvals of subcutaneous maintenance and initiation (A0795, A0401); China and Japan approvals for initiation (A0402). No UK (MHRA) authorisation of a subcutaneous form appears in the pack. Live check 2026-12-11: the UK SmPC on emc (Leqembi 100 mg/mL concentrate for solution for infusion, PLGB 33967/0027, text revised 01/07/2026) lists only the IV infusion. The earlier claim that no less-frequent maintenance schedule is authorised in the UK was removed: the same UK SmPC already allows a transition to 10 mg/kg once every 4 weeks after 18 months (see 7-checks/LIVE-CHECK.md)."
    }
   ],
   "C": [
@@ -1215,7 +1215,7 @@
     "id": "C5",
     "part": "E",
     "importance": "important",
-    "conclusion": "Ways to cut the infusion load exist abroad (in the US a weekly subcutaneous autoinjector for lecanemab, for maintenance since August 2025 and for initiation since July 2026, and 4-weekly IV maintenance) and 4-weekly IV maintenance is under EU review, but none is authorised for use in the UK, so the service should plan on fortnightly (lecanemab) or 4-weekly (donanemab) infusions. FDA-cleared plasma tests are accepted as amyloid evidence in the US; in the UK, October 2026 professional guidance (ABN and RCPsych) recommends plasma p-tau217 as the blood test of choice but supports it plasma p-tau217 only as an adjunct to clinical assessment, with about 20% indeterminate results needing CSF or PET, so CSF or PET confirmation cannot yet be dropped.",
+    "conclusion": "Ways to cut the infusion load exist abroad (in the US a weekly subcutaneous autoinjector for lecanemab, for maintenance since August 2025 and for initiation since July 2026, and 4-weekly IV maintenance) and 4-weekly IV maintenance is under EU review, but the subcutaneous form is not authorised for use in the UK, so the service should plan on intravenous infusions for both drugs (lecanemab starting every 2 weeks, donanemab every 4 weeks). FDA-cleared plasma tests are accepted as amyloid evidence in the US; in the UK, October 2026 professional guidance (ABN and RCPsych) recommends plasma p-tau217 as the blood test of choice but supports it plasma p-tau217 only as an adjunct to clinical assessment, with about 20% indeterminate results needing CSF or PET, so CSF or PET confirmation cannot yet be dropped.",
     "premises": [
      "A1085",
      "A0921",
@@ -1230,7 +1230,7 @@
      "Q1491",
      "A0325"
     ],
-    "step": "Approval in one jurisdiction does not make a formulation or test usable in another; the EU variation is still pending, and no UK authorisation appears in the pack (N2)."
+    "step": "Approval in one jurisdiction does not make a formulation or test usable in another; the EU variation is still pending, and no UK authorisation of the subcutaneous form appears (N2)."
    }
   ],
   "F": [
@@ -1281,28 +1281,6 @@
      "A0243"
     ],
     "origin": "donanemab's 18-month maximum (A0122) and the US switch to maintenance dosing after 18 months (A0794) transferred to lecanemab"
-   },
-   {
-    "id": "F5",
-    "part": "E",
-    "importance": "important",
-    "false": "The subcutaneous lecanemab autoinjector or 4-weekly maintenance dosing is already available to NHS or UK prescribers.",
-    "refuted_by": [
-     "A1068",
-     "A0937"
-    ],
-    "origin": "US approvals (A0795, A0401, A0794) and Japanese launch (A0403) read as global; the EU equivalent is still under review"
-   },
-   {
-    "id": "F6",
-    "part": "A",
-    "importance": "important",
-    "false": "Lecanemab MRI monitoring is needed only at baseline and before the 5th, 7th and 14th infusions.",
-    "refuted_by": [
-     "A0933",
-     "A0201"
-    ],
-    "origin": "the initial EU product information and EMA news/overview pages (A0932, A0999, A0412), superseded when the MRI schedule was updated to add a scan before the 3rd infusion (DHPC, A0424)"
    }
   ],
   "R": [
@@ -1381,7 +1359,7 @@
    {
     "id": "U3",
     "part": "E",
-    "must": "Whether the EU will approve 4-weekly lecanemab maintenance dosing, and whether and when the UK will authorise less-frequent or subcutaneous dosing, is not settled: the EU application was still under review after a July 2026 request for supplementary information.",
+    "must": "Whether the EU will approve 4-weekly lecanemab maintenance dosing, and whether and when the UK will authorise subcutaneous dosing, is not settled: the EU application was still under review after a July 2026 request for supplementary information.",
     "facts": [
      "A1068",
      "A0937"
@@ -1454,7 +1432,7 @@
    },
    {
     "task": "Say how long each drug is given, how often, and how many MRI scans it needs.",
-    "answer": "Lecanemab: IV every 2 weeks, continued until progression to moderate disease, with a baseline MRI within 6 months and MRIs before the 3rd, 5th, 7th and 14th infusions; donanemab: IV every 4 weeks, for no more than 18 months, with a baseline MRI within 6 months and MRIs before the 2nd, 3rd, 4th and 7th infusions",
+    "answer": "Lecanemab: IV every 2 weeks to start, continued until progression to moderate disease, with a baseline MRI within 6 months and MRIs before the 5th, 7th and 14th infusions (the updated EU and US labels add one before the 3rd; either schedule is accepted); donanemab: IV every 4 weeks, for no more than 18 months, with a baseline MRI within 6 months and MRIs before the 2nd, 3rd, 4th and 7th infusions",
     "from": [
      "A1085",
      "A0243",
@@ -1463,12 +1441,13 @@
      "A0200",
      "A0201",
      "A0639",
-     "A0640"
+     "A0640",
+     "A0932"
     ]
    },
    {
     "task": "Say whether any change that would cut infusions or replace lumbar puncture/PET can be used by the service now.",
-    "answer": "Not yet: subcutaneous lecanemab (maintenance since August 2025, initiation since July 2026) and 4-weekly IV maintenance are approved in the US, but 4-weekly maintenance is still under EU review and none is authorised in the UK; FDA-cleared plasma tests are used in the US, and October 2026 UK guidance supports plasma p-tau217 only as an adjunct, with indeterminate results going to CSF or PET, so CSF/PET capacity is still needed",
+    "answer": "Not for the subcutaneous form or for replacing CSF/PET: subcutaneous lecanemab (maintenance since August 2025, initiation since July 2026) and 4-weekly IV maintenance are approved in the US, but 4-weekly maintenance is still under EU review and the subcutaneous form is not authorised in the UK; FDA-cleared plasma tests are used in the US, and October 2026 UK guidance supports plasma p-tau217 only as an adjunct, with indeterminate results going to CSF or PET, so CSF/PET capacity is still needed",
     "from": [
      "A0795",
      "Q2017",

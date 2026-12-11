@@ -1,6 +1,6 @@
 {
  "topic": "t-plus-one-settlement",
- "version": "sample-2",
+ "version": "sample-3",
  "as_of": "2026-12-08",
  "question": "I head operations at an Irish UCITS management company in Dublin. We run physically replicated equity UCITS ETFs whose share classes are listed on Euronext Dublin, Xetra, the London Stock Exchange and SIX Swiss Exchange. The largest tracks an all-world equity index: about 60% US, 15% EU, 4% UK and 3% Swiss shares, with most of the rest in Asia-Pacific markets including Hong Kong, Australia, South Korea and India. We place all portfolio trades, including US ones, with EU investment firms that classify us as a professional client. We buy the currencies for purchases through FX trades settled in CLS, and we lend portfolio securities through an agent lender. Authorised participants create and redeem shares against cash; because of the Asian holdings, creation orders are placed the day before their trade date and settle two business days after it. Our London-listed distributing share class normally goes ex-dividend in the second week of October.\n\nAs of 8 December 2026, what does the move to shorter securities settlement cycles mean for us, and when? Cover:\n(A) whether any new requirements on how and by when we send trade allocations and confirmations to our EU brokers already apply to us, and if so which, and what else changes, and when, for our EU trading and our Dublin and Xetra lines;\n(B) when our London and Swiss lines and our UK and Swiss holdings move, whether the UK change is already law, what the Swiss change rests on, and what all this means for our October dividend on the London line;\n(C) what measured evidence from the US move shows for trade-date affirmation, settlement fails, clearing-fund requirements, operating costs and the liquidity of European ETFs holding US shares, and whether any European settlement data yet show how far that carries over;\n(D) what timing mismatches remain after Europe moves for our US trades, our FX funding, recalls of lent securities (and whether our lending itself is caught by the new cycles) and our primary-market creations, given when, or whether, Hong Kong, Australia, South Korea and India shorten their cycles;\n(E) whether any of these markets requires or offers same-day settlement, whether we may settle trades or creations on trade date, and with what consequences for us.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
  "gold": {
@@ -730,12 +730,12 @@
    {
     "id": "T41",
     "part": "D",
-    "importance": "important",
+    "importance": "minor",
     "skills": [
      "single lookup"
     ],
     "gid": "A0708",
-    "statement": "ASX intends to proceed on the basis that, if a decision is made to move to T+1 settlement, the move should occur after implementation of Release 2 of the CHESS replacement.",
+    "statement": "In its 1 April 2026 communique, ASX said it intended to proceed on the basis that, if a decision is made to move to T+1 settlement, the move should occur after implementation of Release 2 of the CHESS replacement (by December 2026 ASX was reconsidering this timing).",
     "quote": "ASX intends to proceed on the basis that if a decision is made to move to T+1 settlement, it should occur after implementation of Release 2 of CHESS replacement",
     "source": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
     "read_url": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
@@ -748,12 +748,12 @@
    {
     "id": "T42",
     "part": "D",
-    "importance": "important",
+    "importance": "minor",
     "skills": [
      "single lookup"
     ],
     "gid": "A0709",
-    "statement": "ASX's T+1 go-live is to be at least 12 months after the go-live of CHESS replacement Release 2.",
+    "statement": "In its 1 April 2026 communique, ASX said T+1 go-live would be at least 12 months after the go-live of CHESS replacement Release 2.",
     "quote": "with the T+1 go-live date to be at least 12 months after the Release 2 go-live date",
     "source": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
     "read_url": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
@@ -891,8 +891,8 @@
     "id": "N3",
     "part": "D",
     "importance": "minor",
-    "must": "Australia has not decided to move to T+1; ASX's position is that any move would follow CHESS replacement Release 2.",
-    "basis": "ASX advisory-group communiques of 11 February 2026 (A0900: no update to ASX's position), 1 April 2026 (A0708: 'if a decision is made'; Q1209: 'there have not been any updates to ASX's position on T+1 settlement'), 10 June 2026 and 15 September 2026 (pack docs 46ad35b2fe5b3a429f33, f76349c2e2a42e9818c8: T+1 discussed only as tokenisation / 'international developments in T+1 settlement', no decision). NEEDS a hand check for September-December 2026 only."
+    "must": "Australia has not decided to move to T+1 and has set no date for it.",
+    "basis": "ASX advisory-group communiques of 11 February 2026 (A0900: no update to ASX's position), 1 April 2026 (A0708: 'if a decision is made'; Q1209: 'there have not been any updates to ASX's position on T+1 settlement'), 10 June 2026 and 15 September 2026 (pack docs 46ad35b2fe5b3a429f33, f76349c2e2a42e9818c8: T+1 discussed only as tokenisation / 'international developments in T+1 settlement', no decision). LIVE CHECK 2026-12-11: narrowed. The clause \"ASX's position is that any move would follow CHESS replacement Release 2\" was dropped: Reuters (14 Oct 2026) reported the new ASX CEO saying a faster settlement period could be introduced before the final CHESS upgrade, and the ASX Advisory Group communique of 9 Dec 2026 (meeting 26 Nov 2026) says ASX is reconsidering the timing of the T+1 transition, with the timeframe to be considered by the Advisory Group in 2027. No decision or date had been made."
    }
   ],
   "C": [
@@ -1234,7 +1234,7 @@
    },
    {
     "task": "Say when Hong Kong, South Korea and Australia move to T+1.",
-    "answer": "Hong Kong targets the second half of 2028; Korea has a draft roadmap (3 November 2026) with no fixed go-live date and at least six months of integrated testing first; Australia has no decision and any move would come at least 12 months after CHESS Release 2",
+    "answer": "Hong Kong targets the second half of 2028; Korea has a draft roadmap (3 November 2026) with no fixed go-live date and at least six months of integrated testing first; Australia has no decision or date (ASX's April 2026 basis put any move at least 12 months after CHESS Release 2)",
     "from": [
      "A1071",
      "A1053",

@@ -63,7 +63,7 @@
   "type": "absent",
   "from": "N2",
   "to": null,
-  "note": "No UK authorisation of subcutaneous or 4-weekly maintenance lecanemab in the pack; MHRA product information not in pack; hand check"
+  "note": "No UK authorisation of subcutaneous lecanemab in the pack; live check 2026-12-11 confirmed the UK SmPC lists only IV infusion. (4-weekly IV maintenance is in the UK SmPC, so that half of N2 was removed.)"
  },
  {
   "type": "replaces",
@@ -93,7 +93,7 @@
   "type": "replaces",
   "from": "A0933",
   "to": "A0932",
-  "note": "Lecanemab MRI schedule updated (DHPC, Oct 2025) to add a scan before the 3rd infusion; earlier schedule (baseline, 5th, 7th, 14th) is F6"
+  "note": "Lecanemab MRI schedule updated in the EU/US (DHPC, Oct 2025) to add a scan before the 3rd infusion; the UK SmPC (revised 01/07/2026, live check 2026-12-11) still has the earlier schedule (baseline, 5th, 7th, 14th), so it is not penalised (former F6 removed)"
  },
  {
   "type": "depends_on",
