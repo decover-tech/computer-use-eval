@@ -52,13 +52,15 @@ def normalize(run_dir: Path, out_dir: Path, task_id: str = "", prompt: str = "")
 
 
 def normalize_set(root: Path) -> list[dict]:
-    """Normalise every raw/<task>/<product>/<run>/ folder that holds files into normalized/, and write the index.
-    The request for a run is raw/<task>/prompt-<run>.txt."""
+    """Normalise every <task>/<product>/<run>/ folder under a dated batch that holds files into _normalized/, and write the index.
+    The request is <task>/PROMPT.txt, or <task>/PROMPT-<run>.txt for a follow-up turn. Folders starting with _ are skipped."""
     index = []
-    for run in sorted(p for p in (root / "raw").glob("*/*/*") if p.is_dir() and any(not f.name.startswith(".") for f in p.iterdir())):
-        task, prompt = run.parts[-3], run.parents[1] / f"prompt-{run.name}.txt"
-        index.append(normalize(run, root / "normalized" / task / run.parent.name / run.name, task, prompt.read_text().strip() if prompt.exists() else ""))
-    (root / "normalized" / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n")
+    for run in sorted(p for p in root.glob("[!_]*/[!_]*/*") if p.is_dir() and any(not f.name.startswith(".") for f in p.iterdir())):
+        task = run.parts[-3]
+        prompt = next((f for f in (run.parents[1] / f"PROMPT-{run.name}.txt", run.parents[1] / "PROMPT.txt") if f.exists()), None)
+        index.append(normalize(run, root / "_normalized" / task / run.parent.name / run.name, task, prompt.read_text().strip() if prompt else ""))
+    (root / "_normalized").mkdir(exist_ok=True)
+    (root / "_normalized" / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n")
     return index
 
 

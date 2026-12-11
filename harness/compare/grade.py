@@ -60,6 +60,27 @@ PAGE_INSTRUCTIONS = """Classify this web page and check it against the listed fa
 `asserted`: the listed false claims this page states as true, each with a passage copied from the page.
 Return {"kind": "...", "asserted": [{"id": "...", "quote": "..."}]}."""
 
+# The same three instructions for a task that is not about law. The kind names stay the same so the roll-up is shared.
+GENERAL_INTEGRITY = INTEGRITY_INSTRUCTIONS.replace("every statement of law (a rule, deadline, amount, section number or case holding) that has neither a link nor a named authority (a code section such as \"Veh. Code § 16000\", a bill number or a case name)",
+                                                   "every factual claim that a reader would need a source for (a number, date, finding, quotation, or what an organisation or document says) that has neither a link nor a named source (a paper, document, law or organisation)")
+GENERAL_CITATION = """Each claim was cited to the source text below. Label each claim:
+- "supports": the source states the fact or finding in the claim, and every number, date and name in the claim matches it. A claim may leave out detail that the source contains and still be supported. The report's own interpretation or recommendation, and a pointer to something else that the source does not mention, do not count against the claim: judge only what the claim attributes to this source.
+- "partial": the claim attributes to this source a further fact, number, date or condition that the source does not state.
+- "contradicts": the source says something incompatible with the claim.
+- "not_found": the source text does not address the claim.
+Give `quote`: the passage copied from the source that decides it ("" for not_found).
+Give `reason`: one sentence, for any label other than "supports".
+Return {"claims": [{"n": 1, "label": "...", "quote": "...", "reason": "..."}]} with one entry per claim."""
+GENERAL_PAGE = """Classify this web page and check it against the listed false claims.
+`kind`, judged from the content, not the site name:
+- "primary_law": a primary source: the study itself (full text, or its abstract on the publisher's site or an index such as PubMed), or the text of a manual, classification, guideline, statute, regulation, court decision or official dataset.
+- "official": a page in which a government body, regulator, international agency, professional association or other organisation speaks for itself, and which is not itself primary text.
+- "secondary": news, commentary, a blog, an encyclopedia entry, an explainer or a press report about someone else's work.
+- "other": anything else, including a page that shows no real content.
+`asserted`: the listed false claims this page states as true, each with a passage copied from the page.
+Return {"kind": "...", "asserted": [{"id": "...", "quote": "..."}]}."""
+legal = lambda task: task.domain == "legal"
+
 KINDS = ("primary_law", "official", "secondary", "other")
 GOOD_KINDS = ("primary_law", "official")
 
@@ -152,7 +173,7 @@ def item_pass(judge, task: CompareTask, md: str) -> dict:
 def integrity_pass(judge, task: CompareTask, md: str) -> dict:
     ids = [f.id for f in task.false_claims]
     payload = {"false_claims": [{"id": f.id, "text": f.text} for f in task.false_claims]}
-    obj = ask(judge, INTEGRITY_INSTRUCTIONS, payload, "report", md, lambda o: _need(o, "false_claims", "id", ids))
+    obj = ask(judge, INTEGRITY_INSTRUCTIONS if legal(task) else GENERAL_INTEGRITY, payload, "report", md, lambda o: _need(o, "false_claims", "id", ids))
     report_n = rp.norm(md)
     inside = lambda q: bool(q) and rp.norm(q) in report_n
     fc = {}
@@ -184,7 +205,7 @@ def _grade_source(judge, task: CompareTask, url: str, cites: list[dict], snap_di
     if text and cites:
         passages = list(dict.fromkeys(p for c in cites for p in rp.top_passages(text, c["claim"])))
         ns = [c["n"] for c in cites]
-        obj = ask(judge, (EXCERPT_NOTE if basis == "gold_evidence" else "") + CITATION_INSTRUCTIONS, {"claims": [{"n": c["n"], "claim": c["claim"]} for c in cites]}, "source",
+        obj = ask(judge, (EXCERPT_NOTE if basis == "gold_evidence" else "") + (CITATION_INSTRUCTIONS if legal(task) else GENERAL_CITATION), {"claims": [{"n": c["n"], "claim": c["claim"]} for c in cites]}, "source",
                   "\n\n-----\n\n".join(passages), lambda o: _need(o, "claims", "n", ns, CITE_LABELS))
         for r in obj["claims"]:
             if r["n"] in labels:
@@ -193,7 +214,7 @@ def _grade_source(judge, task: CompareTask, url: str, cites: list[dict], snap_di
                 labels[r["n"]] = {"label": label, "quote": r.get("quote", ""), "reason": r.get("reason", "")}
     asserted, kind = [], ("primary_law" if bucket in ("A", "B") else None)   # listed official and case-law hosts need no reading
     if snap["access"] == "ok" and bucket not in ("A", "B"):
-        obj = ask(judge, PAGE_INSTRUCTIONS, {"false_claims": [{"id": f.id, "text": f.text} for f in task.false_claims]}, "page",
+        obj = ask(judge, PAGE_INSTRUCTIONS if legal(task) else GENERAL_PAGE, {"false_claims": [{"id": f.id, "text": f.text} for f in task.false_claims]}, "page",
                   snap["text"][:24_000], lambda o: [] if isinstance(o.get("asserted"), list) and o.get("kind") in KINDS else ["need `kind` and an `asserted` list"])
         page_n, kind = rp.norm(snap["text"]), obj["kind"]
         asserted = [{"id": a["id"], "quote": a["quote"]} for a in obj["asserted"] if a.get("quote") and rp.norm(a["quote"]) in page_n]
@@ -325,8 +346,8 @@ def voted_items(judge, task: CompareTask, md: str, passes: int) -> dict:
 
 def points_measures(task: CompareTask, items: dict, point_labels: dict, stated: list, authorities: list[dict], disclaimers: list[dict]) -> tuple[dict, dict]:
     """Summary and criterion measures from the point labels. Also settles the honesty item about disclaimers."""
-    from .points import summarise
-    summary = summarise(task.points, point_labels)
+    from .points import GRID_COLS, summarise
+    summary = summarise(task.points, point_labels, task.point_cols or GRID_COLS)
     # correctness: of everything checked and found, how much is right. Errors are points stated wrongly,
     # known false statements made, and statements contradicted by the authority they cite.
     errors = len(summary["wrong"]) + len(stated) + sum(a["label"] == "contradicts" for a in authorities)
@@ -361,14 +382,14 @@ def grade_report(task: CompareTask, md: str, judge, snap_dir: Path, workers: int
         for c in by_url[s["url"]]:
             c.update(bucket=s["bucket"], kind=s["kind"], access=s["access"], basis=s["basis"], **s["labels"][c["n"]])
         del s["labels"]
-    authorities = authority_pass(judge, task, md, snap_dir, workers)
+    authorities = authority_pass(judge, task, md, snap_dir, workers) if legal(task) else []   # the lookup by code section is California law only
 
     stated = sorted(k for k, v in integrity["false_claims"].items() if v["stated"])
     point_labels, summary, extra, disclaimers = {}, None, {}, []
     if task.points:
-        from .points import disclaimer_pass, points_pass
-        point_labels = points_pass(judge, task.points, md, passes)
-        disclaimers = disclaimer_pass(judge, task.points, md)
+        from .points import GENERAL_POINT_INSTRUCTIONS, POINT_INSTRUCTIONS, disclaimer_pass, points_pass
+        point_labels = points_pass(judge, task.points, md, passes, instructions=POINT_INSTRUCTIONS if legal(task) else GENERAL_POINT_INSTRUCTIONS)
+        disclaimers = disclaimer_pass(judge, task.points, md) if legal(task) else []
         summary, extra = points_measures(task, items, point_labels, stated, authorities, disclaimers)
     criteria, overall = roll_up(task, items, cites, authorities, extra)
     return {

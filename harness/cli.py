@@ -271,7 +271,7 @@ def cmd_compare(a):
     if a.action == "check" or problems:
         print("\n".join(problems) or f"{task.id}: ok ({len(task.gold_items)} gold items, {len(task.criteria)} criteria, status {task.status})")
         return 1 if problems else 0
-    task_dir = root / "runs/compare" / task.id
+    task_dir = root / a.runs / task.id
     if a.action in ("run", "all"):
         ready = []
         for sid in (a.system or sys.exit(f"compare {a.action} needs --system (one id, or several separated by commas)")).split(","):
@@ -308,7 +308,7 @@ def cmd_compare(a):
         print(text)
         return 0 if ok else 1
     if a.action in ("grade", "all"):
-        for g in crun.grade_folder(task, task_dir, judge, a.force, a.passes):
+        for g in crun.grade_folder(task, task_dir, judge, a.force, a.passes, a.system.split(",") if a.system and a.action == "grade" else None):
             c = json.loads(g.read_text())["cost"]
             print(f"graded {g.relative_to(root)}: {c['judge_calls']} judge calls, " + (f"${c['usd']:.2f}" if c["usd"] is not None else "cost not reported"))
     text = crun.scorecard(task, task_dir)
@@ -358,7 +358,8 @@ def main(argv=None):
 
     sp = add("compare", cmd_compare, help="block 1: grade final reports against a tasks/compare task file")
     sp.add_argument("action", choices=["check", "run", "grade", "scorecard", "all", "selftest"]); sp.add_argument("--task", required=True)
-    sp.add_argument("--system", help="run/all: system ids from systems/, separated by commas"); sp.add_argument("--repeats", type=int, help="run: default is the task's runs_per_product"); sp.add_argument("--no-login-prompt", action="store_true")
+    sp.add_argument("--system", help="run/all: system ids from systems/, separated by commas; grade: only these product folders"); sp.add_argument("--repeats", type=int, help="run: default is the task's runs_per_product"); sp.add_argument("--no-login-prompt", action="store_true")
+    sp.add_argument("--runs", default="runs/compare", help="folder holding <task>/<product>/<run>/, for example a dated batch runs/compare/2026-12-03")
     sp.add_argument("--passes", type=int, default=3, help="grade: how many times the checked facts are judged; the majority decides")
     sp.add_argument("--judges", default="judges.openrouter.yaml"); sp.add_argument("--judge", help="judge id from the judges file; default is the first"); sp.add_argument("--force", action="store_true")
 

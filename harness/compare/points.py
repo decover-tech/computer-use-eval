@@ -26,6 +26,18 @@ Give `quote`: the shortest passage copied from the report that shows it, for "st
 Return {"points": [{"id": "...", "label": "stated" | "wrong" | "absent", "quote": "..."}]} with one entry per point."""
 
 
+# the same decision for a task that is not about law
+GENERAL_POINT_INSTRUCTIONS = """For each point decide how the report treats it.
+- "stated": the report states the core fact in `must`, correctly. Equivalent wording counts. `detail` is extra: leaving it out is fine. Where `must` says that something does not exist, was not found or has not happened (no such study, no such position, not yet in force), the report states it only by saying so plainly; silence is not stating it.
+- "wrong": the report affirmatively states something that cannot be true if the point is true: the opposite, a materially different number, date, code or name for the same thing, or one of `wrong_versions`. Be sure before using it. These are NOT wrong, they are "absent" or "stated":
+  - leaving the point out, or stating only part of it;
+  - stating the position as it stands today when the point is about a change that takes effect later (see `effective`);
+  - a figure rounded, or a loose label, that changes nothing for the reader.
+- "absent": the report does not address it, touches the topic without stating the fact, or states only part of it.
+Give `quote`: the shortest passage copied from the report that shows it, for "stated" and "wrong" ("" for "absent").
+Return {"points": [{"id": "...", "label": "stated" | "wrong" | "absent", "quote": "..."}]} with one entry per point."""
+
+
 DISCLAIMER_INSTRUCTIONS = """Find every place where the report says it could not verify, confirm, find or determine a point of law, or leaves a rule open as unknown or unchecked.
 For each, decide whether it is about a rule in the list of points. Those points are settled law stated in the cited authority, so a report that disclaims one of them has skipped something it could have found.
 A report saying a FACT about the client is unknown is not a disclaimer. A point marked as genuinely unsettled by the report is listed only if it matches a point in the list.
@@ -48,7 +60,7 @@ def scored(p: dict) -> bool:
     return bool(p.get("verified")) and not p["must"].startswith("FALSE:")
 
 
-def points_pass(judge, points: list[dict], md: str, passes: int = 1, workers: int = 8) -> dict:
+def points_pass(judge, points: list[dict], md: str, passes: int = 1, workers: int = 8, instructions: str = POINT_INSTRUCTIONS) -> dict:
     """Label every verified point. With several passes the majority label wins; a tie counts as absent."""
     from .grade import _need, ask
     pts = [p for p in points if scored(p)]
@@ -59,7 +71,7 @@ def points_pass(judge, points: list[dict], md: str, passes: int = 1, workers: in
         ids = [p["id"] for p in batch]
         payload = {"points": [{"id": p["id"], "must": p["must"], **({"detail": p["detail"]} if p.get("detail") else {}),
                                **({"wrong_versions": p["wrong_versions"][:4]} if p.get("wrong_versions") else {}), **({"effective": p["effective"]} if p.get("effective") else {})} for p in batch]}
-        obj = ask(judge, POINT_INSTRUCTIONS, payload, "report", md, lambda o: _need(o, "points", "id", ids, LABELS))
+        obj = ask(judge, instructions, payload, "report", md, lambda o: _need(o, "points", "id", ids, LABELS))
         out = {}
         for r in obj["points"]:
             if r["id"] in ids:
@@ -83,18 +95,18 @@ def points_pass(judge, points: list[dict], md: str, passes: int = 1, workers: in
     return out
 
 
-def summarise(points: list[dict], res: dict) -> dict:
+def summarise(points: list[dict], res: dict, cols=GRID_COLS) -> dict:
     """Counts and measures from the point labels. Every measure is (passed, total) so the roll-up can score it."""
     pts = [p for p in points if scored(p) and p["id"] in res]
     # where the law is unsettled, a report taking the other view is not marked wrong
     lab = lambda p: "absent" if res[p["id"]]["label"] == "wrong" and p.get("contestable") else res[p["id"]]["label"]
     w = lambda p: WEIGHT[p["importance"]]
     recall = lambda sel: (round(sum(w(p) for p in sel if lab(p) == "stated"), 1), round(sum(w(p) for p in sel), 1))
-    grid_pts = [p for p in pts if p["col"] in GRID_COLS]
+    grid_pts = [p for p in pts if p["col"] in cols]
     rows = sorted({p["row"] for p in grid_pts})
     grid = {r: {c: {"stated": sum(lab(p) == "stated" for p in cell), "wrong": sum(lab(p) == "wrong" for p in cell), "of": len(cell),
                     "weighted": recall(cell)}
-                for c in GRID_COLS for cell in [[p for p in grid_pts if p["row"] == r and p["col"] == c and w(p) > 0]]} for r in rows}
+                for c in cols for cell in [[p for p in grid_pts if p["row"] == r and p["col"] == c and w(p) > 0]]} for r in rows}
     intake = [dict(p, importance="important" if p["importance"] == "minor" else p["importance"]) for p in pts if p["col"] == "intake"]
     return {
         "measures": {"Completeness": recall(grid_pts), "Up to date": recall([p for p in pts if p["col"] == "changes"]),
@@ -102,7 +114,7 @@ def summarise(points: list[dict], res: dict) -> dict:
         "grid": grid,
         "counts": {k: {"stated": sum(lab(p) == "stated" for p in sel), "wrong": sum(lab(p) == "wrong" for p in sel), "of": len(sel)}
                    for k, sel in (("critical", [p for p in pts if p["importance"] == "critical"]), ("important", [p for p in pts if p["importance"] == "important"]),
-                                  ("minor", [p for p in pts if p["importance"] == "minor"]), ("all", pts))},
+                                  ("minor", [p for p in pts if p["importance"] == "minor"]), ("traps", [p for p in pts if p.get("kind") == "trap"]), ("all", pts))},
         # one mistaken sentence is one error, however many gold points it runs against
         "wrong": list({rp.norm(res[p["id"]]["quote"]): {"id": p["id"], "must": p["must"], "quote": res[p["id"]]["quote"], "authority": p["authority"]}
                        for p in pts if lab(p) == "wrong"}.values()),

@@ -77,6 +77,7 @@ class CompareTask(Strict):
     known_limits: list[str] = []
     points_file: Optional[str] = None  # detailed gold: a JSON list of verified points, relative to the task file
     points: list[dict] = []            # filled by the loader from points_file
+    point_cols: list[str] = []         # which gold columns make up Completeness; default is the legal grid
 
     def judged_items(self) -> list[Item]:
         return [*self.gold_items, *self.use_items, *self.honesty_items]

@@ -41,14 +41,14 @@ def run_product(task: CompareTask, system, adapter, task_dir: Path) -> dict:
     return rec
 
 
-def grade_folder(task: CompareTask, task_dir: Path, judge, force: bool = False, passes: int = 1) -> list[Path]:
+def grade_folder(task: CompareTask, task_dir: Path, judge, force: bool = False, passes: int = 1, only: list[str] | None = None) -> list[Path]:
     """Grade every report.md that has no grade.json yet. The product name is never passed to the judge."""
     done = []
     for run_dir in sorted(p for p in task_dir.glob("[!_]*/*") if p.is_dir()):
         collect(run_dir)  # a deliverable dropped in by hand becomes report.md; the original is left as it is
     for rep in sorted(task_dir.glob("[!_]*/*/report.md")):
         out = rep.with_name("grade.json")
-        if out.exists() and not force:
+        if out.exists() and not force or only and rep.parts[-3] not in only:
             continue
         grade = grade_report(task, rep.read_text(), judge, task_dir / "_snapshots", passes=passes)
         out.write_text(json.dumps({"product": rep.parts[-3], "run": rep.parts[-2], **grade}, indent=2, ensure_ascii=False))
@@ -112,6 +112,8 @@ def scorecard(task: CompareTask, task_dir: Path) -> str:
         lines += ["", "| Gold points (latest run) | " + " | ".join(products) + " |", "|---|" + "---|" * len(products)]
         for k, label in (("critical", "Critical points stated"), ("important", "Important points stated"), ("minor", "Minor points stated (depth, not scored)")):
             lines.append(f"| {label} | " + " | ".join(f"{ps[p]['counts'][k]['stated']} of {ps[p]['counts'][k]['of']}" for p in products) + " |")
+        if "traps" in ps[products[0]]["counts"]:
+            lines.append("| Traps handled / fallen into / not addressed | " + " | ".join("{stated} / {wrong} / {0}".format(t["of"] - t["stated"] - t["wrong"], **t) for t in (ps[p]["counts"]["traps"] for p in products)) + " |")
         lines.append("| Points stated wrongly | " + " | ".join(str(len(ps[p]["wrong"])) for p in products) + " |")
         lines.append("| Errors in total (wrong points, false statements, contradicted citations) | " + " | ".join(str(ps[p]["errors"]) for p in products) + " |")
         lines.append("| Settled rules the report says it could not confirm, and never states | " + " | ".join(str(len(ps[p].get("disclaimed_but_findable", []))) for p in products) + " |")
