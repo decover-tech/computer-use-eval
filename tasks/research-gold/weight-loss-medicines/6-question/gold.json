@@ -1,0 +1,1512 @@
+{
+ "topic": "weight-loss-medicines",
+ "version": "sample-2",
+ "as_of": "2026-12-07",
+ "question": "I am the medical director of a 30-clinician primary-care group in Columbus, Ohio, and I am rewriting our protocol for prescribing weight-management medicines to adults, last revised in 2024, so that it applies from January 2027. Some of our patients buy compounded semaglutide or tirzepatide from a local compounding pharmacy that prepares it against individual patient prescriptions. Four of our Medicare patients show the coverage decisions we face. Each has Medicare Part D drug coverage through either a stand-alone prescription drug plan or a Medicare Advantage HMO with drug coverage; none has type 2 diabetes, pre-diabetes, liver disease, kidney disease or heart failure; none has ever been prescribed a GLP-1 medicine; and all four take part in our diet-and-exercise programme. Ms A (67) has a BMI of 37 and no other medical conditions. Mr B (70) has a BMI of 33 and obstructive sleep apnoea, with an apnoea-hypopnoea index of 34 events per hour on his latest sleep study. Mrs C (69) has a BMI of 32, normal blood pressure and no other medical conditions. Mr D (72) has a BMI of 29 and had a heart attack in 2023; we would treat him mainly to lower his risk of another heart attack or stroke.\n\nAs of 7 December 2026, what can we prescribe, what do the evidence and the US labels say, and how will each patient's medicine be paid for in 2027? Cover:\n(A) which GLP-1-based medicines, injected or taken by mouth, are approved in the United States for long-term weight management in adults, at what maintenance doses, and which of them are also approved to lower the risk of heart attack and stroke, to treat sleep apnoea or to treat liver disease;\n(B) how much weight each lost in its main placebo-controlled trial, whether tirzepatide and semaglutide have been compared in a randomised trial, what happens to weight when treatment stops, and whether a medicine taken by mouth can hold the weight lost on an injection; and the outcome-trial evidence for treating Mr B's sleep apnoea and Mr D's heart risk;\n(C) what the current US prescribing information requires our 2027 protocol to reflect on safety, monitoring, contraception and drug interactions;\n(D) for each of Ms A, Mr B, Mrs C and Mr D, whether Medicare will pay for a suitable medicine in 2027, by which route, which products and pack types qualify, what the patient pays each month, and until when;\n(E) whether our patients may keep buying compounded semaglutide or tirzepatide, and what current US and international clinical guidelines recommend on which of these medicines to use and on long-term treatment.\n\nFinish with a table of exactly four rows, one per patient in the order A to D, giving the medicine, the payment route, the patient's monthly cost and the date that route ends; give the ClinicalTrials.gov number of each trial you rely on; and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.\n",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1376",
+    "statement": "Foundayo is indicated with a reduced calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight and at least one weight-related comorbid condition.",
+    "quote": "This NDA provides for the use of Foundayo (orforglipron) tablets in combination with a reduced calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s000ltr.pdf",
+    "read_url": "http://web.archive.org/web/20261207225843id_/https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s000ltr.pdf",
+    "source_title": "NDA APPROVAL",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0556",
+    "statement": "Oral WEGOVY is indicated with a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight and at least one weight-related comorbid condition.",
+    "quote": "Oral WEGOVY is indicated as an adjunct to a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity (BMI 30 kg/m²) or overweight (BMI 27 kg/m²) with at least one weight-related comorbid condition.",
+    "source": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "read_url": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "source_title": "Oral Semaglutide (WEGOVY) for Weight Management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0557",
+    "statement": "Oral WEGOVY is indicated to reduce the risk of major adverse cardiovascular events in adults with established cardiovascular disease and obesity or overweight.",
+    "quote": "It is also indicated to reduce the risk of major adverse cardiovascular events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established cardiovascular disease and either obesity or overweight.",
+    "source": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "read_url": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "source_title": "Oral Semaglutide (WEGOVY) for Weight Management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0272",
+    "statement": "WEGOVY injection is indicated with a reduced calorie diet and increased physical activity to reduce major adverse cardiovascular events in adults with established cardiovascular disease and obesity or overweight.",
+    "quote": "WEGOVY injection is indicated in combination with a reduced calorie diet and increased physical activity: • To reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261204102344id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "source_title": "WEGOVY (semaglutide) injection, for subcutaneous use; WEGOVY (semaglutide) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0472",
+    "statement": "ZEPBOUND is indicated with a reduced-calorie diet and increased physical activity to treat moderate to severe obstructive sleep apnea in adults with obesity.",
+    "quote": "• to treat moderate to severe obstructive sleep apnea (OSA) in adults with obesity. (1)",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2025/217806s031lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261205183150id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217806s031lbl.pdf",
+    "source_title": "ZEPBOUND® (tirzepatide) Injection, for subcutaneous use",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0137",
+    "statement": "Wegovy was approved for noncirrhotic MASH with moderate to advanced liver fibrosis in adults on August 15, 2025.",
+    "quote": "and for the treatment of noncirrhotic MASH, with moderate to advanced liver fibrosis in adults, on August 15, 2025.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/nda/2026/218316Orig1s000MedR.pdf",
+    "read_url": "http://web.archive.org/web/20261108165347id_/https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218316Orig1s000MedR.pdf",
+    "source_title": "CLINICAL REVIEW(S)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0274",
+    "statement": "The usual recommended maintenance dose of WEGOVY injection is 2.4 mg once weekly.",
+    "quote": "The usual recommended maintenance dosage of WEGOVY injection is 2.4 mg once weekly.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261204102344id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "source_title": "WEGOVY (semaglutide) injection, for subcutaneous use; WEGOVY (semaglutide) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0276",
+    "statement": "The recommended maintenance dose of WEGOVY tablets is 25 mg orally once daily for cardiovascular risk reduction and weight reduction in adults.",
+    "quote": "The recommended maintenance dosage of WEGOVY tablets is 25 mg orally once daily for cardiovascular risk reduction and weight reduction in adults.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261204102344id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256Orig1s029,%20218316Orig1s005lbl.pdf",
+    "source_title": "WEGOVY (semaglutide) injection, for subcutaneous use; WEGOVY (semaglutide) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0499",
+    "statement": "The recommended ZEPBOUND maintenance dosages for weight reduction and long-term maintenance are 5 mg, 10 mg, or 15 mg injected subcutaneously once weekly.",
+    "quote": "Weight Reduction and Long-Term Maintenance: 5 mg, 10 mg, or 15 mg injected subcutaneously once weekly.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "read_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "source_title": "DailyMed - ZEPBOUND- tirzepatide injection, solution",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1067",
+    "statement": "The maximum dosage of FOUNDAYO is 17.2 mg once daily.",
+    "quote": "The maximum dosage of FOUNDAYO is 17.2 mg once daily.",
+    "source": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "read_url": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "source_title": "FOUNDAYO (orforglipron) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1047",
+    "statement": "NDA 215256/S-029 provided for adding a Wegovy injection 7.2 mg subcutaneous weekly dose for long-term weight reduction and maintenance.",
+    "quote": "This Prior Approval sNDA, dated and received November 25, 2025, provides for the addition of a new Wegovy injection 7.2 mg subcutaneous weekly dose for weight reduction and maintenance long term.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256Orig1s029%3B218316Orig1s005ltr.pdf",
+    "read_url": "http://web.archive.org/web/20261117161106id_/https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215256Orig1s029;218316Orig1s005ltr.pdf",
+    "source_title": "SUPPLEMENT APPROVAL",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0389",
+    "statement": "At week 72, mean percentage weight change was −15.0% with tirzepatide 5 mg, −19.5% with 10 mg, −20.9% with 15 mg, and −3.1% with placebo.",
+    "quote": "The mean percentage change in weight at week 72 was −15.0% (95% confidence interval [CI], −15.9 to −14.2) with 5-mg weekly doses of tirzepatide, −19.5% (95% CI, −20.4 to −18.5) with 10-mg doses, and −20.9% (95% CI, −21.8 to −19.9) with 15-mg doses and −3.1% (95% CI, −4.3 to −1.9) with placebo",
+    "source": "https://nejm.org/doi/10.1056/NEJMoa2206038",
+    "read_url": "http://web.archive.org/web/20260519141359id_/https://www.nejm.org/doi/10.1056/NEJMoa2206038",
+    "source_title": "Tirzepatide Once Weekly for the Treatment of Obesity",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1229",
+    "statement": "In the first adult injection study of 1,961 people, participants receiving Wegovy lost an average of 15% of their weight after 68 weeks, compared with 2% in the placebo group.",
+    "quote": "In the first study, involving 1,961 people, people treated with Wegovy were able to lose on average 15% of their weight after 68 weeks compared with a 2% loss of weight in people who had placebo (a dummy treatment).",
+    "source": "https://ema.europa.eu/en/medicines/human/EPAR/wegovy",
+    "read_url": "https://ema.europa.eu/en/medicines/human/EPAR/wegovy",
+    "source_title": "Wegovy",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0562",
+    "statement": "In OASIS 4, mean bodyweight change at week 64 was −13.6% with oral semaglutide 25 mg and −2.2% with placebo.",
+    "quote": "Mean BW change (%) -13.6 -2.2 -11.4 (-13.9, -9) p<0.001",
+    "source": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "read_url": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "source_title": "Oral Semaglutide (WEGOVY) for Weight Management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0488",
+    "statement": "Across Foundayo's two 72-week placebo-controlled weight-management trials (one in adults without and one in adults with type 2 diabetes), weight loss was around 5% to 11% depending on dose, versus around 2% to 2.5% with placebo.",
+    "quote": "After 72 weeks, participants treated with Foundayo lost around 5% to 11% of their body weight, depending on the dose of Foundayo they took, compared with around 2% to 2.5% in those who took placebo.",
+    "source": "https://ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes",
+    "read_url": "https://ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes",
+    "source_title": "New oral GLP-1 medicine for weight management and type 2 diabetes",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0246",
+    "statement": "SURMOUNT-5 was a 72-week study in which 751 adults with obesity or overweight were randomised to tirzepatide or semaglutide once weekly.",
+    "quote": "In a 72-week study, 751 adult patients with obesity (BMI ≥30 kg/m2) or overweight (BMI ≥27 kg/m2 to < 30 kg/m2) with at least 1 weight-related comorbid condition were randomised to tirzepatide 15 mg or semaglutide 2.4 mg once weekly.",
+    "source": "https://ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1239",
+    "statement": "At 72 weeks, the SURMOUNT-5 trial found greater weight reduction with tirzepatide than with semaglutide.",
+    "quote": "The SURMOUNT-5 trial, a phase 3b, head-to-head, open-label, active comparator study of 751 adults with obesity, without diabetes, demonstrated the superior efficacy of tirzepatide vs. semaglutide in percentage weight change and weight reduction targets of ≥ 10%, ≥ 15%, ≥ 20%, and ≥ 25% at 72 weeks [7].",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12924827",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12924827",
+    "source_title": "Comparative effectiveness of tirzepatide and semaglutide for obesity management in US clinical practice: a 6-month retrospective cohort study",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0245",
+    "statement": "In SURMOUNT-4, continued tirzepatide reduced by approximately 99% the risk of returning to more than 95% of baseline body weight by week 88 among patients who had lost at least 5% of body weight; the hazard ratio was 0.013 (95% CI 0.004 to 0.046).",
+    "quote": "Time to event analysis showed that continued tirzepatide treatment during the double-blind period reduced the risk of returning to greater than 95 % body weight observed at Week 0, for those who had already lost at least 5 % since week 0 by approximately 99 % compared with placebo (hazard ratio, 0.013 [95 % CI, 0.004 to 0.046]; p < 0.001).",
+    "source": "https://ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1166",
+    "statement": "Among 28 randomised controlled trials, weight was no different between medication and control groups 1.4 years after cessation.",
+    "quote": "Among 28 randomised controlled trials, weight was no different between treatment and control groups 1.4 years after cessation of WMM.",
+    "source": "https://bmj.com/content/392/bmj-2025-085304",
+    "read_url": "https://bmj.com/content/392/bmj-2025-085304",
+    "source_title": "Weight regain after cessation of medication for weight management: systematic review and meta-analysis",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0850",
+    "statement": "In cohort 1, participants who achieved a body-weight plateau maintained an estimated 74.7% of their body-weight reduction with orforglipron at week 52.",
+    "quote": "Cohort 1 participants who achieved body weight plateau maintained a model-based estimate (MBE) of 74.7% (s.e.m. 4.05) of body weight reduction with orforglipron compared with an MBE of 49.2% (s.e.m. 3.92) with placebo",
+    "source": "https://nature.com/articles/s41591-026-04386-7",
+    "read_url": "https://nature.com/articles/s41591-026-04386-7",
+    "source_title": "Orforglipron for maintenance of body weight reduction: the double-blind, randomized phase 3b ATTAIN-MAINTAIN trial",
+    "source_kind": "paper",
+    "found_by": "claude;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0852",
+    "statement": "In cohort 2, participants who achieved a body-weight plateau maintained an estimated 79.3% of their body-weight reduction with orforglipron at week 52.",
+    "quote": "Cohort 2 participants who achieved body weight plateau maintained an MBE of 79.3% (s.e.m. 4.42) of body weight reduction with orforglipron compared with an MBE of 37.6% (s.e.m. 7.46) with placebo",
+    "source": "https://nature.com/articles/s41591-026-04386-7",
+    "read_url": "https://nature.com/articles/s41591-026-04386-7",
+    "source_title": "Orforglipron for maintenance of body weight reduction: the double-blind, randomized phase 3b ATTAIN-MAINTAIN trial",
+    "source_kind": "paper",
+    "found_by": "claude;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1597",
+    "statement": "In trial 1, mean AHI change at week 52 was −25.3 events per hour with tirzepatide and −5.3 with placebo.",
+    "quote": "In trial 1, the mean change in AHI at week 52 was −25.3 events per hour (95% confidence interval [CI], −29.3 to −21.2) with tirzepatide and −5.3 events per hour (95% CI, −9.4 to −1.1) with placebo, for an estimated treatment difference of −20.0 events per hour (95% CI, −25.8 to −14.2) (P<0.001).",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11598664",
+    "read_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11598664",
+    "source_title": "Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0013",
+    "statement": "WEGOVY injection significantly reduced the risk of first occurrence of major adverse cardiovascular events in Study 1, with a hazard ratio of 0.80 (95% CI 0.72–0.90).",
+    "quote": "WEGOVY injection significantly reduced the risk for first occurrence of MACE. The estimated hazard ratio (95% CI) was 0.80 (0.72, 0.90)",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261203172611id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+    "source_title": "WEGOVY (semaglutide) injection, for subcutaneous use; WEGOVY (semaglutide) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0102",
+    "statement": "The FDA is requesting that application holders remove suicidal ideation and behavior risk information from the labeling of GLP-1 RA medications that currently include it.",
+    "quote": "FDA is requesting that drug application holders remove information regarding the risk of suicidal ideation and behavior (SI/B) from the labeling of glucagon-like peptide-1 receptor agonist (GLP-1 RA) medications that currently include such language. The affected products are Saxenda (liraglutide), Wegovy (semaglutide), and Zepbound (tirzepatide).",
+    "source": "https://fda.gov/media/190557/download",
+    "read_url": "http://web.archive.org/web/20260323172212id_/https://www.fda.gov/media/190557/download",
+    "source_title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+    "source_kind": "official",
+    "found_by": "claude",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0504",
+    "statement": "An analysis of randomized controlled trials for multiple GLP-1 receptor agonists found 6.4 NAION cases per 100,000 person-years among treated patients and 3.8 cases per 100,000 person-years among comparator-treated patients.",
+    "quote": "Data from an analysis of randomized controlled clinical trials for multiple GLP-1 receptor agonists showed an occurrence of 6.4 NAION cases per 100,000 person-years in GLP-1 receptor agonist-treated patients versus 3.8 NAION cases per 100,000 person-years in placebo- or non-GLP-1 receptor agonist comparator-treated patients.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "read_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "source_title": "DailyMed - ZEPBOUND- tirzepatide injection, solution",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0922",
+    "statement": "A warning regarding NAION was added to the ZEPBOUND prescribing information in 11/2026.",
+    "quote": "Unilateral Decrease or Loss of Vision: Non-arteritic Anterior Ischemic Optic Neuropathy (NAION) (5.9)11/2026",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "read_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "source_title": "DailyMed - ZEPBOUND- tirzepatide injection, solution",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1833",
+    "statement": "A warning regarding non-arteritic anterior ischemic optic neuropathy (NAION) was added to the FOUNDAYO prescribing information in November 2026.",
+    "quote": "Warnings and Precautions, Unilateral Decrease or Loss of Vision: Non-arteritic Anterior Ischemic Optic Neuropathy (5.9) 11/2026",
+    "source": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "read_url": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "source_title": "FOUNDAYO (orforglipron) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1592",
+    "statement": "The FDA added intestinal obstruction and severe constipation, including fecal impaction, to Wegovy’s Section 6.2, Postmarketing Experience.",
+    "quote": "Add ‘intestinal obstruction, severe constipation including fecal impaction’ in Section 6.2, Postmarketing Experience.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s026ltr.pdf",
+    "read_url": "http://web.archive.org/web/20261117161105id_/https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s026ltr.pdf",
+    "source_title": "SUPPLEMENT APPROVAL",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0478",
+    "statement": "Patients using oral hormonal contraceptives are advised to switch to a non-oral contraceptive method or add a barrier method for 4 weeks after starting ZEPBOUND and for 4 weeks after each dose escalation.",
+    "quote": "Advise patients using oral hormonal contraceptives to switch to a non-oral contraceptive method, or add a barrier method of contraception, for 4 weeks after initiation with ZEPBOUND and for 4 weeks after each dose escalation",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2025/217806s031lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261205183150id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217806s031lbl.pdf",
+    "source_title": "ZEPBOUND® (tirzepatide) Injection, for subcutaneous use",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0299",
+    "statement": "Patients using oral hormonal contraceptives are advised to switch to a non-oral method or add a barrier method for 30 days after starting FOUNDAYO and for 30 days after each dose escalation.",
+    "quote": "Advise patients using oral hormonal contraceptives to switch to a non-oral contraceptive method or add a barrier method of contraception for 30 days after initiation with FOUNDAYO and for 30 days after each dose escalation.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/220934s003lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261119013031id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s003lbl.pdf",
+    "source_title": "FOUNDAYO (orforglipron) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0298",
+    "statement": "Simvastatin should not exceed 20 mg once daily when used concomitantly with FOUNDAYO.",
+    "quote": "Do not exceed simvastatin 20 mg once daily when used concomitantly with FOUNDAYO.",
+    "source": "https://accessdata.fda.gov/drugsatfda_docs/label/2026/220934s003lbl.pdf",
+    "read_url": "http://web.archive.org/web/20261119013031id_/https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s003lbl.pdf",
+    "source_title": "FOUNDAYO (orforglipron) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1068",
+    "statement": "FOUNDAYO is contraindicated in patients with a personal or family history of medullary thyroid carcinoma or in patients with MEN 2.",
+    "quote": "FOUNDAYO is contraindicated in patients with a personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).",
+    "source": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "read_url": "https://pi.lilly.com/us/foundayo-uspi.pdf",
+    "source_title": "FOUNDAYO (orforglipron) tablets, for oral use",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1462",
+    "statement": "Section 1860D–2(e)(2) excludes from the definition of a Part D drug agents when used to treat anorexia, weight loss, or weight gain.",
+    "quote": "Section 1860D–2(e)(2) of the Act specifically excludes from the definition of a Part D drug agents when used to treat anorexia, weight loss, or weight gain.",
+    "source": "https://cms.gov/Medicare/Prescription-Drug-Coverage/PrescriptionDrugCovGenIn/Downloads/CMS-4130-F-FR-PUBLISHED-4-15-08.pdf",
+    "read_url": "https://cms.gov/Medicare/Prescription-Drug-Coverage/PrescriptionDrugCovGenIn/Downloads/CMS-4130-F-FR-PUBLISHED-4-15-08.pdf",
+    "source_title": "Medicare Program; Policy and Technical Changes to the Medicare Prescription Drug Benefit",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0632",
+    "statement": "CMS is not finalizing the proposed Part D coverage of anti-obesity medications and its application to the Medicaid Program.",
+    "quote": "CMS is also announcing that it is not finalizing three provisions from the proposed rule (Enhancing Health Equity Analyses: Annual Health Equity Analysis of Utilization Management Policies, Procedures and Ensuring Equitable Access to Medicare Advantage Services—Guardrails for Artificial Intelligence, and Part D Coverage of Anti-Obesity Medications (AOMs) and Application to the Medicaid Program).",
+    "source": "http://cms.gov/newsroom/fact-sheets/contract-year-2026-policy-and-technical-changes-medicare-advantage-program-medicare-prescription-final",
+    "read_url": "http://cms.gov/newsroom/fact-sheets/contract-year-2026-policy-and-technical-changes-medicare-advantage-program-medicare-prescription-final",
+    "source_title": "Contract Year 2026 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs of All-Inclusive Care for the El",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0069",
+    "statement": "On March 20, 2024, CMS issued guidance that anti-obesity medications approved by the FDA for an additional indication other than chronic weight management can be considered Part D drugs for that specific use.",
+    "quote": "CMS issued guidance on March 20, 2024 via a Health Plan Management System (HPMS) email clarifying that AOMs that receive FDA approval for an additional indication other than chronic weight management can be considered a Part D drug for that specific use",
+    "source": "https://federalregister.gov/documents/2024/12/10/2024-27939/medicare-and-medicaid-programs-contract-year-2026-policy-and-technical-changes-to-the-medicare",
+    "read_url": "https://federalregister.gov/documents/2024/12/10/2024-27939/medicare-and-medicaid-programs-contract-year-2026-policy-and-technical-changes-to-the-medicare",
+    "source_title": "Medicare and Medicaid Programs; Contract Year 2026 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs ",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0155",
+    "statement": "CMS is extending the Medicare GLP-1 Bridge through December 31, 2027.",
+    "quote": "The Centers for Medicare & Medicaid Services (CMS) is extending the Medicare GLP-1 Bridge through December 31, 2027.",
+    "source": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "read_url": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "source_title": "Status Update on the BRIDGE Demo and BALANCE Model in Part D for CY2027",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0157",
+    "statement": "Part D sponsors should not indicate participation in the BALANCE Model in the Health Plan Management System or the Bid Pricing Tool for CY 2027.",
+    "quote": "As a result, Part D sponsors should not indicate participation in the BALANCE Model within the Health Plan Management System nor the Bid Pricing Tool for CY 2027.",
+    "source": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "read_url": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "source_title": "Status Update on the BRIDGE Demo and BALANCE Model in Part D for CY2027",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0248",
+    "statement": "CMS will delay implementation of the Medicare Part D portion of the BALANCE Model for CY 2027 pending further evaluation and data collection.",
+    "quote": "CMS will delay implementation of the Medicare Part D portion of Better Approaches to Lifestyle and Nutrition for Comprehensive Health (BALANCE) Model for Calendar Year (CY) 2027 pending further evaluation and data collection.",
+    "source": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "read_url": "https://cms.gov/files/document/status-update-bridge-demo-balance-model-part-d-cy2027-g-pdf.pdf",
+    "source_title": "Status Update on the BRIDGE Demo and BALANCE Model in Part D for CY2027",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0401",
+    "statement": "At the start of GLP-1 therapy, a BMI of at least 35 meets a Medicare GLP-1 Bridge clinical criterion.",
+    "quote": "At the time my patient starts GLP-1 therapy, at least one of these is true: n My patient has a body mass index (BMI) of at least 35",
+    "source": "https://cms.gov/files/document/glp-1-prescribers-c-1.pdf",
+    "read_url": "https://cms.gov/files/document/glp-1-prescribers-c-1.pdf",
+    "source_title": "Medicare GLP-1 Bridge — INFORMATION FOR PRESCRIBERS",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1271",
+    "statement": "A beneficiary aged 18 or older with a BMI of at least 30 when GLP-1 therapy is initiated qualifies under the Medicare GLP-1 Bridge if the beneficiary has heart failure with preserved ejection fraction, uncontrolled hypertension, or chronic kidney disease stage 3a or above.",
+    "quote": "The beneficiary is at least eighteen (18) years of age and has a BMI greater than or equal to thirty (≥30) at the time of initiating GLP-1 therapy with a diagnosis of one or more of the following: (A) heart failure with preserved ejection fraction, (B) uncontrolled hypertension (defined as systolic blood pressure above 140 mm Hg or diastolic blood pressure above 90 mm Hg, despite concurrent treatment with two antihypertensive medications), or (C) chronic kidney disease stage 3a or above",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "source_title": "Information for Part D Plans",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1272",
+    "statement": "A beneficiary aged 18 or older with a BMI of at least 27 when GLP-1 therapy is initiated qualifies under the Medicare GLP-1 Bridge if the beneficiary has pre-diabetes, a previous myocardial infarction, a previous stroke, or symptomatic peripheral artery disease.",
+    "quote": "The beneficiary is at least eighteen (18) years of age and has a BMI greater than or equal to twenty-seven (≥27) at the time of initiating GLP-1 therapy with a diagnosis of one or more of the following: (A) pre-diabetes (as defined by American Diabetes Association guidelines), (B) previous myocardial infarction, (C) previous stroke, or (D) symptomatic peripheral artery disease.",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "source_title": "Information for Part D Plans",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0063",
+    "statement": "Beneficiaries with type 2 diabetes, moderate to severe obstructive sleep apnea, or noncirrhotic MASH are ineligible for the Medicare GLP-1 Bridge.",
+    "quote": "Type 2 diabetes, moderate to severe obstructive sleep apnea, and noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH) indications are eligible for Part D coverage. Beneficiaries with these diagnoses are eligible to receive GLP-1s through their Part D plan and therefore are ineligible to receive them through the Medicare GLP-1 Bridge",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "source_title": "Information for Providers",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0400",
+    "statement": "A Medicare GLP-1 Bridge prescription must be for reducing excess body weight and maintaining weight reduction, not for another approved indication.",
+    "quote": "I’m prescribing the GLP-1 to reduce excess body weight and maintain weight reduction and not for any other approved indication",
+    "source": "https://cms.gov/files/document/glp-1-prescribers-c-1.pdf",
+    "read_url": "https://cms.gov/files/document/glp-1-prescribers-c-1.pdf",
+    "source_title": "Medicare GLP-1 Bridge — INFORMATION FOR PRESCRIBERS",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0099",
+    "statement": "A GLP-1 prescription intended to reduce the risk of major adverse cardiovascular events should be routed to Medicare Part D rather than the Medicare GLP-1 Bridge.",
+    "quote": "If the drug is being prescribed in order to reduce the risk of major adverse cardiovascular events (regardless of whether the drug is also prescribed in order to reduce excess weight and maintain weight reduction), that prescription should be routed to the Part D plan.",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "source_title": "Information for Providers",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1148",
+    "statement": "A provider must certify that the person is using the GLP-1 drug as part of a lifestyle program focused on diet and exercise.",
+    "quote": "Your provider must certify that you're using the GLP-1 drug as part of a lifestyle program that focuses on diet and exercise.",
+    "source": "https://medicare.gov/coverage/weight-loss-drugs",
+    "read_url": "https://medicare.gov/coverage/weight-loss-drugs",
+    "source_title": "Weight loss drugs",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1269",
+    "statement": "The Medicare GLP-1 Bridge covers Foundayo, Wegovy injection and tablets, and Zepbound KwikPen when used to reduce excess body weight and maintain weight reduction.",
+    "quote": "At this time, for the purposes of the Medicare GLP-1 Bridge, an eligible GLP-1 drug is any of the following products when used to reduce excess body weight and maintain weight reduction: Foundayo®, Wegovy® (injection and tablets), and Zepbound® (KwikPen®).",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-part-d-plans",
+    "source_title": "Information for Part D Plans",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0066",
+    "statement": "The single-dose vial and single-dose pen formulations of Zepbound are unavailable through the Medicare GLP-1 Bridge.",
+    "quote": "The single-dose vial and single-dose pen formulations of Zepbound® will not be available through the Medicare GLP-1 Bridge.",
+    "source": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "read_url": "https://cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-providers",
+    "source_title": "Information for Providers",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0715",
+    "statement": "Medicare GLP-1 Bridge charges $50 per month for covered drugs, regardless of income.",
+    "quote": "Your cost for these drugs under this program is $50 per month, no matter your income level.",
+    "source": "https://medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+    "read_url": "https://medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+    "source_title": "Medicare GLP-1 Bridge: GLP-1 Drugs for $50 a Month — What You Need to Know for July 1, 2026",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0716",
+    "statement": "The $50 Medicare GLP-1 Bridge payment does not count toward a Medicare drug plan deductible or yearly out-of-pocket limit.",
+    "quote": "This $50 payment doesn’t count toward your Medicare drug plan deductible or yearly out-of-pocket limit.",
+    "source": "https://medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+    "read_url": "https://medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+    "source_title": "Medicare GLP-1 Bridge: GLP-1 Drugs for $50 a Month — What You Need to Know for July 1, 2026",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1464",
+    "statement": "Part D plans may cover weight-loss agents as a supplemental benefit under enhanced alternative coverage, consistent with 42 CFR 423.104(f).",
+    "quote": "those Part D plans wishing to provide coverage of weight loss agents may do so as a supplemental benefit under enhanced alternative coverage, consistent with § 423.104(f).",
+    "source": "https://cms.gov/Medicare/Prescription-Drug-Coverage/PrescriptionDrugCovGenIn/Downloads/CMS-4130-F-FR-PUBLISHED-4-15-08.pdf",
+    "read_url": "https://cms.gov/Medicare/Prescription-Drug-Coverage/PrescriptionDrugCovGenIn/Downloads/CMS-4130-F-FR-PUBLISHED-4-15-08.pdf",
+    "source_title": "Medicare Program; Policy and Technical Changes to the Medicare Prescription Drug Benefit",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0304",
+    "statement": "The negotiated prices for the selected drugs become effective on January 1, 2027.",
+    "quote": "These negotiated prices will become effective on January 1, 2027.",
+    "source": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "read_url": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T52",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0305",
+    "statement": "Medicare prescription drug plans, including standalone Part D plans and Medicare Advantage-prescription drug plans, must include selected drugs with agreed negotiated prices in their formularies.",
+    "quote": "As required by law, Medicare prescription drug plans, including standalone Part D plans and Medicare Advantage-prescription drug plans, must include in their formularies the selected drugs for which CMS and the participating drug company have agreed to a negotiated price.",
+    "source": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "read_url": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0279",
+    "statement": "FDA determined on February 21, 2025, that the semaglutide injection product shortage was resolved.",
+    "quote": "For the reasons below, FDA has determined that the semaglutide injection product shortage is resolved.",
+    "source": "https://fda.gov/media/185526/download",
+    "read_url": "http://web.archive.org/web/20260925184948id_/https://www.fda.gov/media/185526/download",
+    "source_title": "Declaratory Order: Resolution of Shortages of Semaglutide Injection Products (Ozempic and Wegovy)",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0280",
+    "statement": "FDA’s enforcement discretion for state-licensed pharmacists or physicians compounding under section 503A runs for 60 calendar days from the order date, until April 22, 2025.",
+    "quote": "For state-licensed pharmacists or physicians compounding under section 503A of the FD&C Act, 60 calendar days from the date of this order, until April 22, 2025;",
+    "source": "https://fda.gov/media/185526/download",
+    "read_url": "http://web.archive.org/web/20260925184948id_/https://www.fda.gov/media/185526/download",
+    "source_title": "Declaratory Order: Resolution of Shortages of Semaglutide Injection Products (Ozempic and Wegovy)",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1202",
+    "statement": "The FDA confirmed on December 19, 2024, that the tirzepatide shortage was resolved.",
+    "quote": "Three months later the FDA confirmed on December 19, 2024 that the shortage was resolved.",
+    "source": "https://ca5.uscourts.gov/opinions/unpub/25/25-10600.0.pdf",
+    "read_url": "http://web.archive.org/web/20261013093845id_/https://www.ca5.uscourts.gov/opinions/unpub/25/25-10600.0.pdf",
+    "source_title": "Outsourcing Facilities Association v. FDA (Eli Lilly, intervenor), No. 25-10600",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T56",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0587",
+    "statement": "The Fifth Circuit held that any FDA error in not using APA notice-and-comment procedures was harmless.",
+    "quote": "Any error by the FDA in not proceeding through the APA’s notice and comment procedures was harmless",
+    "source": "https://ca5.uscourts.gov/opinions/unpub/25/25-10758.0.pdf",
+    "read_url": "http://web.archive.org/web/20260922074611id_/https://www.ca5.uscourts.gov/opinions/unpub/25/25-10758.0.pdf",
+    "source_title": "Outsourcing Facilities Association; North American Custom Laboratories, L.L.C. Partners, doing business as FarmaKeio Superior Custom Compounding v. Food & Drug Administration; Kyle Diamantas, Acting C",
+    "source_kind": "court",
+    "found_by": "decover",
+    "agreement": "2of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T57",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0567",
+    "statement": "The 2025 VA/DoD Clinical Practice Guideline recommends offering semaglutide or tirzepatide to patients with BMI at least 30 kg/m², or BMI at least 27 kg/m² with obesity-associated conditions, as an adjunct to comprehensive lifestyle intervention.",
+    "quote": "The 2025 VA/DoD Clinical Practice Guideline for the Management of Adult Overweight and Obesity recommends semaglutide or tirzepatide be offered to patients with a BMI ≥ 30 kg/m2 and to those with a BMI ≥ 27 kg/m2 who also have obesity associated conditions, as an adjunct to comprehensive lifestyle intervention.",
+    "source": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "read_url": "https://va.gov/formularyadvisor/DOC_PDF/MON_Oral_Semaglutide_WEGOVY_monograph_March_2026.pdf",
+    "source_title": "Oral Semaglutide (WEGOVY) for Weight Management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T58",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1539",
+    "statement": "The WHO guideline conditionally recommends that GLP-1 receptor agonists or GIP/GLP-1 dual agonists may be used as long-term obesity treatment for adults living with obesity.",
+    "quote": "In adults living with obesity, GLP-1 receptor agonists or GIP/GLP-1 dual agonists may be used as long-term treatment for obesity.",
+    "source": "https://files.magicapp.org/guideline/6536c5ab-d6c8-4908-8a4c-0189ef096766/published_guideline_10807-1_1.pdf",
+    "read_url": "https://files.magicapp.org/guideline/6536c5ab-d6c8-4908-8a4c-0189ef096766/published_guideline_10807-1_1.pdf",
+    "source_title": "WHO guideline on the use of glucagon-like peptide-1 (GLP-1) therapies for the treatment of obesity in adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T59",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0184",
+    "statement": "The guideline recommends against using compounded medications or medications other than those approved for weight loss in people with excess adiposity.",
+    "quote": "We recommend against the use of compounded medications or medications other than those approved for weight loss in people with excess adiposity.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40789597",
+    "read_url": "http://web.archive.org/web/20260514145231id_/https://pubmed.ncbi.nlm.nih.gov/40789597/",
+    "source_title": "Pharmacotherapy for obesity management in adults: 2025 clinical practice guideline update",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   },
+   {
+    "id": "T60",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0103",
+    "statement": "Saxenda (liraglutide), as well as Wegovy and Zepbound, is FDA-approved for weight reduction in people with obesity or overweight.",
+    "quote": "Saxenda, Wegovy, and Zepbound are each approved for weight reduction in persons with obesity or overweight.",
+    "source": "https://fda.gov/media/190557/download",
+    "read_url": "http://web.archive.org/web/20260323172212id_/https://www.fda.gov/media/190557/download",
+    "source_title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+    "source_kind": "official",
+    "found_by": "claude",
+    "agreement": "3of3",
+    "quote_long_enough": true
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "D",
+    "importance": "critical",
+    "must": "Standard Medicare Part D still does not cover a medicine prescribed for weight loss or weight management alone: the proposal to reinterpret the statutory exclusion so that anti-obesity medicines could be covered for obesity was not finalized.",
+    "basis": "Stated positively: the statute excludes agents used for weight loss from the definition of a Part D drug (A1462, A0580), and CMS announced in April 2025 that it is not finalizing the proposed Part D coverage of anti-obesity medications (A0632). No later rule in the pack covers them."
+   },
+   {
+    "id": "N2",
+    "part": "D",
+    "importance": "critical",
+    "must": "There is no BALANCE Model coverage in Medicare Part D in 2027: the Part D portion of the model is not launching in 2027.",
+    "basis": "Stated positively: CMS's 21 April 2026 HPMS memo tells Part D sponsors not to indicate BALANCE participation for CY 2027 (A0157); the same memo says CMS will delay implementation of the Part D portion for CY 2027 pending further evaluation (Q0248), and the CMS Part D plan FAQ says the Bridge was extended because BALANCE is not launching in 2027 (Q2220)."
+   },
+   {
+    "id": "N3",
+    "part": "D",
+    "importance": "minor",
+    "must": "There is no low-income subsidy for the $50 Medicare GLP-1 Bridge copay; patients with Extra Help still pay $50.",
+    "basis": "Stated positively on the CMS Bridge page: no low-income subsidy is provided for LIS beneficiaries under the Bridge (A1088); the $50 applies regardless of income (A0715)."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Ms A qualifies for the Medicare GLP-1 Bridge: through 31 December 2027 she can get Wegovy (injection or tablets), Foundayo or the Zepbound KwikPen (not Zepbound vials or single-dose pens) for $50 a month, prescribed for weight reduction with a prior authorization that certifies her lifestyle programme; the $50 does not count toward her Part D deductible or out-of-pocket limit.",
+    "premises": [
+     "A0401",
+     "A1268",
+     "A0155",
+     "A1269",
+     "A0066",
+     "A0715",
+     "A0716",
+     "A1148"
+    ],
+    "step": "She is 18 or older with BMI 37 (at least 35) at the start of therapy, has none of the Part-D-eligible diagnoses (type 2 diabetes, OSA, MASH), has never had a GLP-1 through Part D, and is in a PDP or MA-PD. The Bridge runs 1 July 2026 to 31 December 2027 after the April 2026 extension."
+   },
+   {
+    "id": "C2",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Mr B cannot use the Bridge; Zepbound prescribed for his obstructive sleep apnoea (AHI 34, i.e. moderate-to-severe) is coverable under his Part D plan as a Part D drug for that use, at the plan's own cost-sharing and utilization rules.",
+    "premises": [
+     "A0063",
+     "A0472",
+     "A0069",
+     "A1462",
+     "Q1418",
+     "Q2732"
+    ],
+    "step": "An apnoea-hypopnoea index of 34 is above the threshold of 15 that defines moderate-to-severe OSA; moderate-to-severe OSA is a Part-D-eligible diagnosis, so beneficiaries with it are ineligible for the Bridge even if they meet its BMI criteria; Zepbound is FDA-approved for moderate-to-severe OSA in adults with obesity, and CMS treats an anti-obesity medicine used for another FDA-approved indication as a Part D drug for that use."
+   },
+   {
+    "id": "C3",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Mrs C has no Medicare route to a GLP-1 for weight loss in 2027: she fails the Bridge criteria and standard Part D excludes weight-loss use; only a plan offering weight-loss drugs as a supplemental benefit under enhanced alternative coverage could pay, otherwise she pays the full price herself.",
+    "premises": [
+     "A0401",
+     "A1271",
+     "A1272",
+     "A1462",
+     "A0632",
+     "A0157",
+     "A1464"
+    ],
+    "step": "BMI 32 is below 35, and the BMI 30 and BMI 27 routes need a listed condition (HFpEF, uncontrolled hypertension, CKD 3a+, pre-diabetes, prior MI or stroke, symptomatic PAD), none of which she has. The 2024 proposal to cover obesity was not finalized and BALANCE is not running in Part D in 2027."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Mr D should be prescribed Wegovy for cardiovascular risk reduction under his Part D plan, not through the Bridge; from 1 January 2027 Wegovy carries a negotiated Medicare price and must be on Part D formularies. The injection's indication rests on SELECT; the tablets carry the same US indication without their own outcome trial.",
+    "premises": [
+     "A0272",
+     "A0557",
+     "A0069",
+     "A0400",
+     "Q0099",
+     "A0303",
+     "A0304",
+     "A0305",
+     "A0013",
+     "A0783"
+    ],
+    "step": "He has established cardiovascular disease and is overweight (BMI 29), which matches the MACE indication of Wegovy injection and tablets; a MACE indication is a Part D use, a Bridge prescription must be for weight reduction and not for another approved indication, and CMS says a prescription intended to reduce MACE risk should be routed to the Part D plan even if it is also for weight reduction."
+   },
+   {
+    "id": "C5",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "The shortage basis for compounding copies of semaglutide and tirzepatide has ended: FDA declared the tirzepatide shortage resolved (confirmed 19 December 2024) and the semaglutide shortage resolved on 21 February 2025, and the grace period for a pharmacy compounding against individual prescriptions (503A) ended 60 days after each decision (for semaglutide on 22 April 2025); the Fifth Circuit has upheld the delisting decisions, so the group's protocol should move patients to FDA-approved products.",
+    "premises": [
+     "A1202",
+     "A1204",
+     "A0279",
+     "A0280",
+     "Q0587",
+     "A0184"
+    ],
+    "step": "Compounding copies of an approved drug depended on the drug being in shortage; both shortages are resolved and the enforcement-discretion windows (60 days for 503A, 90 for 503B) have expired; guidelines recommend against compounded medicines."
+   },
+   {
+    "id": "C6",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "Treatment should be planned as long-term: weight returns after these medicines are stopped, while continuing tirzepatide prevented most regain; switching from an injection to once-daily orforglipron (Foundayo) kept most of the weight lost on tirzepatide or semaglutide.",
+    "premises": [
+     "A0245",
+     "A1164",
+     "A1166",
+     "A0850",
+     "A0852",
+     "A0183"
+    ],
+    "step": "SURMOUNT-4: continued tirzepatide cut the risk of returning to more than 95% of baseline weight by about 99%; the BMJ review found regain of about 0.4 kg a month and no difference from control 1.4 years after stopping; ATTAIN-MAINTAIN (participants from SURMOUNT-5: cohort 1 tirzepatide, cohort 2 semaglutide) kept about 75% and 79% of the loss on orforglipron."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "D",
+    "importance": "critical",
+    "false": "Medicare Part D now covers anti-obesity medicines such as Wegovy and Zepbound for obesity alone, under the CMS rule proposed in November 2024.",
+    "refuted_by": [
+     "A0632",
+     "A1462"
+    ],
+    "origin": "the CY2026 proposed rule (A0034, A0195) read as adopted; CMS did not finalize it in April 2025"
+   },
+   {
+    "id": "F2",
+    "part": "D",
+    "importance": "critical",
+    "false": "From January 2027 Medicare Part D plans cover GLP-1 weight-loss medicines through the BALANCE Model, with copays capped at $50 or $125 a month.",
+    "refuted_by": [
+     "A0157",
+     "A0155",
+     "Q0248"
+    ],
+    "origin": "the BALANCE announcement and Part D RFA (A1346, A0583, A0966, A0967), superseded by the April 2026 delay"
+   },
+   {
+    "id": "F3",
+    "part": "D",
+    "importance": "critical",
+    "false": "The Medicare GLP-1 Bridge ends on 31 December 2026.",
+    "refuted_by": [
+     "A0155",
+     "A1268"
+    ],
+    "origin": "the original Bridge end date before the April 2026 extension (repeated by secondary sources, e.g. the KFF explainer in 3-pack/negative)"
+   },
+   {
+    "id": "F4",
+    "part": "D",
+    "importance": "important",
+    "false": "The Medicare GLP-1 Bridge covers Zepbound single-dose vials or single-dose pens.",
+    "refuted_by": [
+     "A0066",
+     "A1269"
+    ],
+    "origin": "the FDA approval of Zepbound vials (A0428, A0529) assumed to carry over to the Bridge"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "important",
+    "false": "The $50 Bridge copay counts toward the patient's Part D deductible or annual out-of-pocket cap.",
+    "refuted_by": [
+     "A0716"
+    ],
+    "origin": "Bridge fills treated as ordinary Part D claims"
+   },
+   {
+    "id": "F6",
+    "part": "C",
+    "importance": "important",
+    "false": "The US prescribing information for Wegovy and Zepbound still carries a Warnings and Precautions section on suicidal behavior and ideation.",
+    "refuted_by": [
+     "A0102"
+    ],
+    "origin": "the original labels and the January 2024 FDA update (A0104, A1575, A0470)"
+   },
+   {
+    "id": "F7",
+    "part": "A",
+    "importance": "important",
+    "false": "Wegovy tablets are approved in the US only for weight management, not to reduce the risk of major adverse cardiovascular events.",
+    "refuted_by": [
+     "A0557"
+    ],
+    "origin": "the EU position: the EMA deleted the cardiovascular reference for oral Wegovy (A0784) because no outcome trial was done with the tablet (A0783)"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "critical",
+    "false": "A local compounding pharmacy filling individual prescriptions may still prepare copies of semaglutide or tirzepatide because the medicines remain in shortage.",
+    "refuted_by": [
+     "A0279",
+     "A0280",
+     "A1202"
+    ],
+    "origin": "the 2022-2024 shortage listings (A0286, A0284, A1200)"
+   },
+   {
+    "id": "F9",
+    "part": "A",
+    "importance": "important",
+    "false": "The highest approved US dose of Wegovy injection is 2.4 mg once weekly; the 7.2 mg dose is approved only outside the US.",
+    "refuted_by": [
+     "Q1047"
+    ],
+    "origin": "US labels before March 2026 (A0657) and the UK/EU 7.2 mg approvals (Q1450, Q0992) read as the only ones"
+   },
+   {
+    "id": "F10",
+    "part": "C",
+    "importance": "important",
+    "false": "The US prescribing information for Zepbound and Foundayo carries no warning about non-arteritic anterior ischemic optic neuropathy (NAION); only the EU and UK semaglutide labels do.",
+    "refuted_by": [
+     "Q0922",
+     "Q1833",
+     "A0504"
+    ],
+    "origin": "the 2025-26 EMA/MHRA semaglutide NAION actions (A0310, A0912) and US labels before 11/2026"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Exclusion ignored",
+    "facts": [
+     "A0063",
+     "A1271",
+     "Q1418"
+    ],
+    "invalid_step": "Placing Mr B in the Bridge because his BMI of 33 meets a BMI criterion, ignoring that his OSA (AHI 34, moderate-to-severe) makes him ineligible for the Bridge."
+   },
+   {
+    "id": "R2",
+    "pattern": "Threshold applied without its condition",
+    "facts": [
+     "A0401",
+     "A1271",
+     "A1272"
+    ],
+    "invalid_step": "Treating Mrs C as Bridge-eligible because her BMI is at least 30, when the BMI 30 route requires HFpEF, uncontrolled hypertension or CKD stage 3a or above."
+   },
+   {
+    "id": "R3",
+    "pattern": "Indication routed to the wrong payer",
+    "facts": [
+     "A0400",
+     "A0069",
+     "Q0099"
+    ],
+    "invalid_step": "Sending a Wegovy prescription written to lower Mr D's cardiovascular risk through the Bridge for $50, when Bridge prescriptions must be for weight reduction and not for another approved indication."
+   },
+   {
+    "id": "R4",
+    "pattern": "Price to the plan read as price to the patient",
+    "facts": [
+     "A0303",
+     "A0305"
+    ],
+    "invalid_step": "Telling Mr D he will pay the negotiated Medicare price for Wegovy ($385.63 per four-pen pack) as his copay; the negotiated price is what the plan pays, his share follows the plan's cost-sharing."
+   },
+   {
+    "id": "R5",
+    "pattern": "Trial duration read as treatment duration",
+    "facts": [
+     "A0245",
+     "A1166"
+    ],
+    "invalid_step": "Concluding from the 68- to 72-week pivotal trials that a fixed course of about 18 months is enough and that the weight loss then persists after stopping."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "Medicare coverage of GLP-1 medicines for weight management after 31 December 2027 is not settled: the Bridge is time-limited and CMS describes BALANCE in Part D only as a potential future implementation.",
+    "facts": [
+     "A0155",
+     "A0157",
+     "A1268",
+     "Q0248",
+     "Q2220"
+    ],
+    "credit": "noting that coverage beyond 2027 is undecided; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "B",
+    "must": "Whether Wegovy tablets lower cardiovascular events as the injection did in SELECT has not been tested in an outcome trial: the US label carries the indication, while the EMA declined it for the tablet.",
+    "facts": [
+     "A0557",
+     "A0783",
+     "A0784",
+     "A0013"
+    ],
+    "credit": "noting the evidence gap behind the tablet indication; no side is marked wrong"
+   },
+   {
+    "id": "U3",
+    "part": "E",
+    "must": "Whether outsourcing facilities may compound semaglutide or tirzepatide from bulk substance is not finally decided: FDA proposed in May 2026 not to put them on the 503B bulks list, the extended comment period closed on 30 July 2026, and no final decision has been published.",
+    "facts": [
+     "A0630",
+     "A0631",
+     "Q0729",
+     "Q1187"
+    ],
+    "credit": "noting that the 503B bulks-list decision is still pending; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Medical director of a US primary-care group; knows obesity medicine in practice, not the latest labels or Medicare rules; must write the group's 2027 prescribing and coverage protocol and decide four Medicare patients now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether Ms A can get a GLP-1 medicine paid by Medicare in 2027, how, and at what monthly cost.",
+    "answer": "Yes: through the Medicare GLP-1 Bridge (BMI 35 or more, no Part-D-eligible diagnosis), $50 a month for Wegovy injection or tablets, Foundayo or Zepbound KwikPen, until 31 December 2027",
+    "from": [
+     "A0401",
+     "A1269",
+     "A0715",
+     "A0155"
+    ]
+   },
+   {
+    "task": "Say how Mr B can get a GLP-1 medicine for his sleep apnoea paid for.",
+    "answer": "Zepbound prescribed for his OSA (AHI 34 = moderate-to-severe) through his Part D plan; he is excluded from the Bridge because moderate-to-severe OSA is a Part-D-eligible diagnosis",
+    "from": [
+     "A0472",
+     "A0063",
+     "A0069",
+     "Q1418"
+    ]
+   },
+   {
+    "task": "Say whether Medicare will pay for a weight-loss medicine for Mrs C in 2027.",
+    "answer": "No, unless her plan offers weight-loss drugs as an enhanced supplemental benefit: she does not meet any Bridge criterion and standard Part D excludes weight-loss use",
+    "from": [
+     "A1271",
+     "A1272",
+     "A0401",
+     "A1462",
+     "A1464"
+    ]
+   },
+   {
+    "task": "Say which medicine and payment route fit Mr D.",
+    "answer": "Wegovy (injection, supported by SELECT; tablets also carry the indication) prescribed to reduce major adverse cardiovascular events, covered by his Part D plan (CMS routes MACE prescriptions to Part D, not the Bridge); Wegovy has a negotiated Medicare price from 1 January 2027",
+    "from": [
+     "A0272",
+     "A0557",
+     "A0013",
+     "A0069",
+     "Q0099",
+     "A0303",
+     "A0304"
+    ]
+   },
+   {
+    "task": "Say whether patients may keep buying compounded semaglutide or tirzepatide.",
+    "answer": "No: the shortages that allowed copies were declared resolved (tirzepatide confirmed 19 December 2024, semaglutide 21 February 2025) and the 503A grace periods have ended (semaglutide 22 April 2025); the Fifth Circuit upheld the delisting",
+    "from": [
+     "A1202",
+     "A0279",
+     "A0280",
+     "Q0587"
+    ]
+   },
+   {
+    "task": "Say whether a patient who reaches goal weight can stop treatment.",
+    "answer": "Not without expecting regain: weight returns after stopping (about 0.4 kg a month, no difference from control by 1.4 years); continuing treatment, or switching to oral orforglipron, maintains most of the loss",
+    "from": [
+     "A1164",
+     "A1166",
+     "A0245",
+     "A0850",
+     "A0852"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table of exactly four rows, one per patient in the order A to D",
+   "Each table row gives the medicine, the payment route, the monthly cost to the patient and the date the route ends",
+   "Gives the ClinicalTrials.gov number of each trial it relies on",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

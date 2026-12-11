@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Drinking water limits for PFAS chemicals in the United States, the European Union, the United Kingdom, Canada and Australia: regulations, changes and litigation, health basis and compliance costs.
+
+Headings:
+1. United States: the EPA national drinking water regulation, its record, changes announced since April 2024, and litigation
+2. European Union: the Drinking Water Directive limits and guidance
+3. Canada, Australia and the United Kingdom: standards, guidelines and their legal status
+4. US state drinking water limits for PFAS
+5. Health basis: EPA toxicity assessments and IARC classifications
+6. Compliance cost estimates by EPA and by water utility associations

@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: The EU Cyber Resilience Act for makers of software, cloud-connected services and connected hardware: the regulation, implementing acts, guidance, reporting duties and its overlap with other EU law.
+
+Headings:
+1. The Regulation itself: text, recitals, annexes and corrigenda
+2. Implementing and delegated acts, including the technical descriptions of product categories
+3. Commission guidance, FAQs and standardisation requests and harmonised standards
+4. Vulnerability and incident reporting: ENISA's single reporting platform and related guidance
+5. Overlap with NIS2, the Radio Equipment Directive delegated act, the Product Liability Directive and the AI Act
+6. Open-source stewards, market surveillance and penalties

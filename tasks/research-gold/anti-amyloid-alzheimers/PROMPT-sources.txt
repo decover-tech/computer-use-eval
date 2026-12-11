@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Anti-amyloid antibody treatments for early Alzheimer's disease, especially lecanemab and donanemab: trial evidence, safety, regulatory decisions and labels, coverage decisions and independent reviews.
+
+Headings:
+1. Pivotal and phase 3 trials and their published results, including subgroups and long-term extensions
+2. Safety: amyloid-related imaging abnormalities by APOE4 status, deaths, and label safety updates
+3. Regulators: FDA, EMA, MHRA and other national approvals, refusals, label restrictions and monitoring changes
+4. Health technology assessment and coverage: NICE, CMS, ICER and other payers
+5. Independent systematic reviews, meta-analyses and studies of clinically meaningful difference
+6. Ongoing trials, new formulations, blood tests for eligibility and comparative studies

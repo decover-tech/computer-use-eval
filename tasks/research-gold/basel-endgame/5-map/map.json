@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0078",
+  "to": "A0850",
+  "note": "Nov 2025: agencies would not finalise the 2023 proposal without broad changes; March 2026: the 2023 proposal is rescinded (A1607 is the same statement)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1403",
+  "to": "A1446",
+  "note": "Delegated Regulation 2024/2795 deferred EU FRTB to 1 Jan 2026; Delegated Regulation 2025/1496 deferred it to 1 Jan 2027, exhausting the two-year power (A0317)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0677",
+  "to": "A0484",
+  "note": "The 2026 market-risk relief act was under scrutiny in June-July 2026 (A0677, A1088); Delegated Regulation 2026/1221 was published in the OJ on 1 Sep 2026 and applies from 1 Jan 2027 (A1372)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0001",
+  "to": "A1675",
+  "note": "CP2/25 proposed a £70bn retail deposits threshold; PS22/25 set £75bn from 1 Jan 2026 (A1679), replacing the £50bn threshold in force since 2016 (A0004)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0154",
+  "to": "A0970",
+  "note": "PS9/24 date of 1 Jan 2026 (itself replacing 1 Jul 2025, A1601) delayed on 17 Jan 2025 to 1 Jan 2027; final rules published 20 Jan 2026 (A0332, A0333)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1129",
+  "to": "A0148",
+  "note": "PRA impact estimate 3.2% (PS17/23) revised to less than 1% by 1 Jan 2030 (PS9/24). PS1/26 itself is not in the evidence pack (only its listing in the PRA Regulatory Digest, Q1032/Q1034); any later PRA estimate could not be checked"
+ },
+ {
+  "type": "replaces",
+  "from": "A0887",
+  "to": "A0291",
+  "note": "SCB effective date moves from 1 October to 1 January, starting with the requirement effective 1 Jan 2028 (A1620)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0015",
+  "to": "A1621",
+  "note": "Press release: averaging begins 'in 2028'; Board memo and final rule: averaging starts with the SCB effective 1 Jan 2029. Resolved: the 2028 calculation is the first averaged one, effective 1 Jan 2029"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1620",
+  "to": "A0232",
+  "note": "The SCB effective 1 Jan 2028 is calculated in 2027 on the single-cycle method (12 CFR 225.8(f)(5)); the 2026 test did not update SCBs (A0296)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0370",
+  "to": "A0098",
+  "note": "The market-risk scope (trading >= $5bn) and AOCI recognition (A1127) bind only if the 2026 proposals are finalised as proposed"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1377",
+  "to": "A1372",
+  "note": "The 0.9 multipliers and AIMA relief run from 1 Jan 2027 to 31 Dec 2029 (A0064); what follows depends on the Commission's Q1 2027 legislative proposal (A0876)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No US final rule on the 2026 capital proposals in the pack; the Fed open meeting to discuss final rules on 10 Dec 2026 (Q1197; notice dated 3 Dec, Q2210 is the truncated recent-postings entry) is after the 8 Dec as-of date. Hand check needed for 1-8 Dec 2026; answers dated after 10 Dec may correctly report adoption"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1197",
+  "to": "A0098",
+  "note": "The scheduled 10 Dec 2026 Board meeting is the next step toward the finalisation the FDIC described; outcome unknown as of 8 Dec"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0032",
+  "to": "A1470",
+  "note": "BIS FSI Insight (Jul 2026): UK floor 'phases from 50% at implementation'; BIS FSI paper (Sep 2026): starts Jan 2027 at 60%. Resolved for 60% by the PRA Rulebook CRR Instrument 2026 rule 5 (60% 2027, 65% 2028, 70% 2029; extraction missed) and the PS9/24 table (60% from 1 Jan 2027)"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q1029",
+  "to": "A0212",
+  "note": "Not a conflict of fact: 3.0% (A0212, Fed memo) is the standardized-approach proposal's RWA+AOCI effect; ~5.3% (Q1029, Federal Register preamble) adds proposed stress-test changes. Both accepted for part E"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "US proposals include no output floor (A0020, A0786)"
+ }
+]

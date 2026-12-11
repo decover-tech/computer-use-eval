@@ -1,0 +1,12 @@
+I run product compliance for a network-security hardware company. Our German subsidiary in Munich (about 600 employees, EUR 140 million turnover) is the manufacturer of record for everything we sell in the EU; all product-security decisions are taken there, and it is registered with the BSI under Germany's NIS2 rules. Our X1 is a hardware firewall with a built-in Wi-Fi access point that connects to the internet; it has been sold in the EU since 2023, cannot be configured without our cloud management console, and will keep shipping until October 2027. Its successor, the X2, is also a network firewall with Wi-Fi and will first be placed on the EU market in March 2028. Both run an open-source operating system whose development is maintained, on a lasting basis, by a separate non-profit foundation that we fund; we and other companies ship that operating system in commercial products, and the foundation sells nothing itself.
+
+As of 8 December 2026, what does the EU Cyber Resilience Act require of us and of the foundation, and when? Cover:
+(A) which of the Act's obligations already bind us and which start later, separately for the X1 and the X2, and whether the cloud console is covered;
+(B) how the X2 must be assessed before it can be launched, and whether anything published today would let us assess it ourselves or could be relied on to show that its design complies;
+(C) what we must do if we learn today that a vulnerability in the X1 is being actively exploited and no fix exists yet: what to report, to whom, through which channel and by when;
+(D) which other EU rules also govern the cybersecurity of the Wi-Fi function, our liability for defects in the devices, their firmware and the cloud console, and the reporting of one security incident that we must report both under the Act and under our NIS2 duties, and how each of these overlaps with the Act for the X1 and for the X2;
+(E) what the foundation itself must do under the Act and from when, who will enforce the Act against us in Germany, and from when we and the foundation can be fined.
+
+Finish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.
+
+Use sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.

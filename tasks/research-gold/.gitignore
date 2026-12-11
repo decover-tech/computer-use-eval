@@ -1,0 +1,12 @@
+# Kept local, not committed: raw fetched pages, the frozen evidence text, the per-model fact files, single-model leads,
+# and the products' own answers (gold builders must not read them). The committed facts (agreed/queue) carry quotes and doc ids.
+*/1-links/*.txt
+*/2-sources/
+*/3-pack/evidence/
+*/3-pack/negative/
+*/4-facts/luna/
+*/4-facts/haiku/
+*/4-facts/flash/
+*/4-facts/groups/
+*/4-facts/single.json
+__pycache__/

@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Licence changes at Redis, Elasticsearch, HashiCorp Terraform and MongoDB: the changes and reversals, the forks they caused, cloud provider responses, and studies of their effects.
+
+Headings:
+1. Official announcements and licence texts from Redis, Elastic, HashiCorp and MongoDB
+2. Open Source Initiative decisions and its list of approved licences
+3. Forks and their foundations: Valkey, OpenSearch, OpenTofu and others
+4. Cloud provider documentation for managed services of these projects and their forks
+5. Company filings and investor statements about licensing
+6. Studies and datasets measuring contributor and adoption shifts

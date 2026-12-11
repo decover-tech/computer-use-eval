@@ -1,0 +1,11 @@
+I am the CFO of a US-listed industrial manufacturer (a large accelerated filer). Our parent company is a Delaware corporation headquartered in Ohio; it is not an insurer and its fiscal year is the calendar year. The parent itself files California franchise tax returns because its sales into California exceed the Franchise Tax Board's sales threshold for doing business in the state, and its own gross receipts, as reported to the California Franchise Tax Board, were about $1.7 billion in each of 2024 and 2025. Our only business outside the United States is one unlisted EU subsidiary, which is not a bank or insurer and has never published a sustainability statement; in 2025 it averaged 1,200 employees and had EUR 300 million of net turnover, which is all of our EU turnover, and we expect both figures to stay about the same through 2028. We have measured our Scope 1 and Scope 2 emissions since 2022. On 30 October 2026 we submitted our 2025 Scope 1 and Scope 2 emissions to California without any third-party assurance; we have published no other climate report.
+
+As of 7 December 2026, which climate-disclosure obligations bind us, what must we do next, and what can we stop preparing for? Cover:
+(A) whether the SEC's climate disclosure rule requires us to do or budget for anything now;
+(B) which of California's climate-disclosure requirements apply to us, whether each can be enforced against us today, and what California requires of us next and by when;
+(C) whether the EU's sustainability reporting rules will require a sustainability statement from our subsidiary, or from us as its non-EU parent, and if so for which financial year first;
+(D) what level of third-party assurance each report that binds us must carry and from when, and the most we can be fined under each obligation that binds us.
+
+Finish with exactly five actions for the next 12 months, ordered by deadline, and say plainly which of our obligations are not yet settled.
+
+Use sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.

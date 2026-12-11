@@ -1,0 +1,104 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0632",
+  "to": "A0034",
+  "note": "CMS did not finalize (April 2025) the November 2024 proposal to cover anti-obesity medicines for obesity in Part D; the statutory exclusion (A1462) stands"
+ },
+ {
+  "type": "replaces",
+  "from": "A0157",
+  "to": "A1346",
+  "note": "HPMS memo of 21 April 2026: Part D portion of BALANCE delayed for CY2027 (Part D sponsors must not indicate participation); replaces the January 2027 Part D launch (A1346, A0583, A0966, A0967)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0155",
+  "to": null,
+  "note": "Bridge extended through 31 December 2027 (also A1086, A1268); originally 31 December 2026 (stated in KFF explainer in 3-pack/negative, no agreed fact)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0102",
+  "to": "A1575",
+  "note": "FDA requested removal of suicidal ideation/behavior information on 13 January 2026; Wegovy (A0261), Zepbound (A0093, A0505) and Saxenda (A0347) labels removed it Jan-Feb 2026; A1575/A0470 describe the earlier labels"
+ },
+ {
+  "type": "replaces",
+  "from": "A0279",
+  "to": "A0286",
+  "note": "Semaglutide injection shortage declared resolved 21 February 2025; 503A grace to 22 April 2025 (A0280), 503B to 22 May 2025 (A0281)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1202",
+  "to": "A1200",
+  "note": "Tirzepatide shortage resolved 2 October 2024 (A1201), confirmed 19 December 2024; 60/90-day grace (A1204)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0063",
+  "to": "A0069",
+  "note": "OSA/T2D/MASH patients are excluded from the Bridge because those uses are Part D uses under the March 2024 guidance"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0400",
+  "to": "A0272",
+  "note": "A Wegovy prescription for MACE reduction is a Part D use; Bridge prescriptions must be for weight reduction only"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0303",
+  "to": "A0304",
+  "note": "Wegovy maximum fair price applies from 1 January 2027; formulary inclusion required (A0305)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0557",
+  "to": "A0784",
+  "note": "US label gives Wegovy tablets the MACE indication; the EMA deleted the CV reference for the tablet because no outcome trial was done with oral semaglutide in obesity (A0783). Both are current in their jurisdictions; gold treats the US position as the answer and the evidence gap as U2"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1047",
+  "to": "A0657",
+  "note": "FDA approved the Wegovy injection 7.2 mg weekly dose for weight reduction (sNDA 215256/S-029, letter signed 19 March 2026); current label (2f624a 03/2026, f3368f 05/2026) keeps 2.4 mg as the usual maintenance dose (A0274) with up to 7.2 mg when additional weight reduction is indicated. Replaces the 2.4 mg-maximum position (A0657, March 2024)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0922",
+  "to": null,
+  "note": "Zepbound US label (DailyMed 5634c1, pi.lilly f2aa4a) added W&P 5.9 NAION in 11/2026 (also Q2657); Foundayo label a95129 likewise (Q1833). The Wegovy US labels in the pack (latest revised 05/2026) carry no NAION warning; whether a later Wegovy label added one is not in the pack"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0404",
+  "to": null,
+  "note": "Wegovy tablets original approval: the May 2026 approval package says 19 December 2025 (A0404); the NDA 218316 approval letter (e9ecaf) is signed 22 December 2025. Not scored: the question does not ask the approval date"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "SURMOUNT-5 percentages (tirzepatide -21.6% vs semaglutide -15.4% at 72 weeks, EU SmPC 2c1c17, Q0439) are the efficacy-estimand figures; gold scores the qualitative superiority (Q1239) so that a correct answer quoting the trial publication under another estimand is not marked wrong"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Fifth Circuit affirmances (b5feea No. 25-10600, tirzepatide; 3d6d71 No. 25-10758, semaglutide): only the harmless-error holding is a 2-of-3 fact (Q0587); \"not arbitrary or capricious\" and \"affirmed\" were extracted by one model only"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Final FDA decision on semaglutide/tirzepatide for the 503B bulks list: only the May 2026 proposal (A0630, Q0729) and 30-day comment extension to 30 July 2026 (A0631, Q1187) are in the pack; treated as unsettled (U3)"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Audit 2026-12-11: no agreed or queue fact gives the Foundayo Trial 1 (ATTAIN-1, NCT05869903, no diabetes) result alone; T15 is the EMA range pooled over Trial 1 and the type 2 diabetes trial, so an answer quoting Trial 1 figures from the US label (higher lower bound) is consistent with it. Saxenda's 3 mg maintenance dose is only in a 2016 paper (A0332), not scored."
+ }
+]

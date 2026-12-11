@@ -1,0 +1,110 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0394",
+  "to": "A0918",
+  "note": "For donanemab, the June 2025 final draft guidance was remitted after Lilly's appeal was upheld on four points (appeal decision 20 Mar 2026); draft guidance 3 (31 Mar 2026) is the latest published NICE position"
+ },
+ {
+  "type": "replaces",
+  "from": "A0714",
+  "to": "A0394",
+  "note": "NICE paused the donanemab appraisal on 30 Jul 2026 for commercial discussions between Lilly and NHS England; no final guidance"
+ },
+ {
+  "type": "replaces",
+  "from": "A0704",
+  "to": "Q1214",
+  "note": "For lecanemab, the June 2025 final draft guidance went to appeal (appeal decision 20 Mar 2026, 2 points upheld); draft guidance 3 (31 Mar 2026, Q0347) again did not recommend it; NICE paused the appraisal on 29 Jul 2026 for commercial discussions; no final guidance"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0937",
+  "to": "A1068",
+  "note": "The July 2026 CHMP request for supplementary information concerns the variation introducing a new lecanemab posology regimen (EMA/VR/0000321440); EU decision pending"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0240",
+  "to": "A0242",
+  "note": "The UK lecanemab licence population (0 or 1 APOE4 copies) can only be established by APOE4 testing before treatment; same for donanemab (A0120, A0121)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0377",
+  "to": "A0240",
+  "note": "US prescribing information does not restrict APOE4 homozygotes; UK and EU licences exclude them. Resolved by jurisdiction: UK licence governs the reader"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0116",
+  "to": "A0207",
+  "note": "FDA does not list anticoagulants as a contraindication; UK/EU product information says do not initiate during ongoing anticoagulant therapy (also A0974, A0117). Resolved by jurisdiction"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0222",
+  "to": "A0055",
+  "note": "Critics call for withdrawal of the 2026 Cochrane review, arguing class pooling obscures heterogeneity (A0129); Cochrane finds little to no difference. Not resolved: U2"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0406",
+  "to": "A1012",
+  "note": "Eisai reports increasing benefit over five years of continuous treatment (uncontrolled); an independent analysis finds the delayed-start gap at 36 months (-0.49) smaller than the 18-month difference (-0.58, A1008). Evidence beyond 18 months is non-randomised"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No final NICE technology appraisal guidance for either drug in the pack; project pages say expected publication TBC; light hand check"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No UK authorisation of subcutaneous or 4-weekly maintenance lecanemab in the pack; MHRA product information not in pack; hand check"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1214",
+  "to": "A0918",
+  "note": "Lecanemab draft guidance 3 (March 2026, Q0347) replaces the June 2025 final draft guidance as the latest NICE recommendation (still not recommended)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1218",
+  "to": "A0455",
+  "note": "Lecanemab committee-preferred ICER restated from £93,769 (June 2025 final draft) to £81,163 per QALY (March 2026 draft guidance 3); company £29,706 and EAG £82,719 unchanged"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0744",
+  "to": "A1033",
+  "note": "Same NICE statement (blood test for amyloid being developed, not used in the UK) restated in donanemab draft guidance 3, March 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1484",
+  "to": "Q0744",
+  "note": "October 2026 ABN/RCPsych guidance: blood tests for AD are becoming available in the NHS; plasma p-tau217 recommended as adjunct, not stand-alone; indeterminate (~20%) results to CSF/PET. Partial replacement: not a replacement of CSF/PET for treatment eligibility"
+ },
+ {
+  "type": "replaces",
+  "from": "A0933",
+  "to": "A0932",
+  "note": "Lecanemab MRI schedule updated (DHPC, Oct 2025) to add a scan before the 3rd infusion; earlier schedule (baseline, 5th, 7th, 14th) is F6"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0165",
+  "to": "A0120",
+  "note": "The donanemab indicated-population result (excluding homozygotes) is the one that applies to patients treatable under the UK licence"
+ },
+ {
+  "type": "absent",
+  "from": "A0201",
+  "to": null,
+  "note": "MRI schedules in the pack come from EU product information (EMA, G-BA); the UK SmPCs are not in the pack: hand check that the GB schedule matches"
+ }
+]

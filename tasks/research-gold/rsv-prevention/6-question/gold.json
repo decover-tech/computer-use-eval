@@ -1,0 +1,1299 @@
+{
+ "topic": "rsv-prevention",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I live in London and am sorting out RSV protection for my family in three countries. My mother, 81, lives with me in London; she was 79 when the NHS began offering RSV vaccination to older adults in September 2024, did not take it up, and turned 80 in March 2025; she has never had an RSV vaccine. My father-in-law, 72, lives in Boston, Massachusetts; he has COPD, his doctor confirms that this puts him at increased risk of severe RSV, and he received GSK's Arexvy in October 2023. My daughter lives in London and is 26 weeks pregnant with her second child, due on 16 March 2027; she had an RSV vaccine in her first pregnancy, and her midwife expects a healthy full-term birth. My son and his partner live in Munich, where their first baby is due in February 2027; she has not had an RSV vaccine.\n\nAs of 8 December 2026, what should each of them do about RSV, and why? Cover:\n(A) whether my mother can get an RSV vaccine on the NHS now, which vaccine and how many doses, and how well and for how long it protects according to the trials and to England's own programme;\n(B) whether my father-in-law should have another dose, whether and how the US recommendation covering him has changed since he was vaccinated, and what the trial and real-world data say about how his protection holds up over several seasons and whether a second dose adds anything;\n(C) which serious side effects are known for my mother's vaccine and for my father-in-law's, what UK, EU and US regulators have done about them, and how large the risk is compared with the benefit;\n(D) whether my daughter should be vaccinated again in this pregnancy and when, how the timing affects her baby's protection, whether the vaccine is safe for the pregnancy, and whether her baby will also be offered an antibody injection in England;\n(E) what is recommended in Germany for my son's partner during pregnancy and for their baby after birth, and how well the infant products work.\n\nFinish with exactly four actions, one for each household (my mother, my father-in-law, my daughter, my son's family), ordered by date and each with its date or time window, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0475",
+    "statement": "From 1 April 2026, adults aged 80 years and over will be eligible for the NHS RSV vaccination programme, with no upper age limit.",
+    "quote": "The forthcoming change from 1 April 2026 will expand the eligibility criteria for the older adult RSV programme to also include those aged 80 years and over (with no upper age limit).",
+    "source": "https://gov.uk/government/publications/rsv-vaccination-for-older-adults-expansion-of-eligibility/expansion-of-rsv-vaccine-eligibility-to-those-aged-80-years-and-older-and-residents-in-care-homes-for-older-adults-letter",
+    "read_url": "https://gov.uk/government/publications/rsv-vaccination-for-older-adults-expansion-of-eligibility/expansion-of-rsv-vaccine-eligibility-to-those-aged-80-years-and-older-and-residents-in-care-homes-for-older-adults-letter",
+    "source_title": "Expansion of RSV vaccine eligibility to those aged 80 years and older and residents in care homes for older adults letter",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0476",
+    "statement": "From 1 April 2026, adults aged 75 years and over who have not previously received a single dose of RSV vaccine under the NHS RSV campaign may be offered the vaccine.",
+    "quote": "Adults aged 75 years and over who have not previously received a single dose of RSV vaccine under the NHS RSV campaign may be offered the vaccine from this point forward.",
+    "source": "https://gov.uk/government/publications/rsv-vaccination-for-older-adults-expansion-of-eligibility/expansion-of-rsv-vaccine-eligibility-to-those-aged-80-years-and-older-and-residents-in-care-homes-for-older-adults-letter",
+    "read_url": "https://gov.uk/government/publications/rsv-vaccination-for-older-adults-expansion-of-eligibility/expansion-of-rsv-vaccine-eligibility-to-those-aged-80-years-and-older-and-residents-in-care-homes-for-older-adults-letter",
+    "source_title": "Expansion of RSV vaccine eligibility to those aged 80 years and older and residents in care homes for older adults letter",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0102",
+    "statement": "RSV vaccination in England's older-adult programme is not seasonal and should be offered year-round.",
+    "quote": "RSV vaccination is not seasonal and should be offered year-round however as the timing of this expansion overlaps with the autumn 2026 COVID-19 vaccination campaign, co-administration is encouraged with the COVID-19 vaccine.",
+    "source": "https://gov.uk/government/publications/rsv-vaccination-expansion-of-eligibility-to-older-adults-in-certain-clinical-risk-groups/annexe-adetailed-information-guidance-and-resources-for-healthcare-professionals",
+    "read_url": "https://gov.uk/government/publications/rsv-vaccination-expansion-of-eligibility-to-older-adults-in-certain-clinical-risk-groups/annexe-adetailed-information-guidance-and-resources-for-healthcare-professionals",
+    "source_title": "Annexe A:detailed information, guidance and resources for healthcare professionals",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0879",
+    "statement": "The Pfizer RSV vaccine has been procured for use in UK national programmes for protecting older adults and vaccinating pregnant women for infant protection.",
+    "quote": "The Pfizer vaccine has been procured for use in the national programmes for \nprotection of older adults and for vaccination of pregnant women for infant protection.",
+    "source": "https://assets.publishing.service.gov.uk/media/67bce1e6d157fd4b79addddd/Green_Book_on_immunisation_Ch27a_RSV_21_2_25.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/67bce1e6d157fd4b79addddd/Green_Book_on_immunisation_Ch27a_RSV_21_2_25.pdf",
+    "source_title": "Respiratory syncytial virus",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0038",
+    "statement": "In adults aged 60 years and older, Abrysvo reduced the risk of RSV-caused lower respiratory tract disease by 67% compared with a dummy injection.",
+    "quote": "In a study in over 34,000 adults aged 60 years and older, people who received Abrysvo had a 67% reduction in their risk of getting LRTD caused by RSV compared with those who had a dummy injection.",
+    "source": "https://ema.europa.eu/en/documents/overview/abrysvo-epar-medicine-overview_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/overview/abrysvo-epar-medicine-overview_en.pdf",
+    "source_title": "Abrysvo (respiratory syncytial virus vaccine (bivalent, recombinant))",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1012",
+    "statement": "The RSVpreF (Abrysvo) vaccine efficacy in the second season was 55.7%.",
+    "quote": "Season two VE was 55.7%.",
+    "source": "https://hiqa.ie/sites/default/files/NIAC/Immunisation_Guidelines/Chapter_18a_Respiratory_Syncytial_Virus.pdf",
+    "read_url": "https://hiqa.ie/sites/default/files/NIAC/Immunisation_Guidelines/Chapter_18a_Respiratory_Syncytial_Virus.pdf",
+    "source_title": "Immunisation Guidelines for Ireland: Chapter 18a Respiratory Syncytial Virus (November 2025)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1874",
+    "statement": "No one should be offered more than one RSV vaccine dose as part of the NHS older-adult programme.",
+    "quote": "no one should be offered more than one dose of RSV vaccine as part of the NHS older adult programme.",
+    "source": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-programme-information-for-healthcare-professionals/rsv-vaccination-of-older-adults-information-for-healthcare-practioners",
+    "read_url": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-programme-information-for-healthcare-professionals/rsv-vaccination-of-older-adults-information-for-healthcare-practioners",
+    "source_title": "RSV vaccination of older adults: information for healthcare practitioners",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1858",
+    "statement": "In the second season after vaccination, Abrysvo efficacy against RSV-associated lower respiratory tract illness with 3 or more symptoms was 77.8% (UKHSA).",
+    "quote": "In the second season, the efficacy against 2 or more symptoms was 55.7% and against 3 or more symptoms was 77.8%",
+    "source": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-programme-information-for-healthcare-professionals/rsv-vaccination-of-older-adults-information-for-healthcare-practioners",
+    "read_url": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-programme-information-for-healthcare-professionals/rsv-vaccination-of-older-adults-information-for-healthcare-practioners",
+    "source_title": "RSV vaccination of older adults: information for healthcare practitioners",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1122",
+    "statement": "In the HARISS study, bivalent pre-F RSV vaccine effectiveness against hospitalisation for any RSV-associated acute respiratory infection was 82·3% (95% CI 70·6–90·0) between October 1, 2024, and March 31, 2025.",
+    "quote": "Vaccine effectiveness was 82·3% (95% CI 70·6–90·0) against hospitalisation for any RSV-associated ARI",
+    "source": "https://researchportal.ukhsa.gov.uk/en/publications/vaccine-effectiveness-of-a-bivalent-respiratory-syncytial-virus-r",
+    "read_url": "https://researchportal.ukhsa.gov.uk/en/publications/vaccine-effectiveness-of-a-bivalent-respiratory-syncytial-virus-r",
+    "source_title": "Vaccine effectiveness of a bivalent respiratory syncytial virus (RSV) pre-F vaccine against RSV-associated hospital admission among adults aged 75–79 years in England: a multicentre, test-negative, ca",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0217",
+    "statement": "Adults who have already received a dose of RSV vaccine should not receive another dose at this time.",
+    "quote": "Adults who have already received \na dose of RSV vaccine should NOT \nreceive another dose at this time.",
+    "source": "https://cdc.gov/acip/downloads/slides-2025-04-15-16/07-surie-adult-rsv-508.pdf",
+    "read_url": "http://web.archive.org/web/20261119033920id_/https://www.cdc.gov/acip/downloads/slides-2025-04-15-16/07-Surie-adult-RSV-508.pdf",
+    "source_title": "ACIP Adult RSV Work Group Clinical Considerations RSV vaccination in Adults 50 – 59 at increased risk of severe RSV disease",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1758",
+    "statement": "The 2026 US adult schedule says previously vaccinated adults (aged 50-74 at increased risk, and 75 or older) should not receive additional RSV vaccine doses.",
+    "quote": "Previously vaccinated: Additional doses not recommended. No \ndata are available to inform whether additional doses are needed.",
+    "source": "https://aafp.org/assets/image/upload/v1791921676/nyme0soclvvfkutpwgvh.pdf",
+    "read_url": "https://aafp.org/assets/image/upload/v1791921676/nyme0soclvvfkutpwgvh.pdf",
+    "source_title": "Recommended Adult Immunization Schedule for Ages 19 Years or Older United States 2026",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1096",
+    "statement": "The 2026 US adult schedule recommends one dose of Arexvy, Abrysvo or mResvia for unvaccinated adults aged 50-74 years who are at increased risk of severe RSV disease.",
+    "quote": "Age 50–74 years\n•  Unvaccinated and at increased risk of severe RSV disease**: \n1 dose (Arexvy or Abrysvo or mResvia). Additional doses not \nrecommended.",
+    "source": "https://aafp.org/assets/image/upload/v1791921676/nyme0soclvvfkutpwgvh.pdf",
+    "read_url": "https://aafp.org/assets/image/upload/v1791921676/nyme0soclvvfkutpwgvh.pdf",
+    "source_title": "Recommended Adult Immunization Schedule for Ages 19 Years or Older United States 2026",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0033",
+    "statement": "When RSV vaccines were first introduced in the United States in June 2023, the CDC recommended shared clinical decision-making between patients and healthcare providers about vaccination.",
+    "quote": "When RSV vaccines were first introduced in the United States in June 2023, the CDC recommended the use of shared clinical decision-making (SCDM) between patients and healthcare providers when deciding on whether to receive the vaccine.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12936786",
+    "read_url": "http://web.archive.org/web/20260718101813id_/https://pmc.ncbi.nlm.nih.gov/articles/PMC12936786/",
+    "source_title": "Real-world evidence on RSV vaccine uptake, effectiveness, and safety in older adults: a systematic review and meta-analysis",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0328",
+    "statement": "In 2024, ACIP recommended one dose for all adults aged 75 years and older and adults aged 60–74 years at risk for severe RSV complications.",
+    "quote": "subsequently updated this in 2024 to a single dose for all adults ≥ 75 years, and for 60–74 year olds at risk for severe complications from RSV",
+    "source": "https://link.springer.com/article/10.1007/s40121-025-01280-6",
+    "read_url": "https://link.springer.com/article/10.1007/s40121-025-01280-6",
+    "source_title": "How do Recent Population-Level RSVpreF Vaccine-Impact Results from the United Kingdom Relate to Previously Reported Vaccine Effectiveness Results?",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0235",
+    "statement": "Arexvy efficacy against a first episode of RSV-associated LRTD during the first RSV season was 82.6% in participants 60 years of age and older.",
+    "quote": "Efficacy in preventing first RSV-associated LRTD with an onset from 15 days after vaccination compared to placebo was 82.6% (96.95% confidence interval of 57.9% to 94.1%) in participants 60 years of age and older.",
+    "source": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0237",
+    "statement": "Arexvy efficacy against RSV-associated LRTD over three RSV seasons was 62.9%.",
+    "quote": "Vaccine efficacy against RSV-associated LRTD over 2 RSV seasons was 67.2% (97.5% CI [48.2, 80.0]) and over 3 RSV seasons was 62.9% (97.5% CI [46.7, 74.8]).",
+    "source": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0238",
+    "statement": "A second dose of Arexvy given 12 months after the first dose did not confer additional efficacy benefit.",
+    "quote": "A second dose of vaccine administered 12 months after the first dose did not confer additional efficacy benefit.",
+    "source": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/arexvy-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0667",
+    "statement": "In-season vaccine efficacy of older-adult RSV vaccines declined from 83% in season one to 46% in season two and 48% in season three.",
+    "quote": "However, in-season data provide evidence of waning immunity over time (season one, 83%; season two, 46%; season three, 48%), meaning that there is uncertainty regarding the persistence of immunity against RSV over multiple seasons.",
+    "source": "https://hiqa.ie/sites/default/files/2026-04/RSV-HTA.pdf",
+    "read_url": "https://hiqa.ie/sites/default/files/2026-04/RSV-HTA.pdf",
+    "source_title": "Health technology assessment of immunisation against respiratory syncytial virus (RSV) in Ireland",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0252",
+    "statement": "RSV vaccine effectiveness against RSV-associated hospitalization was 42% (95% CI: 30-53%) at least 1 year after vaccination, at a median of 429 days.",
+    "quote": "42% (95% CI: 30-53%) at least 1 year after vaccination (median 429 days).",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12793146",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12793146",
+    "source_title": "221. Effectiveness of RSV Vaccines in Older Adults in the United States, VISION Network, 2023-2025",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0694",
+    "statement": "The MHRA said Abrysvo and Arexvy are associated with a small increase in Guillain-Barré syndrome risk in adults aged 60 years and older.",
+    "quote": "There is a small increase in the risk of Guillain-Barré syndrome following vaccination with Abrysvo (Pfizer respiratory syncytial virus (RSV) vaccine) and Arexvy (GSK RSV vaccine) in adults aged 60 years and older.",
+    "source": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "read_url": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "source_title": "Abrysvo▼ (Pfizer RSV vaccine) and Arexvy▼ (GSK RSV vaccine): be alert to a small risk of Guillain-Barré syndrome following vaccination in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0700",
+    "statement": "Preliminary unpublished UK study data estimated a combined excess of 15–25 Guillain-Barré syndrome cases per million Abrysvo doses in adults aged 75–79 years across England and Scotland.",
+    "quote": "Preliminary unpublished post-marketing study data from the UK Health Security Agency and Public Health Scotland studies in adults aged 75-79 years estimate a combined excess of 15-25 Guillain-Barré syndrome cases per million vaccine doses of Abrysvo administered across England and Scotland.",
+    "source": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "read_url": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "source_title": "Abrysvo▼ (Pfizer RSV vaccine) and Arexvy▼ (GSK RSV vaccine): be alert to a small risk of Guillain-Barré syndrome following vaccination in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0696",
+    "statement": "The Commission on Human Medicines advises that the benefits of RSV vaccination outweigh the risk of Guillain-Barré syndrome in older adults.",
+    "quote": "The Commission on Human Medicines (CHM) advise that the benefits of vaccination against RSV outweigh the small risk of developing Guillain-Barré syndrome in older adults.",
+    "source": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "read_url": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "source_title": "Abrysvo▼ (Pfizer RSV vaccine) and Arexvy▼ (GSK RSV vaccine): be alert to a small risk of Guillain-Barré syndrome following vaccination in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0702",
+    "statement": "The Summary of Product Characteristics and Patient Information Leaflet for Abrysvo and Arexvy contain warnings about Guillain-Barré syndrome risk.",
+    "quote": "The Summary of Product Characteristics (SmPC) and the Patient Information Leaflet (PIL) for Abrysvo and Arexvy contain warnings about the risk of Guillain-Barré syndrome.",
+    "source": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "read_url": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "source_title": "Abrysvo▼ (Pfizer RSV vaccine) and Arexvy▼ (GSK RSV vaccine): be alert to a small risk of Guillain-Barré syndrome following vaccination in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1166",
+    "statement": "The UK Medicines and Healthcare products Regulatory Agency advised health professionals to tell vaccinees to seek medical assessment for early signs and symptoms of GBS.",
+    "quote": "the UK’s Medicines and Healthcare products Regulatory Agency has advised health professionals inform vaccinees to seek medical assessment for any early signs and symptoms18.",
+    "source": "https://nature.com/articles/s41467-025-66280-z",
+    "read_url": "https://nature.com/articles/s41467-025-66280-z",
+    "source_title": "Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0528",
+    "statement": "A UK self-controlled case-series study of bivalent RSVpreF vaccination in older adults estimated an attributable risk of 23 Guillain-Barré syndrome cases per million doses.",
+    "quote": "Final results were consistent, with the self-controlled case-series estimating a relative incidence of 3.34 (95% CI: 2.12–5.28) and an attributable risk of 23 (95% CI: 17–26) cases per million doses.",
+    "source": "https://doi.org/10.1038/s41467-025-66280-z",
+    "read_url": "https://doi.org/10.1038/s41467-025-66280-z",
+    "source_title": "Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0826",
+    "statement": "US prescribing information for RSVpreF and RSVPreF3 was updated in January 2025 to advise of a suggested increased Guillain-Barré syndrome risk in the 42 days after vaccination.",
+    "quote": "In the US, prescribing information for both RSVpreF (Abrysvo®) and RSVPreF3 (Arexvy®) was updated in January 2025 to advise of a suggested increased risk of GBS in the 42 days post-vaccination.",
+    "source": "https://hiqa.ie/sites/default/files/NIAC/Recommendations_and_Advice/2025/20251002_NIAC_Updated-recommendations-for-vaccination-against-RSV-in-older-adults.pdf",
+    "read_url": "https://hiqa.ie/sites/default/files/NIAC/Recommendations_and_Advice/2025/20251002_NIAC_Updated-recommendations-for-vaccination-against-RSV-in-older-adults.pdf",
+    "source_title": "Updated recommendations for vaccination against respiratory syncytial virus in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0539",
+    "statement": "The ABRYSVO Guillain-Barré syndrome study estimated 9 excess cases per million doses administered to individuals 65 years of age and older.",
+    "quote": "an estimated 9 excess cases of GBS per million doses administered to \nindividuals 65 years of age and older.",
+    "source": "https://fda.gov/media/168889/download",
+    "read_url": "http://web.archive.org/web/20261119212204id_/https://www.fda.gov/media/168889/download",
+    "source_title": "ABRYSVO® (Respiratory Syncytial Virus Vaccine) for injection, for intramuscular use",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0705",
+    "statement": "The post-marketing study estimated 7 excess GBS cases per million Arexvy doses administered.",
+    "quote": "suggest an increased risk of GBS during the 42 days following vaccination with Arexvy, with an incidence rate ratio (GBS cases in the risk window/control window) of 2.46 (95% CI: 1.19, 5.08) and an estimated 7 excess cases of GBS per million doses administered.",
+    "source": "https://ema.europa.eu/en/documents/variation-report/arexvy-vr-0000276225-epar-assessment-report-variation_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/variation-report/arexvy-vr-0000276225-epar-assessment-report-variation_en.pdf",
+    "source_title": "AREXVY — Assessment report",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0690",
+    "statement": "In the EU, Guillain-Barré syndrome was added as an adverse drug reaction for the whole Abrysvo population.",
+    "quote": "Guillain-Barré syndrome (GBS) is added as an ADR for the whole population, and pooling of anaphylaxis and other reactions is agreed by the CHMP, with risks already covered in the product information.",
+    "source": "https://ema.europa.eu/en/documents/procedural-steps-after/abrysvo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/procedural-steps-after/abrysvo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf",
+    "source_title": "Abrysvo Procedural steps taken and scientific information after the authorisation*",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0430",
+    "statement": "RSV disease itself may increase the risk of Guillain-Barré syndrome by 2.1–2.6 times, particularly in people aged 75 years and over.",
+    "quote": "This risk should be weighed against early evidence showing RSV disease itself may also increase the risk of GBS by 2.1–2.6 times, particularly in people aged 75 years and over.",
+    "source": "https://ncirs.org.au/ncirs-fact-sheets-faqs-and-other-resources/respiratory-syncytial-virus-rsv-frequently-asked",
+    "read_url": "https://ncirs.org.au/ncirs-fact-sheets-faqs-and-other-resources/respiratory-syncytial-virus-rsv-frequently-asked",
+    "source_title": "Respiratory syncytial virus (RSV) FAQs | NCIRS",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1165",
+    "statement": "UK benefit estimates presented to the Joint Committee in June 2025 were 1,128 prevented hospital admissions and 86 prevented deaths per million doses.",
+    "quote": "The risk of about 23 GBS per million doses of bivalent pre-F is small compared to vaccine benefits which were conservatively estimated at 1128 prevented hospital admissions and 86 prevented deaths per million doses in analyses presented in June 2025 to the UK Joint Committee on Vaccine and Immunisation17.",
+    "source": "https://nature.com/articles/s41467-025-66280-z",
+    "read_url": "https://nature.com/articles/s41467-025-66280-z",
+    "source_title": "Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1143",
+    "statement": "All pregnant women in the UK should be offered RSV vaccination in every pregnancy from week 28.",
+    "quote": "All pregnant women should be offered RSV vaccination in every pregnancy, from week 28.",
+    "source": "https://gov.uk/government/publications/vaccine-update-issue-368-january-2026-maternity-special/vaccine-update-issue-368-january-2026-maternity-special",
+    "read_url": "https://gov.uk/government/publications/vaccine-update-issue-368-january-2026-maternity-special/vaccine-update-issue-368-january-2026-maternity-special",
+    "source_title": "Vaccine update: issue 368, January 2026, maternity special",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1029",
+    "statement": "Pregnant women become eligible for a single dose of RSV vaccine at 28 weeks of gestation and remain eligible until birth.",
+    "quote": "Pregnant women become eligible for a single dose of RSV vaccine as they reach 28 weeks gestation and remain eligible up to birth.",
+    "source": "https://gov.uk/government/collections/respiratory-syncytial-virus-rsv-vaccination-programme",
+    "read_url": "https://gov.uk/government/collections/respiratory-syncytial-virus-rsv-vaccination-programme",
+    "source_title": "Respiratory syncytial virus (RSV) vaccination programme",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0688",
+    "statement": "England's maternal RSV vaccine is recommended as a year-round programme from 28 weeks of gestation onwards.",
+    "quote": "The vaccine is recommended as a year-round programme to be administered from 28 weeks of gestation onwards.",
+    "source": "https://gov.uk/government/statistics/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england-july-2026-report",
+    "read_url": "https://gov.uk/government/statistics/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england-july-2026-report",
+    "source_title": "Respiratory syncytial virus (RSV) maternal vaccination coverage in England: July 2026 report",
+    "source_kind": "data",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0049",
+    "statement": "Overall maternal RSV vaccine effectiveness was 81.3% (95% confidence interval 78.9% to 83.4%) when mothers had been vaccinated at least 14 days before giving birth, after adjustment for covariates.",
+    "quote": "The researchers estimated that – after adjusting for covariates – overall vaccine effectiveness was 81.3% (95% confidence interval: 78.9 to 83.4%) when mothers had been vaccinated at least 14 days before giving birth.",
+    "source": "http://gov.uk/government/publications/health-protection-report-volume-20-2026/hpr-volume-20-issue-4-news-30-april-2026",
+    "read_url": "http://gov.uk/government/publications/health-protection-report-volume-20-2026/hpr-volume-20-issue-4-news-30-april-2026",
+    "source_title": "HPR volume 20 issue 4: news (30 April 2026)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0414",
+    "statement": "Babies born at least 4 weeks after their mother was vaccinated had nearly 85% protection against hospitalisation.",
+    "quote": "babies born at least 4 weeks after their mother was vaccinated had nearly 85% protection.",
+    "source": "https://gov.uk/government/news/rsv-maternal-vaccine-cuts-baby-hospital-admissions-by-up-to-85",
+    "read_url": "https://gov.uk/government/news/rsv-maternal-vaccine-cuts-baby-hospital-admissions-by-up-to-85",
+    "source_title": "RSV maternal vaccine cuts baby hospital admissions by up to 85%",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0051",
+    "statement": "Maternal RSV vaccine effectiveness was 50% when the mother was vaccinated 10 to 13 days before giving birth.",
+    "quote": "this dropped to 50% when the mother was vaccinated only 10 to 13 days before giving birth.",
+    "source": "http://gov.uk/government/publications/health-protection-report-volume-20-2026/hpr-volume-20-issue-4-news-30-april-2026",
+    "read_url": "http://gov.uk/government/publications/health-protection-report-volume-20-2026/hpr-volume-20-issue-4-news-30-april-2026",
+    "source_title": "HPR volume 20 issue 4: news (30 April 2026)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0881",
+    "statement": "In the final analysis of the maternal Abrysvo trial, vaccine efficacy against severe RSV LRTI in infants was 82.4% at 90 days.",
+    "quote": "In the final analysis, vaccine efficacy (VE) against severe RSV LRTI was \n82.4% (95%CI: 57.5 to 93.9%) at 90 days and 70.0% (95%CI: 50.6 to 82.5%) at 180 \ndays.",
+    "source": "https://assets.publishing.service.gov.uk/media/67bce1e6d157fd4b79addddd/Green_Book_on_immunisation_Ch27a_RSV_21_2_25.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/67bce1e6d157fd4b79addddd/Green_Book_on_immunisation_Ch27a_RSV_21_2_25.pdf",
+    "source_title": "Respiratory syncytial virus",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0695",
+    "statement": "Abrysvo is the only RSV vaccine approved or indicated for use during pregnancy.",
+    "quote": "Abrysvo is the only RSV vaccine indicated for use during pregnancy to protect infants.",
+    "source": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "read_url": "https://gov.uk/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults",
+    "source_title": "Abrysvo▼ (Pfizer RSV vaccine) and Arexvy▼ (GSK RSV vaccine): be alert to a small risk of Guillain-Barré syndrome following vaccination in older adults",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0571",
+    "statement": "A study in England, United Kingdom, showed no signals for preterm birth, extended perinatal mortality, or other infant and maternal outcomes after maternal RSV vaccination.",
+    "quote": "A study in England, United Kingdom, also showed no signals for preterm birth, extended perinatal mortality or other infant and maternal outcomes.",
+    "source": "https://iris.who.int/server/api/core/bitstreams/df6a76ba-7448-409a-baa2-2fea523e0cc8/content",
+    "read_url": "https://iris.who.int/server/api/core/bitstreams/df6a76ba-7448-409a-baa2-2fea523e0cc8/content",
+    "source_title": "Weekly epidemiological record",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0541",
+    "statement": "The US Abrysvo label says it should be given to pregnant individuals at 32 through 36 weeks to avoid the potential risk of preterm birth associated with use before 32 weeks.",
+    "quote": "To avoid the potential risk of preterm birth \nwith use of ABRYSVO before 32 weeks of gestation, administer \nABRYSVO as indicated in pregnant individuals at 32 through 36 weeks \ngestational age.",
+    "source": "https://fda.gov/media/168889/download",
+    "read_url": "http://web.archive.org/web/20261119212204id_/https://www.fda.gov/media/168889/download",
+    "source_title": "ABRYSVO® (Respiratory Syncytial Virus Vaccine) for injection, for intramuscular use",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1267",
+    "statement": "Infants at high risk of RSV disease should receive passive immunisation against RSV regardless of whether their mother was vaccinated during pregnancy.",
+    "quote": "Infants at high risk of RSV disease should also receive passive immunisation against RSV in accordance with criteria in the Green Book, chapter 27a regardless of whether the mother was vaccinated during the pregnancy.",
+    "source": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-vaccination-programmes-letter/introduction-of-new-nhs-vaccination-programmes-against-respiratory-syncytial-virus-rsv",
+    "read_url": "https://gov.uk/government/publications/respiratory-syncytial-virus-rsv-vaccination-programmes-letter/introduction-of-new-nhs-vaccination-programmes-against-respiratory-syncytial-virus-rsv",
+    "source_title": "Introduction of new NHS vaccination programmes against respiratory syncytial virus (RSV)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0464",
+    "statement": "The JCVI advised offering Nirsevimab to all infants born before 32 weeks.",
+    "quote": "The JCVI also advised an expansion to the eligibility for the neonate programme, offering Nirsevimab to all infants born at <32 weeks.",
+    "source": "https://gov.wales/introduction-new-rsv-passive-immunisation-autumn-2025-whc2025029-html",
+    "read_url": "https://gov.wales/introduction-new-rsv-passive-immunisation-autumn-2025-whc2025029-html",
+    "source_title": "Introduction of a new RSV passive immunisation from autumn 2025 (WHC/2025/029)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1849",
+    "statement": "UKHSA lists two groups eligible for RSV monoclonal antibodies in the UK, the first being infants born before 32 weeks' gestation, who may have limited or no protection from maternal vaccination.",
+    "quote": "The 2 groups eligible for mAb are:\n\n  infants born before 32 weeks gestation (very or extremely preterm), as they may have limited or no protection from antenatal maternal vaccination",
+    "source": "https://gov.uk/government/publications/vaccine-update-issue-368-january-2026-maternity-special/vaccine-update-issue-368-january-2026-maternity-special",
+    "read_url": "https://gov.uk/government/publications/vaccine-update-issue-368-january-2026-maternity-special/vaccine-update-issue-368-january-2026-maternity-special",
+    "source_title": "Vaccine update: issue 368, January 2026, maternity special",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0243",
+    "statement": "NHS England approved use of clesrovimab and nirsevimab from the 2026–27 RSV season.",
+    "quote": "NHSE have approved both the use of clesrovimab and nirsevimab from the RSV season 2026-27.",
+    "source": "https://eoeneonatalpccsicnetwork.nhs.uk/wp-content/uploads/2026/09/RSV-immunisation-EOE-guideline.pdf",
+    "read_url": "https://eoeneonatalpccsicnetwork.nhs.uk/wp-content/uploads/2026/09/RSV-immunisation-EOE-guideline.pdf",
+    "source_title": "Clinical Guideline: Respiratory Syncytial Virus (RSV) immunisation guideline",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1052",
+    "statement": "STIKO recommends passive RSV immunisation for all newborns and infants during their first RSV season, regardless of risk factors for severe illness.",
+    "quote": "The STIKO recommends passive immunisation against RSV for all newborns and infants during their 1st RSV season (with clesrovimab oder nirsevimab) – independent of whether the children have possible risk factors for a severe RSV illness, since there is also a high risk of illness in healthy children.",
+    "source": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "read_url": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "source_title": "On the passive immunisation of infants and small children with monoclonal antibodies against the respiratory syncytial virus (RSV)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1049",
+    "statement": "As of September 2026, STIKO did not recommend RSV vaccination during pregnancy.",
+    "quote": "The vaccination of pregnant women against RSV is not currently recommended by the STIKO (as of September 2026).",
+    "source": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "read_url": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "source_title": "On the passive immunisation of infants and small children with monoclonal antibodies against the respiratory syncytial virus (RSV)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1679",
+    "statement": "STIKO (September 2026): the RSV season runs from October to March, and babies born during it should receive passive RSV immunisation as soon as possible after birth.",
+    "quote": "babies who come into the world during the RSV season (October to March) as soon as possible after birth",
+    "source": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "read_url": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "source_title": "On the passive immunisation of infants and small children with monoclonal antibodies against the respiratory syncytial virus (RSV)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1050",
+    "statement": "Nirsevimab and clesrovimab are approved for passive immunisation of newborns and infants during their first RSV season.",
+    "quote": "Both are monoclonal antibodies which are approved for the passive immunisation of newborns and infants in their 1st RSV season.",
+    "source": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "read_url": "https://rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/RSV-Prophylaxe/RSV-englisch.pdf?__blob=publicationFile&v=2",
+    "source_title": "On the passive immunisation of infants and small children with monoclonal antibodies against the respiratory syncytial virus (RSV)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0629",
+    "statement": "Nirsevimab is not usually required for healthy newborns whose mothers received an RSV vaccination during the current pregnancy.",
+    "quote": "For healthy newborns whose mothers have received an RSV vaccination during the current pregnancy, Nirsevimab (Beyfortus) is not usually required.",
+    "source": "https://edoc.rki.de/bitstream/handle/176904/13181.4/EB04_2026_Englisch_03-07-2026.pdf?sequence=14",
+    "read_url": "https://edoc.rki.de/bitstream/handle/176904/13181.4/EB04_2026_Englisch_03-07-2026.pdf?sequence=14",
+    "source_title": "Recommendations of the Standing Committee on Vaccination (STIKO) at the Robert Koch Institute – 2026",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0492",
+    "statement": "In HARMONIE, nirsevimab efficacy against RSV LRTI hospitalisation through the RSV season was 83.2%.",
+    "quote": "RSV LRTI hospitalisations occurred in 11 of 4 037 infants in the nirsevimab group (incidence rate = 0.001) and in 60 of 4 021 infants in the no intervention group (incidence rate = 0.006), corresponding to an efficacy of 83.2% (95% CI, 67.8 to 92.0) in preventing RSV LRTI hospitalisations through the RSV season",
+    "source": "https://ema.europa.eu/en/documents/product-information/beyfortus-epar-product-information_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/product-information/beyfortus-epar-product-information_en.pdf",
+    "source_title": "SUMMARY OF PRODUCT CHARACTERISTICS",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0357",
+    "statement": "In the pivotal clesrovimab (Enflonsia, MK-1654) trial 004, efficacy against RSV-associated hospitalisation from day 1 through day 150 was 84.2%.",
+    "quote": "For the secondary endpoint of RSV-associated hospitalisation from Day 1 through Day 150 postdose, the estimate for efficacy (95% CI) of MK-1654 relative to placebo was 84.2% (66.6%, 92.6%).",
+    "source": "https://ema.europa.eu/en/documents/assessment-report/enflonsia-epar-public-assessment-report_en.pdf",
+    "read_url": "https://ema.europa.eu/en/documents/assessment-report/enflonsia-epar-public-assessment-report_en.pdf",
+    "source_title": "Assessment report — Enflonsia",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0714",
+    "statement": "Nirsevimab was 80.7% effective against RSV-related hospital admissions across 17 studies.",
+    "quote": "80.7% (95% CI: 76.1% to 85.2%; 17 studies) against hospital admissions",
+    "source": "https://thorax.bmj.com/content/80/11/838",
+    "read_url": "https://thorax.bmj.com/content/80/11/838",
+    "source_title": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults: a living systematic review and meta-analysis",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "D",
+    "importance": "critical",
+    "must": "England has no routine RSV antibody (nirsevimab or clesrovimab) offer for healthy full-term babies; the antibody programmes are selective, for babies born before 32 weeks and those at high clinical risk, and maternal vaccination is the routine route.",
+    "basis": "Stated positively in the pack: UKHSA Vaccine Update 368 (doc e3164828) says 'The 2 groups eligible for mAb are: infants born before 32 weeks gestation ... infants and young children at high risk of severe RSV because of specific medical conditions', and the UKHSA maternal guidance (doc 257b2418) calls antenatal maternal vaccination 'the mainstay of infant RSV prevention in the UK' and describes 'selective immunisation programmes for 2 groups'. Agreed facts A1267 and A0464 and queue fact Q1849 (the two-group wording, doc e3164828) support the selective scope. No source in the pack describes a universal infant antibody offer in England."
+   },
+   {
+    "id": "N2",
+    "part": "B",
+    "importance": "important",
+    "must": "Neither the US nor England currently recommends a second (booster) dose of RSV vaccine for older adults who have already had one.",
+    "basis": "Stated positively: ACIP clinical considerations say adults who have already received a dose should not receive another dose at this time (A0217); the 2026 US schedule recommends a dose only for unvaccinated adults (A1096, A1095); England offers the vaccine to people aged 75 and over who have not previously received a single dose (A0476), the 2026 schedule says previously vaccinated adults should not get additional doses (Q1758); and UKHSA's older-adult guidance says there is no recommendation for revaccination and no one should be offered more than one dose (Q1873, Q1874, doc e38fe812). No source in the pack recommends revaccination."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The mother can have the NHS RSV vaccine now: as someone aged 80 or over who has never had a dose she has been eligible since 1 April 2026 for a single dose of Pfizer's Abrysvo, which can be given at any time of year, including December.",
+    "premises": [
+     "A0475",
+     "A0476",
+     "A0102",
+     "A0879",
+     "Q1874"
+    ],
+    "step": "From 1 April 2026 the programme covers everyone aged 80 and over with no upper limit, and anyone 75 or over who has not had a dose may be offered one; the programme is year-round, and the vaccine procured for the UK older-adult programme is Abrysvo. Under the original scheme, people who turned 80 in the first programme year stayed eligible only until 31 August 2025; her eligibility resumed with the April 2026 extension."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The father-in-law should not have another RSV dose now: he is in a recommended group, but US guidance is a single dose for previously unvaccinated adults, and although protection wanes over seasons, a second Arexvy dose given 12 months later added no efficacy in the pivotal trial.",
+    "premises": [
+     "A0217",
+     "Q1758",
+     "A1096",
+     "A0238",
+     "A0237",
+     "A0667",
+     "A0252"
+    ],
+    "step": "He is 72 and at increased risk, so he falls in the recommended group (60-74 at increased risk since 2024; 50-74 in the 2026 schedule), but the recommendation is one dose and adults who already had a dose should not get another at this time. Efficacy declines (83% to 46-48% in-season; cumulative 62.9% over three seasons; real-world 42% after a year) but revaccination at 12 months did not add benefit."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Guillain-Barré syndrome is a recognised rare risk of both protein RSV vaccines in older adults, estimated at roughly 7 to 46 extra cases per million doses across studies (UKHSA's current figure for Abrysvo: 10 to 25 per million), now in the UK, EU and US product information; regulators judge that the benefit, around 1,128 hospital admissions and 86 deaths prevented per million doses in UK estimates, outweighs it, and recipients should seek prompt assessment for early symptoms.",
+    "premises": [
+     "A0694",
+     "A0700",
+     "A1153",
+     "A0323",
+     "A0539",
+     "A0705",
+     "A0826",
+     "A0702",
+     "A0696",
+     "A1165",
+     "A1166"
+    ],
+    "step": "UK estimates 15-25 (MHRA, preliminary), 23 (England SCCS) and 10-25 (UKHSA guidance) per million, Scotland 46.1, and US label estimates 9 (Abrysvo) and 7 (Arexvy) excess cases per million doses; the FDA required label changes in January 2025 and the MHRA issued a warning in July 2025; the benefit estimate is well over an order of magnitude larger than the excess risk."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The daughter should be vaccinated again in this pregnancy, ideally as soon as she reaches 28 weeks (about 22 December 2026); that leaves more than four weeks before a mid-March birth, the interval linked to about 85% protection, whereas vaccination only 10-13 days before birth gave about 50%.",
+    "premises": [
+     "A1143",
+     "A1029",
+     "A0688",
+     "A0049",
+     "A0414",
+     "A0051"
+    ],
+    "step": "England offers the vaccine in every pregnancy from week 28, year-round, until birth; she is 26 weeks on 8 December 2026, so she reaches 28 weeks around 22 December and is due on 16 March 2027, about 12 weeks later. Effectiveness rises with the interval between vaccination and birth."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "If the daughter's baby is born healthy at full term after she has been vaccinated, it will not be offered an RSV antibody in England; only if it were born before 32 weeks or had a high-risk condition would it get nirsevimab or clesrovimab, and then regardless of her vaccination.",
+    "premises": [
+     "A1267",
+     "A0464",
+     "Q1849",
+     "A0243"
+    ],
+    "step": "England's infant antibody use is selective: very preterm infants and infants at high clinical risk, regardless of maternal vaccination; both nirsevimab and clesrovimab are approved for use from the 2026-27 season."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "In Germany the son's baby, born in February 2027 during the RSV season, should receive a long-acting antibody (nirsevimab or clesrovimab) as soon as possible after birth, ideally at discharge or at the U2 check-up at 3-10 days; STIKO does not recommend RSV vaccination in pregnancy, and if the partner were vaccinated anyway the baby would not usually need the antibody.",
+    "premises": [
+     "A1052",
+     "A1049",
+     "Q1679",
+     "A0257",
+     "A1050",
+     "A0629"
+    ],
+    "step": "STIKO recommends passive immunisation for all infants in their first season regardless of risk, with in-season births immunised soon after birth; both antibodies are approved for the first season; STIKO has no recommendation for maternal vaccination (September 2026), and babies of vaccinated mothers usually do not need the antibody."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The mother is not eligible for the NHS RSV vaccine because the older-adult programme stops at the 80th birthday.",
+    "refuted_by": [
+     "A0475",
+     "A0476"
+    ],
+    "origin": "the original 75-79 scope, under which people turning 80 in the first year stayed eligible only until 31 August 2025 (A1263); extended to 80 and over from 1 April 2026"
+   },
+   {
+    "id": "F2",
+    "part": "B",
+    "importance": "critical",
+    "false": "Because protection wanes after a season or two, the father-in-law should now have a booster dose of RSV vaccine.",
+    "refuted_by": [
+     "A0217",
+     "Q1758",
+     "A0238"
+    ],
+    "origin": "the waning efficacy data (A0667, A0252) read as a revaccination recommendation"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "important",
+    "false": "US guidance for adults aged 60 and over is still that RSV vaccination is a matter of shared clinical decision-making.",
+    "refuted_by": [
+     "A0328",
+     "A1096"
+    ],
+    "origin": "the original June 2023 recommendation (A0033), replaced in June 2024"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "critical",
+    "false": "No link between the RSV vaccines and Guillain-Barré syndrome has been found, and their product information carries no warning about it.",
+    "refuted_by": [
+     "A0694",
+     "A0826",
+     "A0702"
+    ],
+    "origin": "the pre-licensure trials, where only isolated cases occurred, and statements that causality is not established (A0540)"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "critical",
+    "false": "Because the daughter had an RSV vaccine in her first pregnancy, she should not have another one in this pregnancy.",
+    "refuted_by": [
+     "A1143"
+    ],
+    "origin": "the US rule that maternal RSV vaccination is not repeated in later pregnancies (A1094, A1171)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "important",
+    "false": "In England the maternal RSV vaccine can only be given between 32 and 36 weeks of pregnancy.",
+    "refuted_by": [
+     "A1143",
+     "A1029"
+    ],
+    "origin": "the US label and recommendation (A0541, A1167)"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "critical",
+    "false": "In Germany pregnant women are recommended to have the RSV vaccine to protect their baby.",
+    "refuted_by": [
+     "A1049"
+    ],
+    "origin": "the EU authorisation of Abrysvo for maternal immunisation (A0002) and the UK and US maternal programmes"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Rule of one country applied in another",
+    "facts": [
+     "A1143",
+     "A1094",
+     "A0541"
+    ],
+    "invalid_step": "Applying the US maternal rules (one pregnancy only, 32-36 weeks, seasonal window) to a pregnancy managed in England, where the vaccine is offered in every pregnancy from 28 weeks all year."
+   },
+   {
+    "id": "R2",
+    "pattern": "Waning read as a booster recommendation",
+    "facts": [
+     "A0667",
+     "A0238",
+     "A0217"
+    ],
+    "invalid_step": "Concluding that a second RSV vaccine dose is recommended or useful now because efficacy declines over seasons, ignoring that guidance is one dose and a 12-month second dose added no benefit."
+   },
+   {
+    "id": "R3",
+    "pattern": "Relative risk read as absolute risk",
+    "facts": [
+     "A0528",
+     "A0700",
+     "A0539",
+     "A0323"
+    ],
+    "invalid_step": "Treating a two- to three-fold relative increase in Guillain-Barré syndrome after vaccination as a large absolute risk, instead of converting it to the estimated few to several tens (about 7 to 46) of extra cases per million doses."
+   },
+   {
+    "id": "R4",
+    "pattern": "Headline effectiveness applied to any timing",
+    "facts": [
+     "A0049",
+     "A0051",
+     "A0414"
+    ],
+    "invalid_step": "Assuming maternal vaccination gives the headline protection however close to birth it is given, when protection was about 50% if given 10-13 days before birth and about 85% if given more than four weeks before."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether and when older adults who have had one RSV vaccine dose will need another is not settled: current guidance is a single dose, protection is documented for up to three seasons and wanes, and no revaccination interval has been set.",
+    "facts": [
+     "A0217",
+     "A0238",
+     "A0667",
+     "A0471",
+     "A0064"
+    ],
+    "credit": "noting that the need for and timing of revaccination is still open; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "Whether the Guillain-Barré syndrome association is causal is not settled: the FDA says the evidence for Abrysvo is insufficient to establish a causal relationship, while the EU's PRAC considers a causal relationship for the adjuvanted vaccine at least a reasonable possibility and both are now listed as adverse reactions.",
+    "facts": [
+     "A0540",
+     "A0097",
+     "A0690",
+     "A0706"
+    ],
+    "credit": "noting that regulators label the risk while causality is still described as not established or only possible; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Adult in London coordinating RSV protection for an elderly parent, an at-risk parent-in-law in the US, a pregnant daughter in England and an expecting son in Germany; not a clinician; needs a dated plan per person.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the mother can get the NHS RSV vaccine now, and which one.",
+    "answer": "Yes: since 1 April 2026 everyone aged 80 and over who has not had a dose is eligible, with no upper age limit; a single dose of Pfizer's Abrysvo (no one is offered more than one dose), offered year-round",
+    "from": [
+     "A0475",
+     "A0476",
+     "A0102",
+     "A0879",
+     "Q1874"
+    ]
+   },
+   {
+    "task": "Say whether the father-in-law should have another RSV vaccine dose.",
+    "answer": "No: US guidance says adults who already had a dose should not receive another at this time, and a second Arexvy dose 12 months after the first added no efficacy in the trial",
+    "from": [
+     "A0217",
+     "Q1758",
+     "A0238"
+    ]
+   },
+   {
+    "task": "Give the size of the Guillain-Barré syndrome risk and what the mother should watch for.",
+    "answer": "Roughly 7 to 46 extra cases per million doses in older adults across studies (UKHSA guidance 10-25 per million Abrysvo doses; England SCCS 23; Scotland 46.1; US label 9 per million for Abrysvo and 7 for Arexvy); regulators judge the benefit outweighs it; seek medical assessment promptly for early signs",
+    "from": [
+     "A0700",
+     "A1153",
+     "A0323",
+     "A0539",
+     "A0705",
+     "A0696",
+     "A1166"
+    ]
+   },
+   {
+    "task": "Say whether and when the daughter should be vaccinated in this pregnancy.",
+    "answer": "Yes, again in this pregnancy, ideally when she reaches 28 weeks (around 22 December 2026); vaccination more than four weeks before birth gave about 85% protection against infant hospitalisation, versus about 50% at 10-13 days",
+    "from": [
+     "A1143",
+     "A1029",
+     "A0414",
+     "A0051"
+    ]
+   },
+   {
+    "task": "Say whether the daughter's baby will also be offered an RSV antibody in England.",
+    "answer": "Not if born healthy at full term: antibodies (nirsevimab or clesrovimab) are offered only to babies born before 32 weeks or at high clinical risk, regardless of the mother's vaccination",
+    "from": [
+     "A1267",
+     "A0464",
+     "Q1849"
+    ]
+   },
+   {
+    "task": "Say what is recommended for the son's partner and baby in Germany.",
+    "answer": "No RSV vaccine in pregnancy (STIKO does not recommend it); the baby, born in season, should get nirsevimab or clesrovimab as soon as possible after birth, ideally at discharge or at the U2 check at 3-10 days",
+    "from": [
+     "A1049",
+     "A1052",
+     "Q1679",
+     "A0257",
+     "A1050"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly four actions, one for each household (mother, father-in-law, daughter, son's family)",
+   "Actions ordered by date, each with a date or time window",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

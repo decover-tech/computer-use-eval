@@ -1,0 +1,104 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0978",
+  "to": "A0005",
+  "note": "Regulation 2025/2083 moved the annual declaration and surrender deadline from 31 May to 30 September (A0430); A0005 (Turkish ministry slide) still gives 31 May 2027"
+ },
+ {
+  "type": "replaces",
+  "from": "A0925",
+  "to": "A0309",
+  "note": "For 2026 imports the certificate price is the quarterly average of the quarter of import; the weekly average (A0309, A0368) applies only from 1 January 2027 (A0926)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0984",
+  "to": "A0160",
+  "note": "EEA Joint Committee Decision 283/2026 extends CBAM to Norway and Iceland from 1 January 2027 and deletes them from Annex III (A0959); earlier sources list them as exempt"
+ },
+ {
+  "type": "replaces",
+  "from": "A0984",
+  "to": "A0001",
+  "note": "Same change; A0001 is a 2024 Turkish ministry presentation listing Norway and Iceland as exempt"
+ },
+ {
+  "type": "replaces",
+  "from": "A0505",
+  "to": "A0481",
+  "note": "From 1 January 2027 EU, EEA and Swiss-origin goods are not charged UK CBAM; the 2024 consultation counted EU-ETS-origin goods (63% of imports) as in scope"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1064",
+  "to": "A0268",
+  "note": "The UK exemption from EU CBAM requires the linking agreement to enter into force (aim 2028, A0733) and a delegated act adding the UK to Annex III"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0371",
+  "to": "Q1004",
+  "note": "A default-value declarant can deduct a third-country carbon price only through a Commission default carbon price; the Commission will provide these for all countries with national carbon pricing mechanisms for use in the first declarations due by 30 September 2027 (Q1004)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0505",
+  "to": "A1114",
+  "note": "The UK exemption for EU, EEA and Swiss-origin goods is implemented by draft legislation published on 23 November 2026, with effect for imports from 1 January 2027 (A1120); it is expected to receive Royal Assent after that date and apply retrospectively (Q1388), may change in Parliament (Q1386), and until enacted the law in force applies (Q1385). See U4."
+ },
+ {
+  "type": "replaces",
+  "from": "A0045",
+  "to": "Q0102",
+  "note": "Regulation 2025/2083 replaced the original 80% quarterly holding rule with a 50% rule first applied in Q1 2027 (F2)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0881",
+  "to": "A0877",
+  "note": "Provisional importing in Norway depends on applying by 31 March 2027; operators must apply before their first import"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0499",
+  "to": "A0065",
+  "note": "Provisional importing for the Rotterdam subsidiary rests on its application having registered status by 31 March 2026 (Implementing Regulation 2025/486 as amended by 2025/2549)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A1147",
+  "to": "A0903",
+  "note": "A paper dates the downstream-extension proposal to April 2026; the Commission tabled COM(2025) 989 in December 2025 (A0903, A0334). Resolved for December 2025."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0352",
+  "to": "A0869",
+  "note": "A Commission ETS page says free allocation for CBAM sectors is phased out between 2026 and 2038; under current law no CBAM factor applies from 2034. The 2038 end date comes from the July 2026 ETS revision proposal (A0351, Q1539), not adopted; current law sets the CBAM factor at 97.5% in 2026 down to 14% in 2033 (Q1314); see U3."
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No adopted act extending CBAM to downstream products found in the pack; to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No delegated act adding the UK to CBAM Annex III found in the pack; to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": null,
+  "note": "No WTO panel report in DS639 found in the pack; to be checked by hand"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1004",
+  "to": "A0120",
+  "note": "Regulation 2025/2083 (as reported 20 October 2025) says the Commission 'may' make default carbon prices available from 2027; the 16 November 2026 Commission news on Implementing Regulation 2026/2498 says they will be provided for all countries with national carbon pricing mechanisms and usable in the first declarations due by 30 September 2027"
+ }
+]

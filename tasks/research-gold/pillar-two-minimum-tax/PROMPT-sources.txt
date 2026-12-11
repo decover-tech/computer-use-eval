@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: The OECD/G20 global minimum tax (Pillar Two): model rules and guidance, national implementation, the position of the United States, safe harbours, filing and revenue estimates.
+
+Headings:
+1. OECD and Inclusive Framework: model rules, commentary, administrative guidance, safe harbours and any side-by-side arrangement
+2. National legislation implementing the income inclusion rule, undertaxed profits rule and domestic minimum top-up tax
+3. European Union: the minimum tax directive and its transposition
+4. United States: statements, G7 or G20 agreements, legislation and Treasury action
+5. Filing and exchange: the GloBE Information Return and the competent authority agreement
+6. Official revenue estimates, impact assessments and legal or formal challenges

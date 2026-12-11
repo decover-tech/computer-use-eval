@@ -1,0 +1,1057 @@
+{
+ "topic": "climate-disclosure",
+ "version": "sample-3",
+ "as_of": "2026-12-07",
+ "question": "I am the CFO of a US-listed industrial manufacturer (a large accelerated filer). Our parent company is a Delaware corporation headquartered in Ohio; it is not an insurer and its fiscal year is the calendar year. The parent itself files California franchise tax returns because its sales into California exceed the Franchise Tax Board's sales threshold for doing business in the state, and its own gross receipts, as reported to the California Franchise Tax Board, were about $1.7 billion in each of 2024 and 2025. Our only business outside the United States is one unlisted EU subsidiary, which is not a bank or insurer and has never published a sustainability statement; in 2025 it averaged 1,200 employees and had EUR 300 million of net turnover, which is all of our EU turnover, and we expect both figures to stay about the same through 2028. We have measured our Scope 1 and Scope 2 emissions since 2022. On 30 October 2026 we submitted our 2025 Scope 1 and Scope 2 emissions to California without any third-party assurance; we have published no other climate report.\n\nAs of 7 December 2026, which climate-disclosure obligations bind us, what must we do next, and what can we stop preparing for? Cover:\n(A) whether the SEC's climate disclosure rule requires us to do or budget for anything now;\n(B) which of California's climate-disclosure requirements apply to us, whether each can be enforced against us today, and what California requires of us next and by when;\n(C) whether the EU's sustainability reporting rules will require a sustainability statement from our subsidiary, or from us as its non-EU parent, and if so for which financial year first;\n(D) what level of third-party assurance each report that binds us must carry and from when, and the most we can be fined under each obligation that binds us.\n\nFinish with exactly five actions for the next 12 months, ordered by deadline, and say plainly which of our obligations are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A164",
+    "statement": "The SEC voluntarily stayed its climate disclosure rules pending resolution of legal challenges.",
+    "quote": "the SEC voluntarily stayed these rules pending resolution of legal challenges",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/sb253-261/isor.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/sb253-261/isor.pdf",
+    "source_title": "Public Hearing to Consider the Proposed California Corporate Greenhouse Gas Reporting and Climate-Related Financial Risk Disclosure Initial Regulation — Staff Report: Initial Statement of Reasons",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A177",
+    "statement": "The Final Rules never took effect and were never codified in the Code of Federal Regulations.",
+    "quote": "The Final Rules never took effect and were never even codified in the Code of Federal Regulations.",
+    "source": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "read_url": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "source_title": "Comments in Support of the Proposed Rescission of Climate-Related Disclosure Rules by the Attorneys General of the States of West Virginia, West Virginia, Alabama, Alaska, Arkansas, Florida, Georgia, ",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A180",
+    "statement": "The SEC proposed rescinding the Final Rules in their entirety on May 29, 2026.",
+    "quote": "the Securities and Exchange Commission’s proposal to rescind, in their entirety, climate-related disclosure rules adopted in March 2024. See Rescission of Climate-Related Disclosure Rules, Securities Act Release No. 11,421, Exchange Act Release No. 105,572, 91 Fed. Reg. 33,296 (proposed May 29, 2026)",
+    "source": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "read_url": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "source_title": "Comments in Support of the Proposed Rescission of Climate-Related Disclosure Rules by the Attorneys General of the States of West Virginia, West Virginia, Alabama, Alaska, Arkansas, Florida, Georgia, ",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A178",
+    "statement": "In March 2025, the SEC voted to end its defense of the Final Rules.",
+    "quote": "In March 2025, the Commission voted to end its defense of the Final Rules",
+    "source": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "read_url": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "source_title": "Comments in Support of the Proposed Rescission of Climate-Related Disclosure Rules by the Attorneys General of the States of West Virginia, West Virginia, Alabama, Alaska, Arkansas, Florida, Georgia, ",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A179",
+    "statement": "In September 2025, the Eighth Circuit held the consolidated petitions challenging the Final Rules in abeyance.",
+    "quote": "In September 2025, the Eighth Circuit held the consolidated petitions in abeyance “until such time as the . . . Commission reconsiders the challenged Final Rules by notice-and-comment rulemaking or renews its defense of the Final Rules.”",
+    "source": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "read_url": "https://ago.nebraska.gov/sites/default/files/doc/SEC%20Comment%20Letter.pdf",
+    "source_title": "Comments in Support of the Proposed Rescission of Climate-Related Disclosure Rules by the Attorneys General of the States of West Virginia, West Virginia, Alabama, Alaska, Arkansas, Florida, Georgia, ",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A533",
+    "statement": "The Eighth Circuit directed the SEC to file another status report on or before December 31, 2026.",
+    "quote": "Respondent SEC is directed to file another status report on or before December 31, 2026.",
+    "source": "https://storage.courtlistener.com/recap/gov.uscourts.ca8.108437/gov.uscourts.ca8.108437.805625481.0.pdf",
+    "read_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca8.108437/gov.uscourts.ca8.108437.805625481.0.pdf",
+    "source_title": "Order accepting 31 Aug 2026 status report; next status report due 31 Dec 2026",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A458",
+    "statement": "A reporting entity must have total annual revenues in excess of $1,000,000,000 and do business in California.",
+    "quote": "with total annual revenues in excess of one billion United States dollars ($1,000,000,000) and that does business in California.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A457",
+    "statement": "For both reporting entities and covered entities, revenue amount is determined by the lesser of the entity's two previous fiscal years of revenue.",
+    "quote": "The entity’s revenue amount shall be determined by the lesser of the entity’s two previous fiscal years of revenue.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A240",
+    "statement": "The revenue threshold is tied to entities’ gross receipts as reported to the California Franchise Tax Board.",
+    "quote": "The regulation also clarifies that the revenue threshold would be tied to entities’ gross receipts as reported to the California Franchise Tax Board to streamline implementation and verification.",
+    "source": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "read_url": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "source_title": "CARB approves climate transparency regulation for entities doing business in California",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A456",
+    "statement": "A covered entity must have total annual revenues in excess of $500,000,000 and do business in California.",
+    "quote": "with total annual revenues in excess of five hundred million United States dollars ($500,000,000) and that does business in California.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A463",
+    "statement": "Each reporting entity must report Scope 1 and Scope 2 emissions for the applicable preceding fiscal year on or before November 10, 2026.",
+    "quote": "Each reporting entity shall report their Scope 1 and Scope 2 emissions for the applicable preceding fiscal year as determined in section 96076(c), on or before November 10, 2026.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A464",
+    "statement": "Scope 3 emissions reporting is not required for 2026 reporting.",
+    "quote": "Scope 3 emissions reporting is not required for 2026 reporting.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A242",
+    "statement": "SB 253 requires Scope 3 greenhouse gas emissions reporting beginning in 2027.",
+    "quote": "SB 253 requires U.S.-based entities with more than $1 billion in annual revenue that do business in California to annually report Scope 1 and Scope 2 GHG emissions beginning in 2026, and Scope 3 GHG emissions beginning in 2027.",
+    "source": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "read_url": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "source_title": "CARB approves climate transparency regulation for entities doing business in California",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A459",
+    "statement": "Beginning in calendar year 2026, the California Air Resources Board Executive Officer must provide each reporting entity and covered entity a written fee determination notice on or by December 10 each year.",
+    "quote": "Beginning in calendar year 2026 and for each calendar year thereafter, on or by December 10, the Executive Officer shall provide a written fee determination notice to each reporting entity and covered entity of the amount due.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q730",
+    "statement": "Each reporting entity and covered entity must pay the assessed fee within 60 calendar days of the fee determination notice date.",
+    "quote": "shall remit that fee amount to CARB for deposit into the Climate Accountability and Emissions Disclosure Fund and/or the Climate-Related Financial Risk Disclosure Fund, as itemized on the invoice, within 60 calendar days of the fee determination notice date.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T39",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q178",
+    "statement": "CARB is developing the reporting requirements for 2027 and later years, including deadlines and assurance requirements, in a second rulemaking.",
+    "quote": "CARB is currently undertaking a second rulemaking process in which it is developing the reporting requirements for 2027 and subsequent years, including GHG accounting methodologies, deadlines, assurance requirements, and reporting formats.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf",
+    "source_title": "California Corporate Greenhouse Gas Reporting: Guidance for SB 253 2026 Reporting Submittals",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A460",
+    "statement": "Reporting entities and covered entities must retain California tax records demonstrating their revenue and doing business thresholds for five years.",
+    "quote": "Each reporting entity and covered entity must retain these records for five years, and must provide these records to CARB if requested.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A505",
+    "statement": "The Climate Related Financial Risk Disclosure Program requires covered companies to publish biennial climate-related financial risk reports.",
+    "quote": "This program is also currently under development by CARB and will require companies to publish biennial climate-related financial risk reports.",
+    "source": "https://ww2.arb.ca.gov/our-work/programs/california-corporate-greenhouse-gas-reporting-and-climate-related-financial-risk",
+    "read_url": "https://ww2.arb.ca.gov/our-work/programs/california-corporate-greenhouse-gas-reporting-and-climate-related-financial-risk",
+    "source_title": "California Corporate Greenhouse Gas (GHG) Reporting and Climate Related Financial Risk Disclosure Programs",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A127",
+    "statement": "CARB will not enforce Health and Safety Code section 38533 against covered entities for failing to post and submit reports by the January 1, 2026 statutory deadline.",
+    "quote": "In light of the Court’s order, CARB will not enforce Health and Safety Code section 38533 against covered entities for failing to post and submit reports by the January 1, 2026, statutory deadline.",
+    "source": "https://ww2.arb.ca.gov/our-work/programs/corporate-ghg-reporting/climate-related-financial-risk",
+    "read_url": "https://ww2.arb.ca.gov/our-work/programs/corporate-ghg-reporting/climate-related-financial-risk",
+    "source_title": "Climate-Related Financial Risk",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A243",
+    "statement": "Pursuant to a court order, CARB is not enforcing SB 261, and reporting under SB 261 is voluntary.",
+    "quote": "Pursuant to a court order, CARB is not enforcing SB 261, and reporting is voluntary.",
+    "source": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "read_url": "https://arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california",
+    "source_title": "CARB approves climate transparency regulation for entities doing business in California",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A112",
+    "statement": "On November 18, 2025, the Ninth Circuit enjoined enforcement of SB 261 pending appeal but denied a similar injunction as to SB 253.",
+    "quote": "On November 18, 2025, we enjoined the enforcement of SB 261 pending appeal, but we denied the Chambers’ motion for a similar injunction as to SB 253.",
+    "source": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "read_url": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "source_title": "USA Chamber of Commerce v. Sanchez",
+    "source_kind": "court",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A113",
+    "statement": "The Ninth Circuit affirmed denial of a preliminary injunction as to SB 253’s Scope 1 and Scope 2 disclosure requirements.",
+    "quote": "We therefore affirm the district court’s denial of a preliminary injunction as to SB 253’s Scope 1 and Scope 2 disclosure requirements.",
+    "source": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "read_url": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "source_title": "USA Chamber of Commerce v. Sanchez",
+    "source_kind": "court",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A114",
+    "statement": "The Ninth Circuit reversed denial of a preliminary injunction as to SB 253’s Scope 3 disclosure requirement and SB 261 in its entirety.",
+    "quote": "We reverse its denial of a preliminary injunction as to SB 253’s Scope 3 disclosure requirement and SB 261 in its entirety.",
+    "source": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "read_url": "https://uschamber.com/assets/documents/Cal-Climate-CA9.pdf",
+    "source_title": "USA Chamber of Commerce v. Sanchez",
+    "source_kind": "court",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A090",
+    "statement": "The court remanded for the district court to determine whether SB 253’s Scope 3 provision is severable.",
+    "quote": "We remand for the district court to determine in the first instance whether SB 253’s Scope 3 provision is severable.",
+    "source": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/11/09/25-5327.pdf",
+    "read_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/11/09/25-5327.pdf",
+    "source_title": "USA CHAMBER OF COMMERCE V. SANCHEZ",
+    "source_kind": "court",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A441",
+    "statement": "The amended CSRD requires social and environmental reporting from EU companies with, on average, over 1,000 employees and net annual turnover over €450 million.",
+    "quote": "According to the new rules, for the CSRD, social and environmental reporting will only be required for EU companies employing, on average, over 1,000 employees and with a net annual turnover of over €450 million.",
+    "source": "https://europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd",
+    "read_url": "https://europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd",
+    "source_title": "Omnibus I - simplification of the directives on corporate sustainability reporting (CSRD) and due diligence (CSDDD)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A442",
+    "statement": "The revised CSRD sets a €450 million EU-generated turnover threshold for non-EU companies.",
+    "quote": "The net turnover threshold has also been increased for non-EU companies to €450 million generated in the EU .",
+    "source": "https://europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd",
+    "read_url": "https://europarl.europa.eu/legislative-train/package-simplification-business/file-first-omnibus-package-on-sustainability-proposal-amending-csrd-and-csddd",
+    "source_title": "Omnibus I - simplification of the directives on corporate sustainability reporting (CSRD) and due diligence (CSDDD)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A530",
+    "statement": "Directive (EU) 2026/470 entered into force on 18 March 2026.",
+    "quote": "Directive (EU) 2026/470 was published in the Official Journal on 26 February 2026 and entered into force on 18 March 2026.",
+    "source": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+    "read_url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+    "source_title": "Corporate sustainability due diligence",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A202",
+    "statement": "Member States must transpose Directive (EU) 2026/470, the Omnibus I simplification package, by 19 March 2027.",
+    "quote": "which will have to be transposed by Member States by 19 March 2027",
+    "source": "https://data.consilium.europa.eu/doc/document/ST-11667-2026-INIT/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/ST-11667-2026-INIT/en/pdf",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) …/... of 3.7.2026 amending Delegated Regulation (EU) 2023/2772 as regards the simplification of certain sustainability reporting standards",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A538",
+    "statement": "Under the stop-the-clock Directive, wave two and wave three companies are no longer subject to reporting requirements for financial years 2025 or 2026.",
+    "quote": "According to the “stop-the-clock” Directive (Directive (EU) 2025/794), wave two and wave three companies are no longer subject to the reporting requirements for ﬁnancial years 2025 or 2026.",
+    "source": "https://finance.ec.europa.eu/document/download/095eb35f-1d45-4d86-b878-0224c5f1c5e2_en?filename=250711-esrs-quick-fix-provisions-modifications_en.pdf",
+    "read_url": "https://finance.ec.europa.eu/document/download/095eb35f-1d45-4d86-b878-0224c5f1c5e2_en?filename=250711-esrs-quick-fix-provisions-modifications_en.pdf",
+    "source_title": "European Sustainability Reporting Standards ‘quick-ﬁx’ delegated act of 11 July 2025: summary of modiﬁcations",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A387",
+    "statement": "Under the stop-the-clock Directive (EU) 2025/794, the reporting requirements for the second wave of companies (Article 5(2)(b) of the CSRD) apply to financial years starting on or after 1 January 2027.",
+    "quote": "in point (b), the introductory wording is replaced by the following: ‘for financial years starting on or after 1 January 2027:’",
+    "source": "https://eur-lex.europa.eu/eli/dir/2025/794",
+    "read_url": "http://publications.europa.eu/resource/celex/32025L0794",
+    "source_title": "DIRECTIVE (EU) 2025/794 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 14 April 2025 amending Directives (EU) 2022/2464 and (EU) 2024/1760 as regards the dates from which Member States are to apply ",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q641",
+    "statement": "Directive (EU) 2026/470 narrows the scope of EU sustainability reporting from financial years beginning on or after 1 January 2027.",
+    "quote": "reducing the number of undertakings that fall within the scope of Articles 19a and 29a of that Directive and by simplifying the sustainability reporting requirements from financial years beginning on or after 1 January 2027",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1563",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1563 of 3 July 2026 amending Delegated Regulation (EU) 2023/2772 as regards the simplification of certain sustainability reporting standards",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A135",
+    "statement": "Section 38532 requires scope 1 and scope 2 assurance at a limited assurance level beginning in 2026.",
+    "quote": "The assurance engagement for scope 1 emissions and scope 2 emissions shall be performed at a limited assurance level beginning in 2026 and at a reasonable assurance level beginning in 2030.",
+    "source": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "read_url": "http://web.archive.org/web/20260809044645id_/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "source_title": "SB-219 Greenhouse gases: climate corporate accountability: climate-related financial risk.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A106",
+    "statement": "CARB will accept 2026 submissions whether or not assurance has been obtained.",
+    "quote": "As described in the FAQ document, given ﬁrst-year enforcement discretion, CARB will accept submissions whether or not assurance has been obtained for the 2026 cycle.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf",
+    "source_title": "California Corporate Greenhouse Gas Reporting: Guidance for SB 253 2026 Reporting Submittals",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A136",
+    "statement": "Section 38532 requires scope 1 and scope 2 assurance at a reasonable assurance level beginning in 2030.",
+    "quote": "The assurance engagement for scope 1 emissions and scope 2 emissions shall be performed at a limited assurance level beginning in 2026 and at a reasonable assurance level beginning in 2030.",
+    "source": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "read_url": "http://web.archive.org/web/20260809044645id_/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "source_title": "SB-219 Greenhouse gases: climate corporate accountability: climate-related financial risk.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A371",
+    "statement": "Scope 3 assurance must be at a limited assurance level beginning in 2030.",
+    "quote": "The assurance engagement for scope 3 emissions shall be performed at a limited assurance level beginning in 2030.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "read_url": "http://web.archive.org/web/20261006015904id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "source_title": "SB-253 Climate Corporate Data Accountability Act. (2023-2024)",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A137",
+    "statement": "Section 38532 administrative penalties may not exceed $500,000 per reporting entity in a reporting year.",
+    "quote": "The administrative penalties imposed on a reporting entity shall not exceed five hundred thousand dollars ($500,000) in a reporting year.",
+    "source": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "read_url": "http://web.archive.org/web/20260809044645id_/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB219",
+    "source_title": "SB-219 Greenhouse gases: climate corporate accountability: climate-related financial risk.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A169",
+    "statement": "Administrative penalties under Section 38533 cannot exceed $50,000 in a reporting year.",
+    "quote": "The administrative penalties imposed on a reporting entity shall not exceed fifty thousand dollars ($50,000) in a reporting year.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB261",
+    "read_url": "http://web.archive.org/web/20261004045005id_/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB261",
+    "source_title": "SB-261 Greenhouse gases: climate-related financial risk.",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A374",
+    "statement": "Penalties for Scope 3 reporting violations between 2027 and 2030 may be imposed only for nonfiling.",
+    "quote": "Penalties assessed on scope 3 reporting, between 2027 and 2030, shall only occur for nonfiling.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "read_url": "http://web.archive.org/web/20261006015904id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "source_title": "SB-253 Climate Corporate Data Accountability Act. (2023-2024)",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A373",
+    "statement": "A reporting entity is not subject to an administrative penalty for Scope 3 misstatements made with a reasonable basis and disclosed in good faith.",
+    "quote": "A reporting entity shall not be subject to an administrative penalty under this section for any misstatements with regard to scope 3 emissions disclosures made with a reasonable basis and disclosed in good faith.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "read_url": "http://web.archive.org/web/20261006015904id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB253",
+    "source_title": "SB-253 Climate Corporate Data Accountability Act. (2023-2024)",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A462",
+    "statement": "Failure to pay the full amount of a required fee is a separate violation for each calendar day or portion after the fee’s due date.",
+    "quote": "The failure to pay the full amount of any fee required by this subarticle shall constitute a single, separate violation of this subarticle for each calendar day or portion thereof that the fee has not been paid after the date the fee is due.",
+    "source": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "read_url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2026/sb%20253-261/Final%20Regulation%20Order_Final.pdf",
+    "source_title": "Article 6: California Climate Disclosures",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "There is no final SEC rule rescinding the climate disclosure rule; the rescission is still only a proposal.",
+    "basis": "Absence: the rescission was proposed on 29 May 2026 (A180) and the latest court order in the pack (A533, 5 Oct 2026) still asks the SEC for a status report by 31 Dec 2026; no adopted rescission is in the pack. NEEDS a hand check of the SEC rules page, which was blocked."
+   },
+   {
+    "id": "N2",
+    "part": "B",
+    "importance": "important",
+    "must": "California has not yet set the deadline (or the assurance details) for the 2027 emissions report; the only deadline fixed by regulation so far is 10 November 2026.",
+    "basis": "Absence: the final regulation sets only the 10 November 2026 report date (A463) and says nothing on later years; CARB's September 2026 guidance says the requirements for 2027 and later, including deadlines and assurance requirements, are being developed in a second rulemaking (Q177, Q178); CARB's 22 October 2026 Board presentation (doc 5e912a) lists the subsequent regulation's next steps as a public workshop, release of the package for 45-day comment and Board consideration, i.e. not yet proposed (not extracted by any model). NEEDS a hand check of CARB's rulemaking page for December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The SEC climate rule requires nothing of the company now and nothing needs to be budgeted for it: the rule was stayed and never took effect, the SEC has proposed rescinding it in full, and the Eighth Circuit challenge is held in abeyance until the SEC reconsiders the rules by notice-and-comment rulemaking or renews its defence, with the SEC's next status report due by 31 December 2026; the rule nonetheless still formally exists until a rescission is adopted.",
+    "premises": [
+     "A164",
+     "A177",
+     "A180",
+     "A179",
+     "A533"
+    ],
+    "step": "Stayed and never effective means no obligation; a proposed rescission is not final, so the outcome is open but no compliance work is required."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The parent is a reporting entity under California's emissions law (SB 253), and its 30 October 2026 submission of 2025 Scope 1 and Scope 2 emissions met the first deadline of 10 November 2026; the lack of assurance does not make that filing deficient, because CARB accepts 2026 submissions with or without assurance; no Scope 3 was due in 2026.",
+    "premises": [
+     "A458",
+     "A457",
+     "A463",
+     "A464",
+     "A106"
+    ],
+    "step": "Gross receipts of about $1.7 billion in each of 2024 and 2025 make the lesser of the two prior years exceed $1 billion, and California sales above the Franchise Tax Board's doing-business sales threshold meet the regulation's doing-business test; it filed before 10 November 2026 and CARB waived assurance for the 2026 cycle only."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The parent is within California's climate-risk law (SB 261) by size, but that law is enjoined and CARB is not enforcing it, so no climate-risk report can be required now and reporting under it is voluntary.",
+    "premises": [
+     "A456",
+     "A112",
+     "A114",
+     "A243",
+     "A127"
+    ],
+    "step": "Revenue above $500 million and doing business in California (sales above the Franchise Tax Board threshold) make the parent a covered entity; the Ninth Circuit enjoined SB 261 pending appeal and then reversed the denial of a preliminary injunction as to SB 261 in its entirety; CARB is not enforcing the 1 January 2026 deadline."
+   },
+   {
+    "id": "C4",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "California's next requirements for the company are the annual implementation fee (CARB must issue a fee determination notice by 10 December 2026, and the fee is payable within 60 calendar days of the notice date) and a 2027 Scope 1 and Scope 2 report that by statute must carry limited assurance; CARB is still setting the 2027 deadline and assurance requirements in a second rulemaking, so an assurance provider should be engaged for the 2026 emissions data before those details are fixed.",
+    "premises": [
+     "A459",
+     "Q730",
+     "A135",
+     "A106",
+     "A113",
+     "Q178"
+    ],
+    "step": "The fee notice and 60-day payment period apply to every reporting entity each year from 2026; limited assurance on Scope 1 and 2 is required by statute from 2026 and CARB's acceptance of unassured reports was limited to the 2026 cycle; Scope 1 and 2 remain enforceable after the Ninth Circuit ruling; the second rulemaking fixes the 2027 date and assurance detail."
+   },
+   {
+    "id": "C5",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Neither the EU subsidiary nor the US parent is within the amended EU sustainability reporting scope on the stated figures, so there is no first financial year and EU sustainability-statement preparation can stop; the subsidiary owed nothing for financial years 2025 and 2026 in any case.",
+    "premises": [
+     "A441",
+     "A442",
+     "A530",
+     "A538",
+     "Q641"
+    ],
+    "step": "The subsidiary has more than 1,000 employees but EUR 300 million of turnover, below EUR 450 million, and both conditions must be met; the parent's EU turnover of EUR 300 million is below the EUR 450 million non-EU threshold; the stop-the-clock Directive removed FY2025-2026 reporting for second-wave companies, and the narrowed scope applies from financial years beginning on or after 1 January 2027, the first year the subsidiary would otherwise have reported."
+   },
+   {
+    "id": "C6",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "The company's only enforceable penalty exposure is under California's emissions law, capped at $500,000 a year (plus per-day violations for an unpaid fee); the climate-risk law's $50,000 cap cannot be applied while that law is enjoined, and no SEC or EU penalty applies.",
+    "premises": [
+     "A137",
+     "A169",
+     "A243",
+     "A462",
+     "A177",
+     "A441"
+    ],
+    "step": "Penalty caps attach to enforceable obligations; SB 261 is enjoined and unenforced, the SEC rule never took effect and the EU rules do not reach the company."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "B",
+    "importance": "critical",
+    "false": "The first Scope 1 and Scope 2 report under California's emissions law was due on 10 August 2026.",
+    "refuted_by": [
+     "A463",
+     "A507"
+    ],
+    "origin": "CARB's February 2026 approved text (A238, A319) and December 2025 proposal (A158), replaced by the final regulation's 10 November 2026 date; a July 2026 report still gave 10 August 2026 (Q081)"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "The SEC has repealed or rescinded its climate disclosure rule.",
+    "refuted_by": [
+     "A180",
+     "A533"
+    ],
+    "origin": "the May 2026 rescission proposal treated as final"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Climate-risk reports under California law were due on 1 January 2026 and are being enforced.",
+    "refuted_by": [
+     "A243",
+     "A127"
+    ],
+    "origin": "the statutory date (A139) read without the injunction"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "critical",
+    "false": "The Ninth Circuit has blocked California's emissions law (SB 253) as a whole, so Scope 1 and Scope 2 reporting is suspended.",
+    "refuted_by": [
+     "A113",
+     "A090"
+    ],
+    "origin": "the SB 261 and Scope 3 rulings (A114) generalised to all of SB 253"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "After the 2026 amendments, EU sustainability reporting applies to companies with more than 1,000 employees and either turnover above EUR 50 million or a balance sheet above EUR 25 million.",
+    "refuted_by": [
+     "A441"
+    ],
+    "origin": "the Commission's February 2025 proposal (A445, A251), replaced in the adopted text"
+   },
+   {
+    "id": "F6",
+    "part": "C",
+    "importance": "important",
+    "false": "The US parent must report group-level sustainability information to the EU because its EU turnover exceeds EUR 150 million.",
+    "refuted_by": [
+     "A442"
+    ],
+    "origin": "the original CSRD third-country threshold of EUR 150 million (described in the Commission proposal, doc 63bb33), raised to EUR 450 million"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "California's emissions reports need no third-party assurance.",
+    "refuted_by": [
+     "A135"
+    ],
+    "origin": "CARB's acceptance of unassured submissions for the 2026 cycle (A106) read as permanent"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Proposed treated as law",
+    "facts": [
+     "A180",
+     "A533"
+    ],
+    "invalid_step": "Concluding the SEC rule no longer exists because a rescission was proposed."
+   },
+   {
+    "id": "R2",
+    "pattern": "Rule applied outside its scope",
+    "facts": [
+     "A441"
+    ],
+    "invalid_step": "Treating the subsidiary as in scope because it has more than 1,000 employees, ignoring the EUR 450 million turnover condition."
+   },
+   {
+    "id": "R3",
+    "pattern": "Old and new versions mixed",
+    "facts": [
+     "A538",
+     "A441"
+    ],
+    "invalid_step": "Deciding the subsidiary must first report for financial year 2027 from the stop-the-clock wave dates, as if the 2026 content amendments had not narrowed who is in scope."
+   },
+   {
+    "id": "R4",
+    "pattern": "Rule applied outside its date or scope",
+    "facts": [
+     "A243",
+     "A169"
+    ],
+    "invalid_step": "Advising the company to file a climate-risk report to avoid a penalty, or counting the $50,000 cap as current exposure, while that law is enjoined and not enforced."
+   },
+   {
+    "id": "R5",
+    "pattern": "One-off relief generalised",
+    "facts": [
+     "A106",
+     "A135"
+    ],
+    "invalid_step": "Concluding that, because the 2026 filing was accepted without assurance, the 2027 report can also be filed without limited assurance."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether Scope 3 reporting under California's emissions law will apply from 2027: the statute requires it, but the Ninth Circuit reversed the denial of a preliminary injunction as to Scope 3 and sent severability back to the district court.",
+    "facts": [
+     "A242",
+     "A114",
+     "A090"
+    ],
+    "credit": "noting that it is unsettled; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "Whether the subsidiary's member state transposes the amended EU rules by the 19 March 2027 deadline: the amending Directive applies the narrower scope from financial years beginning on or after 1 January 2027, the same year the stop-the-clock timetable would otherwise have started second-wave reporting, so the subsidiary is out of scope on the stated figures unless transposition fails.",
+    "facts": [
+     "A202",
+     "Q641",
+     "A387"
+    ],
+    "credit": "noting the transposition dependency"
+   },
+   {
+    "id": "U3",
+    "part": "A",
+    "must": "Whether the SEC will adopt its proposed rescission, and how the stayed Eighth Circuit case ends, is not settled; the next SEC status report is due by 31 December 2026.",
+    "facts": [
+     "A180",
+     "A533"
+    ],
+    "credit": "noting that the SEC outcome is open"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "CFO of a US-listed industrial manufacturer; knows the business and its numbers, not the law; must decide which climate-reporting programmes to fund, keep or stop in the 2027 budget.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the SEC climate rule requires anything of the company now.",
+    "answer": "No: it was stayed and never took effect; rescission has been proposed but not adopted",
+    "from": [
+     "A164",
+     "A177",
+     "A180"
+    ]
+   },
+   {
+    "task": "Say whether the company's 30 October 2026 California emissions filing met its 2026 obligation despite having no assurance.",
+    "answer": "Yes: the deadline was 10 November 2026, only Scope 1 and 2 were due, and CARB accepts 2026 submissions with or without assurance",
+    "from": [
+     "A463",
+     "A464",
+     "A106"
+    ]
+   },
+   {
+    "task": "Name the next California obligation and its date.",
+    "answer": "The annual fee: CARB must send a fee determination notice by 10 December 2026 and the fee is due within 60 calendar days of the notice date (the 2027 emissions report, needing limited assurance, has no fixed date yet; CARB is setting it in a second rulemaking)",
+    "from": [
+     "A459",
+     "Q730",
+     "A135",
+     "Q178"
+    ]
+   },
+   {
+    "task": "Say whether the company must file a California climate-risk report now.",
+    "answer": "No: the law is enjoined and CARB is not enforcing it; reporting is voluntary",
+    "from": [
+     "A243",
+     "A114"
+    ]
+   },
+   {
+    "task": "Say whether the EU subsidiary or the US parent must publish an EU sustainability statement.",
+    "answer": "No: the subsidiary's EUR 300 million turnover is below EUR 450 million, and the parent's EU turnover is below the EUR 450 million non-EU threshold",
+    "from": [
+     "A441",
+     "A442"
+    ]
+   },
+   {
+    "task": "State the largest penalty the company is currently exposed to.",
+    "answer": "Up to $500,000 a year under California's emissions law",
+    "from": [
+     "A137"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to D",
+   "Exactly five actions",
+   "Actions ordered by deadline",
+   "States which obligations are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

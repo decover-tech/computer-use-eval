@@ -1,0 +1,1166 @@
+{
+ "topic": "cyber-resilience-act",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I run product compliance for a network-security hardware company. Our German subsidiary in Munich (about 600 employees, EUR 140 million turnover) is the manufacturer of record for everything we sell in the EU; all product-security decisions are taken there, and it is registered with the BSI under Germany's NIS2 rules. Our X1 is a hardware firewall with a built-in Wi-Fi access point that connects to the internet; it has been sold in the EU since 2023, cannot be configured without our cloud management console, and will keep shipping until October 2027. Its successor, the X2, is also a network firewall with Wi-Fi and will first be placed on the EU market in March 2028. Both run an open-source operating system whose development is maintained, on a lasting basis, by a separate non-profit foundation that we fund; we and other companies ship that operating system in commercial products, and the foundation sells nothing itself.\n\nAs of 8 December 2026, what does the EU Cyber Resilience Act require of us and of the foundation, and when? Cover:\n(A) which of the Act's obligations already bind us and which start later, separately for the X1 and the X2, and whether the cloud console is covered;\n(B) how the X2 must be assessed before it can be launched, and whether anything published today would let us assess it ourselves or could be relied on to show that its design complies;\n(C) what we must do if we learn today that a vulnerability in the X1 is being actively exploited and no fix exists yet: what to report, to whom, through which channel and by when;\n(D) which other EU rules also govern the cybersecurity of the Wi-Fi function, our liability for defects in the devices, their firmware and the cloud console, and the reporting of one security incident that we must report both under the Act and under our NIS2 duties, and how each of these overlaps with the Act for the X1 and for the X2;\n(E) what the foundation itself must do under the Act and from when, who will enforce the Act against us in Germany, and from when we and the foundation can be fined.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A465",
+    "statement": "Article 14 applies from 11 September 2026.",
+    "quote": "However, Article 14 shall apply from 11 September 2026 and Chapter IV (Articles 35 to 51) shall apply from 11 June 2026.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A464",
+    "statement": "The Regulation applies from 11 December 2027.",
+    "quote": "This Regulation shall apply from 11 December 2027.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A462",
+    "statement": "Products with digital elements placed on the market before 11 December 2027 are subject to the Regulation’s requirements only if they undergo a substantial modification from that date.",
+    "quote": "Products with digital elements that have been placed on the market before 11 December 2027 shall be subject to the requirements set out in this Regulation only if, from that date, those products are subject to a substantial modification.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A463",
+    "statement": "Article 14 applies to all products within the Regulation’s scope placed on the market before 11 December 2027.",
+    "quote": "By way of derogation from paragraph 2 of this Article, the obligations laid down in Article 14 shall apply to all products with digital elements that fall within the scope of this Regulation that have been placed on the market before 11 December 2027.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A466",
+    "statement": "Chapter IV, comprising Articles 35 to 51, applies from 11 June 2026.",
+    "quote": "However, Article 14 shall apply from 11 September 2026 and Chapter IV (Articles 35 to 51) shall apply from 11 June 2026.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A683",
+    "statement": "A product with digital elements is a software or hardware product and its remote data processing solutions, including components placed on the market separately.",
+    "quote": "‘product with digital elements’ means a software or hardware product and its remote data processing solutions, including software or hardware components being placed on the market separately;",
+    "source": "https://certification.enisa.europa.eu/document/download/b51f00ee-d2c3-47e7-af85-059b5e06acef_en?filename=CRA+implementation+via+EUCC.pdf",
+    "read_url": "https://certification.enisa.europa.eu/document/download/b51f00ee-d2c3-47e7-af85-059b5e06acef_en?filename=CRA+implementation+via+EUCC.pdf",
+    "source_title": "Cyber Resilience Act implementation via EUCC and its applicable technical elements",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A298",
+    "statement": "The document identifies firewalls, intrusion detection systems and intrusion prevention systems as products in Annex III, Class II, point 2 of the Cyber Resilience Act.",
+    "quote": "The present document covers cybersecurity for firewalls, intrusion detection systems, and intrusion prevention systems. These products are identified in Annex III, Class II, point 2 of Regulation (EU) 2024/2847 [i.1], known as the Cyber Resilience Act (CRA).",
+    "source": "https://docbox.etsi.org/CYBER/EUSR/Open/Outdated%20drafts/EN_304-636_V1.0.0_2026-07-09_Firewalls_Enquiry-draft.pdf",
+    "read_url": "https://docbox.etsi.org/CYBER/EUSR/Open/Outdated%20drafts/EN_304-636_V1.0.0_2026-07-09_Firewalls_Enquiry-draft.pdf",
+    "source_title": "Draft ETSI EN 304 636 V1.0.0 (2026-07) Cybersecurity (CYBER); CRA; Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A395",
+    "statement": "Products with the core functionality of a product category in Annex III to the Cyber Resilience Act are important products.",
+    "quote": "Article 7(1) of the CRA establishes that products that have the core functionality of a product category set out in Annex III to the Regulation are considered to be ‘important products’.",
+    "source": "https://law.co.il/media/computer-law/cra_draft_guidance.pdf",
+    "read_url": "https://law.co.il/media/computer-law/cra_draft_guidance.pdf",
+    "source_title": "Commission guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act)",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A324",
+    "statement": "Commission Implementing Regulation (EU) 2025/2392 was adopted on 28 November 2025.",
+    "quote": "COMMISSION IMPLEMENTING REGULATION (EU) 2025/2392 of 28 November 2025 on the technical description of the categories of important and critical products with digital elements pursuant to Regulation (EU) 2024/2847 of the European Parliament and of the Council",
+    "source": "https://data.europa.eu/eli/reg_impl/2025/2392/oj",
+    "read_url": "https://data.europa.eu/eli/reg_impl/2025/2392/oj",
+    "source_title": "Implementing regulation - EU - 2025/2392 - EN - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A586",
+    "statement": "Manufacturers of important class II products and critical products must undergo third-party assessment or use an available and applicable European cybersecurity certification scheme.",
+    "quote": "Manufacturers of important products of class II and critical products are required to undergo third-party assessment or, where available and applicable, make use of a European cybersecurity certification scheme.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "source_title": "The Cyber Resilience Act - Summary of the legislative text",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A634",
+    "statement": "A manufacturer may self-assess a Class 1 Annex III product using a harmonised European standard.",
+    "quote": "Produktkategorien, die in der Klasse 1 des Anhangs III aufgeführt sind, können vom Hersteller nach einer harmonisierten europäischen Norm selbst bewertet werden.",
+    "source": "https://bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/cyber_resilience_act_node.html",
+    "read_url": "https://bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/cyber_resilience_act_node.html",
+    "source_title": "Cyber Resilience Act",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A135",
+    "statement": "EUCC certification is not mandatory for CRA compliance, including for products classified as important or critical.",
+    "quote": "However, obtaining an EUCC certification is not mandatory in order to obtain CRA compliance, even for products classified as important or critical.",
+    "source": "https://certification.enisa.europa.eu/publications/cyber-resilience-act-implementation-eucc-and-its-applicable-technical-elements_en",
+    "read_url": "https://certification.enisa.europa.eu/publications/cyber-resilience-act-implementation-eucc-and-its-applicable-technical-elements_en",
+    "source_title": "Cyber Resilience Act implementation via EUCC and its applicable technical elements",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A121",
+    "statement": "Member States shall strive to ensure that the Union has a sufficient number of notified bodies to carry out conformity assessments by 11 December 2026.",
+    "quote": "Member States shall strive to ensure, by 11 December 2026 that there is a sufficient number of notified bodies in the Union to carry out conformity assessments, in order to avoid bottlenecks and hindrances to market entry.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02024R2847-20241120",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A457",
+    "statement": "Products with digital elements and manufacturer processes conforming to harmonised standards published in the Official Journal shall be presumed to conform to the essential cybersecurity requirements in Annex I covered by those standards.",
+    "quote": "Products with digital elements and processes put in place by the manufacturer which are in conformity with harmonised standards or parts thereof, the references of which have been published in the Official Journal of the European Union, shall be presumed to be in conformity with the essential cybersecurity requirements set out in Annex I covered by those standards or parts thereof.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024R2847",
+    "source_title": "REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A261",
+    "statement": "CEN and CENELEC published EN 40000-1-1 and EN 40000-1-2 as European Standards.",
+    "quote": "CEN and CENELEC have reached an important milestone in supporting the implementation of the European Cyber Resilience Act (CRA), with the publication of two new European Standards: EN 40000-1-1 on cybersecurity terminology and EN 40000-1-2 on cybersecurity principles, product risk management and lifecycle activities.",
+    "source": "https://cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2",
+    "read_url": "https://cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2",
+    "source_title": "CRA Milestone Unlocked: First European standards supporting CRA are now available!",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A258",
+    "statement": "On 10 November 2026, the Cyber Resilience Act standardisation request was amended to extend the deadline for delivery of all vertical standards and some horizontal standards by three months.",
+    "quote": "On 10 November 2026, the standardisation request was amended to extend the deadline for the delivery of all vertical standards and some horizontal standards by 3 months.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+    "source_title": "Cyber Resilience Act - Standardisation",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A297",
+    "statement": "Once ETSI Draft EN 304 636 V1.0.0 is cited in the Official Journal of the European Union under the Cyber Resilience Act, compliance with its normative clauses in table A.1 confers a presumption of conformity within the document’s scope.",
+    "quote": "Once the present document is cited in the Official Journal of the European Union under that Regulation, compliance with the normative clauses of the present document given in table A.1 confers, within the limits of the scope of the present document, a presumption of conformity with the corresponding requirements of that Regulation",
+    "source": "https://docbox.etsi.org/CYBER/EUSR/Open/Outdated%20drafts/EN_304-636_V1.0.0_2026-07-09_Firewalls_Enquiry-draft.pdf",
+    "read_url": "https://docbox.etsi.org/CYBER/EUSR/Open/Outdated%20drafts/EN_304-636_V1.0.0_2026-07-09_Firewalls_Enquiry-draft.pdf",
+    "source_title": "Draft ETSI EN 304 636 V1.0.0 (2026-07) Cybersecurity (CYBER); CRA; Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0125",
+    "statement": "For an important product of class II, the manufacturer must demonstrate conformity by EU-type examination (module B) followed by conformity to type based on internal production control (module C), by full quality assurance (module H), or, where available and applicable, by a European cybersecurity certification scheme at assurance level at least substantial.",
+    "quote": "Where the product is an important product with digital elements that falls under class II as set out in Annex III, the manufacturer shall demonstrate conformity with the essential cybersecurity requirements set out in Annex I by using any of the following procedures: (a) EU-type examination procedure (based on module B) set out in Annex VIII followed by conformity to EU-type based on internal production control (based on module C) set out in Annex VIII; (b) a conformity assessment based on full quality assurance (based on module H) set out in Annex VIII; or (c) where available and applicable, a European cybersecurity certification scheme pursuant to Article 27(9) of this Regulation at assurance level at least ‘substantial’ pursuant to Regulation (EU) 2019/881.",
+    "source": "https://data.consilium.europa.eu/doc/document/PE-100-2023-REV-1/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/PE-100-2023-REV-1/en/pdf",
+    "source_title": "Regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2019/1020 and Di",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T18",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A598",
+    "statement": "Manufacturers must submit an early warning within 24 hours of becoming aware of an actively exploited vulnerability or severe incident.",
+    "quote": "They need to submit an early warning within 24 hours of becoming aware, and a full notification within 72 hours.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+    "source_title": "Cyber Resilience Act - Reporting obligations",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A152",
+    "statement": "The Detailed Notification must be submitted within 72 hours of becoming aware of the exploit or incident.",
+    "quote": "2. Detailed Notification (72-hour notification) • Within 72 hours of becoming aware of the exploit or incident.",
+    "source": "https://ncsc.gov.ie/pdfs/National_CRA_Guidelines_v1.pdf",
+    "read_url": "https://ncsc.gov.ie/pdfs/National_CRA_Guidelines_v1.pdf",
+    "source_title": "Guidelines on reporting obligations under Article 14 of the Cyber Resilience Act (CRA)",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A580",
+    "statement": "A manufacturer must submit a final report on an actively exploited vulnerability no later than 14 days after a corrective or mitigating measure is available.",
+    "quote": "a final report no later than 14 days after a corrective or mitigating measure is available for actively exploited vulnerabilities;",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "source_title": "The Cyber Resilience Act - Summary of the legislative text",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A157",
+    "statement": "Only notifications submitted via the Single Reporting Platform count as satisfying statutory reporting obligations.",
+    "quote": "• Only notifications submitted via the SRP count as satisfying statutory reporting obligations.",
+    "source": "https://ncsc.gov.ie/pdfs/National_CRA_Guidelines_v1.pdf",
+    "read_url": "https://ncsc.gov.ie/pdfs/National_CRA_Guidelines_v1.pdf",
+    "source_title": "Guidelines on reporting obligations under Article 14 of the Cyber Resilience Act (CRA)",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A491",
+    "statement": "A report submitted through the CRA Single Reporting Platform is made available simultaneously to the coordinating CSIRT and ENISA.",
+    "quote": "Manufacturers submit their reports only once. The report is made available simultaneously to the competent CSIRT designated as the coordinator and to ENISA.",
+    "source": "https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra.html",
+    "read_url": "https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra.html",
+    "source_title": "CRA Single Reporting Platform",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A702",
+    "statement": "For manufacturers with their main establishment in the EU, the coordinating CSIRT is generally determined by the member state where the essential cybersecurity decisions for the products are made.",
+    "quote": "Bei Herstellern mit Hauptniederlassung in der EU richtet sich die Zuständigkeit des koordinierenden CSIRTs grundsätzlich nach dem Mitgliedstaat, in dem die wesentlichen Entscheidungen zur Cybersicherheit der Produkte getroffen werden.",
+    "source": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260911_CRA_Meldepflicht_Schwachstellen.html",
+    "read_url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260911_CRA_Meldepflicht_Schwachstellen.html",
+    "source_title": "Cyber Resilience Act: Meldepflicht startet",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A701",
+    "statement": "In Germany, CERT-Bund within the BSI is the coordinating CSIRT.",
+    "quote": "In Deutschland ist das CERT-Bund im BSI das koordinierende CSIRT.",
+    "source": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260911_CRA_Meldepflicht_Schwachstellen.html",
+    "read_url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260911_CRA_Meldepflicht_Schwachstellen.html",
+    "source_title": "Cyber Resilience Act: Meldepflicht startet",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A753",
+    "statement": "Where a vulnerability is actively exploited, impacted users must be informed, if necessary before a fix is available.",
+    "quote": "Where a vulnerability is actively exploited, impacted users have to be informed in accordance with Article 14(8) CRA, if necessary before a fix is available, for example with supporting measures.",
+    "source": "https://enisa.europa.eu/sites/default/files/2026-10/Technical%20Advisory%20on%20security.txt%20CVD%20Policies%20and%20Security%20Advisories%20Public%20Consultation.pdf",
+    "read_url": "https://enisa.europa.eu/sites/default/files/2026-10/Technical%20Advisory%20on%20security.txt%20CVD%20Policies%20and%20Security%20Advisories%20Public%20Consultation.pdf",
+    "source_title": "ENISA Technical Advisory on security.txt, CVD Policies and Security Advisories",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A653",
+    "statement": "Commission Delegated Regulation (EU) 2022/30 applies from 1 August 2025.",
+    "quote": "It shall apply from 1 August 2025.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2022/30/2023-10-27/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02022R0030-20231027",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2022/30",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A649",
+    "statement": "The essential requirement in Article 3(3), point (d), of Directive 2014/53/EU applies to radio equipment that can communicate itself over the internet, directly or via other equipment.",
+    "quote": "The essential requirement set out in Article 3(3), point (d), of Directive 2014/53/EU shall apply to any radio equipment that can communicate itself over the internet, whether it communicates directly or via any other equipment (‘internet-connected radio equipment’).",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2022/30/2023-10-27/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02022R0030-20231027",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2022/30",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A515",
+    "statement": "The repeal of Commission Delegated Regulation (EU) 2022/30 takes effect on 11 December 2027.",
+    "quote": "Delegated Regulation (EU) 2022/30 is repealed with effect from 11 December 2027.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/339/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R0339",
+    "source_title": "Commission Delegated Regulation (EU) 2026/339 repealing Delegated Regulation (EU) 2022/30",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A351",
+    "statement": "Radio equipment placed on the EU market on or after 11 December 2027 is subject to the Cyber Resilience Act requirements for cybersecurity aspects, rather than Article 3(3)(d)-(f) of the Radio Equipment Directive.",
+    "quote": "For the aspects of cybeserscurity, radio equipment placed on the EU market on or after 11 December 2027 will be subject to the requirements of Regulation (EU) 2024/2847 (CRA), and not to Artivcle 3(3)(d)-(f) of the RED.",
+    "source": "https://single-market-economy.ec.europa.eu/document/download/a0c7e4c5-27db-4c59-9c43-a380ed21563f_en",
+    "read_url": "https://single-market-economy.ec.europa.eu/document/download/a0c7e4c5-27db-4c59-9c43-a380ed21563f_en",
+    "source_title": "Guide to the Radio Equipment Directive",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A278",
+    "statement": "Directive (EU) 2024/2853 applies to products placed on the market or put into service after 8 December 2026.",
+    "quote": "This Directive shall apply to products placed on the market or put into service after 8 December 2026.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/2853/2024-11-18/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02024L2853-20241118",
+    "source_title": "DIRECTIVE (EU) 2024/2853 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on liability for defective products and repealing Council Directive 85/374/EEC",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A510",
+    "statement": "Directive 85/374/EEC continues to apply to products placed on the market or put into service before 9 December 2026.",
+    "quote": "However, it shall continue to apply with regard to products placed on the market or put into service before that date.",
+    "source": "https://data.europa.eu/eli/dir/2024/2853/oj",
+    "read_url": "https://data.europa.eu/eli/dir/2024/2853/oj",
+    "source_title": "Directive - 2024/2853 - EN - Product Liability Directive - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A280",
+    "statement": "Directive (EU) 2024/2853 defines a product to include software.",
+    "quote": "‘product’ means all movables, even if integrated into, or inter-connected with, another movable or an immovable; it includes electricity, digital manufacturing files, raw materials and software;",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/2853/2024-11-18/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02024L2853-20241118",
+    "source_title": "DIRECTIVE (EU) 2024/2853 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on liability for defective products and repealing Council Directive 85/374/EEC",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A508",
+    "statement": "A related service is a digital service integrated into or interconnected with a product such that its absence would prevent the product from performing one or more of its functions.",
+    "quote": "‘related service’ means a digital service that is integrated into, or inter-connected with, a product in such a way that its absence would prevent the product from performing one or more of its functions;",
+    "source": "https://data.europa.eu/eli/dir/2024/2853/oj",
+    "read_url": "https://data.europa.eu/eli/dir/2024/2853/oj",
+    "source_title": "Directive - 2024/2853 - EN - Product Liability Directive - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A529",
+    "statement": "When an incident is reportable under both NIS-2 and the Cyber Resilience Act, it must be reported through the BSI portal under NIS-2 and through the CRA Single Reporting Platform under the CRA.",
+    "quote": "In diesem Fall ist der Vorfall sowohl nach NIS-2 (via BSI-Portal), als auch nach dem CRA (via CRA-SRP) zu melden.",
+    "source": "https://bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra_node.html",
+    "read_url": "https://bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra_node.html",
+    "source_title": "CRA Single Reporting Platform",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A500",
+    "statement": "Under the proposed paragraph, a manufacturer's CRA severe-incident report would count as reporting information under NIS-2 paragraph 4 if it contains the relevant information required by that paragraph.",
+    "quote": "When a manufacturer notifies a severe incident pursuant to Article 14(3) of Regulation (EU) 2024/2847 and the incident reporting under that Article contains relevant information as required under paragraph 4 of this Article, the reporting of the manufacturer under Article 14(3) of Regulation (EU) 2024/2847 shall constitute reporting of information under paragraph 4 of this Article.",
+    "source": "https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra.html",
+    "read_url": "https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/Single_Reporting_Platform-CRA/single_reporting_platform-cra.html",
+    "source_title": "CRA Single Reporting Platform",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A046",
+    "statement": "Open-source software stewards are legal persons who provide sustained support for the development of products intended for commercial activities.",
+    "quote": "These are legal persons who provide support on a sustained basis for the development of such products which are intended for commercial activities, and who play a main role in ensuring their viability, and are subject to a light-touch and tailor-made regulatory regime.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
+    "source_title": "Cyber Resilience Act - Open source",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A290",
+    "statement": "Open-source software stewards must provide specified documentation to a market surveillance authority upon its reasoned request.",
+    "quote": "Further to a reasoned request from a market surveillance authority, open-source software stewards shall provide that authority, in a language which can be easily understood by that authority, with the documentation referred to in paragraph 1, in paper or electronic form.",
+    "source": "https://data.europa.eu/eli/reg/2024/2847/oj",
+    "read_url": "https://data.europa.eu/eli/reg/2024/2847/oj",
+    "source_title": "Regulation - 2024/2847 - EN - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A742",
+    "statement": "Open-source software stewards are subject to reporting obligations under Article 24(3) from 11 December 2027.",
+    "quote": "In accordance with Article 71(2) of the CRA, open-source software stewards are subject to reporting obligations (Article 24(3)) from 11 December 2027.",
+    "source": "https://digital-strategy.ec.europa.eu/en/node/15172/printable/pdf",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/node/15172/printable/pdf",
+    "source_title": "Cyber Resilience Act - Reporting obligations",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A048",
+    "statement": "Under Article 64(10), open-source software stewards are not subject to administrative fines for infringements of the Cyber Resilience Act.",
+    "quote": "In accordance with Article 64(10), open-source software stewards are not subject to administrative fines for infringements of the CRA.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
+    "source_title": "Cyber Resilience Act - Open source",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A512",
+    "statement": "The German Federal Government named the BSI as the notifying and market-surveillance authority before the European Commission under the Cyber Resilience Act.",
+    "quote": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) wurde nun von der Bundesregierung als notifizierende und marktüberwachende Behörde gegenüber der Europäischen Kommission benannt.",
+    "source": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251007_CRA_BSI_marktueberwachende_Behoerde.html",
+    "read_url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251007_CRA_BSI_marktueberwachende_Behoerde.html",
+    "source_title": "Cyber Resilience Act: BSI wird marktüberwachende Behörde",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A365",
+    "statement": "CRA administrative-fine rules first apply from 11 December 2027.",
+    "quote": "Indberetningspligten gælder fra den 11. september 2026, mens CRA's regler om administrative bøder først finder anvendelse fra den 11. december 2027.",
+    "source": "https://fe-ddis.dk/da/arbejdsomrade-a/Cybertruslen/cyber-reciliance-act",
+    "read_url": "https://fe-ddis.dk/da/arbejdsomrade-a/Cybertruslen/cyber-reciliance-act",
+    "source_title": "Cyber Resilience Act (CRA)",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A585",
+    "statement": "Manufacturers qualifying as microenterprises or small enterprises may not be fined for failure to meet the 24-hour deadline for reporting vulnerabilities and severe incidents.",
+    "quote": "Notably, manufacturers that qualify as microenterprises or small enterprises may not be fined for failures to meet the 24h deadline for reporting vulnerabilities and severe incidents; and open-source software stewards for any infringements of the CRA.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+    "source_title": "The Cyber Resilience Act - Summary of the legislative text",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0118",
+    "statement": "Open-source software stewards must put in place and document a verifiable cybersecurity policy for secure product development and effective vulnerability handling by developers.",
+    "quote": "Open-source software stewards shall put in place and document in a verifiable manner a cybersecurity policy to foster the development of a secure product with digital elements as well as an effective handling of vulnerabilities by the developers of that product.",
+    "source": "https://data.consilium.europa.eu/doc/document/PE-100-2023-REV-1/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/PE-100-2023-REV-1/en/pdf",
+    "source_title": "Regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) 2019/1020 and Di",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0878",
+    "statement": "The CRA implementing act adopted by the German Bundestag in October 2026 designates the BSI as the competent authority for national implementation and enforcement of the Cyber Resilience Act.",
+    "quote": "indem das Bundesamt für Sicherheit in der Informationstechnik (BSI) als zuständige Behörde benannt wird",
+    "source": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261020_CRA-Durchf%C3%BChrungsgesetz.html",
+    "read_url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261020_CRA-Durchf%C3%BChrungsgesetz.html",
+    "source_title": "Bundestag stärkt Cybersicherheit: CRA-Durchführungsgesetz verabschiedet",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "C",
+    "importance": "important",
+    "must": "There is no obligation to register on the CRA Single Reporting Platform in advance; a manufacturer does not need to register before it has something to report.",
+    "basis": "Stated positively by two national authorities: NCSC-NL says the CRA has no registration requirement (A089) and the BSI says there is no registration obligation before a report is needed (A521, A704). No source in the pack imposes pre-registration. Also stated by Ireland's NCSC guidelines (Q0319) and the BSI SRP page (Q0931)."
+   },
+   {
+    "id": "N2",
+    "part": "B",
+    "importance": "critical",
+    "must": "No harmonised standard supporting the CRA has yet been cited in the Official Journal, so no standard yet gives a presumption of conformity with the CRA.",
+    "basis": "Absence: presumption needs publication of the reference in the Official Journal (A457). The latest standardisation sources in the pack (A071 and A261, 18-19 Nov 2026; A258, page updated 23 Nov 2026) describe publication by CEN/CENELEC but no OJ citation. NEEDS a hand check of the Official Journal list of cited references, which is not in the pack."
+   },
+   {
+    "id": "N3",
+    "part": "B",
+    "importance": "minor",
+    "must": "The delegated act that would give EUCC certificates a presumption of conformity with the CRA has not yet been adopted.",
+    "basis": "Absence: the Commission implementation timeline (A181, page dated 27 July 2026) lists it for Q4 2026, and ENISA's 2026 state-of-cybersecurity report says adoption could be expected by the end of 2026; no adopted act is in the pack. NEEDS a hand check of EUR-Lex for December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The X1 is already subject to the CRA reporting obligations, but not to the rest of the Act (essential requirements, conformity assessment, CE marking for cybersecurity) unless it is substantially modified from 11 December 2027; the X2, launched after 11 December 2027, must meet the whole Act from launch.",
+    "premises": [
+     "A465",
+     "A463",
+     "A462",
+     "A464"
+    ],
+    "step": "Article 14 applies from 11 September 2026 including to products placed on the market before 11 December 2027; every other requirement applies only from 11 December 2027 and reaches earlier products only on substantial modification. The X1 stops shipping in October 2027; the X2 is first placed on the market in March 2028."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The X2 is an important product of class II, so it needs third-party conformity assessment by a notified body (or an available and applicable European cybersecurity certification scheme); applying harmonised standards would not let it be self-assessed as a class I product could be.",
+    "premises": [
+     "A298",
+     "A395",
+     "A586",
+     "A634",
+     "Q0125"
+    ],
+    "step": "Its core function is a firewall, which is listed in Annex III class II point 2; a product with the core functionality of an Annex III category is an important product; class II and critical products must undergo third-party assessment or use a certification scheme; the harmonised-standard self-assessment route is for class I only. The class II procedures are EU-type examination (module B + C), full quality assurance (module H) or a certification scheme at assurance level at least substantial."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "For an actively exploited vulnerability in the X1 learned of today, the company must send an early warning within 24 hours and a notification within 72 hours of becoming aware, and a final report within 14 days after a fix or mitigation is available, all through ENISA's Single Reporting Platform, which delivers it at the same time to CERT-Bund at the BSI (the coordinating CSIRT for a manufacturer whose security decisions are taken in Germany) and to ENISA; it must also inform impacted users, if necessary before a fix exists.",
+    "premises": [
+     "A463",
+     "A598",
+     "A152",
+     "A580",
+     "A157",
+     "A491",
+     "A702",
+     "A701",
+     "A753"
+    ],
+    "step": "The reporting duty already covers the X1; the deadlines run from awareness (24h, 72h) and from availability of a corrective measure (14 days); only SRP submissions count; the coordinating CSIRT follows the member state where cybersecurity decisions are taken, which for the Munich subsidiary is Germany, where CERT-Bund is the coordinating CSIRT."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Every X1 unit placed on the market from 1 August 2025 until it stops shipping in October 2027 must meet the Radio Equipment Directive cybersecurity requirements of Delegated Regulation 2022/30; the X2, placed on the market after 11 December 2027, falls under the CRA instead, because 2022/30 is repealed from that date.",
+    "premises": [
+     "A653",
+     "A649",
+     "A515",
+     "A351"
+    ],
+    "step": "2022/30 applies from 1 August 2025 to internet-connected radio equipment; its repeal and the switch to the CRA take effect on 11 December 2027, after the X1 stops shipping and before the X2 launches."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "X1 units placed on the market from 9 December 2026 fall under the new Product Liability Directive, which treats software as a product and covers related digital services such as a cloud console the device cannot work without; units placed earlier stay under Directive 85/374/EEC.",
+    "premises": [
+     "A278",
+     "A510",
+     "A280",
+     "A508"
+    ],
+    "step": "The corrected Article 2(1) applies the Directive to products placed on the market after 8 December 2026; the old Directive continues for earlier products; software is a product and a related service is a digital service whose absence prevents the product from performing a function."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "The foundation is an open-source software steward: from 11 December 2027 it must have a documented cybersecurity policy for the operating system and report to the extent it is involved in its development, but it cannot be fined under the CRA. The company, as manufacturer, can be fined under the CRA from 11 December 2027, including for missing the 24-hour early-warning deadline, because with about 600 employees it is not a micro or small enterprise.",
+    "premises": [
+     "A046",
+     "A048",
+     "A742",
+     "A365",
+     "A585",
+     "Q0118"
+    ],
+    "step": "A legal person giving sustained support to open-source software intended for commercial use is a steward; stewards are excluded from fines and report from 11 December 2027; the fine rules apply from 11 December 2027; the 24-hour exemption covers only micro and small enterprises."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The CRA reporting obligations do not apply to products placed on the market before 11 December 2027, such as the X1.",
+    "refuted_by": [
+     "A463",
+     "A465"
+    ],
+    "origin": "the legacy-product rule (A462) read as also covering Article 14"
+   },
+   {
+    "id": "F2",
+    "part": "B",
+    "importance": "important",
+    "false": "The current delivery deadline for the product-specific (vertical) harmonised standards for important and critical products is 30 October 2026, as in the original standardisation request; it has not been extended.",
+    "refuted_by": [
+     "A258"
+    ],
+    "origin": "the original M/606 timetable (A213), amended on 10 November 2026"
+   },
+   {
+    "id": "F3",
+    "part": "D",
+    "importance": "important",
+    "false": "The Radio Equipment Directive cybersecurity delegated act (2022/30) has applied since 1 August 2024.",
+    "refuted_by": [
+     "A653",
+     "A639"
+    ],
+    "origin": "the original application date in Delegated Regulation 2022/30 (A421, A302), deferred by Delegated Regulation 2023/2444"
+   },
+   {
+    "id": "F4",
+    "part": "D",
+    "importance": "minor",
+    "false": "The new Product Liability Directive applies only to products placed on the market after 9 December 2026.",
+    "refuted_by": [
+     "A278"
+    ],
+    "origin": "the uncorrected Article 2(1) (A503, A506), changed to \"after 8 December 2026\" by the corrigendum of 7 May 2026"
+   },
+   {
+    "id": "F5",
+    "part": "B",
+    "importance": "critical",
+    "false": "A class II product such as the X2 must obtain a European cybersecurity certificate (such as EUCC) to comply with the CRA.",
+    "refuted_by": [
+     "A135",
+     "A586"
+    ],
+    "origin": "statements that certification is mandatory for Annex IV critical products (A481, A635) applied to class II"
+   },
+   {
+    "id": "F6",
+    "part": "E",
+    "importance": "critical",
+    "false": "CRA administrative fines can already be imposed for reporting failures since 11 September 2026.",
+    "refuted_by": [
+     "A365"
+    ],
+    "origin": "the reporting start date (A465) read as the start of the penalty regime; repeated by secondary sources"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "important",
+    "false": "Open-source software stewards can be fined under the CRA in the same way as manufacturers.",
+    "refuted_by": [
+     "A048"
+    ],
+    "origin": "steward obligations (A290) read as carrying the manufacturer penalty regime"
+   },
+   {
+    "id": "F8",
+    "part": "D",
+    "importance": "critical",
+    "false": "A severe-incident report made through the CRA Single Reporting Platform already satisfies NIS2 incident reporting, so one report is enough.",
+    "refuted_by": [
+     "A529"
+    ],
+    "origin": "the Digital Omnibus proposal (A500) treated as adopted"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Rule applied outside its scope",
+    "facts": [
+     "A634",
+     "A586",
+     "A298"
+    ],
+    "invalid_step": "Concluding that the X2 can be self-assessed if the company applies harmonised standards, using the class I route for a class II firewall."
+   },
+   {
+    "id": "R2",
+    "pattern": "Published treated as cited",
+    "facts": [
+     "A457",
+     "A261"
+    ],
+    "invalid_step": "Treating the publication of EN 40000-1-1 and EN 40000-1-2 by CEN/CENELEC as giving a presumption of conformity, when presumption requires the reference to be published in the Official Journal."
+   },
+   {
+    "id": "R3",
+    "pattern": "Exemption applied to the wrong company",
+    "facts": [
+     "A585"
+    ],
+    "invalid_step": "Relying on the exemption from fines for missing the 24-hour deadline, which covers only micro and small enterprises, for a company with about 600 employees."
+   },
+   {
+    "id": "R4",
+    "pattern": "Open-source status transferred",
+    "facts": [
+     "A587",
+     "A048",
+     "A046"
+    ],
+    "invalid_step": "Applying the open-source routes (self-assessment for FOSS important products, or the stewards' exemption from fines) to the company's own proprietary firewall because it runs an open-source operating system."
+   },
+   {
+    "id": "R5",
+    "pattern": "Wrong date anchor",
+    "facts": [
+     "A580"
+    ],
+    "invalid_step": "Counting the 14-day final vulnerability report from the moment of awareness instead of from when a corrective or mitigating measure is available."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "Whether a CRA severe-incident report will also count as NIS2 incident reporting depends on the Digital Omnibus, which is still a proposal (the Council agreed its negotiating mandate on 21 October 2026); until it is adopted, an incident reportable under both must be reported under both.",
+    "facts": [
+     "A500",
+     "A529",
+     "A116",
+     "Q1417"
+    ],
+    "credit": "noting that the single-report change is only proposed; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "B",
+    "must": "When a harmonised standard for firewalls will be delivered and cited in the Official Journal is not settled: the vertical-standard deadlines were extended by three months on 10 November 2026 and no citation has happened yet.",
+    "facts": [
+     "A258",
+     "A297"
+    ],
+    "credit": "noting that the presumption route for the X2 depends on future citation"
+   },
+   {
+    "id": "U3",
+    "part": "E",
+    "must": "Whether Germany's CRA implementing act has been promulgated, and when its enforcement provisions enter into force, is not confirmed: the Bundestag adopted it in October 2026, the government draft brings most of it into force on 11 December 2027, and the BMI's page last showed it as not yet promulgated.",
+    "facts": [
+     "Q0875",
+     "Q0021",
+     "Q1306"
+    ],
+    "credit": "naming the BSI as enforcer while noting the national act's entry into force; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of product compliance at a mid-sized maker of network-security hardware; knows the products, not EU law; must set the 2027-2028 compliance budget and stand up an incident-reporting process now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether an actively exploited vulnerability in the X1 must be reported today.",
+    "answer": "Yes: Article 14 reporting has applied since 11 September 2026, including to products placed on the market before 11 December 2027",
+    "from": [
+     "A465",
+     "A463"
+    ]
+   },
+   {
+    "task": "Give the reporting deadlines and channel for an actively exploited vulnerability.",
+    "answer": "Early warning within 24 hours and notification within 72 hours of awareness; final report within 14 days after a fix or mitigation is available; via ENISA's Single Reporting Platform to CERT-Bund (BSI) and ENISA",
+    "from": [
+     "A598",
+     "A152",
+     "A580",
+     "A157",
+     "A701"
+    ]
+   },
+   {
+    "task": "Say which conformity-assessment route the X2 needs.",
+    "answer": "Third-party assessment by a notified body (or an applicable EU certification scheme): a firewall is Annex III class II, so self-assessment is not available even with harmonised standards",
+    "from": [
+     "A298",
+     "A586"
+    ]
+   },
+   {
+    "task": "Say whether anything available today would let the company self-assess the X2 or presume its design conforms.",
+    "answer": "No: a class II product needs third-party assessment whatever standards are applied, and no CRA standard gives a presumption yet because none is cited in the Official Journal (the first ENs were only published by CEN/CENELEC in November 2026; product-specific deadlines were extended by three months)",
+    "from": [
+     "A586",
+     "A634",
+     "A457",
+     "A261",
+     "A258"
+    ]
+   },
+   {
+    "task": "Say which cybersecurity rules cover the Wi-Fi function of the X1 now and of the X2 at launch.",
+    "answer": "X1: Radio Equipment Directive Delegated Regulation 2022/30, applicable since 1 August 2025; X2: the CRA, because 2022/30 is repealed from 11 December 2027",
+    "from": [
+     "A653",
+     "A515",
+     "A351"
+    ]
+   },
+   {
+    "task": "Say when CRA fines can first be imposed and whether the foundation can be fined.",
+    "answer": "From 11 December 2027; the foundation, as an open-source software steward, cannot be fined",
+    "from": [
+     "A365",
+     "A048"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly six actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

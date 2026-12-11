@@ -1,0 +1,12 @@
+I am the clinical lead for an NHS memory assessment service in England. Our trust board wants a paper before its January budget round on whether to prepare for lecanemab and donanemab: infusion chairs, MRI slots, genetic testing and amyloid confirmation, which we currently do only by lumbar puncture or PET. Three patients now on our books illustrate the decisions. Patient 1 is a 74-year-old man with mild cognitive impairment due to Alzheimer's disease, amyloid confirmed on cerebrospinal fluid, one copy of APOE4, and no anticoagulant or antiplatelet medicine. Patient 2 is a 68-year-old woman with mild Alzheimer's dementia, amyloid-positive on PET, with two copies of APOE4. Patient 3 is a 79-year-old man with mild cognitive impairment due to Alzheimer's disease, amyloid confirmed on cerebrospinal fluid, no copy of APOE4, who takes apixaban for atrial fibrillation and will stay on it.
+
+As of 8 December 2026, what can lecanemab and donanemab offer our patients and what would they demand of our service? Cover:
+(A) whether each drug may be prescribed in England and for whom, what must happen before treatment starts, when treatment must stop, and for each of the three patients whether either drug could be started;
+(B) how much benefit the main trials and their longer follow-up show for the patients who can be treated, and whether independent reviewers consider that benefit meaningful to patients;
+(C) the main brain-imaging and other serious harms of each drug, and how the risk differs for patients like patient 1 and patient 2;
+(D) whether the NHS in England will pay for either drug: what NICE has concluded so far and why, and where each appraisal stands today;
+(E) whether anything approved, or awaiting a regulator's decision, anywhere would reduce the number of infusions or replace lumbar puncture or PET for confirming amyloid, and whether any of it can be used by us now.
+
+Finish with a table with one row per patient and one column per drug, saying whether treatment could be started today under the UK licence (yes or no) and why, and say plainly which points are not yet settled.
+
+Use sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.

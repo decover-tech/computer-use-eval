@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Rules for AI tools used to screen, rank or decide on job applicants and employees in the European Union and the United States (federal, state and city): laws, implementing rules, guidance, enforcement and litigation.
+
+Headings:
+1. European Union: the AI Act provisions on employment uses, their application dates, and every delay or amendment adopted or proposed
+2. US states: state laws and regulations on automated employment decisions (including Colorado, Illinois, California and Texas), with amendments and delays
+3. New York City: the automated employment decision tool law, its implementing rules, and official reviews of its enforcement
+4. US federal: agency guidance on AI in hiring under anti-discrimination law, issued or withdrawn, and federal executive action on state AI laws
+5. Litigation and enforcement: court decisions, dockets, complaints and regulator actions about AI hiring tools
+6. Penalties, bias-audit and impact-assessment requirements under each regime

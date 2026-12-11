@@ -1,0 +1,92 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0076",
+  "to": "A0026",
+  "note": "The final rule of 12 Feb 2026 removed 16 CFR part 910; the 4 Sep 2024 effective date never took effect (A0137)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0075",
+  "to": "A0809",
+  "note": "On 5 Sep 2025 the FTC voted to dismiss its appeals in Ryan (5th Cir.) and Properties of the Villages (11th Cir.); the Fifth Circuit dismissed on 8 Sep 2025 (A0103)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0280",
+  "to": "A0240",
+  "note": "ESHB 1155 (ch. 149, Laws of 2026) voids all noncompetes from 30 Jun 2027, replacing the threshold-plus-18-month-presumption regime of RCW 49.62 (A0743: presumption applies only until 30 Jun 2027)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0382",
+  "to": "A1028",
+  "note": "L&I threshold for Jan-Jun 2027 ($131,326.59) replaces the 2026 threshold ($126,858.83)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0195",
+  "to": "A0797",
+  "note": "SB 1318 (eff. 1 Sep 2025) caps the physician buyout at total annual salary and wages, replacing the 'reasonable price' buyout, for covenants entered into or renewed from that date (Q0978)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0528",
+  "to": "A0870",
+  "note": "Ch. 378 of 2024 added the health-care tiers to Md. Lab. & Empl. 3-716 for contracts executed from 1 Jul 2025 (A0956); the low-wage rule alone no longer describes the law for licensed direct-care staff"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0216",
+  "to": "A0210",
+  "note": "The Tampa cardiologists fall back to 542.335 because health care practitioners are excluded from CHOICE 'covered employee'"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0434",
+  "to": "A0216",
+  "note": "542.336 voids a specialist's covenant only where one entity employs all physicians of that specialty in the county; the scenario fixes that several cardiology practices operate in Hillsborough County, so it does not apply"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0382",
+  "to": "A0280",
+  "note": "The Jan-Jun 2027 threshold matters only until the ban takes effect on 30 Jun 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0953",
+  "to": "A0956",
+  "note": "The one-year/10-mile limits and the $350,000 line apply to contracts executed on or after 1 Jul 2025"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0626",
+  "to": "Q0978",
+  "note": "SB 1318 limits apply only to covenants entered into or renewed on or after 1 Sep 2025 (agreed A0199: applies prospectively)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0002",
+  "to": "A0137",
+  "note": "OECD paper says the FTC 'banned' noncompetes nationwide in 2024 (also A0939 in the Washington statute's findings, A1021); the rule never took effect, was set aside and removed. Resolved: no federal ban in force."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0437",
+  "to": "A0439",
+  "note": "E.D. Pa. (ATS Tree Services, 23 Jul 2024) held the FTC had authority; N.D. Tex. (Ryan, 20 Aug 2024) set the rule aside universally (A0859). Resolved by the FTC's acceding to vacatur (A0075) and removal (A0076); ATS was voluntarily dismissed (A0810)."
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No enacted federal noncompete statute in the pack; bills only introduced/referred. To be checked by hand on Congress.gov after 22 Oct 2026."
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No Washington threshold or exception for employees from 30 Jun 2027; supported by the statute text (A0280, A0744)."
+ }
+]

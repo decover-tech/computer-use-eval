@@ -1,0 +1,122 @@
+[
+ {
+  "type": "replaces",
+  "from": "A473",
+  "to": "A184",
+  "note": "From Redis 8 (1 May 2025) new Redis releases are tri-licensed RSALv2/SSPLv1/AGPLv3, replacing the RSALv2/SSPLv1-only model of March 2024 for new releases (7.4-7.8 stay dual-licensed, A480)"
+ },
+ {
+  "type": "replaces",
+  "from": "A184",
+  "to": "A029",
+  "note": "March 2024 dual licensing replaced BSD-3 for Redis 7.4 and later; 7.2.x and earlier stay BSD-3 (A479)"
+ },
+ {
+  "type": "replaces",
+  "from": "A141",
+  "to": "A143",
+  "note": "Elastic added AGPLv3 on 29 Aug 2024 to the ELv2/SSPL dual licence of 2021"
+ },
+ {
+  "type": "replaces",
+  "from": "A143",
+  "to": "A156",
+  "note": "After 7.10.2 Elasticsearch/Kibana left Apache 2.0 (A289)"
+ },
+ {
+  "type": "replaces",
+  "from": "A262",
+  "to": "A263",
+  "note": "MongoDB releases after 16 Oct 2018 (incl. patches to old lines) are SSPL; earlier releases stay AGPL v3.0"
+ },
+ {
+  "type": "replaces",
+  "from": "A395",
+  "to": "A144",
+  "note": "Terraform 1.6.0+ under BUSL 1.1 (A466, 10 Aug 2023); 1.5.7 and earlier stay MPL 2.0"
+ },
+ {
+  "type": "replaces",
+  "from": "A394",
+  "to": "A466",
+  "note": "IBM, which completed its acquisition of HashiCorp on 27 Feb 2025 (A057), is now the BUSL licensor"
+ },
+ {
+  "type": "replaces",
+  "from": "Q002",
+  "to": "Q209",
+  "note": "OpenTofu accepted into the CNCF at Sandbox level on 23 Apr 2025 (Q003, Q213), replacing the postponed application of 30 Apr 2024 and the LF-only hosting of 2023 (A390, Q212)"
+ },
+ {
+  "type": "replaces",
+  "from": "A217",
+  "to": "A219",
+  "note": "Planned 1 Oct 2026 creation block for existing Basic/Standard/Premium customers (Oct 2025 schedule) removed"
+ },
+ {
+  "type": "replaces",
+  "from": "A076",
+  "to": "A219",
+  "note": "Basic/Standard/Premium migration tooling moved from public preview (Apr 2026, A011) to GA (Nov 2026)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A253",
+  "to": "A252",
+  "note": "Automatic upgrade to Valkey happens only after Extended Support for v4/5 ends on 31 Jan 2029"
+ },
+ {
+  "type": "depends_on",
+  "from": "A250",
+  "to": "A426",
+  "note": "Extended Support charges start the first day of the month after standard support ends (31 Jan 2026)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A400",
+  "to": "A399",
+  "note": "Each BUSL-licensed Terraform version converts to MPL 2.0 four years after its publication"
+ },
+ {
+  "type": "contradicts",
+  "from": "A244",
+  "to": "A124",
+  "note": "Retirement FAQ/notice say Enterprise retires 31 Mar 2027; product pages (A124, A492) say 30 Mar 2027"
+ },
+ {
+  "type": "contradicts",
+  "from": "A245",
+  "to": "A221",
+  "note": "Retirement FAQ says remaining Enterprise instances are disabled from 1 Apr 2027; what's-new page says they are migrated to Azure Managed Redis on 31 Mar 2027"
+ },
+ {
+  "type": "contradicts",
+  "from": "A231",
+  "to": "A368",
+  "note": "Foster: forks more organisationally diverse; LFX Insights: OpenTofu low contributor diversity, modest company diversity (different measures)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No OSI approval of BUSL-1.1 or Elastic-2.0 found in the pack (BUSL text says it is not an Open Source licence, Q492); to be checked by hand against the full OSI list"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "MongoDB licensing page lists only SSPL (post-16 Oct 2018) and commercial licences for the server"
+ },
+ {
+  "type": "depends_on",
+  "from": "T34",
+  "to": "scenario",
+  "note": "Zero-downtime in-place upgrade holds from Redis OSS 5.0.6; earlier versions need DNS propagation with 30-60 s failover (ElastiCache FAQ), so the scenario fixes 5.0.6"
+ },
+ {
+  "type": "depends_on",
+  "from": "C4",
+  "to": "Q326",
+  "note": "Terraform 1.6.0+ is within the policy only under a paid commercial licence from the licensor (IBM)"
+ }
+]

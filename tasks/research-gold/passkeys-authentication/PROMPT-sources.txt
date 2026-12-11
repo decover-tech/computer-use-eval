@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Passkeys for consumer and workforce sign-in: standards, government guidance, platform implementations, adoption figures and security research.
+
+Headings:
+1. NIST SP 800-63-4 and other US standards and guidance
+2. UK NCSC, ENISA and other national guidance
+3. W3C WebAuthn and FIDO Alliance specifications, including credential exchange between providers
+4. Platform documentation from Apple, Google, Microsoft and password managers
+5. Adoption figures published by the FIDO Alliance and by companies
+6. Security research: peer-reviewed analyses and documented attacks

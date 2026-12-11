@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0764",
+  "to": "A0652",
+  "note": "Cothron (2023) made each scan a separate claim; Public Act 103-0769 (effective 2 August 2024) makes repeated collection from the same person by the same method one violation with one recovery (15(d): A0724)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0767",
+  "to": "A0475",
+  "note": "N.D. Ill. rulings (Gregg; also A0885, A0436) that the amendment is prospective only; the Seventh Circuit in Clay (1 April 2026) held it applies to pending cases. Binds the federal court where the scenario case is pending; Illinois state courts are not bound (not relevant to this scenario)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0536",
+  "to": "A0539",
+  "note": "BNSF: $228m judgment (Oct 2022 verdict) vacated for a new damages trial (A0524, 30 June 2023), then $75m settlement (final approval June 2024, doc e7c342)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0475",
+  "to": "A0651",
+  "note": "Retroactivity matters only because the scenario case was filed in 2023, before the 2 August 2024 effective date"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0822",
+  "to": "A0728",
+  "note": "Texas: one-year destruction limit runs from expiry of purpose; for employer security collection the purpose is presumed to expire at termination (Bus. & Com. Code 503.001(c-2))"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0753",
+  "to": "A0041",
+  "note": "Five-year Illinois ban runs from entry of the consent order; the order shows ENTERED MAY 11 2022 (doc 07aa1e), so it lasts to May 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0594",
+  "to": "A0313",
+  "note": "AI Act Article 5 prohibitions (scraping-built databases, workplace emotion recognition) apply from 2 February 2025"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0712",
+  "to": "A0945",
+  "note": "Digital Omnibus biometric-verification exception is a proposal (AEPD, Dec 2026); until adopted the Article 9 prohibition applies unchanged; Council negotiating mandate 21 Oct 2026 (doc c12c73); Parliament procedure 2025/0360(COD) awaiting committee decision (Q1127)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0623",
+  "to": "A0847",
+  "note": "AEPD May 2021 guide treated biometric authentication as outside special categories; AEPD Nov 2023 guidance follows EDPB Guidelines 05/2022 that identification and authentication are both special-category processing. Resolved in favour of A0847; not decisive for Italy, where the Garante position (A0581) governs"
+ },
+ {
+  "type": "replaces",
+  "from": "A0539",
+  "to": "Q1663",
+  "note": "BNSF $75m settlement: proposed (preliminary papers) -> finally approved by the N.D. Ill. final order and judgment of 18 June 2024 (doc e7c342)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0803",
+  "to": "A0774",
+  "note": "Colorado AG notice of proposed rulemaking (Sept 2024) says C.R.S. 6-1-1314 is effective 1 January 2025; the enacted HB 24-1130 says it takes effect 1 July 2025 (A0774, A0076), as do the AG's later rules documents (A0127, Q1755). Resolved in favour of 1 July 2025; not decisive for any part, since both dates are past"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1674",
+  "to": null,
+  "note": "Council presidency compromise text (20 Feb 2026) required the Art 9(2)(l) verification processing to be authorised by Union or Member State law; superseded by the Council's negotiating mandate agreed by Coreper on 21 October 2026 (ST 14756/26, doc c12c73, 22 Oct 2026), whose Art 9(2)(l) needs sole control by the data subject and, where applicable, safeguards laid down in Union or Member State law. No model extracted the mandate's text; still a proposal (Parliament: awaiting committee decision, Q1127)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "Positive basis: CUBI enforced exclusively by the Texas AG (A0729); RCW 19.375 solely by the Washington AG (A0482); CPA (incl. 6-1-1314) only by the Colorado AG and district attorneys, no private suit (Q1698, Q1699)"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "Positive basis: Garante 2026 decisions say Italian law does not permit biometric attendance (A0581, A0339); public-sector provisions repealed by Law 178/2020 (A0984)"
+ }
+]

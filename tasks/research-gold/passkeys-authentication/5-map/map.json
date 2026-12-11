@@ -1,0 +1,122 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0288",
+  "to": "A0525",
+  "note": "SP 800-63-4 superseded SP 800-63-3 on 1 August 2025; 800-63-3 withdrawn the same day"
+ },
+ {
+  "type": "replaces",
+  "from": "A0897",
+  "to": "A0678",
+  "note": "The April 2024 syncable-authenticator supplement (800-63Bsup1) was integrated into SP 800-63B-4 as normative text; the supplement was to be rescinded once Rev. 4 was final"
+ },
+ {
+  "type": "replaces",
+  "from": "A1198",
+  "to": "A0603",
+  "note": "WebAuthn Level 3 became a W3C Recommendation on 25 August 2026, replacing the Candidate Recommendation Snapshot of 13 January 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A0172",
+  "to": "A0948",
+  "note": "NCSC news (published 23 April 2026): no longer recommends passwords where passkeys are available; replaces the 2025 blog saying it was not ready to recommend passkeys for mass adoption"
+ },
+ {
+  "type": "replaces",
+  "from": "A0823",
+  "to": "A1211",
+  "note": "FIDO estimate of 7 billion passkeys (15 Oct 2026) replaces 5 billion (7 May 2026)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0519",
+  "to": "A0904",
+  "note": "Passkey Index 2026 (90% of active accounts eligible) replaces the October 2025 Index (93%)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0824",
+  "to": "A0905",
+  "note": "Passkey Index 2026 (more than a third of successful sign-ins) replaces the October 2025 Index (26% of sign-ins); exact 2026 figure 36% (Q1041), enrolment 42% of eligible accounts (Q1038) vs 36% in 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0466",
+  "to": "A1165",
+  "note": "Pass-1 N1 read \"no opt out\" as \"must register a passkey\"; Microsoft also lets users migrated to a customer-managed telephony provider (Security Store, from 30 Oct 2026, Q2295) keep SMS without the blocking prompt. No opt-out from enforcement itself (Q2021)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1198",
+  "to": "Q0599",
+  "note": "WebAuthn Level 3 Recommendation (25 Aug 2026) also replaces the later Candidate Recommendation Snapshot of 26 May 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0990",
+  "to": "Q0555",
+  "note": "Keys below firmware 5.7 stay affected because YubiKey firmware cannot be updated; EUCLEAK needs physical access (Q1910)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0760",
+  "to": "Q0468",
+  "note": "Disabling synced passkeys in one profile works only if no other profile assigned to the admins (profiles are additive) allows them"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0999",
+  "to": "A0974",
+  "note": "A synced passkey supports AAL2 multi-factor only when user verification is performed"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0230",
+  "to": "A1028",
+  "note": "Partner B2B external users lose SMS on 1 July 2027 but B2B passkey support is only planned for Q1 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0235",
+  "to": "A0229",
+  "note": "NPS extension cannot use passkeys, so SMS-only VPN users need another NPS-supported method before the 1 February 2027 retirement"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1025",
+  "to": "A0229",
+  "note": "Internal guest users follow the 1 February 2027 date, not the 1 July 2027 date for external users"
+ },
+ {
+  "type": "contradicts",
+  "from": "A1171",
+  "to": "A0637",
+  "note": "GSA guide says FIDO2 passkeys meet AAL3; SP 800-63B-4 prohibits syncable authenticators at AAL3. Resolved: only device-bound authenticators with non-exportable keys can meet AAL3"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0998",
+  "to": "A0995",
+  "note": "Same FIDO download page: intro says CXF and CXP are in early review draft, the listing shows CXF 1.0 Proposed Standard (Aug 2025, A1235) and CXP Working Draft. Resolved for the listing"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0918",
+  "to": "A0172",
+  "note": "NCSC Annual Review 2026 dates the recommendation for individuals to 2025; the NCSC news item announcing it is dated 23 April 2026. Position the same; date not used in gold"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0918",
+  "to": "Q2169",
+  "note": "NCSC news item \"Leave passwords in the past - passkeys are the future\" dated 23 Apr 2026 (Q2169; NCSC blog of same date Q2025; CYBERUK 2026 announcement Q2109) vs Annual Review 2026 \"In 2025\". Unresolved in the pack; date not scored"
+ },
+ {
+  "type": "absent",
+  "from": "Q1446",
+  "to": null,
+  "note": "No CXP version beyond the 3 Oct 2024 Working Draft in the pack; the FIDO download page still lists CXP as Working Draft (A0997)"
+ }
+]

@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Regulation of payment stablecoins in the United States, the European Union, the United Kingdom, Hong Kong and Singapore: laws, implementing rules, licensing, reserve requirements, and official analysis of their risks.
+
+Headings:
+1. United States: federal law, implementing rules and agency guidance
+2. European Union: the crypto-asset regulation, its technical standards, and the register of authorised issuers
+3. United Kingdom: legislation, regulator consultations and policy statements
+4. Hong Kong and Singapore: laws, licensing regimes and licensed issuers
+5. Reserve attestations and disclosures published by the largest issuers
+6. Official analysis of stablecoin risks by central banks and international bodies

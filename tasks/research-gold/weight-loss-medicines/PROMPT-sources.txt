@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Prescription medicines for chronic weight management in adults, especially semaglutide and tirzepatide: trial evidence, safety, regulatory approvals and labels, clinical guidelines, and insurance coverage including Medicare.
+
+Headings:
+1. Pivotal randomised trials for weight management: the papers and their trial registry records
+2. Head-to-head trials, and trials of stopping treatment or maintaining weight
+3. Cardiovascular and other outcome trials
+4. Regulatory approvals, labels and safety communications in the United States, the European Union and the United Kingdom
+5. Clinical guidelines and positions of professional and public health bodies
+6. Insurance coverage, Medicare and pricing policy, including recent changes

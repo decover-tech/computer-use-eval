@@ -1,0 +1,128 @@
+[
+ {
+  "type": "replaces",
+  "from": "A1079",
+  "to": "A1071",
+  "note": "IEA 2025/2026 Energy and AI figures (485 TWh in 2025, doubling by 2030) replace the Electricity 2024 projection of a doubling from 460 TWh (2022) by 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A0014",
+  "to": "A0016",
+  "note": "LBNL 2025 Update (June 2026; 11.8% by 2030, 9.5-15.3%) replaces the December 2024 report's 6.7-12.0% by 2028 (also cited as A1137, A0399, A0195)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0698",
+  "to": "A0369",
+  "note": "LBNL 4.7% of US electricity in 2024 replaces the older \"almost 2%\" figure (also A0194, 2-3%)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0335",
+  "to": "A0820",
+  "note": "EPRI 2026 (9-17% by 2030, 60% higher than prior scenarios, A0337) replaces EPRI 2024 (252-400 TWh by 2030, cited via Aljbour et al.)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0172",
+  "to": "A0767",
+  "note": "CRU/2025236 (12 Dec 2025) supersedes the CRU/21/124 assessment criteria; applications already in process stay under CRU/21/124 (A1120)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1028",
+  "to": "A0175",
+  "note": "Google's 2026 report restates 2024 data-centre electricity as 30,637,100 MWh (in the A1028 table) against 30,825,600 MWh in the 2025 report"
+ },
+ {
+  "type": "replaces",
+  "from": "A0030",
+  "to": "A0634",
+  "note": "A0634 comes from the introduced SB 6 (remote-disconnection equipment); the enrolled text (doc 6290a9) instead requires a protocol to curtail loads interconnected after 31 Dec 2025 during firm load shed. Not used as a T fact."
+ },
+ {
+  "type": "replaces",
+  "from": "A0570",
+  "to": "A0205",
+  "note": "FERC order of 9 Oct 2026 (ER26-3515) accepted only the Large Load definition and Registry (Q1002) and rejected IRAS, so the PJM Board's IRAS curtail-before-pre-emergency design (A0205, A0759) is not in force; PJM's Large Load page still reads 'Pending FERC Approval' on 8 Dec 2026 (Q1347, Q1348). Used as F7."
+ },
+ {
+  "type": "replaces",
+  "from": "A1085",
+  "to": "Q0807",
+  "note": "IEA Key Questions on Energy and AI (2026) gives about 950 TWh in 2030 from 485 TWh in 2025 (not extracted by any model); the April 2025 Energy and AI figure of about 945 TWh (Q0807, Q1782) is the earlier vintage. Difference immaterial; not used as F."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0542",
+  "to": "Q0767",
+  "note": "Dominion's May 2026 GS-5 report: exit fees equal the minimum demand charges for the unexpired term; the August 2025 Joint High Load Stipulation (a party proposal) capped the exit fee at five years of minimum demand charges with three years' notice. The SCC final order text is not in the pack, so the cap is not used as an F trap."
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0262",
+  "to": "A0173",
+  "note": "EirGrid's 50-100 MW per-site capacity at Cork 220 kV is qualified by the mid-2030s assumption for substations with planned works; capacity is not secured until a connection agreement is executed"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0753",
+  "to": "A0308",
+  "note": "First EU data-centre labels (2027) depend on the rating act entering into force after the two-month scrutiny"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1238",
+  "to": "A0663",
+  "note": "The 2027 DCECS collection depends on adoption of the proposed Form EIA-872"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0389",
+  "to": "A1289",
+  "note": "The Texas pause in connecting data centres follows the Governor-directed audit of 3 Aug 2026"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0126",
+  "to": "A0946",
+  "note": "IEA WEO 2025 says Dublin connection requests are paused until 2028; IEA Energy and AI says until 2030. Neither used as gold; EirGrid (May 2026) treats greater Dublin as fully constrained (Q0259) but gives a CRU/2025236 route outside Dublin (A0173)."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0373",
+  "to": "A0673",
+  "note": "IEA press release: data-centre demand +17% in 2025; IEA slides: almost 20%; the report text says more than 15%. Growth rate not used as gold."
+ },
+ {
+  "type": "contradicts",
+  "from": "A1305",
+  "to": "A0943",
+  "note": "EPRI 2030 range given as about 390-800 TWh by LBNL and 380-790 TWh by CRS; gold uses the EPRI percentage range (9-17%) only"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No EU minimum performance standard adopted; proposal planned Q2 2027"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No approved Form EIA-872 in the pack; to be checked by hand"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0545",
+  "to": "Q0604",
+  "note": "IEA 4E EDNA (June 2026) says EED data-centre requirements are 'currently limited to public information obligations and reporting'; Directive (EU) 2023/1791 Art. 26(6) also requires data centres above 1 MW total rated energy input to use waste heat unless not technically or economically feasible (Q0604, Q1676). N1 narrowed to minimum performance standards in the sample-2 audit."
+ },
+ {
+  "type": "depends_on",
+  "from": "A1200",
+  "to": "A0564",
+  "note": "The standard large-load interconnection agreement (rule still being drafted at the PUC's 22 Sept 2026 status filing) is to implement the rules adopted under Projects 58481 (interconnection standards, adopted 18 Sept 2026) and 58000; used as T44 and U4 in sample-2"
+ }
+]

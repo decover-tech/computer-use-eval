@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Colorectal cancer screening for average-risk adults: guidelines, test accuracy studies, randomised trials, regulatory approvals of tests, and insurance coverage.
+
+Headings:
+1. Guidelines: USPSTF, American Cancer Society, US Multi-Society Task Force, Canadian Task Force, EU Council recommendation and national programmes
+2. Stool tests: FIT and multi-target stool DNA, pivotal accuracy studies and approvals
+3. Blood-based tests: pivotal studies, FDA approvals and guideline positions
+4. Randomised trials of colonoscopy and sigmoidoscopy screening and their mortality results
+5. Coverage: Medicare coverage decisions and US insurance rules, including follow-up colonoscopy
+6. Early-onset colorectal cancer data and the evidence for the starting age

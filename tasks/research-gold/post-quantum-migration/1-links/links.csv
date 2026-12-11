@@ -1,0 +1,448 @@
+url,title,found_by,n_products,runs,marked_secondary
+https://blog.cloudflare.com/post-quantum-visibility,Is Your Domain Using Post-Quantum Encryption? Now You Can See for Yourself,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final,"CSWP 39upd1, Considerations for Achieving Crypto Agility: Strategies and Practices",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/203/final,"FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/203/ipd,"FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard — Initial Public Draft, superseded",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/204/final,"FIPS 204, Module-Lattice-Based Digital Signature Standard",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/204/ipd,"FIPS 204, Module-Lattice-Based Digital Signature Standard — Initial Public Draft, superseded",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/205/final,"FIPS 205, Stateless Hash-Based Digital Signature Standard",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/fips/205/ipd,"FIPS 205, Stateless Hash-Based Digital Signature Standard — Initial Public Draft, superseded",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/ir/8528/final,"NIST IR 8528, Status Report on the First Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/ir/8547/final,"NIST IR 8547, Transition to Post-Quantum Cryptography Standards",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/ir/8547/ipd,"NIST IR 8547, Transition to Post-Quantum Cryptography Standards — Initial Public Draft, superseded",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/ir/8610/final,"NIST IR 8610, Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/227/final,"NIST SP 800-227, Recommendations for Key-Encapsulation Mechanisms",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/227/ipd,"NIST SP 800-227, Recommendations for Key-Encapsulation Mechanisms — Initial Public Draft, superseded",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/230/ipd,"NIST SP 800-230, Additional SLH-DSA Parameter Sets for Limited Signature Use Cases — Initial Public Draft",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001,"Roadmap for the Migration to Post-Quantum Cryptography for the Government of Canada, ITSM.40.001",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography,A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF,Immediate Actions to Push Toward Post-Quantum,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://security.apple.com/blog/imessage-pq3,iMessage with PQ3: The New State of the Art in Quantum-Secure Messaging at Scale,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://signal.org/blog/pqxdh,Quantum Resistance and the Signal Protocol,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://signal.org/blog/spqr,Signal Protocol and Post-Quantum Ratchets — introduction of SPQR,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://signal.org/docs/specifications/pqxdh,PQXDH: The Post-Quantum Extended Diffie-Hellman Protocol,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks,"Executive Order, Securing the Nation Against Advanced Cryptographic Attacks",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf,"OMB Memorandum M-26-15, Execution of the Migration to Post-Quantum Cryptography",chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://anthropic.com/news/joint-statement-cryptography,Joint Statement from Anthropic and OpenAI on Recent Advances in Cryptography — includes accelerated first-half-2027 migration commitment,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://anthropic.com/news/joint-statement-post-quantum-cryptography,Joint statement on transition to post-quantum cryptography,claude;perplexity,2,claude;perplexity,0
+https://arxiv.org/abs/1905.09749,How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits,claude;perplexity,2,claude;perplexity,0
+https://arxiv.org/abs/2505.15917,How to factor 2048 bit RSA integers with less than a million noisy qubits,claude;perplexity,2,claude;perplexity,0
+https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html,Protecting Chrome Traffic with Hybrid Kyber KEM,chatgpt;claude,2,chatgpt;claude,0
+https://blog.cloudflare.com/automatic-key-exchange-for-origins,"Automatic Key Exchange: Faster, Post-Quantum Secure Origin Handshakes for 45 Billion Daily Connections",chatgpt;claude,2,chatgpt;claude,0
+https://blog.cloudflare.com/pq-is-still-safe,Post-Quantum Cryptography Is Still Safe,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://blog.cloudflare.com/project-quantum-leap,Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 (moves target from 2029 to 2027),claude;perplexity,2,claude;perplexity,0
+https://blog.cloudflare.com/radar-2025-year-in-review,The 2025 Cloudflare Radar Year in Review — Post-Quantum Encrypted TLS 1.3 Traffic,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://blog.mozilla.org/en/mozilla/post-quantum-transition,Accelerating Mozilla’s Post-Quantum Cryptography Transition,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement-2025.pdf?__blob=publicationFile&v=3,"Securing Tomorrow, Today: Transitioning to Post-Quantum Cryptography",chatgpt;claude,2,chatgpt;claude,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile,"BSI TR-02102-1, Cryptographic Mechanisms: Recommendations and Key Lengths",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards,Product Categories for Technologies That Use Post-Quantum Cryptography Standards,claude;perplexity,2,claude;perplexity,0
+https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap,PQC in Plaintext: Google Cloud’s Post-Quantum Cryptography Roadmap,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020,Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations,Advisory on Quantum-Safe Migration for Organisations,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization/selected-algorithms,NIST PQC Project – Selected Algorithms,claude;perplexity,2,claude;perplexity,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/publications,Post-Quantum Cryptography Publications,chatgpt;claude,2,chatgpt;claude,0
+https://csrc.nist.gov/pubs/cswp/39/considerations-for-achieving-cryptographic-agility/2pd,"CSWP 39, Considerations for Achieving Cryptographic Agility: Strategies and Practices — Second Public Draft, superseded",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csrc.nist.gov/pubs/cswp/39/considerations-for-achieving-cryptographic-agility/final,"CSWP 39, Considerations for Achieving Cryptographic Agility: Strategies and Practices — withdrawn/superseded final version",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csrc.nist.gov/pubs/cswp/48/mapping-migration-to-pqc-project-capabilities-to-r/ipd,"CSWP 48, Mappings of Migration to PQC Project Capabilities to NIST Cybersecurity Framework 2.0 and to Security and Privacy Controls for Information Systems and Organizations — Initial Public Draft",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://csrc.nist.gov/pubs/ir/8309/final,"NIST IR 8309, Status Report on the Second Round",claude;perplexity,2,claude;perplexity,0
+https://csrc.nist.gov/pubs/ir/8545/final,"NIST IR 8545, Status Report on the Fourth Round of the NIST Post-Quantum Cryptography Standardization Process",chatgpt;claude,2,chatgpt;claude,0
+https://csrc.nist.gov/pubs/other/2026/05/16/black-box-validation-of-falcon-key-generation-unde/final,"Black-box validation of Falcon key generation under numerical instability (NIST ""Other"" publication 2026/954)",claude;perplexity,2,claude;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/208/final,"NIST SP 800-208, Recommendation for Stateful Hash-Based Signature Schemes (LMS/XMSS)",claude;perplexity,2,claude;perplexity,0
+https://cyber.gc.ca/en/guidance/cryptographic-algorithms-unclassified-protected-protected-b-information-itsp40111,"Cryptographic Algorithms for UNCLASSIFIED, PROTECTED A, and PROTECTED B Information, ITSP.40.111",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gov.au/blog/acting-now-on-post-quantum-cryptography,Acting Now on Post-Quantum Cryptography,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gov.au/publication/planning-for-post-quantum-cryptography,Planning for Post-Quantum Cryptography,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://datatracker.ietf.org/doc/draft-davidben-tls-merkle-tree-certs,draft-davidben-tls-merkle-tree-certs (Merkle Tree Certificates; continued in IETF PLANTS WG),claude;perplexity,2,claude;perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-sshm-mlkem-hybrid-kex/10,draft-ietf-sshm-mlkem-hybrid-kex-10 (pre-RFC version) – replaced,claude;perplexity,2,claude;perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem,draft-ietf-tls-mlkem (pure ML-KEM key agreement for TLS 1.3; final RFC pending per NCSC),claude;perplexity,2,claude;perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-uta-pqc-app,"Post-Quantum Cryptography Recommendations for TLS-Based Applications, draft-ietf-uta-pqc-app-03 — active Internet-Draft",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://datatracker.ietf.org/doc/rfc9935,"RFC 9935, X.509 Algorithm Identifiers for ML-KEM",chatgpt;claude,2,chatgpt;claude,0
+https://digital-strategy.ec.europa.eu/en/library/eu-roadmap-post-quantum-cryptography-survey-feedback,EU Roadmap for Post-Quantum Cryptography: Survey Feedback and Frequently Asked Questions,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography,Post-Quantum Cryptography — EU policy page and implementation-roadmap status,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://eprint.iacr.org/2022/214,Breaking Rainbow Takes a Weekend on a Laptop,claude;perplexity,2,claude;perplexity,0
+https://eprint.iacr.org/2022/975,An efficient key recovery attack on SIDH (SIKE break),claude;perplexity,2,claude;perplexity,0
+https://eprint.iacr.org/2024/555,Quantum Algorithms for Lattice Problems (claim later withdrawn after bug found),claude;perplexity,2,claude;perplexity,0
+https://eprint.iacr.org/2026/1778,Cryptology ePrint 2026/1778 (lattice analysis; NORDSEC 2026),claude;perplexity,2,claude;perplexity,0
+https://eprint.iacr.org/2026/1786,Cryptology ePrint 2026/1786,claude;perplexity,2,claude;perplexity,0
+https://eprint.iacr.org/2026/1986,Cryptology ePrint 2026/1986,claude;perplexity,2,claude;perplexity,0
+https://eur-lex.europa.eu/eli/reco/2024/1101/oj/eng,Commission Recommendation (EU) 2024/1101 on a Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://federalregister.gov/documents/2025/01/17/2025-01470/strengthening-and-promoting-innovation-in-the-nations-cybersecurity,"Executive Order 14144, Strengthening and Promoting Innovation in the Nation's Cybersecurity (PQC provisions in Sec. 4(f))",claude;perplexity,2,claude;perplexity,0
+https://github.com/anthropics/formal-math/tree/main/lattices/papers,"Approximate Search SVP Reduces to SIS and SIVP and, Quantumly, to LWE and GapSVP",chatgpt;perplexity,2,chatgpt;perplexity,0
+https://go.dev/doc/go1.24,Go 1.24 Release Notes (X25519MLKEM768 default in crypto/tls),claude;perplexity,2,claude;perplexity,0
+https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF,"CNSA Suite 2.0 and Quantum Computing FAQ, Ver. 2.2 (October 2026 Update)",claude;perplexity,2,claude;perplexity,0
+https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF,Announcing the Commercial National Security Algorithm Suite 2.0 (revised edition),claude;perplexity,2,claude;perplexity,0
+https://messervices.cyber.gouv.fr/documents-guides/EN_Position.pdf,ANSSI Views on the Post-Quantum Cryptography Transition,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://messervices.cyber.gouv.fr/documents-guides/follow_up_position_paper_on_post_quantum_cryptography.pdf,Follow-Up Position Paper on Post-Quantum Cryptography,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://ncsc.gov.uk/guidance/pqc-migration-timelines,Timelines for Migration to Post-Quantum Cryptography,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography,NCSC advises urgent action on migration to post-quantum cryptography,claude;perplexity,2,claude;perplexity,0
+https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research,NCSC statement on recent post-quantum cryptography research (Anthropic lattice papers; advice unchanged),claude;perplexity,2,claude;perplexity,0
+https://nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption,NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption (news release),claude;perplexity,2,claude;perplexity,0
+https://nsa.gov/Portals/75/documents/resources/everyone/csfc/capability-packages/CSfC%20Post%20Quantum%20Cryptography%20Guidance%20Addendum%201_0%20Draft%20_5.pdf,CSfC Post Quantum Cryptography Guidance Addendum 1.0 Draft .5 — draft/not yet final,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and,"Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",chatgpt;claude,2,chatgpt;claude,0
+https://nsa.gov/Resources/CNSA-Suite,CNSA Suite — CNSA 2.0 transition timeline,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://openssh.com/pq.html,Post-Quantum Cryptography in OpenSSH,claude;perplexity,2,claude;perplexity,0
+https://openssh.com/releasenotes.html,OpenSSH Release Notes (9.0 sntrup761x25519 default 2022-04-08; 9.9 adds mlkem768x25519-sha256 2024-09-19; 10.0 makes it default 2025-04-09; 10.1 WarnWeakCrypto non-PQ warning 2025-10-06; 10.3 2026-04-,claude;perplexity,2,claude;perplexity,0
+https://radar.cloudflare.com/post-quantum,Post-Quantum Encryption Worldwide,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://rfc-editor.org/info/rfc9814,"RFC 9814, Use of the SLH-DSA Signature Algorithm in CMS",claude;perplexity,2,claude;perplexity,0
+https://rfc-editor.org/info/rfc9881,"RFC 9881, Internet X.509 PKI – Algorithm Identifiers for ML-DSA",claude;perplexity,2,claude;perplexity,0
+https://rfc-editor.org/info/rfc9909,"RFC 9909, Internet X.509 PKI – Algorithm Identifiers for SLH-DSA",claude;perplexity,2,claude;perplexity,0
+https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html,"A new path for Kyber on the web (Chrome switches to ML-KEM, Chrome 131)",claude;perplexity,2,claude;perplexity,0
+https://signal.org/docs/specifications/doubleratchet,The Double Ratchet Algorithm — post-quantum Triple Ratchet/SPQR revision,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://tec.gov.in/quantum-technology-qt,"Technical Report on Migration to Post Quantum Cryptography, TEC 910018:2025",chatgpt;claude,2,chatgpt;claude,0
+https://whitehouse.gov/wp-content/uploads/2022/11/M-23-02-M-Memo-on-Migrating-to-Post-Quantum-Cryptography.pdf,"OMB M-23-02, Migrating to Post-Quantum Cryptography (superseded in practice by M-26-15 for execution)",claude;perplexity,2,claude;perplexity,0
+https://anthropic.com/research/discovering-cryptographic-weaknesses,Discovering Cryptographic Weaknesses with Claude — HAWK cryptanalysis disclosure and research materials,chatgpt,1,chatgpt,0
+https://arxiv.org/abs/2306.08585,How to compute a 256-bit elliptic curve private key with only 50 million Toffoli gates,claude,1,claude,0
+https://arxiv.org/abs/2604.17003,From Public-Key Linting to Operational Post-Quantum X.509 Assurance for ML-KEM and ML-DSA,claude,1,claude,0
+https://arxiv.org/abs/2605.02978,Observability for Post-Quantum TLS Readiness: A Multi-Surface Evidence Framework,chatgpt,1,chatgpt,0
+https://arxiv.org/abs/2606.16473,Measurement Study of Post-Quantum Readiness of Internet: 2026,chatgpt,1,chatgpt,0
+https://arxiv.org/abs/2611.09707,Empirical Assessment of Post-Quantum Cryptography Adoption Status in TLS,chatgpt,1,chatgpt,0
+https://arxiv.org/html/2607.29005,Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment (open manuscript),perplexity,1,perplexity,0
+https://arxiv.org/html/2608.23159v1,Taming Spacetime Overhead and Design Complexity in Distributed Fault-Tolerant Superconducting Quantum Computation (preprint; alternative physical-resource assumptions),perplexity,1,perplexity,0
+https://arxiv.org/html/2611.08907,Shared Lookups and Lazy Residues: Fewer Toffoli Gates for Factoring RSA-2048 (preprint),perplexity,1,perplexity,0
+https://arxiv.org/html/2612.02416v1,Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices (preprint),perplexity,1,perplexity,0
+https://arxiv.org/pdf/2606.16473.pdf,Measurement Study of Post-Quantum Readiness of Internet: 2026 (preprint),perplexity,1,perplexity,0
+https://arxiv.org/pdf/2610.36731,Beyond LWE: Post-Quantum Assumptions under a Counterfactual Break of the Dihedral Coset Problem,claude,1,claude,0
+https://arxiv.org/pdf/2611.09703,Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure (45.2% of servers offer PQ KEX; sntrup761 dominant),claude,1,claude,0
+https://arxiv.org/pdf/2611.31158.pdf,Reducing RSA-2048 Factoring Resources Below One Billion Toffoli Gates (preprint),perplexity,1,perplexity,0
+https://assets.claude.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea.pdf,HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1,chatgpt,1,chatgpt,0
+https://auth48-transition.rfc-editor.org/authors/rfc10024-diff.html,draft-ietf-tls-ecdhe-mlkem-05 to RFC 10024 editorial comparison (pre-publication version; superseded),perplexity,1,perplexity,0
+https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-cloudfront-TLS-policy-post-quantum-support,Amazon CloudFront Launches TLS Security Policy with Post-Quantum Support,chatgpt,1,chatgpt,0
+https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum,AWS Key Management Service Now Supports ML-KEM for Post-Quantum Key Encapsulation,chatgpt,1,chatgpt,0
+https://aws.amazon.com/blogs/security/aws-post-quantum-cryptography-migration-plan,AWS post-quantum cryptography migration plan,perplexity,1,perplexity,0
+https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc,Make post-quantum cryptography updates routine with AWS-LC,perplexity,1,perplexity,0
+https://aws.amazon.com/blogs/security/ml-kem-post-quantum-tls-now-supported-in-aws-kms-acm-and-secrets-manager,"ML-KEM post-quantum TLS now supported in AWS KMS, ACM, and Secrets Manager",perplexity,1,perplexity,0
+https://aws.amazon.com/blogs/security/protecting-your-secrets-from-tomorrows-quantum-risks,Protecting your secrets from tomorrow’s quantum risks,perplexity,1,perplexity,0
+https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption,Using ML-KEM keys in AWS KMS to replace RSA encryption,perplexity,1,perplexity,0
+https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality,Post-Quantum Confidentiality Readiness on AWS (service-by-service deployment status),perplexity,1,perplexity,0
+https://aws.amazon.com/security/post-quantum-cryptography/migrating-to-post-quantum-cryptography,Migration to Post-Quantum Cryptography (AWS migration guidance and product links),perplexity,1,perplexity,0
+https://azure.microsoft.com/en-us/updates?id=577668,Generally Available: Azure Front Door TLS Key Exchange Policy with Post-Quantum Support,chatgpt,1,chatgpt,0
+https://bancaditalia.it/media/notizia/the-g7-cyber-expert-group-publishes-the-roadmap-for-the-transition-of-the-financial-sector-to-post-quantum-cryptography,The G7 Cyber Expert Group publishes the roadmap for the transition of the financial sector to PQC (notice),claude,1,claude,0
+https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems,"National Security Memorandum 10, Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems",chatgpt,1,chatgpt,0
+https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/11/M-23-02-M-Memo-on-Migrating-to-Post-Quantum-Cryptography.pdf,"OMB Memorandum M-23-02, Migrating to Post-Quantum Cryptography",chatgpt,1,chatgpt,0
+https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/07/REF_PQC-Report_FINAL_Send.pdf,Report on Post-Quantum Cryptography,chatgpt,1,chatgpt,0
+https://bis.org/publ/bppdf/bispap158.pdf,"BIS Paper No 158, Quantum-readiness for the financial system: a roadmap",claude,1,claude,0
+https://blog.cloudflare.com/post-quantum-roadmap,"Cloudflare targets 2029 for full post-quantum security (""We now target 2029 to be fully post-quantum (PQ) secure""; ""over 65% of human traffic"") – superseded by Project Quantum Leap",claude,1,claude,0
+https://blog.cloudflare.com/post-quantum-warp,Securing today for the quantum future: WARP client now supports post-quantum cryptography,perplexity,1,perplexity,0
+https://blog.cloudflare.com/post-quantum-zero-trust,Conventional cryptography is under threat. Upgrade to post-quantum cryptography with Cloudflare Zero Trust,perplexity,1,perplexity,0
+https://blog.cloudflare.com/pq-2024,The state of the post-quantum Internet,perplexity,1,perplexity,0
+https://blog.cloudflare.com/pq-2025,State of the post-quantum Internet in 2025,perplexity,1,perplexity,0
+https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa,"Bringing more transparency to post-quantum usage, encrypted messaging, and routing security",perplexity,1,perplexity,0
+https://blog.github.com/changelog/2026-09-22-security-improvements-for-ssh,Security Improvements for SSH — GitHub adds mlkem768x25519-sha256,chatgpt,1,chatgpt,0
+https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement,"Google statement on the joint PQC statement (""we accelerated our timeline to 2029""; 2029 date first set 2026-03-25 by Adkins & Schmieg)",claude,1,claude,0
+https://boringssl.googlesource.com/boringssl/%2B/7fb4d3da5082225c7180267e9daad291887ce982,Implement X25519MLKEM768 for TLS,chatgpt,1,chatgpt,0
+https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr02102/tr02102_node.html,BSI TR-02102 official index and subsequent advisories on Classic McEliece and RFC 10024,perplexity,1,perplexity,0
+https://bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf?__blob=publicationFile&v=4,"Nationale Umsetzung der EU-Roadmap zur Umstellung auf Post-Quanten-Kryptografie (German national PQC roadmap: start by end-2026, high-risk by 2030, nearly all by 2035)",claude,1,claude,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement.pdf?__blob=publicationFile&v=5,"Securing Tomorrow, Today: Transitioning to Post-Quantum Cryptography (joint statement of 18 EU states; hybrid recommended; most sensitive use cases by end-2030)",claude,1,claude,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Brochure/quantum-safe-cryptography.pdf?__blob=publicationFile&v=4,Quantum-Safe Cryptography,chatgpt,1,chatgpt,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-2.pdf?__blob=publicationFile,"BSI TR-02102-2: Cryptographic Mechanisms: Recommendations and Key Lengths, Part 2 — Use of Transport Layer Security, version 2026-01",perplexity,1,perplexity,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-4.pdf?__blob=publicationFile,"BSI TR-02102-4: Cryptographic Mechanisms: Recommendations and Key Lengths, Part 4 — Use of Secure Shell, version 2026-01",perplexity,1,perplexity,0
+https://bundesbank.de/resource/blob/987844/ac8825b76cb1954af5576e8013e98988/472B63F073F071307366337C94F8C870/2026-01-13-g7-cyber-expert-group-data.pdf,G7 Cyber Expert Group Statement on Advancing a Coordinated Roadmap for the Transition to PQC in the Financial Sector,claude,1,claude,0
+https://cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0063&pageid=PUBVLNOTES02,"CERT-In Advisory CIAD-2026-0063, Advancing Cryptographic Security in the Era of Artificial Intelligence and Quantum Computing",chatgpt,1,chatgpt,0
+https://cgi.cse.unsw.edu.au/~aupqc/web.html,Australian Post-Quantum TLS Adoption Measurements,chatgpt,1,chatgpt,0
+https://cgi.cse.unsw.edu.au/~pqtls,Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment — research measurement portal and dataset visualisations,chatgpt,1,chatgpt,0
+https://chromium.googlesource.com/website/%2B/f5be540b8d572d3098d67de79fea678099956d35/site/Home/chromium-security/quarterly-updates/index.md,Chromium Security Quarterly Update — ML-KEM enabled by default in Chrome 131,chatgpt,1,chatgpt,0
+https://cirg.org/statements/1,Initial Assessment of Anthropic's Findings on Lattice Cryptography,claude,1,claude,0
+https://cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities,Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (CISA copy),claude,1,claude,0
+https://cisa.gov/quantum,CISA Post-Quantum Cryptography Initiative,claude,1,claude,0
+https://cisa.gov/resources-tools/resources/post-quantum-considerations-operational-technology,Post-Quantum Considerations for Operational Technology,perplexity,1,perplexity,0
+https://cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography,Quantum-Readiness: Migration to Post-Quantum Cryptography (joint factsheet),claude,1,claude,0
+https://cisa.gov/resources-tools/resources/strategy-migrating-automated-post-quantum-cryptography-discovery-and-inventory-tools,Strategy for Migrating to Automated Post-Quantum Cryptography Discovery and Inventory Tools,perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/announcing-quantum-safe-digital-signatures-in-cloud-kms,Announcing quantum-safe digital signatures in Cloud KMS (preview),perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/announcing-quantum-safe-key-encapsulation-mechanisms-in-cloud-kms,Announcing quantum-safe Key Encapsulation Mechanisms in Cloud KMS (preview),perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/announcing-quantum-safe-key-import-in-cloud-kms,Announcing quantum-safe key import in Cloud KMS,perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms,Future-proofing data integrity: Quantum-safe digital signatures in Cloud KMS (general availability),perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/how-were-helping-customers-prepare-for-a-quantum-safe-future,PQC in plaintext: How we’re helping customers prepare for a quantum-safe future (earlier roadmap),perplexity,1,perplexity,0
+https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now,Moving to post-quantum cryptography: How enterprises can prepare now,perplexity,1,perplexity,0
+https://cnss.gov/CNSS/issuances/Policies.cfm,"CNSSP 15, Use of Public Standards for Secure Information Sharing (CNSA 2.0 in new NSS acquisitions from 2027-01-01)",claude,1,claude,0
+https://congress.gov/117/plaws/publ260/PLAW-117publ260.htm,"Quantum Computing Cybersecurity Preparedness Act, Public Law 117-260 (enacted text)",perplexity,1,perplexity,0
+https://congress.gov/bill/117th-congress/house-bill/7535,"Quantum Computing Cybersecurity Preparedness Act, Public Law 117-260 (H.R. 7535; 6 U.S.C. 1526)",claude,1,claude,0
+https://congress.gov/bill/117th-congress/house-bill/7535/text,H.R. 7535: Quantum Computing Cybersecurity Preparedness Act (legislative history and text versions),perplexity,1,perplexity,0
+https://congress.gov/bill/117th-congress/senate-bill/4592/text/rs,S. 4592: Quantum Computing Cybersecurity Preparedness Act (reported Senate bill; historical proposal),perplexity,1,perplexity,0
+https://csa.gov.sg/news-events/press-releases/csa-releases-a-quantum-safe-handbook-and-quantum-readiness-index,CSA Releases a Quantum-Safe Handbook and Quantum Readiness Index (original consultation announcement),perplexity,1,perplexity,0
+https://csa.gov.sg/resources/publications/quantum-safe-handbook-and-quantum-readiness-index,Quantum-Safe Migration Handbook and Quantum Readiness Index (post-consultation versions),perplexity,1,perplexity,0
+https://csoonline.com/article/4122752/cisa-releases-technology-readiness-list-for-post-quantum-cryptography.html,CISA releases technology readiness list for post-quantum cryptography,claude,1,claude,0
+https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post_Quantum_Cryptography-Standardization,"Post-Quantum Cryptography Standardization — current status, including FN-DSA/FIPS 206 and HQC work in progress",chatgpt,1,chatgpt,0
+https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs,Post-Quantum Cryptography FAQ,chatgpt,1,chatgpt,0
+https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications,"Post-Quantum Cryptography: Publications (official index including IR 8545, IR 8413, IR 8240, IR 8105, and SP 800-133 Rev. 3 draft)",perplexity,1,perplexity,0
+https://csrc.nist.gov/Projects/migration-to-post-quantum-cryptography-nccoe,NCCoE Migration to Post-Quantum Cryptography project (SP 1800-38A/B/C),claude,1,claude,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/email-list,NIST PQC Forum (pqc-forum mailing list; venue for Kyber-512 and FIPS 207 seed-format debates),claude,1,claude,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/news,NIST PQC Project – News & Updates,claude,1,claude,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization/additional-digital-signature-schemes,NIST PQC Project – Additional Digital Signature Schemes (on-ramp),claude,1,claude,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/pqc-standards,NIST PQC Project – PQC Standards page,claude,1,claude,0
+https://csrc.nist.gov/Projects/post-quantum-cryptography/presentations,"FIPS 206: FN-DSA (Falcon) – status presentation, Sixth PQC Standardization Conference (draft ""basically written, awaiting approval""; no public draft listed as of Dec 2026)",claude,1,claude,0
+https://csrc.nist.gov/Projects/stateful-hash-based-signatures,NIST Hash-Based Signatures project page,claude,1,claude,0
+https://csrc.nist.gov/Pubs/sp/800/208/IPD,NIST SP 800-208: Recommendation for Stateful Hash-Based Signature Schemes (initial public draft; superseded),perplexity,1,perplexity,0
+https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf,Implementation Guidance for FIPS 140-3 — current PQC/KEM guidance,chatgpt,1,chatgpt,0
+https://csrc.nist.gov/files/pubs/ir/8547/ipd/docs/nist-ir-8547-ipd-comments-received.pdf,"Public Comments Received on NIST IR 8547 (Initial Public Draft), Transition to Post-Quantum Cryptography Standards",chatgpt,1,chatgpt,0
+https://csrc.nist.gov/files/pubs/sp/800/227/ipd/docs/sp800-227-ipd-public-comments-received.pdf,Public Comments Received on NIST SP 800-227 Initial Public Draft,chatgpt,1,chatgpt,0
+https://csrc.nist.gov/news/2025/hqc-announced-as-a-4th-round-selection,HQC Announced as a Fourth-Round Selection for Standardisation,chatgpt,1,chatgpt,0
+https://csrc.nist.gov/presentations/2025/fips-206-fn-dsa-falcon,"FIPS 206: FN-DSA (Falcon) — standard in development, Sixth PQC Standardization Conference presentation",chatgpt,1,chatgpt,0
+https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization,PQC Standardization Process (official status of FIPS 206/FN-DSA and HQC standardization in development),perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/cswp/39/considerations-for-achieving-cryptographic-agility/ipd,"CSWP 39, Considerations for Achieving Cryptographic Agility: Strategies and Practices — Initial Public Draft, superseded",chatgpt,1,chatgpt,0
+https://csrc.nist.gov/pubs/ir/8105/final,"NIST IR 8105, Report on Post-Quantum Cryptography",claude,1,claude,0
+https://csrc.nist.gov/pubs/ir/8240/final,"NIST IR 8240, Status Report on the First Round",claude,1,claude,0
+https://csrc.nist.gov/pubs/ir/8413/upd1/final,"NIST IR 8413 (upd1), Status Report on the Third Round of the NIST PQC Standardization Process",claude,1,claude,0
+https://csrc.nist.gov/pubs/pd/2021/06/04/migration-to-postquantum-cryptography/ipd,"Migration to Post-Quantum Cryptography — Draft Project Description, superseded",chatgpt,1,chatgpt,0
+https://csrc.nist.gov/pubs/pd/2021/08/04/migration-to-postquantum-cryptography/final,Migration to Post-Quantum Cryptography — NCCoE Project Description,chatgpt,1,chatgpt,0
+https://csrc.nist.gov/pubs/sp/1800/38/iprd-(1,NIST SP 1800-38: Migration to Post-Quantum Cryptography: Preparation for Considering the Implementation and Adoption of Quantum Safe Cryptography (preliminary draft; discovery and interoperability vol,perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd,"NIST SP 800-131A Rev. 3 (Initial Public Draft), Transitioning the Use of Cryptographic Algorithms and Key Lengths",claude,1,claude,0
+https://csrc.nist.gov/pubs/sp/800/133/r3/ipd,"NIST SP 800-133 Rev. 3 (Initial Public Draft), Recommendation for Cryptographic Key Generation",claude,1,claude,0
+https://csrc.nist.gov/pubs/sp/800/78/6/iwd,NIST SP 800-78-6: Cryptographic Algorithms and Key Sizes for Personal Identity Verification (initial working draft; proposed PQC updates),perplexity,1,perplexity,0
+https://cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats,Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats,perplexity,1,perplexity,0
+https://cyber.gc.ca/en/guidance/preparing-your-organization-quantum-threat-cryptography-itsap00017,"Preparing Your Organization for the Quantum Threat to Cryptography, ITSAP.00.017",chatgpt,1,chatgpt,0
+https://cyber.gc.ca/en/guidance/recommended-contract-clauses-cryptography-itsm00501,"Recommended Contract Clauses for Cryptography, ITSM.00.501",chatgpt,1,chatgpt,0
+https://cyber.gc.ca/en/news-events/g7-cybersecurity-working-group-statement-preparing-post-quantum-cryptography-migration,G7 Cybersecurity Working Group Statement on Preparing for a Post-Quantum Cryptography Migration,chatgpt,1,chatgpt,0
+https://cyber.gc.ca/sites/default/files/itsap.00.017-en.pdf,"Preparing your organization for the quantum threat to cryptography, ITSAP.00.017",perplexity,1,perplexity,0
+https://cyber.gc.ca/sites/default/files/itsm.40.001-migration-post-quantum-cryptography-government-canada-e.pdf,ITSM.40.001 PDF,claude,1,claude,0
+https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie,Avis de l’ANSSI sur les publications récentes concernant les avancées permises par l’IA et leur impact sur la cryptographie,chatgpt,1,chatgpt,0
+https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition,ANSSI views on the Post-Quantum Cryptography transition (2022 position paper; 2023 follow-up),claude,1,claude,0
+https://cyber.gouv.fr/en/publications/jointly-led-international-publications/g7-cybersecurity-working-group-statement-on-preparing-for-a-post-quantum-cryptography-migration,G7 Cybersecurity Working Group Statement on preparing for a post-quantum cryptography migration,perplexity,1,perplexity,0
+https://cyber.gouv.fr/en/publications/jointly-led-international-publications/preparing-for-the-post-quantum-era-a-call-to-action,Preparing for the Post-Quantum Era: A Call to Action,perplexity,1,perplexity,0
+https://cyber.gouv.fr/en/publications/jointly-led-international-publications/transitioning-to-post-quantum-cryptography,Transitioning to post-quantum cryptography (ANSSI page for the joint statement),claude,1,claude,0
+https://cyber.gouv.fr/en/technological-and-cybersecurity-challenges/post-quantum-cryptography,"Post-quantum cryptography (current position, technical guidance, and crypto-agility publications)",perplexity,1,perplexity,0
+https://cyber.gouv.fr/nous-connaitre/publications/etude-de-marche/etat-de-la-prise-en-compte-de-la-cryptographie-post-quantique,État de la prise en compte de la cryptographie post-quantique,chatgpt,1,chatgpt,0
+https://cyber.gov.au/blog/ai-and-the-future-of-cryptography,AI and the future of cryptography (blog responding to Anthropic lattice papers),claude,1,claude,0
+https://cyber.gov.au/business-government/secure-design/quantum/planning-for-post-quantum-cryptography,Planning for post-quantum cryptography (September 2025 edition; cease traditional asymmetric crypto by end-2030; hybrid not recommended but not prohibited),claude,1,claude,0
+https://cyber.gov.au/ism/latest/guidelines-for-cryptography,Information Security Manual: Guidelines for cryptography,perplexity,1,perplexity,0
+https://cyber.gov.au/sites/default/files/2025-03/Planning%20for%20post-quantum%20cryptography%20(August%202023,Planning for post-quantum cryptography (earlier edition; replaced),perplexity,1,perplexity,0
+https://cyber.gov.au/sites/default/files/2025-09/Planning%20for%20post-quantum%20cryptography%20(September%202025,Planning for post-quantum cryptography (PDF),claude,1,claude,0
+https://cyber.gov.au/sites/default/files/2026-10/Post-quantum%20questions%20to%20ask%20your%20vendors%20(July%202026,Post-quantum questions to ask your vendors: Evaluating third-party readiness for post-quantum cryptography,perplexity,1,perplexity,0
+https://cyber.gov.au/sites/default/files/2026-11/23.%20ISM%20-%20Guidelines%20for%20cryptography%20%28December%202026%29.pdf,"Information Security Manual — Guidelines for Cryptography, December 2026",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/draft-connolly-cfrg-xwing-kem,draft-connolly-cfrg-xwing-kem (X-Wing hybrid KEM),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-harrison-sshm-mlkem,"Module-Lattice Key Exchange in SSH, draft-harrison-sshm-mlkem-03 (pure-PQC Internet-Draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-hpke-pq,draft-ietf-hpke-pq (post-quantum HPKE),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-ipsecme-ikev2-mlkem,draft-ietf-ipsecme-ikev2-mlkem-09 (ML-KEM in IKEv2; RFC pending; NCSC to update IPsec guidance when final),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem,draft-ietf-lamps-pq-composite-kem (Composite ML-KEM),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs,"Merkle Tree Certificates, draft-ietf-plants-merkle-tree-certs-09 (Internet-Draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-pquip-hybrid-signature-spectrums,draft-ietf-pquip-hybrid-signature-spectrums,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-pquip-pqc-engineers,draft-ietf-pquip-pqc-engineers (Post-Quantum Cryptography for Engineers),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs,"Post-Quantum Composite Signatures in SSH, draft-ietf-sshm-composite-sigs-01 (Internet-Draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-sshm-mlkem-hybrid-kex/history,PQ/T Hybrid Key Exchange with ML-KEM in SSH: document history and shepherd record,perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem,draft-ietf-tls-ecdhe-mlkem-05 (final draft before RFC 10024),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/00,draft-ietf-tls-ecdhe-mlkem-00 (adopted from draft-kwiatkowski-tls-ecdhe-mlkem) – replaced,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/01,draft-ietf-tls-ecdhe-mlkem-01 (X25519MLKEM768 Recommended=N at that stage) – replaced,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/03,draft-ietf-tls-ecdhe-mlkem-03 (change log incl. draft-kwiatkowski history) – replaced,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-key-share-prediction,draft-ietf-tls-key-share-prediction,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa,draft-ietf-tls-mldsa (ML-DSA in TLS 1.3),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/history,"Use of ML-DSA in TLS 1.3: document history, reviews, and publication actions",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-irtf-cfrg-hybrid-kems,draft-irtf-cfrg-hybrid-kems (hybrid KEM combiners),claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-kampanakis-ml-kem-ikev2/02,draft-kampanakis-ml-kem-ikev2-02 – replaced by draft-ietf-ipsecme-ikev2-mlkem,claude,1,claude,0
+https://datatracker.ietf.org/doc/draft-miller-sshm-composite-sigs,"Post-Quantum Composite Signatures in SSH, draft-miller-sshm-composite-sigs-01 (replaced individual draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-miller-sshm-mldsa44-ed25519-composite-sigs,"ML-DSA 44/Ed255192 Composite Signatures in SSH, draft-miller-sshm-mldsa44-ed25519-composite-sigs-00 (replaced predecessor)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-miller-sshm-mldsa65-ed25519-composite-sigs/00,"ML-DSA 65/Ed255192 Composite Signatures in SSH, draft-miller-sshm-mldsa65-ed25519-composite-sigs-00 (replaced predecessor)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-sanketh-plants-mtc-architecture,"Merkle Tree Certificates Architecture, draft-sanketh-plants-mtc-architecture-00 (individual Internet-Draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/draft-tls-westerbaan-xyber768d00,"draft-tls-westerbaan-xyber768d00 (X25519Kyber768Draft00, codepoint 0x6399 – obsoleted by RFC 10024)",claude,1,claude,0
+https://datatracker.ietf.org/doc/html/draft-becker-cnsa2-ssh-profile,Commercial National Security Algorithm Suite 2.0 Profile for SSH (Internet-Draft),perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-harrison-mlkem-ssh-01,"Module-Lattice Key Exchange in SSH, draft-harrison-mlkem-ssh-01 (replaced predecessor)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-mlkem-00,draft-ietf-ipsecme-ikev2-mlkem-00 (hybrid-only scope; later broadened to standalone ML-KEM) – replaced,claude,1,claude,0
+https://datatracker.ietf.org/doc/html/draft-ietf-lamps-cms-composite-kem-04,"Composite ML-KEM for Use in CMS, draft-ietf-lamps-cms-composite-kem-04 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-ietf-lamps-pq-composite-kem,"Composite ML-KEM for Use in X.509 Public Key Infrastructure, draft-ietf-lamps-pq-composite-kem-24 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-ietf-lamps-pq-composite-sigs-19,draft-ietf-lamps-pq-composite-sigs-19 (pre-RFC version) – replaced,claude,1,claude,0
+https://datatracker.ietf.org/doc/html/draft-ietf-pquip-pqc-hsm-constrained,Adapting Constrained Devices for Post-Quantum Cryptography (Internet-Draft),perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-ietf-sshm-composite-sigs-01,"Post-Quantum Composite Signatures in SSH, draft-ietf-sshm-composite-sigs-01 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-ietf-sshm-ntruprime-ssh,"Secure Shell Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512, draft-ietf-sshm-ntruprime-ssh-06 (superseded)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-ietf-tls-composite-mldsa,"Use of Composite ML-DSA in TLS 1.3, draft-ietf-tls-composite-mldsa-00 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-ietf-tls-mldsa,"Use of ML-DSA in TLS 1.3, draft-ietf-tls-mldsa-06 (Internet-Draft; RFC Editor queue, stream hold)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-ietf-tls-mldsa-06,"Use of ML-DSA in TLS 1.3, draft-ietf-tls-mldsa-06 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-ietf-tls-mlkem,"ML-KEM Post-Quantum Key Agreement for TLS 1.3, draft-ietf-tls-mlkem-11 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-liu-sshm-kem-userauth-00,"KEM-based User Authentication for SSH, draft-liu-sshm-kem-userauth-00 (individual Internet-Draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-reddy-uta-pqc-app-04,"Post-Quantum Cryptography Recommendations for Applications, draft-reddy-uta-pqc-app-04 (earlier individual draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-sfluhrer-ssh-mldsa,"SSH Support of ML-DSA, draft-sfluhrer-ssh-mldsa-08 — active Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/draft-wussler-openpgp-pqc,"Post-Quantum Cryptography in OpenPGP, draft-wussler-openpgp-pqc (earlier individual draft)",perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/draft-yusef-tls-pqt-dual-certs,"Post-Quantum Traditional Hybrid Authentication with Dual Certificates in TLS 1.3, draft-yusef-tls-pqt-dual-certs-03 — individual Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc10024,"RFC 10024, Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc10042,RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH,perplexity,1,perplexity,0
+https://datatracker.ietf.org/doc/html/rfc10073,"RFC 10073, Composite Module-Lattice-Based Digital Signature Algorithm (ML-DSA) for Use in X.509 Public Key Infrastructure",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9629,"RFC 9629, Using Key Encapsulation Mechanism Algorithms in the Cryptographic Message Syntax",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9794,"RFC 9794, Terminology for Post-Quantum Traditional Hybrid Schemes",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9881,"RFC 9881, Internet X.509 Public Key Infrastructure — Algorithm Identifiers for the Module-Lattice-Based Digital Signature Algorithm (ML-DSA)",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9936,"RFC 9936, Use of ML-KEM in the Cryptographic Message Syntax",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9958,"RFC 9958, Post-Quantum Cryptography for Engineers",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/html/rfc9980.html,"RFC 9980, Post-Quantum Cryptography in OpenPGP",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/rfc10024,"RFC 10024, Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3 (X25519MLKEM768 0x11EC Recommended=Y; SecP256r1MLKEM768 0x11EB; SecP384r1MLKEM1024 0x11ED)",claude,1,claude,0
+https://datatracker.ietf.org/doc/rfc10042,"RFC 10042, Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/rfc10073,"RFC 10073, Composite ML-DSA for Use in X.509 PKI (Proposed Standard)",claude,1,claude,0
+https://datatracker.ietf.org/doc/rfc9847,"RFC 9847, IANA Registry Updates for TLS and DTLS (draft-ietf-tls-rfc8447bis)",claude,1,claude,0
+https://datatracker.ietf.org/doc/rfc9909,"RFC 9909, Internet X.509 Public Key Infrastructure — Algorithm Identifiers for SLH-DSA",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/doc/rfc9954,"RFC 9954, Hybrid key exchange in TLS 1.3 (published version of draft-ietf-tls-hybrid-design)",claude,1,claude,0
+https://datatracker.ietf.org/group/iesg/appeals/artifact/316,Complaint regarding IESG removing an appeal process (opposing procedural record concerning TLS ML-DSA),perplexity,1,perplexity,0
+https://datatracker.ietf.org/group/sshm/documents,"X.509v3 ML-DSA Certificates for the Secure Shell Protocol, draft-rpe-ssh-x509-mldsa-01 — Internet-Draft",chatgpt,1,chatgpt,0
+https://datatracker.ietf.org/group/tls/documents/csv,Use of Composite ML-DSA in TLS 1.3 (active Internet-Draft record),perplexity,1,perplexity,0
+https://developer.apple.com/videos/play/wwdc2025/314,"Get Ahead with Quantum-Secure Cryptography, WWDC25",chatgpt,1,chatgpt,0
+https://developers.cloudflare.com/changelog/product/ssl,SSL/TLS Changelog — Post-Quantum ML-DSA Certificates for Authenticated Origin Pulls and Custom Origin Trust Store,chatgpt,1,chatgpt,0
+https://developers.cloudflare.com/ssl/post-quantum-cryptography,Post-Quantum Cryptography,chatgpt,1,chatgpt,0
+https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin,Post-Quantum Between Cloudflare and Origin Servers,chatgpt,1,chatgpt,0
+https://digicert.com/blog/quantum-ready-fndsa-nears-draft-approval-from-nist,Quantum-Ready FN-DSA (FIPS 206) Nears Draft Approval from NIST,claude,1,claude,0
+https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act,"Proposal for a Regulation establishing a Quantum Act, COM(2026) 965, 2026/0365(COD) (PQC provisions Arts. 20–21, 24–26) – proposed, not in force",claude,1,claude,0
+https://digital-strategy.ec.europa.eu/en/news/survey-eu-roadmap-post-quantum-cryptography,Survey: EU Roadmap on Post-Quantum Cryptography (consultation record),perplexity,1,perplexity,0
+https://dl.acm.org/doi/10.1145/3777912.3839797,Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment (peer-reviewed ACM IMC paper),perplexity,1,perplexity,0
+https://dl.acm.org/doi/abs/10.1007/978-3-031-30589-4_16,A Direct Key Recovery Attack on SIDH (peer-reviewed proceedings version),perplexity,1,perplexity,0
+https://docs.cloud.google.com/docs/security/overview/whitepaper,Google Security Overview — ALTS hybrid post-quantum key exchange using ML-KEM,chatgpt,1,chatgpt,0
+https://docs.cloud.google.com/load-balancing/docs/release-notes,Cloud Load Balancing Release Notes — TLS Post-Quantum Key Exchange,chatgpt,1,chatgpt,0
+https://docs.openssl.org/3.5/man1/openssl-pkeyutl,"openssl-pkeyutl, OpenSSL 3.5 documentation (ML-DSA and SLH-DSA support)",perplexity,1,perplexity,0
+https://docs.openssl.org/3.5/man3/SSL_CONF_cmd,"SSL_CONF_cmd, OpenSSL 3.5 documentation (default hybrid key exchange and supported PQ groups)",perplexity,1,perplexity,0
+https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves,"SSL_CTX_set1_curves, OpenSSL 3.5 documentation (PQ groups, selection behavior, and downgrade considerations)",perplexity,1,perplexity,0
+https://doi.org/10.1145/3777912.3839797,Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment,chatgpt,1,chatgpt,0
+https://doi.org/10.5281/zenodo.15347487,Data for “How to factor 2048 bit RSA integers with a million noisy qubits”,perplexity,1,perplexity,0
+https://dst.gov.in/sites/default/files/Report_TaskForce_PQMigration_4Feb26%20(v1,"Report of the Task Force on Post-Quantum Migration (CII by 2029, enterprises by 2033)",claude,1,claude,0
+https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2567/IP_26_2567_EN.pdf,Quantum Act press release IP/26/2567,claude,1,claude,0
+https://elisity.com/blog/post-quantum-cryptography-executive-order-eo-14412,EO 14412: the post-quantum cryptography executive order,claude,1,claude,0
+https://encryptionconsulting.com/nist-ir-8547-final-pqc-transition,NIST IR 8547 Is Final: RSA and ECC Now Have an Expiry Date,claude,1,claude,0
+https://encryptionconsulting.com/post-quantum-compliance-for-federal-supply-chain,Post-Quantum Compliance for the Federal Supply Chain,claude,1,claude,0
+https://english.aivd.nl/site/binaries/site-content/collections/documents/2024/12/3/the-pqc-migration-handbook/The+PQC+Migration+Handbook+.pdf,"The PQC Migration Handbook, revised and extended second edition",perplexity,1,perplexity,0
+https://enisa.europa.eu/media/57522,"NIS2 amendment proposal (cybersecurity simplification package), COM(2026) 13 – would add Art. 7(2)(k) national PQC transition policies; proposed",claude,1,claude,0
+https://eprint.iacr.org/2022/1026,A polynomial time attack on instances of M-SIDH and FESTA / SIDH attack (Maino–Martindale),claude,1,claude,0
+https://eprint.iacr.org/2022/1038,Breaking SIDH in polynomial time,claude,1,claude,0
+https://eprint.iacr.org/2024/1049,KyberSlash: Exploiting secret-dependent division timings in Kyber implementations (TCHES 2025 paper and revision history),perplexity,1,perplexity,0
+https://eprint.iacr.org/2024/583,A Note on Quantum Algorithms for Lattice Problems (identifies an error in Chen’s claimed attack),perplexity,1,perplexity,0
+https://eprint.iacr.org/2025/078,Triple Ratchet: A Bandwidth Efficient Hybrid-Secure Signal Protocol,perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1232,A Heuristic Subexponential Attack on the McEliece Cryptosystem,perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1339,Key recovery for the McEliece cryptosystem using higher-order vanishing,perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1591,"Claimed quantum (Simon/dihedral-coset) attack on lattices – ePrint 2026/1591 (claim, Aug 2026)",claude,1,claude,0
+https://eprint.iacr.org/2026/1630,"Quasipolynomial Cryptanalysis of the McEliece Cryptosystem, or: PIR Meets McEliece",perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1693,Refutation of ePrint 2026/1591 – ePrint 2026/1693,claude,1,claude,0
+https://eprint.iacr.org/2026/1747,Extending Distinguishing to Key Recovery for Subfield Subcodes of GRS codes,perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1810,An Algebraic-Geometry Lower Bound against the ePrint:2026/1747 McEliece Key-Recovery Attack (opposing cryptanalytic assessment),perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/1984,Improving GIJS Key Recovery for Classic McEliece,perplexity,1,perplexity,0
+https://eprint.iacr.org/2026/430,An attack on the CFS scheme and on TII McEliece challenges,perplexity,1,perplexity,0
+https://etsi.org/deliver/etsi_tr/103600_103699/103619/01.01.01_60/tr_103619v010101p.pdf,ETSI TR 103 619 V1.1.1: CYBER; Migration strategies and recommendations to Quantum Safe schemes,perplexity,1,perplexity,0
+https://etsi.org/deliver/etsi_tr/103900_103999/103949/01.01.01_60/tr_103949v010101p.pdf,ETSI TR 103 949 V1.1.1: Quantum-Safe Cryptography Migration; ITS and C-ITS migration study,perplexity,1,perplexity,0
+https://etsi.org/deliver/etsi_tr/103900_103999/10397101/02.01.01_60/tr_10397101v020101p.pdf,"ETSI TR 103 971-1 V2.1.1: Intelligent Transport Systems; Security; Feature specific Threat, Vulnerability and Risk Analysis; Part 1: Infield Test mode, Quantum safety",perplexity,1,perplexity,0
+https://eur-lex.europa.eu/eli/reco/2024/1101/oj,Commission Recommendation (EU) 2024/1101 on a Coordinated Implementation Roadmap for the transition to Post-Quantum Cryptography [C(2024) 2393],claude,1,claude,0
+https://eur-lex.europa.eu/legal-content/EN/ALL?uri=CELEX%3A52026PC0013,"COM(2026) 13 final, proposed directive, procedure 2026/0012(COD), including national PQC migration-policy requirements (proposal)",perplexity,1,perplexity,0
+https://eur-lex.europa.eu/legal-content/EN/TXT?uri=OJ%3AL_202401101,Commission Recommendation (EU) 2024/1101 — Official Journal version,chatgpt,1,chatgpt,0
+https://eur-lex.europa.eu/legal-content/FI/ALL?uri=CELEX%3A52026PC0965,"COM(2026) 965 final, Quantum Act proposal, including coordinated PQC preparedness provisions (proposal)",perplexity,1,perplexity,0
+https://europol.europa.eu/media-press/newsroom/news/call-for-action-urgent-plan-needed-to-transition-to-post-quantum-cryptography-together,Call for action: urgent plan needed to transition to post-quantum cryptography together,claude,1,claude,0
+https://executivegov.com/articles/nsa-post-quantum-cryptography-adoption-national-security-systems,NSA Urges Immediate Post-Quantum Cryptography Adoption for National Security Systems,claude,1,claude,0
+https://f5.com/labs/articles/2026-state-of-pqc-on-the-web,2026 State of PQC on the Web (original active-scan study and methodology),perplexity,1,perplexity,0
+https://federalregister.gov/,FAR proposed rule requiring covered contractors to comply with NIST PQC FIPS by 2030-12-31 (EO 14412 §6(c)) – proposed rule due ~2026-12-19; not published in the Federal Register as of early December ,claude,1,claude,0
+https://federalregister.gov/documents/2025/06/11/2025-10804/sustaining-select-efforts-to-strengthen-the-nations-cybersecurity-and-amending-executive-order-13694,Executive Order 14306: Sustaining Select Efforts To Strengthen the Nation’s Cybersecurity and Amending Executive Order 13694 and Executive Order 14144,perplexity,1,perplexity,0
+https://forescout.com/blog/pqc-adoption-gaps-90-percent-of-systems-are-still-not-quantum-safe,PQC Adoption Gaps: 90% of Systems Are Still Not Quantum-Safe (original SSH/TLS and enterprise-telemetry study),perplexity,1,perplexity,0
+https://forescout.com/press-releases/post-quantum-cryptography-in-healthcare,Post-Quantum Cryptography in Healthcare: Forescout Research Reveals Critical Readiness Gaps Putting Patient Data at Risk,perplexity,1,perplexity,0
+https://freenode.net/article/nist-leans-toward-seed-only-keys-for-hqc-in-draft-fips-207,NIST leans toward seed-only keys for HQC in draft FIPS 207,claude,1,claude,0
+https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf,Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices,chatgpt,1,chatgpt,0
+https://github.com/anthropics/formal-math/tree/main/lattices,Formal Lean 4 Verification Artefacts for Anthropic’s November 2026 Lattice Results,chatgpt,1,chatgpt,0
+https://github.com/gnutls/gnutls/blob/master/NEWS,"GnuTLS NEWS — PQC release history including X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024 and ML-DSA",chatgpt,1,chatgpt,0
+https://github.com/rustls/rustls-ffi/releases,Rustls-ffi release notes (PQ defaults and subsequent key-exchange downgrade security fix),perplexity,1,perplexity,0
+https://github.com/rustls/rustls/releases/tag/v%2F0.23.44,Rustls 0.23.44 release notes (ML-DSA certificates enabled by default in aws-lc-rs provider),perplexity,1,perplexity,0
+https://github.com/rustls/rustls/releases/tag/v/0.23.48,Rustls 0.23.48 release notes (unconditional PQ preference in aws-lc-rs and classical-group reprioritization),perplexity,1,perplexity,0
+https://github.com/rustls/rustls/tree/main/rustls-post-quantum,Rustls post-quantum provider documentation (earlier opt-in and feature-flag behavior),perplexity,1,perplexity,0
+https://gnutls.org/news.html,GnuTLS release history (including 3.8.9 and later releases),perplexity,1,perplexity,0
+https://govinfo.gov/app/details/PLAW-117publ260,"Quantum Computing Cybersecurity Preparedness Act, Public Law 117-260",chatgpt,1,chatgpt,0
+https://govinfo.gov/content/pkg/DCPD-202200355/html/DCPD-202200355.htm,National Security Memorandum 10: Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems,perplexity,1,perplexity,0
+https://govinfo.gov/content/pkg/FR-2026-06-25/pdf/2026-12909.pdf,"Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks (91 FR 38483, FR Doc. 2026-12909)",claude,1,claude,0
+https://govinfo.gov/content/pkg/PLAW-117publ260/html/PLAW-117publ260.htm,Quantum Computing Cybersecurity Preparedness Act — statutory text,chatgpt,1,chatgpt,0
+https://home.treasury.gov/news/press-releases/sb0615,Treasury Announces the Quantum-Readiness Task Force,perplexity,1,perplexity,0
+https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf,G7 Cyber Expert Group Statement on Advancing a Coordinated Roadmap for the Transition to Post-Quantum Cryptography in the Financial Sector,perplexity,1,perplexity,0
+https://iana.org/assignments/tls-parameters/tls-parameters.xhtml,IANA TLS Supported Groups registry,claude,1,claude,0
+https://industrialcyber.co/cisa/cisa-publishes-initial-list-of-hardware-and-software-categories-supporting-post-quantum-cryptography-to-guide-adoption,CISA publishes initial list of hardware and software categories supporting PQC,claude,1,claude,0
+https://ionq.com/blog/the-post-quantum-deadline-for-federal-contractors-is-closer-than-it-looks,The Post-Quantum Deadline for Federal Contractors Is Closer Than It Looks,claude,1,claude,0
+https://kpmg.com/us/en/articles/2026/nsa-advisory-transition-to-post-quantum-cryptography-reg-alert.html,NSA Advisory: Transition to Post-Quantum Cryptography (Regulatory Alert),claude,1,claude,0
+https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ir8547-pqc-transition-20261030-csa-st,CSA Research Note: NIST IR 8547 Final – Post-Quantum Deadlines Become Vendor Requirements,claude,1,claude,0
+https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/cryptography-certificate-mgmt,Cryptography and certificate management (Windows PQC and composite-algorithm support),perplexity,1,perplexity,0
+https://link.springer.com/chapter/10.1007/978-3-031-30589-4_15,An Efficient Key Recovery Attack on SIDH (peer-reviewed proceedings version),perplexity,1,perplexity,0
+https://lists.gnutls.org/pipermail/gnutls-help/2025-February/004875.html,"GnuTLS 3.8.9 Release Notes — experimental ML-DSA, ML-KEM-1024 and PQC backends",chatgpt,1,chatgpt,0
+https://mas.gov.sg/-/media/mas-media-library/news/media-releases/2024/bdf-and-mas-pqc-report.pdf,Quantum-Safe Experiment Report 2024,chatgpt,1,chatgpt,0
+https://mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/p019-2026-november-2026-consultation-paper-on-quantumsafe-migration-guidance-and-timelines-for-the-f.pdf,Consultation Paper on Proposed Circular on Financial Sector Quantum-Safe Migration Guidance and Timelines — proposed/not yet in force,chatgpt,1,chatgpt,0
+https://mas.gov.sg/-/media/mas-media-library/regulation/circulars/trpd/mas-quantum-advisory/mas-quantum-advisory.pdf,Advisory on Addressing the Cybersecurity Risks Associated with Quantum,chatgpt,1,chatgpt,0
+https://mas.gov.sg/news/media-releases/2024/mas-collaborates-with-banks-and-technology-partners-on-quantum-security,Advisory on Addressing the Cybersecurity Risks Associated with Quantum (MAS/TCRS/2024/01),claude,1,claude,0
+https://master-dst.digifootprint.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf,Quantum-Safe Ecosystem in India — Roadmap to Quantum Resiliency,chatgpt,1,chatgpt,0
+https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF,"Announcing the Commercial National Security Algorithm Suite 2.0 (Cybersecurity Advisory, original)",claude,1,claude,0
+https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF,"Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ (October 2026 edition, version 2.2)",perplexity,1,perplexity,0
+https://meritalk.com/articles/cisa-releases-list-of-post-quantum-cryptography-tech-product-categories,CISA Releases List of Post-Quantum Cryptography Tech Product Categories,claude,1,claude,0
+https://messervices.cyber.gouv.fr/documents-guides/Avis%20de%20l%27ANSSI%20sur%20la%20migration%20vers%20la%20cryptographie.pdf,Avis de l’ANSSI sur la migration vers la cryptographie post-quantique — updated position,chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-mecanismes-crypto-3.00.pdf,"ANSSI-PG-083, Règles et recommandations concernant le choix et le dimensionnement des mécanismes cryptographiques",chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/documents-guides/transition_post_quantique_ipsec.pdf,Transition Post-Quantique d’IPsec,chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/documents-guides/transition_post_quantique_ssh_v2.pdf,Transition Post-Quantique de SSHv2,chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/documents-guides/transition_post_quantique_tls_1_3.pdf,Transition Post-Quantique de TLS 1.3,chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/guides/ANSSI-views-on-crypto-agility,ANSSI Views on Crypto Agility,chatgpt,1,chatgpt,0
+https://messervices.cyber.gouv.fr/guides/avis-de-lanssi-sur-la-migration-vers-la-cryptographie-post-quantique,Avis de l’ANSSI sur la migration vers la cryptographie post-quantique,chatgpt,1,chatgpt,0
+https://microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now,Post-quantum authentication: Why organizations should start testing certificate ecosystems now,perplexity,1,perplexity,0
+https://natlawreview.com/article/what-new-federal-joint-statement-ai-driven-cryptographic-advances-means-your,What the New Federal Joint Statement on AI-Driven Cryptographic Advances Means for Your Business,claude,1,claude,0
+https://nccoe.nist.gov/applied-cryptography/migration-to-pqc,"Migration to Post-Quantum Cryptography (project, implementation demonstrations, and evolving guidance)",perplexity,1,perplexity,0
+https://nccoe.nist.gov/sites/default/files/2023-08/quantum-readiness-fact-sheet.pdf,Quantum-Readiness: Migration to Post-Quantum Cryptography,perplexity,1,perplexity,0
+https://ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration,Cryptographic agility: part of your PQC migration (blog),claude,1,claude,0
+https://ncsc.gov.uk/news/pqc-migration-roadmap-unveiled,PQC Migration Roadmap Unveiled,chatgpt,1,chatgpt,0
+https://ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography,Next steps in preparing for post-quantum cryptography,perplexity,1,perplexity,0
+https://ncsc.gov.uk/sites/default/files/2026-07/Post-quantum-cryptography-PQC-migration-workshop-report.pdf,Post-quantum cryptography migration workshop report,perplexity,1,perplexity,0
+https://ncsc.gov.uk/sites/default/files/2026-08/Timelines-for-migration-to-post-quantum-cryptography.pdf,Timelines for migration to post-quantum cryptography (2028 / 2031 / 2035 milestones),claude,1,claude,0
+https://ncsc.gov.uk/sites/default/files/2026-10/Post-quantum-updates-to-our-TLS-guidance.pdf,Post-quantum updates to our TLS guidance (recommends hybrid and pure ML-KEM; follows RFC 10024),claude,1,claude,0
+https://ncsc.gov.uk/sites/default/files/2026-12/Cryptographic-agility-part-of-your-PQC-migration.pdf,Cryptographic agility: part of your PQC migration,perplexity,1,perplexity,0
+https://ncsc.gov.uk/sites/default/files/pdfs/news/pqc-migration-roadmap-unveiled.pdf,PQC migration roadmap unveiled (press release PDF),claude,1,claude,0
+https://ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography,Next steps in preparing for post-quantum cryptography (white paper),claude,1,claude,0
+https://ncsc.nl/api/media/sites/default/files/Make_your_organization_quantum_secure.pdf,Kicking off your quantum migration program: Guide for conducting a risk analysis and migration planning,perplexity,1,perplexity,0
+https://ncsc.nl/api/media/sites/default/files/TLS-Security%20guidelines-2025-05.pdf,"Transport Layer Security: Security guidelines, version 2025-05",perplexity,1,perplexity,0
+https://ncsc.nl/binaries/ncsc/documenten/publicaties/2022/juli/guidelines-for-quantum-safe-transport-layer-encryption/guidelines-for-quantum-safe-transport-layer-encryption/Guidelines_for_PQC_-_Kyber_archief.pdf,"Guidelines for quantum-safe transport-layer encryption, version 1.0 (archived Kyber-era guidance)",perplexity,1,perplexity,0
+https://ncsc.nl/en/quantum-safe-cryptography/make-your-organization-quantum-secure,Make Your Organisation Quantum Secure,chatgpt,1,chatgpt,0
+https://nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub,Post-Quantum Cryptography Resource Hub,perplexity,1,perplexity,0
+https://nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/utm,Post-Quantum Cybersecurity Resources,chatgpt,1,chatgpt,0
+https://nsa.gov/Portals/75/(U,"CSfC Mobile Access Capability Package, version 2.8.0",perplexity,1,perplexity,0
+https://nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf,"Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ, Version 2.1",chatgpt,1,chatgpt,0
+https://nsa.gov/Portals/75/documents/CSfC%20CP%20Updates%202026/(U,"CSfC Multi-Site Connectivity Capability Package, version 1.3.0",perplexity,1,perplexity,0
+https://nsa.gov/Portals/75/documents/resources/everyone/csfc/capability-packages/CSfC%20Key%20Management%20Requirements%20Annex%203_0_0_DRAFT_1.pdf,"CSfC Key Management Requirements Annex 3.0.0, draft 1",perplexity,1,perplexity,0
+https://nsa.gov/Press-Room/Digital-Media-Center/Document-Gallery/igphoto/2003071836,CSI: CNSA 2.0 and Quantum Computing FAQ (October 2026 Update) – NSA document gallery entry,claude,1,claude,0
+https://nsa.gov/Press-Room/News-Highlights/Article/Article/3148990/nsa-releases-future-quantum-resistant-qr-algorithm-requirements-for-national-se,NSA Releases Future Quantum-Resistant Algorithm Requirements for National Security Systems,chatgpt,1,chatgpt,0
+https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation,NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,chatgpt,1,chatgpt,0
+https://nsa.gov/Resources/Commercial-Solutions-for-Classified-Program/Announcements,CSfC announcement of Post Quantum Cryptography Guidance Addendum 1.0 Draft .5 and related draft annexes,chatgpt,1,chatgpt,0
+https://nsa.gov/Resources/Commercial-Solutions-for-Classified-Program/Capability-Packages,Commercial Solutions for Classified Capability Packages,chatgpt,1,chatgpt,0
+https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf,"NIST IR 8547 (Final) PDF, DOI 10.6028/NIST.IR.8547",claude,1,claude,0
+https://openai.com/index/joint-statement-post-quantum-cryptography,"Joint statement on transition to post-quantum cryptography (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle)",claude,1,claude,0
+https://openjdk.org/jeps/496,JEP 496: Quantum-Resistant Module-Lattice-Based Key Encapsulation Mechanism (JDK 24),claude,1,claude,0
+https://openjdk.org/jeps/497,JEP 497: Quantum-Resistant Module-Lattice-Based Digital Signature Algorithm (JDK 24),claude,1,claude,0
+https://openjdk.org/jeps/527,JEP 527: Post-Quantum Hybrid Key Exchange for TLS 1.3,claude,1,claude,0
+https://openssh.org/txt/release-10.0,OpenSSH 10.0 Release Notes — makes mlkem768x25519-sha256 the default key agreement,chatgpt,1,chatgpt,0
+https://openssh.org/txt/release-10.1,OpenSSH 10.1 Release Notes — warns when a connection negotiates non-post-quantum key agreement,chatgpt,1,chatgpt,0
+https://openssh.org/txt/release-9.9,OpenSSH 9.9 Release Notes — adds mlkem768x25519-sha256,chatgpt,1,chatgpt,0
+https://openssl-library.org/news/openssl-3.5-notes,OpenSSL 3.5 Release Notes,chatgpt,1,chatgpt,0
+https://openssl-library.org/post/2025-04-08-openssl-35-final-release,OpenSSL 3.5 Final Release,chatgpt,1,chatgpt,0
+https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/FAQ/index.html,Frequently Asked Questions about Post-Quantum Cryptography,perplexity,1,perplexity,0
+https://pasqualepillitteri.it/en/news/38758/eight-big-tech-post-quantum-statement-no-deadline,Eight big tech firms sign a post-quantum cryptography statement with no deadline,claude,1,claude,0
+https://postquantum.com/post-quantum/anthropic-lattice-attack-ml-kem,"Anthropic's Lattice Attack Is Real, Galactic and Not the Rumored RSA Break",claude,1,claude,0
+https://postquantum.com/security-pqc/nist-ir-8547-ipd,"NIST IR 8547: A Roadmap for Transitioning to PQC (draft analysis, updated Nov 2026)",claude,1,claude,0
+https://pqshield.com/cisa-helps-identify-product-categories-ready-for-transition-to-pqc,CISA helps identify product categories ready for transition to PQC,claude,1,claude,0
+https://public-inspection.federalregister.gov/2026-12909.pdf,Executive Order 14412 – public inspection copy,claude,1,claude,0
+https://publications.europa.eu/resource/cellar/a4c2f277-e8b5-11f1-b745-01aa75ed71a1.0001.02/DOC_1,Quantum Act proposal – legal text,claude,1,claude,0
+https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices,Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices,claude,1,claude,0
+https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate,NSA Advises Immediate Acceleration of PQC Transition Ahead of 2027 CNSA 2.0 Procurement Mandate,claude,1,claude,0
+https://radar.cloudflare.com/adoption-and-usage,"Cloudflare Radar – Adoption & Usage: post-quantum encryption share (Oct 2026: 71.22% of human HTTPS requests, 59.55% of all; 18.32% of origins)",claude,1,claude,0
+https://radar.cloudflare.com/explorer,Cloudflare Radar Data Explorer (dataset exploration and downloadable/API-accessible results),perplexity,1,perplexity,0
+https://rfc-editor.org/info/rfc10042,"RFC 10042, PQ/T Hybrid Key Exchange with ML-KEM for Use in SSH (mlkem768x25519-sha256, mlkem768nistp256-sha256, mlkem1024nistp384-sha384)",claude,1,claude,0
+https://rfc-editor.org/info/rfc10073,RFC 10073: Composite Module-Lattice-Based Digital Signature Algorithm for use in X.509 Public Key Infrastructure,perplexity,1,perplexity,0
+https://rfc-editor.org/info/rfc9370,"RFC 9370, Multiple Key Exchanges in IKEv2",claude,1,claude,0
+https://rfc-editor.org/info/rfc9629,"RFC 9629, Using Key Encapsulation Mechanism (KEM) Algorithms in CMS",claude,1,claude,0
+https://rfc-editor.org/info/rfc9708,"RFC 9708, Use of the HSS/LMS Hash-Based Signature Algorithm in CMS",claude,1,claude,0
+https://rfc-editor.org/info/rfc9794,"RFC 9794, Terminology for Post-Quantum Traditional Hybrid Schemes",claude,1,claude,0
+https://rfc-editor.org/info/rfc9802,"RFC 9802, Use of the HSS and XMSS Hash-Based Signature Algorithms in X.509 PKI",claude,1,claude,0
+https://rfc-editor.org/info/rfc9941,"RFC 9941, SSH Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 (sntrup761x25519-sha512)",claude,1,claude,0
+https://rfc-editor.org/info/rfc9954,"RFC 9954, Hybrid Key Exchange in TLS 1.3",chatgpt,1,chatgpt,0
+https://rfc-editor.org/info/rfc9980,"RFC 9980, Post-Quantum Cryptography in OpenPGP (ML-KEM+ECDH, ML-DSA+EdDSA composites; standalone SLH-DSA)",claude,1,claude,0
+https://rfc-editor.org/rfc/rfc10024.html,RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9794.html,RFC 9794: Terminology for Post-Quantum Traditional Hybrid Schemes,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9882.pdf,RFC 9882: Use of the ML-DSA Signature Algorithm in the Cryptographic Message Syntax,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9935.html,RFC 9935: Internet X.509 Public Key Infrastructure — Algorithm Identifiers for the Module-Lattice-Based Key-Encapsulation Mechanism,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9941.html,RFC 9941: Secure Shell Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9958.html,RFC 9958: Post-Quantum Cryptography for Engineers,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc9980.html,RFC 9980: Post-Quantum Cryptography in OpenPGP,perplexity,1,perplexity,0
+https://security.apple.com/assets/files/A_Formal_Analysis_of_the_iMessage_PQ3_Messaging_Protocol_Basin_et_al.pdf,A Formal Analysis of the iMessage PQ3 Messaging Protocol (technical report),perplexity,1,perplexity,0
+https://security.apple.com/assets/files/Security_analysis_of_the_iMessage_PQ3_protocol_Stebila.pdf,Security analysis of the iMessage PQ3 protocol,perplexity,1,perplexity,0
+https://security.apple.com/blog/formal-verification-corecrypto,A blueprint for formal verification of Apple corecrypto,perplexity,1,perplexity,0
+https://security.googleblog.com/2024/08/post-quantum-cryptography-standards.html,Post-Quantum Cryptography: Standards and Progress,perplexity,1,perplexity,0
+https://securityweek.com/nist-announces-hqc-as-fifth-standardized-post-quantum-algorithm,NIST Announces HQC as Fifth Standardized Post Quantum Algorithm,claude,1,claude,0
+https://signal.org/docs/specifications/mlkembraid,The ML-KEM Braid Protocol,perplexity,1,perplexity,0
+https://signal.org/docs/specifications/mlkembraid/mlkembraid.pdf,"The ML-KEM Braid Protocol, Revision 1",chatgpt,1,chatgpt,0
+https://silentpush.com/blog/post-quantum-cryptography-migration-defenders,"Post-quantum cryptography migration for defenders (Cloudflare 73% vs 18.3% origins; 0 PQ certificates in 32,011-domain study)",claude,1,claude,0
+https://sitg-consulting.com/post/nist-ir-8547-what-changed-draft-to-final,NIST IR 8547: What Changed Between the Draft and the Final Report,claude,1,claude,0
+https://suped.com/blog/ncsc-updates-tls-guidance-for-mail-servers-and-quantum-threats,NCSC updates TLS guidance for mail servers and quantum threats,claude,1,claude,0
+https://support.signal.org/hc/en-us/articles/8997185514138-Re-connect-your-primary-device-to-continue-using-Signal-Desktop,Re-connect your primary device to continue using Signal Desktop (PQXDH minimum-support enforcement),perplexity,1,perplexity,0
+https://syncplify.com/blog/post-quantum-sftp-harvest-now-decrypt-later,Post-Quantum Encryption for SFTP (RFC 10042 context),claude,1,claude,0
+https://tec.gov.in/pdf/TR/Final%20technical%20report%20on%20migration%20to%20PQC%2028-03-25.pdf,Technical Report: Migration to Post Quantum Cryptography (TEC 910018:2025),claude,1,claude,0
+https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsofts-quantum-resistant-cryptography-is-here/4238780,Microsoft’s quantum-resistant cryptography is here,perplexity,1,perplexity,0
+https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-windows-features-to-secure-today%E2%80%99s-data-in-a-post-quantum-world/4523370,New Windows Features to Secure Today’s Data in a Post-Quantum World,perplexity,1,perplexity,0
+https://techcommunity.microsoft.com/blog/microsoft-security-blog/post-quantum-cryptography-apis-now-generally-available-on-microsoft-platforms/4469093,Post-Quantum Cryptography APIs Now Generally Available on Microsoft Platforms,perplexity,1,perplexity,0
+https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389,"Windows, TLS 1.3 and Post Quantum Crypto FAQ",perplexity,1,perplexity,0
+https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration,NSA Urges National Security Systems to Accelerate PQC Migration,claude,1,claude,0
+https://whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities,Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities,perplexity,1,perplexity,0
+https://whitehouse.gov/presidential-actions/2025/06/sustaining-select-efforts-to-strengthen-the-nations-cybersecurity-and-amending-executive-order-13694-and-executive-order-14144,"Executive Order 14306, Sustaining Select Efforts to Strengthen the Nation’s Cybersecurity and Amending Executive Order 13694 and Executive Order 14144",chatgpt,1,chatgpt,0
+https://whitehouse.gov/wp-content/uploads/2024/07/REF_PQC-Report_FINAL_Send.pdf,Report on Post-Quantum Cryptography (required by PL 117-260),claude,1,claude,0
+https://whitehouse.gov/wp-content/uploads/2025/06/eo-14306.pdf,Executive Order 14306 — Federal Register text,chatgpt,1,chatgpt,0
+https://whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf,Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities,claude,1,claude,0
+https://zscaler.com/blogs/product-insights/accelerating-post-quantum-readiness-timelines-new-executive-order-securing,Accelerating Post-Quantum Readiness Timelines: A New Executive Order,claude,1,claude,0

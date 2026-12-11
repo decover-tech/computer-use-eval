@@ -1,0 +1,1430 @@
+{
+ "topic": "open-source-relicensing",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I lead platform engineering at a 400-person software company that sells a hosted analytics product to business customers. Our board's open-source policy lets us run or ship third-party server software only under a licence approved by the Open Source Initiative, or under a paid commercial licence from the vendor; managed cloud services are exempt whatever software they run. We self-host, unmodified, the Apache-licensed OSS build of Elasticsearch 7.10.2, Redis 7.2.4 and a MongoDB Community Server 3.4 release from 2017, and our engineers use Terraform 1.5.7 only to manage our own infrastructure; we offer nothing Terraform-based to customers. On AWS, our product's cache runs on ElastiCache for Redis OSS 5.0.6 clusters bought as reserved nodes. Our Irish subsidiary, whose Azure tenant has used Azure Cache for Redis since 2023, runs one Enterprise-tier cache and several Premium-tier caches in the Azure public cloud and wants to add more Premium caches during 2027.\n\nAs of 8 December 2026, which of these products can we keep or upgrade within our policy, what can we switch to, and what must we do about our cloud caches? Cover:\n(A) for Redis, Elasticsearch, MongoDB and Terraform: the licence or licences that new releases are offered under today and since when, whether our policy lets us upgrade to them, and whether the version we run now stays under the licence we took it under;\n(B) for each of the four, which alternatives our policy allows without buying a commercial licence: their licence, who governs them, and whether they can replace what we run without migration work;\n(C) what is happening to our ElastiCache clusters and to our Azure caches, with dates, what each provider offers us to move to and on what terms, whether the Irish subsidiary can still add Premium caches, and whether AWS would run our current Elasticsearch version as a managed service and how we could upgrade from it there;\n(D) what published research has measured about whether contributors moved to community-governed alternatives after these licence changes, and how often projects relicense or otherwise cut back their open-source offering, depending on who controls them.\n\nFinish with a table of exactly four rows, one each for Redis, Elasticsearch, MongoDB and Terraform, giving the licence options for new releases, whether our policy allows upgrading, and our policy-compliant options; then list every dated deadline for our cloud caches in date order; and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A473",
+    "statement": "Redis Open Source versions starting with Redis 8 are available under RSALv2, SSPLv1, or AGPLv3.",
+    "quote": "A user may select one of the following three license options to use Redis Open Source (starting with Redis 8) and subsequent versions",
+    "source": "https://redis.com/legal/licenses",
+    "read_url": "https://redis.com/legal/licenses",
+    "source_title": "Licenses | Redis",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A059",
+    "statement": "Redis returned to AGPLv3 with Redis 8 on 1 May 2025.",
+    "quote": "reversion to AGPLv3 with Redis 8 on 1 May 2025 [Redis, 2025].",
+    "source": "https://arxiv.org/html/2606.24896v1",
+    "read_url": "https://arxiv.org/html/2606.24896v1",
+    "source_title": "Why Memory Components Fail: Eight Years of License and Sustainability Events in Open-Source Data Infrastructure",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A480",
+    "statement": "Redis Community Edition versions 7.4.x to 7.8.x remain subject to the dual RSALv2/SSPLv1 license.",
+    "quote": "Redis Community Edition 7.4.x to 7.8.x remain subject to the dual RSALv2/SSPLv1 license.",
+    "source": "https://redis.com/legal/licenses",
+    "read_url": "https://redis.com/legal/licenses",
+    "source_title": "Licenses | Redis",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A479",
+    "statement": "Redis Open Source versions 7.2.x and earlier remain subject to the BSD3 license.",
+    "quote": "Redis 7.2.x of Redis Open Source and earlier versions remain subject to the BSD3 license.",
+    "source": "https://redis.com/legal/licenses",
+    "read_url": "https://redis.com/legal/licenses",
+    "source_title": "Licenses | Redis",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A033",
+    "statement": "Neither RSALv2 nor SSPL is an OSI-approved license.",
+    "quote": "To be clear, neither RSALv2 nor SSPL is an OSI-approved license, and each has its restrictions.",
+    "source": "https://redis.io/blog/rsalv2-sspl-announcement",
+    "read_url": "https://redis.io/blog/rsalv2-sspl-announcement",
+    "source_title": "Redis Stack and Our Redis Modules Are Now Standardized Under a Dual License: RSALv2 and SSPL",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A478",
+    "statement": "AGPLv3 is an OSI-approved open source license.",
+    "quote": "AGPLv3 is an OSI-approved open source license.",
+    "source": "https://redis.com/legal/licenses",
+    "read_url": "https://redis.com/legal/licenses",
+    "source_title": "Licenses | Redis",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A143",
+    "statement": "Elastic moved its Apache 2.0-licensed source code in Elasticsearch and Kibana to dual licensing under Elastic License v2 and the Server Side Public License.",
+    "quote": "Moved our Apache 2.0-licensed source code in Elasticsearch and Kibana to be dual licensed under the Elastic License v2 and the Server Side Public License",
+    "source": "https://ir.elastic.co/News--Events/news/news-details/2021/Elastic-N-V--Reports-Strong-Third-Quarter-Fiscal-2021bFinancial-Results/default.aspx",
+    "read_url": "https://ir.elastic.co/News--Events/news/news-details/2021/Elastic-N-V--Reports-Strong-Third-Quarter-Fiscal-2021bFinancial-Results/default.aspx",
+    "source_title": "Elastic N.V. Reports Strong Third Quarter Fiscal 2021 Financial Results",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A141",
+    "statement": "Elastic added the AGPLv3 open-source license on August 29, 2024, in addition to the non-open-source licenses it adopted in 2021.",
+    "quote": "In the case of Elastic, they’ve recently backtracked on their decision and have added an open source license (AGPLv3) on August 29, 2024 in addition to the non-open source licenses that they moved to in 2021 [11].",
+    "source": "https://arxiv.org/pdf/2411.04739",
+    "read_url": "https://arxiv.org/pdf/2411.04739",
+    "source_title": "THE NEW DYNAMICS OF OPEN SOURCE: RELICENSING, FORKS, AND COMMUNITY IMPACT",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A262",
+    "statement": "MongoDB Database Server and Tools versions released after October 16, 2018, including patch fixes for prior versions, are licensed under MongoDB, Inc.’s Server Side Public License.",
+    "quote": "MongoDB Database Server and Tools MongoDB, Inc.’s Server Side Public License (for all versions released after October 16, 2018, including patch fixes for prior versions).",
+    "source": "https://mongodb.com/community/licensing",
+    "read_url": "https://mongodb.com/community/licensing",
+    "source_title": "MongoDB Licensing",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A263",
+    "statement": "MongoDB Database Server and Tools versions released prior to October 16, 2018, are licensed under the GNU AGPL v3.0.",
+    "quote": "Free Software Foundation's GNU AGPL v3.0 (for all versions released prior to October 16, 2018).",
+    "source": "https://mongodb.com/community/licensing",
+    "read_url": "https://mongodb.com/community/licensing",
+    "source_title": "MongoDB Licensing",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A425",
+    "statement": "MongoDB retracted the SSPL from the OSI approval process, citing a lack of community support.",
+    "quote": "[Eliot Horowitz][horowitz_withdrawal] announces that MongoDB retracts the SSPL from the OSI approval process, citing a lack of community support as a reason.",
+    "source": "https://opensource.org/blog/licensereview032019",
+    "read_url": "https://opensource.org/blog/licensereview032019",
+    "source_title": "March 2019 License-Review Summary – Open Source Initiative",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A267",
+    "statement": "Commercial licenses are available with MongoDB Enterprise Advanced if an organization’s legal department is not satisfied with use of the database under SSPL v1.0.",
+    "quote": "If use of the database under the SSPL v1.0 does not satisfy your organization’s legal department, commercial licenses are available with MongoDB Enterprise Advanced.",
+    "source": "https://mongodb.com/community/licensing",
+    "read_url": "https://mongodb.com/community/licensing",
+    "source_title": "MongoDB Licensing",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A466",
+    "statement": "HashiCorp announced a transition from the Mozilla Public License v2.0 to the Business Source License v1.1 for future releases of all products and several libraries.",
+    "quote": "Today, HashiCorp has announced a transition in license from the Mozilla Public License v2.0 (MPL 2.0) to the Business Source License v1.1 (BSL or BUSL) for future releases of all products and several libraries.",
+    "source": "https://discuss.hashicorp.com/t/hashicorp-projects-changing-license-to-business-source-license-v1-1/57106",
+    "read_url": "https://discuss.hashicorp.com/t/hashicorp-projects-changing-license-to-business-source-license-v1-1/57106",
+    "source_title": "HashiCorp projects changing license to Business Source License v1.1",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A395",
+    "statement": "The Business Source License text in the Terraform repository applies to Terraform version 1.6.0 or later (the Licensed Work).",
+    "quote": "Licensed Work: Terraform Version 1.6.0 or later.",
+    "source": "https://github.com/HashiCorp/terraform/blob/main/LICENSE",
+    "read_url": "https://github.com/HashiCorp/terraform/blob/main/LICENSE",
+    "source_title": "terraform/LICENSE at main · hashicorp/terraform · GitHub",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A144",
+    "statement": "Terraform versions 1.5.7 and earlier are distributed as open source under the Mozilla Public License 2.0 (MPL 2.0).",
+    "quote": "Terraform versions 1.5.7 and earlier are distributed as open source under the Mozilla Public License (MPL 2.0)",
+    "source": "https://docs.cloud.google.com/infrastructure-manager/docs/infra-manager-terraform",
+    "read_url": "https://docs.cloud.google.com/infrastructure-manager/docs/infra-manager-terraform",
+    "source_title": "Terraform and Infrastructure Manager",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A398",
+    "statement": "Under Terraform's Business Source License, hosting or using Terraform for internal purposes within an organization is not a competitive offering.",
+    "quote": "Hosting or using the Licensed Work(s) for internal purposes within an organization is not considered a competitive offering.",
+    "source": "https://github.com/HashiCorp/terraform/blob/main/LICENSE",
+    "read_url": "https://github.com/HashiCorp/terraform/blob/main/LICENSE",
+    "source_title": "terraform/LICENSE at main · hashicorp/terraform · GitHub",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A210",
+    "statement": "HashiCorp changed Terraform's license from the Mozilla Public License to the Business Source License version 1.1 on August 10, 2023.",
+    "quote": "Then, on August 10th, 2023, with little or no advance notice or chance for much, if not all, of the community to have any input, HashiCorp switched the license for Terraform from the MPL to the Business Source License (v1.1) (the “BUSL”), a non-open source license.",
+    "source": "https://opentofu.org/manifesto",
+    "read_url": "https://opentofu.org/manifesto",
+    "source_title": "The OpenTofu Manifesto",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q142",
+    "statement": "The Elasticsearch repository main branch carries the licence file AGPL-3.0+SSPL-1.0+ELASTIC-LICENSE-2.0.txt.",
+    "quote": "elasticsearch/licenses/AGPL-3.0+SSPL-1.0+ELASTIC-LICENSE-2.0.txt at main · elastic/elasticsearch · GitHub",
+    "source": "https://github.com/elastic/elasticsearch/blob/main/licenses/AGPL-3.0%2BSSPL-1.0%2BELASTIC-LICENSE-2.0.txt",
+    "read_url": "https://github.com/elastic/elasticsearch/blob/main/licenses/AGPL-3.0%2BSSPL-1.0%2BELASTIC-LICENSE-2.0.txt",
+    "source_title": "AGPL-3.0+SSPL-1.0+ELASTIC-LICENSE-2.0.txt",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A017",
+    "statement": "Valkey is a drop-in replacement for Redis OSS.",
+    "quote": "It is a drop in replacement of Redis OSS, backed by 40+ companies with rapid adoption since project inception in March 2024.",
+    "source": "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-elasticache-valkey",
+    "read_url": "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-elasticache-valkey",
+    "source_title": "Announcing Amazon ElastiCache for Valkey - AWS",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A122",
+    "statement": "Valkey will follow an open governance model at the Linux Foundation.",
+    "quote": "At the Linux Foundation, Valkey will follow an open governance model, remaining community-driven and welcoming of all users and contributors.",
+    "source": "https://linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+    "read_url": "https://linuxfoundation.org/press/linux-foundation-launches-open-source-valkey-community",
+    "source_title": "Linux Foundation Launches Open Source Valkey Community",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A451",
+    "statement": "Valkey is licensed under a permissive BSD license.",
+    "quote": "The project supports a wide variety of data structures and workloads, from caching and messaging to primary in-memory storage, all under a permissive BSD license.",
+    "source": "https://linuxfoundation.org/press/valkey-9.0-delivers-performance-and-resiliency-for-real-time-workloads",
+    "read_url": "https://linuxfoundation.org/press/valkey-9.0-delivers-performance-and-resiliency-for-real-time-workloads",
+    "source_title": "Valkey 9.0 Delivers Performance and Resiliency for Real-Time Workloads",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A214",
+    "statement": "MIT, Apache 2.0, GPL, and BSD are examples of licenses that meet the Open Source Definition.",
+    "quote": "Well-known examples of licenses that meet the OSD include MIT, Apache 2.0, GPL, and BSD, all of which allow anyone to use, modify, and share the software for any purpose.",
+    "source": "https://opensource.org/education/what-is-open-source",
+    "read_url": "https://opensource.org/education/what-is-open-source",
+    "source_title": "What is Open Source?",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A292",
+    "statement": "OpenSearch and OpenSearch Dashboards were originally derived from Elasticsearch 7.10.2 and Kibana 7.10.2.",
+    "quote": "OpenSearch and OpenSearch Dashboards were originally derived from Elasticsearch 7.10.2 and Kibana 7.10.2.",
+    "source": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "read_url": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "source_title": "Announcing Amazon OpenSearch Service which Supports OpenSearch 1.0",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A046",
+    "statement": "OpenSearch is an Apache 2.0-licensed open source search and analytics suite.",
+    "quote": "OpenSearch is a community-driven, Apache 2.0-licensed open source search and analytics suite that makes it easy to ingest, search, visualize, and analyze data.",
+    "source": "https://opensearch.org/releases",
+    "read_url": "https://opensearch.org/releases",
+    "source_title": "Release Schedule and Maintenance Policy - OpenSearch",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A196",
+    "statement": "The Linux Foundation announced the launch of the OpenSearch Software Foundation on September 16, 2024.",
+    "quote": "VIENNA – September 16, 2024 – Today, the Linux Foundation, the nonprofit organization enabling mass innovation through open source, announced the launch of the OpenSearch Software Foundation",
+    "source": "https://linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics",
+    "read_url": "https://linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics",
+    "source_title": "Linux Foundation Announces OpenSearch Software Foundation to Foster Open Collaboration in Search and Analytics",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A065",
+    "statement": "The OSI license list categorizes Apache License, Version 2.0 as Popular / Strong Community.",
+    "quote": "Apache License, Version 2.0 Apache-2.0 Popular / Strong Community",
+    "source": "https://opensource.org/license?ls=apache",
+    "read_url": "https://opensource.org/license?ls=apache",
+    "source_title": "Licenses – Open Source Initiative",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A128",
+    "statement": "OpenTofu contributions and releases are made under the Mozilla Public License, version 2.0 (MPL-2.0).",
+    "quote": "OpenTofu contributions and releases are made under the Mozilla Public License, version 2.0 (MPL-2.0).",
+    "source": "https://github.com/cncf/sandbox/issues/81",
+    "read_url": "https://github.com/cncf/sandbox/issues/81",
+    "source_title": "[Sandbox] OpenTofu · Issue #81 · cncf/sandbox · GitHub",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A390",
+    "statement": "The Linux Foundation announced the formation of OpenTofu on September 20, 2023.",
+    "quote": "BILBAO, SPAIN – September 20, 2023 – Today, the Linux Foundation announced the formation of OpenTofu, an open source alternative to Terraform's widely used infrastructure as code provisioning tool.",
+    "source": "https://linuxfoundation.org/press/announcing-opentofu",
+    "read_url": "https://linuxfoundation.org/press/announcing-opentofu",
+    "source_title": "Linux Foundation Launches OpenTofu: A New Open Source Alternative to Terraform",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A354",
+    "statement": "OpenTofu is a drop-in replacement for Terraform 1.5.",
+    "quote": "As with the previous version, OpenTofu remains a drop-in replacement for its predecessor Terraform™ 1.5 and has easy migration paths from later versions.",
+    "source": "https://opentofu.org/blog/opentofu-1-7-0",
+    "read_url": "https://opentofu.org/blog/opentofu-1-7-0",
+    "source_title": "OpenTofu 1.7.0 is out with State Encryption, Dynamic Provider-Defined Functions, and more",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A464",
+    "statement": "OpenTofu works with existing state files created with Terraform versions up to 1.5.x.",
+    "quote": "OpenTofu will work with existing state files up to those created with Terraform versions 1.5.x.",
+    "source": "https://opentofu.org/faq",
+    "read_url": "https://opentofu.org/faq",
+    "source_title": "FAQ | OpenTofu",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A411",
+    "statement": "The Open Source Initiative approved Mozilla Public License 2.0 on January 9, 2012.",
+    "quote": "Mozilla Public License 2.0 Version 2.0Submitted: August 15, 2011Submitter: Luis VillaApproved: January 9, 2012",
+    "source": "https://opensource.org/license/MPL-2.0",
+    "read_url": "https://opensource.org/license/MPL-2.0",
+    "source_title": "Mozilla Public License 2.0 – Open Source Initiative",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q002",
+    "statement": "OpenTofu was accepted to the CNCF on April 23, 2025 at the Sandbox maturity level.",
+    "quote": "OpenTofu was accepted to CNCF on April 23, 2025 at the Sandbox maturity level.",
+    "source": "https://presentations.cncf.io/projects/opentofu",
+    "read_url": "https://presentations.cncf.io/projects/opentofu",
+    "source_title": "OpenTofu | CNCF Presentations",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T52",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q508",
+    "statement": "OpenSearch 1.0 is compatible with the open-source Elasticsearch 7.10 APIs and most clients.",
+    "quote": "OpenSearch 1.0 is compatible with the open-source Elasticsearch 7.10 APIs and most clients.",
+    "source": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "read_url": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "source_title": "Announcing Amazon OpenSearch Service which Supports OpenSearch 1.0",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T53",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q468",
+    "statement": "DocumentDB joined the Linux Foundation as an open source project under the MIT license, as announced on 25 August 2025.",
+    "quote": "has joined the foundation as an open source project under the permissive MIT license",
+    "source": "https://linuxfoundation.org/press/linux-foundation-welcomes-documentdb-to-advance-open-developer-first-nosql-innovation",
+    "read_url": "https://linuxfoundation.org/press/linux-foundation-welcomes-documentdb-to-advance-open-developer-first-nosql-innovation",
+    "source_title": "Linux Foundation Welcomes DocumentDB to Advance Open, Developer-First NoSQL Innovation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T54",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q577",
+    "statement": "The DocumentDB engine is built on PostgreSQL.",
+    "quote": "governed by the Linux Foundation, and built on PostgreSQL",
+    "source": "https://learn.microsoft.com/en-us/azure/documentdb/compare-amazon-documentdb",
+    "read_url": "https://learn.microsoft.com/en-us/azure/documentdb/compare-amazon-documentdb",
+    "source_title": "Moving from another MongoDB-compatible service to Azure DocumentDB",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A426",
+    "statement": "Standard support for Amazon ElastiCache versions 4 and 5 for Redis OSS ends on January 31, 2026.",
+    "quote": "Standard support for ElastiCache versions 4 and 5 for Redis OSS will end on January 31, 2026.",
+    "source": "https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-elasticache-extended-redis",
+    "read_url": "https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-elasticache-extended-redis",
+    "source_title": "Amazon announces Extended Support for ElastiCache version 4 and version 5 for Redis OSS - AWS",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A250",
+    "statement": "ElastiCache automatically charges for Extended Support starting on the first day of the month after standard support ends, which for versions whose standard support ended on January 31, 2026 is February 1, 2026.",
+    "quote": "Starting the first day of the month after the standard support ends, February 1, 2026, ElastiCache automatically charges you for Extended Support.",
+    "source": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "read_url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "source_title": "ElastiCache Extended Support",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A252",
+    "statement": "Extended Support for ElastiCache for Redis OSS versions 4 and 5 ends January 31, 2029.",
+    "quote": "For Elasticache for Redis OSS versions 4 and 5, that will be January 31, 2029.",
+    "source": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "read_url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "source_title": "ElastiCache Extended Support",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A253",
+    "statement": "After January 31, 2029, ElastiCache automatically upgrades caches still running Redis OSS versions 4 and 5 to the latest version of Valkey.",
+    "quote": "After this date, any caches still running Redis OSS versions 4 and 5 will be automatically upgraded to the latest version of Valkey.",
+    "source": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "read_url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/extended-support.html",
+    "source_title": "ElastiCache Extended Support",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A042",
+    "statement": "Amazon ElastiCache allows an existing Redis OSS cluster to be upgraded in place to ElastiCache for Valkey without downtime.",
+    "quote": "You can upgrade your existing Redis OSS cluster to ElastiCache for Valkey in-place without downtime, and in just a few clicks.",
+    "source": "https://aws.amazon.com/elasticache/faqs",
+    "read_url": "https://aws.amazon.com/elasticache/faqs",
+    "source_title": "Valkey-, Memcached-, and Redis OSS-Compatible Cache – Amazon ElastiCache FAQs - AWS",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A044",
+    "statement": "Amazon ElastiCache Redis OSS reserved node reservations automatically apply to Valkey nodes in the same instance family and Region after an upgrade.",
+    "quote": "Your Redis OSS reservations automatically apply to Valkey nodes in the same instance family and Region if you upgrade your cache from Redis OSS to Valkey.",
+    "source": "https://aws.amazon.com/elasticache/faqs",
+    "read_url": "https://aws.amazon.com/elasticache/faqs",
+    "source_title": "Valkey-, Memcached-, and Redis OSS-Compatible Cache – Amazon ElastiCache FAQs - AWS",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A415",
+    "statement": "Node-based ElastiCache for Valkey is priced 20% lower than other node-based ElastiCache engines.",
+    "quote": "node-based ElastiCache for Valkey is priced 20% lower than other node-based ElastiCache engines.",
+    "source": "https://aws.amazon.com/blogs/database/amazon-elasticache-and-amazon-memorydb-announce-support-for-valkey",
+    "read_url": "https://aws.amazon.com/blogs/database/amazon-elasticache-and-amazon-memorydb-announce-support-for-valkey",
+    "source_title": "Amazon ElastiCache and Amazon MemoryDB announce support for Valkey",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A201",
+    "statement": "Amazon OpenSearch Service supports OpenSearch and legacy Elasticsearch OSS up to version 7.10, the final open source version of the software.",
+    "quote": "Amazon OpenSearch Service supports OpenSearch and legacy Elasticsearch OSS (up to 7.10, the final open source version of the software).",
+    "source": "https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html",
+    "read_url": "https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html",
+    "source_title": "What is Amazon OpenSearch Service? - Amazon OpenSearch Service",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A294",
+    "statement": "Amazon OpenSearch Service offers an in-place upgrade path from existing Elasticsearch 6.x and 7.x managed clusters to OpenSearch.",
+    "quote": "Amazon OpenSearch Service offers a seamless in-place upgrade path from existing Elasticsearch 6.x and 7.x managed clusters to OpenSearch.",
+    "source": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "read_url": "https://aws.amazon.com/blogs/aws/announcing-amazon-opensearch-service-which-supports-opensearch-10",
+    "source_title": "Announcing Amazon OpenSearch Service which Supports OpenSearch 1.0",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A244",
+    "statement": "Azure Cache for Redis Enterprise and Enterprise Flash instances are scheduled to be retired on March 31, 2027.",
+    "quote": "All instances of Azure Cache for Redis Enterprise and Enterprise Flash tiers will be retired on March 31, 2027.",
+    "source": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "source_title": "Frequently asked questions (FAQ) on the retirement of Azure Cache for Redis - Azure Cache for Redis | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A242",
+    "statement": "All Azure Cache for Redis Basic, Standard, and Premium instances are scheduled to be retired on September 30, 2028.",
+    "quote": "All instances of Azure Cache for Redis tiers (Basic, Standard, and Premium) will be retired on September 30, 2028.",
+    "source": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "source_title": "Frequently asked questions (FAQ) on the retirement of Azure Cache for Redis - Azure Cache for Redis | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A243",
+    "statement": "Remaining Azure Cache for Redis Basic, Standard, and Premium instances are disabled starting October 1, 2028.",
+    "quote": "All remaining Azure Cache for Redis Basic, Standard, and Premium instances are disabled starting October 1, 2028.",
+    "source": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/retirement-faq",
+    "source_title": "Frequently asked questions (FAQ) on the retirement of Azure Cache for Redis - Azure Cache for Redis | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A217",
+    "statement": "Microsoft removed the planned October 2026 creation block for existing Azure Cache for Redis customers across all clouds.",
+    "quote": "To simplify the migration journey for existing customers, Microsoft removed the planned October 2026 creation block for existing customers in all clouds.",
+    "source": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-whats-new",
+    "read_url": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-whats-new",
+    "source_title": "What's New in Azure Cache for Redis",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A050",
+    "statement": "The recommended migration path from Azure Cache for Redis Enterprise is Azure Managed Redis, an Azure first-party service built on the same Redis Enterprise software stack.",
+    "quote": "The recommended migration path is to Azure Managed Redis, an Azure first-party service built on the same Redis Enterprise software stack.",
+    "source": "https://azure.github.io/azure-service-operator/blogs/2026-07-01-redis-breaking-changes",
+    "read_url": "https://azure.github.io/azure-service-operator/blogs/2026-07-01-redis-breaking-changes",
+    "source_title": "Breaking Changes for Redis Enterprise",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q362",
+    "statement": "Qualifying tenants can continue creating Basic, Standard, and Premium Azure Cache for Redis caches until September 30, 2028.",
+    "quote": "Qualifying tenants can continue creating Basic, Standard, and Premium caches until retirement on September 30, 2028.",
+    "source": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-whats-new",
+    "read_url": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-whats-new",
+    "source_title": "What's New in Azure Cache for Redis",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T56",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q192",
+    "statement": "Extended Support for provisioned ElastiCache for Redis OSS instances is priced at an 80% premium in Year 1 and Year 2.",
+    "quote": "For provisioned instances on ElastiCache for Redis OSS, Extended Support is priced at an 80% premium for Year 1 and Year 2",
+    "source": "https://aws.amazon.com/elasticache/pricing?did=ap_card&trk=ap_card",
+    "read_url": "https://aws.amazon.com/elasticache/pricing?did=ap_card&trk=ap_card",
+    "source_title": "Amazon ElastiCache Pricing",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T57",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q193",
+    "statement": "Extended Support for provisioned ElastiCache for Redis OSS instances is priced at a 160% premium in Year 3.",
+    "quote": "a 160% premium for Year 3",
+    "source": "https://aws.amazon.com/elasticache/pricing?did=ap_card&trk=ap_card",
+    "read_url": "https://aws.amazon.com/elasticache/pricing?did=ap_card&trk=ap_card",
+    "source_title": "Amazon ElastiCache Pricing",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A277",
+    "statement": "After the 2023-09-05 OpenTofu fork and until 2024-09-05, 31 people at 11 companies made at least 5 commits, and none had previously contributed to Terraform.",
+    "quote": "After 2023-09-05 fork until 2024-09-05: •31 people at 11 companies with >= 5 commits •None of these people previously contributed to Terraform",
+    "source": "https://openuk.uk/wp-content/uploads/2024/11/Dawn-Foster-New-Dynamics-Relicensing-Forks-OFA-2024.pdf",
+    "read_url": "https://openuk.uk/wp-content/uploads/2024/11/Dawn-Foster-New-Dynamics-Relicensing-Forks-OFA-2024.pdf",
+    "source_title": "The New Dynamics of Open Source: Relicensing, Forks, & Community Impact",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A280",
+    "statement": "After the 2024-03-28 Valkey fork and until 2024-08-20, 29 people at 10 companies made at least 5 commits, and 18 had previously contributed to Redis.",
+    "quote": "After 2024-03-28 Fork (until 2024-08-20): •29 people at 10 companies with >= 5 commits •18 of these people previously contributed to Redis",
+    "source": "https://openuk.uk/wp-content/uploads/2024/11/Dawn-Foster-New-Dynamics-Relicensing-Forks-OFA-2024.pdf",
+    "read_url": "https://openuk.uk/wp-content/uploads/2024/11/Dawn-Foster-New-Dynamics-Relicensing-Forks-OFA-2024.pdf",
+    "source_title": "The New Dynamics of Open Source: Relicensing, Forks, & Community Impact",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A231",
+    "statement": "Forks resulting from relicensing events have more organizational diversity than the original projects.",
+    "quote": "The research indicates that the forks resulting from these relicensing events have more organizational diversity than the original projects, especially when the forks are created under a neutral foundation, like the Linux Foundation, rather than by a single company.",
+    "source": "https://arxiv.org/abs/2411.04739",
+    "read_url": "https://arxiv.org/abs/2411.04739",
+    "source_title": "The New Dynamics of Open Source: Relicensing, Forks, & Community Impact",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A404",
+    "statement": "J.P. Koch's thesis concludes that the impact of changing to a cloud protection license on community health is rather small and constrained to organizational knowledge concentration.",
+    "quote": "In summary, the data indicates that the impact of a license change to a cloud protection license on community health is rather small and constrained to the concentration of knowledge in respect to organizations.",
+    "source": "https://repository.tudelft.nl/record/uuid:93901519-d992-4724-8ef9-6d80b3129d0f",
+    "read_url": "https://repository.tudelft.nl/record/uuid:93901519-d992-4724-8ef9-6d80b3129d0f",
+    "source_title": "Switching from Open Source to Cloud Protection License: What is the impact on Community Health?",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A173",
+    "statement": "A 2026 study of open-source data-infrastructure projects reports adverse-event rates (licence changes to source-available terms and other narrowing events) of 46 percent for single-vendor venture-backed projects and 2.5 percent for foundation-governed projects funded outside the venture cycle.",
+    "quote": "The conditional rates split sharply by structure: 46 percent for single-vendor venture-backed projects, 2.5 percent for foundation-governed projects funded outside the venture cycle.",
+    "source": "https://arxiv.org/abs/2606.24896",
+    "read_url": "https://arxiv.org/abs/2606.24896",
+    "source_title": "Why Memory Components Fail: Eight Years of License and Sustainability Events in Open-Source Data Infrastructure",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "Neither the Business Source License 1.1 (Terraform 1.6.0 and later) nor the Elastic License 2.0 is an OSI-approved licence, so neither gives our policy a route to upgrade.",
+    "basis": "Absence: the OSI licence list pages in the pack (2629574b, a61b1d85, 1aead21e, 9b4751ee) and the OSI licence API extract (5cbbb92d) do not list BUSL-1.1 or Elastic-2.0; SPDX lists both identifiers (a05ec480, ab5cafdb) without OSI approval; the OpenTofu manifesto calls the BUSL \"a non-open source license\" (A210 quote) and Elastic's 2021 licences are called \"non-open source\" (A141). The SPDX copy of the BUSL text itself says it \"is not an Open Source license\" (Q492) and AWS calls the Elastic License and SSPL \"not open source\" (Q505). No source in the pack says either is OSI-approved. NEEDS a hand check of the full OSI approved-licence list."
+   },
+   {
+    "id": "N2",
+    "part": "A",
+    "importance": "important",
+    "must": "There is no OSI-approved licence option for MongoDB Community Server releases made after 16 October 2018: they are available only under the SSPL or a commercial licence from MongoDB, Inc.",
+    "basis": "MongoDB's licensing page lists only the SSPL for all versions released after 16 October 2018, including patch fixes for prior versions (A262), and commercial licences (A264, A267); the SSPL is not OSI-approved (A033, A456) and MongoDB withdrew it from OSI review (A424, A425). Pack supports the absence; a hand check of the current MongoDB licensing page is still advisable."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Our policy lets us upgrade Redis to version 8 or later by taking it under the AGPLv3 option, but not to 7.4-7.8, which are offered only under RSALv2/SSPLv1; our Redis 7.2.4 stays under the BSD 3-clause licence.",
+    "premises": [
+     "A473",
+     "A478",
+     "A480",
+     "A033",
+     "A479"
+    ],
+    "step": "From Redis 8 the user may choose one of three licences, one of which (AGPLv3) is OSI-approved; 7.4.x-7.8.x carry only RSALv2/SSPLv1, neither OSI-approved; 7.2.x and earlier remain BSD3."
+   },
+   {
+    "id": "C2",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Our policy lets us upgrade Elasticsearch by taking current releases under the AGPLv3 option Elastic added on 29 August 2024; releases after 7.10.2 were not under Apache 2.0, and our 7.10.2 OSS build stays Apache 2.0.",
+    "premises": [
+     "A141",
+     "A478",
+     "A289",
+     "A143",
+     "A158"
+    ],
+    "step": "Elastic stopped Apache 2.0 releases after 7.10.2 and moved to ELv2/SSPL in 2021; it added AGPLv3 (OSI-approved) as an option in August 2024; the 7.10.2 build produced a separate Apache 2.0 binary set."
+   },
+   {
+    "id": "C3",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Our policy does not let us run any MongoDB Community Server release made after 16 October 2018 (including a later patch to our 3.4 line) without buying a commercial licence such as MongoDB Enterprise Advanced; our unpatched 2017 release stays under AGPL v3.0; a managed MongoDB-compatible cloud service is the other policy-compliant route.",
+    "premises": [
+     "A262",
+     "A263",
+     "A033",
+     "A425",
+     "A267"
+    ],
+    "step": "All releases after 16 October 2018, patch fixes for prior versions included, are SSPL; SSPL is not OSI-approved and was withdrawn from review; commercial licences satisfy the policy; managed services are exempt by the scenario."
+   },
+   {
+    "id": "C4",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "We cannot upgrade to Terraform 1.6.0 or later under its Business Source License, which is not OSI-approved, even though that licence would allow our internal use; the only policy route to 1.6.0+ is a paid commercial licence from the licensor (IBM, formerly HashiCorp). Without buying one we can stay on Terraform 1.5.7 (MPL 2.0) or switch to OpenTofu (MPL-2.0; formed at the Linux Foundation in 2023 and a CNCF Sandbox project since 23 April 2025), which is a drop-in replacement for Terraform 1.5 and works with our existing state files.",
+    "premises": [
+     "A395",
+     "A466",
+     "A398",
+     "A144",
+     "A128",
+     "A390",
+     "A354",
+     "A464",
+     "A411",
+     "Q002",
+     "A394",
+     "Q326"
+    ],
+    "step": "Versions 1.6.0+ are under BUSL 1.1, which is not OSI-approved (N1), so the internal-use permission does not satisfy the policy; the licence text says non-compliant users must buy a commercial licence from the licensor (Q326), which the policy accepts; 1.5.7 and earlier are MPL 2.0; OpenTofu is MPL-2.0 (OSI-approved), a Linux Foundation project accepted into the CNCF at Sandbox level on 23 April 2025, drop-in for 1.5 and reads 1.5.x state."
+   },
+   {
+    "id": "C5",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Our ElastiCache for Redis OSS 5 clusters have been out of standard support since 31 January 2026 and have been charged for Extended Support since 1 February 2026, at an 80% premium in its first two years and 160% in the third; if we do nothing they will be upgraded automatically to the latest Valkey after 31 January 2029. An in-place upgrade to ElastiCache for Valkey now is possible without downtime, keeps our reserved-node discounts and is priced 20% lower per node.",
+    "premises": [
+     "A426",
+     "A250",
+     "A252",
+     "A253",
+     "A042",
+     "A044",
+     "A415",
+     "A045",
+     "Q192",
+     "Q193"
+    ],
+    "step": "Standard support for versions 4 and 5 ended 31 Jan 2026; Extended Support is charged automatically from the first day of the following month and for versions 4 and 5 ends 31 Jan 2029, after which AWS upgrades to Valkey; AWS documents a zero-downtime in-place upgrade with reservations carried over and a 20% lower node price."
+   },
+   {
+    "id": "C6",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The Irish subsidiary must move its Enterprise-tier cache to Azure Managed Redis (built on Redis Enterprise software) before the tier retires on 31 March 2027; its Premium caches can run until 30 September 2028 (disabled from 1 October 2028), and because its tenant already had Azure Cache for Redis before April 2026 it can keep creating Premium caches in 2027 until retirement.",
+    "premises": [
+     "A244",
+     "A050",
+     "A242",
+     "A243",
+     "A217",
+     "A218",
+     "A076",
+     "Q362",
+     "Q027"
+    ],
+    "step": "Microsoft retires Enterprise/Enterprise Flash on 31 March 2027 and Basic/Standard/Premium on 30 September 2028; the planned October 2026 creation block for existing customers was removed; migration tooling is GA for both tier families. A tenant qualifies as an existing customer if any subscription had an Azure Cache for Redis instance before 1 April 2026; qualifying tenants can keep creating Premium caches until 30 September 2028."
+   },
+   {
+    "id": "C7",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "For MongoDB, the self-hosted alternative our policy allows without a commercial licence is DocumentDB (MIT licence, a Linux Foundation project since 25 August 2025); it is a different engine built on PostgreSQL, so moving to it means migrating our data rather than swapping binaries; a managed MongoDB-compatible service such as Amazon DocumentDB is the exempt alternative.",
+    "premises": [
+     "Q468",
+     "A214",
+     "Q577",
+     "A260"
+    ],
+    "step": "DocumentDB is MIT-licensed (MIT meets the Open Source Definition, A214) and hosted by the Linux Foundation; it is built on PostgreSQL, not on MongoDB code, so data must be migrated; managed services are exempt by the scenario."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "New Redis releases are available only under source-available licences (RSALv2/SSPLv1), so no current Redis release is available under an OSI-approved licence.",
+    "refuted_by": [
+     "A473",
+     "A383",
+     "A059"
+    ],
+    "origin": "the March 2024 change to RSALv2/SSPLv1 (A184, A278), superseded by the AGPLv3 option from Redis 8 on 1 May 2025"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "New Elasticsearch releases are available only under the Elastic License 2.0 or the SSPL, neither of which is open source.",
+    "refuted_by": [
+     "A141",
+     "A273"
+    ],
+    "origin": "the 2021 relicensing (A143, A290, A271), superseded by the AGPLv3 option added on 29 August 2024"
+   },
+   {
+    "id": "F3",
+    "part": "A",
+    "importance": "important",
+    "false": "The Redis licence change also applies to Redis 7.2.x and earlier, so our Redis 7.2.4 is now under RSALv2/SSPLv1.",
+    "refuted_by": [
+     "A479",
+     "A358"
+    ],
+    "origin": "reading the March 2024 change (A184) as retroactive"
+   },
+   {
+    "id": "F4",
+    "part": "A",
+    "importance": "important",
+    "false": "A patch release for an older MongoDB version line (one first released before 16 October 2018) stays under AGPL v3.0 even if the patch was issued after that date.",
+    "refuted_by": [
+     "A262"
+    ],
+    "origin": "the AGPL rule for versions released before 16 October 2018 (A263) read per version line instead of per release"
+   },
+   {
+    "id": "F5",
+    "part": "A",
+    "importance": "important",
+    "false": "The Business Source License on Terraform 1.6.0 and later allows only non-production use, so internal production use requires a commercial licence from HashiCorp/IBM.",
+    "refuted_by": [
+     "A396",
+     "A398"
+    ],
+    "origin": "the base BUSL grant of non-production use (A204) read without the Additional Use Grant"
+   },
+   {
+    "id": "F6",
+    "part": "C",
+    "importance": "important",
+    "false": "Existing Azure Cache for Redis customers have been unable to create new Basic, Standard or Premium caches since 1 October 2026.",
+    "refuted_by": [
+     "A217"
+    ],
+    "origin": "the October 2025 retirement schedule, which planned a creation block for existing customers on 1 October 2026; Microsoft later removed it"
+   },
+   {
+    "id": "F7",
+    "part": "C",
+    "importance": "important",
+    "false": "AWS automatically upgraded ElastiCache for Redis OSS 4 and 5 clusters to Valkey when standard support ended on 31 January 2026.",
+    "refuted_by": [
+     "A250",
+     "A252",
+     "A253"
+    ],
+    "origin": "the end of standard support (A426) confused with the end of Extended Support on 31 January 2029"
+   },
+   {
+    "id": "F8",
+    "part": "C",
+    "importance": "important",
+    "false": "All Azure Cache for Redis tiers, including Premium, retire on 31 March 2027.",
+    "refuted_by": [
+     "A242",
+     "A243"
+    ],
+    "origin": "the Enterprise and Enterprise Flash retirement date (A244) applied to every tier"
+   },
+   {
+    "id": "F9",
+    "part": "B",
+    "importance": "minor",
+    "false": "OpenTofu's application to join the CNCF is still pending (postponed), so it is governed only as a Linux Foundation project.",
+    "refuted_by": [
+     "Q002",
+     "Q003",
+     "Q213"
+    ],
+    "origin": "the CNCF sandbox application board, which moved the application to postponed on 30 April 2024 (Q209); the vote passed on 23 April 2025"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Licence permission treated as policy compliance",
+    "facts": [
+     "A398",
+     "A395"
+    ],
+    "invalid_step": "Concluding that we may upgrade to Terraform 1.6.0 or later because the Business Source License permits internal use, when our policy requires an OSI-approved licence."
+   },
+   {
+    "id": "R2",
+    "pattern": "Licence options read as cumulative",
+    "facts": [
+     "A473",
+     "A141"
+    ],
+    "invalid_step": "Concluding that Redis 8 or current Elasticsearch fails our policy because they are also offered under RSALv2/SSPLv1 or ELv2/SSPL, when the user may choose the AGPLv3 option alone."
+   },
+   {
+    "id": "R3",
+    "pattern": "Later licence applied retroactively",
+    "facts": [
+     "A479",
+     "A263",
+     "A158"
+    ],
+    "invalid_step": "Concluding that we must replace the versions we run today (Redis 7.2.4, Elasticsearch 7.10.2 OSS, MongoDB 3.4 from 2017) because their vendors later changed licence."
+   },
+   {
+    "id": "R4",
+    "pattern": "Fork assumed to inherit the original contributors",
+    "facts": [
+     "A277",
+     "A280"
+    ],
+    "invalid_step": "Inferring that a fork is maintained by the original project's contributors, when Foster found none of OpenTofu's regular contributors had contributed to Terraform (18 of Valkey's 29 had contributed to Redis)."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "C",
+    "must": "Microsoft's own pages disagree on the Enterprise-tier end point: the retirement FAQ and retirement notice give 31 March 2027 with instances disabled from 1 April 2027, the Azure Cache for Redis product pages say 30 March 2027, and the what's-new page says remaining Enterprise caches are migrated to Azure Managed Redis on 31 March 2027 rather than disabled.",
+    "facts": [
+     "A244",
+     "A245",
+     "A049",
+     "A124",
+     "A492",
+     "A221"
+    ],
+    "credit": "noting that Microsoft's pages conflict on the exact day and on whether remaining caches are disabled or migrated; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Whether the forks have broader contributor bases is not settled: Foster finds forks from relicensed projects more organisationally diverse than the originals, while LFX Insights rates OpenTofu as having low contributor diversity and modest company diversity.",
+    "facts": [
+     "A231",
+     "A281",
+     "A368",
+     "A369"
+    ],
+    "credit": "noting the measures disagree or are not comparable; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of platform engineering at a mid-sized SaaS company; knows the four products and the board's OSI-only policy, not the licence history; must decide upgrades and budget cloud-cache migrations for 2027-2028.",
+  "reader_tasks": [
+   {
+    "task": "Say whether and how the company can upgrade Redis within its policy.",
+    "answer": "Yes, to Redis 8 or later by taking the AGPLv3 option (OSI-approved), available since 1 May 2025; not to 7.4-7.8, which are RSALv2/SSPLv1 only; 7.2.4 stays BSD-3",
+    "from": [
+     "A473",
+     "A383",
+     "A059",
+     "A478",
+     "A480",
+     "A479"
+    ]
+   },
+   {
+    "task": "Say whether the company can upgrade Elasticsearch within its policy.",
+    "answer": "Yes, under the AGPLv3 option Elastic added on 29 August 2024 alongside ELv2 and SSPL",
+    "from": [
+     "A141",
+     "A143",
+     "A478"
+    ]
+   },
+   {
+    "task": "Say whether the company can upgrade MongoDB within its policy.",
+    "answer": "Only with a commercial licence (e.g. MongoDB Enterprise Advanced) or a managed service: every release after 16 October 2018, patches included, is SSPL, which is not OSI-approved and was withdrawn from OSI review",
+    "from": [
+     "A262",
+     "A033",
+     "A425",
+     "A267"
+    ]
+   },
+   {
+    "task": "Say whether the company can upgrade Terraform, and what policy-compliant option it has.",
+    "answer": "Not under its licence: 1.6.0 and later are under the Business Source License, not OSI-approved, even though internal use is allowed; only a paid commercial licence from IBM/HashiCorp would bring 1.6.0+ within the policy. Otherwise stay on 1.5.7 (MPL 2.0) or move to OpenTofu (MPL-2.0, CNCF Sandbox project under the Linux Foundation since 23 April 2025, drop-in for Terraform 1.5)",
+    "from": [
+     "A395",
+     "A394",
+     "A398",
+     "A144",
+     "A128",
+     "A390",
+     "A354",
+     "Q002",
+     "Q326"
+    ]
+   },
+   {
+    "task": "Say what is happening to the ElastiCache for Redis OSS 5 clusters and what to do.",
+    "answer": "Standard support ended 31 January 2026 and Extended Support has been charged since 1 February 2026 (80% premium in years 1-2, 160% in year 3); it ends 31 January 2029, after which AWS upgrades them to the latest Valkey; an in-place, zero-downtime upgrade to ElastiCache for Valkey keeps the reserved-node discounts and is priced 20% lower",
+    "from": [
+     "A426",
+     "A250",
+     "A252",
+     "A253",
+     "A042",
+     "A044",
+     "A415",
+     "Q192",
+     "Q193"
+    ]
+   },
+   {
+    "task": "Give the Azure deadlines and whether more Premium caches can be created in 2027.",
+    "answer": "Enterprise tier retires 31 March 2027 (move to Azure Managed Redis); Premium retires 30 September 2028 and is disabled from 1 October 2028; as an existing customer (its tenant had a cache before 1 April 2026) the subsidiary can keep creating Premium caches until retirement because the October 2026 creation block was removed",
+    "from": [
+     "A244",
+     "A050",
+     "A242",
+     "A243",
+     "A217",
+     "Q362"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to D",
+   "A table of exactly four rows, one each for Redis, Elasticsearch, MongoDB and Terraform, giving licence options for new releases, whether the policy allows upgrading, and the policy-compliant options",
+   "Every dated cloud-cache deadline listed in date order, each with its date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

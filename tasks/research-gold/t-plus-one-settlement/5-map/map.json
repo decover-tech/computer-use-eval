@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "A1071",
+  "to": "A0797",
+  "note": "HKEX October 2026 conclusions (target 2H 2028) replace the April 2026 consultation proposal of Q4 2027; Korea's draft roadmap (a55c73) records the postponement"
+ },
+ {
+  "type": "replaces",
+  "from": "A0268",
+  "to": null,
+  "note": "Delegated Regulation 2026/1536 (from 7 Dec 2026) removes the option for professional clients to send allocations/confirmations by 12:00 CET on the next business day (old Art 2(2)(b) of 2018/1229; recital 7). The old text is not an agreed fact"
+ },
+ {
+  "type": "replaces",
+  "from": "A0335",
+  "to": "A1029",
+  "note": "UK fixed date of 11 October 2027 replaces the 2024 taskforce aim of 'no later than the end of 2027'"
+ },
+ {
+  "type": "replaces",
+  "from": "A0706",
+  "to": "A1011",
+  "note": "DTCC's September 2024 after-action figure (clearing fund -US$3.0bn, -23%, to US$9.8bn) supersedes the first-days snapshot of 30 May 2024 (-US$3.7bn, -29%, to US$9.1bn)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0335",
+  "to": "A0963",
+  "note": "UK T+1 becomes law only once the SI is approved by both Houses and made; latest pack source (FCA Regulatory Initiatives Grid, Nov 2026) still says 'will legislate' (U1)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0726",
+  "to": "A0147",
+  "note": "The recommended UK ETP exemption was to end when the EU moved; with aligned dates HMT did not include it (N1)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0709",
+  "to": "A0708",
+  "note": "Australian T+1 would follow CHESS replacement Release 2 and a decision not yet taken"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0268",
+  "to": "A0819",
+  "note": "The 23:00 CET allocation duty binds the company because its EU brokers classify it as a professional client"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0967",
+  "to": "A0495",
+  "note": "Commission summary says SFTs are exempt; the adopted Regulation exempts them only when documented as single transactions composed of two linked operations. Resolved in favour of the law (A0495)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No ETP/Eurobond temporary exemption in the UK draft SI; stated in HMT policy note (cee915), not an agreed fact"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No mandatory T+0 date in US/EU/UK/CH found in the pack; to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": null,
+  "note": "No Australian T+1 decision in the pack up to April 2026; to be checked by hand"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0820",
+  "to": "A0963",
+  "note": "Q0820 ('The Regulations were made by the Treasury') misreads the enacting formula of the DRAFT SI (pack doc 5e83e0: 'Draft Regulations laid before Parliament ... for approval', blank Made date). The latest status source (FCA Regulatory Initiatives Grid, Nov 2026, pack doc 34b532, not an extracted fact) still says the government the government 'will legislate'. Resolved: not made on the pack's evidence (U1, R2)"
+ },
+ {
+  "type": "replaces",
+  "from": "83dd14f22dfa581810cc",
+  "to": "Q0090",
+  "note": "The ECON report's draft wording that ESMA's periodic report will explore T+0 feasibility (Q0090) is not in the adopted Regulation (EU) 2025/2075; no T+0 remit in law (N2)"
+ },
+ {
+  "type": "absent",
+  "from": "U3",
+  "to": null,
+  "note": "Korea's draft roadmap (a55c73, s.7.1) says the transition 'is expected to be feasible sometime in 2028' with the final date to be set after consultation; no model extracted this, so the gold says only 'no fixed go-live date'"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0224",
+  "to": null,
+  "note": "BIS (June 2026) says same-day FX 'currently cannot be settled via PvP'; CPMI (March 2023, 289d0b) and the PIE TF survey (March 2025, 7ec149) list CLSNow, CLS's gross same-day PvP service (six pairs of four currencies). T48/C7/F8 narrowed to CLS's standard cycle; no model extracted CLSNow"
+ }
+]

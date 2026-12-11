@@ -1,0 +1,1430 @@
+{
+ "topic": "cbam-carbon-border",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I head trade compliance for a steel and aluminium distribution group headquartered in Birmingham, UK. Our Dutch subsidiary, established in Rotterdam, imports hot-rolled steel coil and unwrought aluminium from Türkiye and India into the EU: about 40,000 tonnes in 2026, spread evenly over the four quarters, and a similar volume planned for 2027 and 2028. Its application for authorisation under the EU carbon border adjustment mechanism has had registered status in the registry since February 2026 and has not yet been decided. Our suppliers have not given us verified installation emissions data, so we have relied on default values for all 2026 imports and expect to do the same in 2027; several suppliers say they pay a carbon price at home. Our UK company runs a rolling mill in Wales that makes steel sections and ships about 8,000 tonnes a year of them to the Rotterdam subsidiary, which imports them into the EU; this will continue in 2027 and 2028. The UK company also imports into the UK about GBP 250,000 of Turkish-made steel billet and about GBP 80,000 of German-made steel billet every month, and will keep doing so throughout 2027. Our new Norwegian subsidiary, established in Oslo, will import about 2,000 tonnes a year of Turkish steel rebar into Norway, with the first shipment arriving on 15 February 2027. From 2028 we plan to import into the EU steel and aluminium fabricated components that fall outside the mechanism today.\n\nAs of 8 December 2026, what do the EU and UK carbon border adjustment mechanisms require of our three companies, when, and at what cost? Cover:\n(A) whether the Rotterdam subsidiary may keep importing while its application is undecided, and, for its 2026 and its 2027 imports, when and from whom it can buy certificates, when it must declare and surrender them, and what it must do during 2027 before that year's declaration;\n(B) how the price of a certificate is set for our 2026 imports and for our 2027 imports and what the published prices are so far, how relying on default values affects the number of certificates we need, and whether the carbon prices our suppliers say they pay at home can reduce that number while we use default values;\n(C) whether the steel sections our Welsh mill ships to Rotterdam bear the EU charge in 2027, and whether and when that could change;\n(D) what the UK mechanism requires of our UK company for its Turkish and German billet: from when it applies, whether and when the company must register, when it must file and pay for its 2027 imports, how the rate is set, and whether the German billet is treated differently;\n(E) what the Oslo subsidiary must do and by when, and whether anything now under way in the EU or internationally could change the rules above, or bring our planned fabricated components into scope, by 2028.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0499",
+    "statement": "An applicant whose application has registered status in the CBAM registry by 31 March 2026 may provisionally continue importing goods until the application decision takes effect.",
+    "quote": "Where an application has the status as registered in the CBAM registry by 31 March 2026 in accordance with Article 17(7a) of Regulation (EU) 2023/956, the applicant may provisionally continue to import goods until the date on which a decision on the application takes effect in accordance with Article 7.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2025/486/2025-12-25",
+    "read_url": "http://publications.europa.eu/resource/celex/02025R0486-20251225",
+    "source_title": "COMMISSION IMPLEMENTING REGULATION (EU) 2025/486",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0568",
+    "statement": "Authorised CBAM declarants begin purchasing CBAM certificates from February 2027 to cover their 2026 imports.",
+    "quote": "authorised CBAM declarants will only begin purchasing CBAM certificates from February 2027 (covering their 2026 imports)",
+    "source": "https://taxation-customs.ec.europa.eu/news/first-cbam-certificate-price-now-available-2026-04-07_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/first-cbam-certificate-price-now-available-2026-04-07_en",
+    "source_title": "First CBAM certificate price is now available",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0778",
+    "statement": "All CBAM certificates will be purchased on the common central platform from February 2027 onwards.",
+    "quote": "Pursuant to Article 20 of Regulation (EU) 2023/956, all CBAM certificates will be purchased on the common central platform from February 2027 onwards.",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0131",
+    "statement": "Authorised CBAM declarants buy CBAM certificates from the national competent authority in their EU country of establishment.",
+    "quote": "Authorised CBAM declarants buy CBAM certificates from the national competent authority in their EU country of establishment.",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+    "source_title": "CBAM definitive regime",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0810",
+    "statement": "The Netherlands' CBAM National Competent Authority is the Dutch Emissions Authority (NEa).",
+    "quote": "NL (The Netherlands) Nederlandse Emissie autoriteit (NEa) Dutch Emissions Authority",
+    "source": "https://taxation-customs.ec.europa.eu/document/download/5595ce5b-9fd2-42f6-9908-ed6325338ffa_en?filename=20260626+Updated-list-of-NCAs-for-CBAM.pdf%5B%5E49",
+    "read_url": "https://taxation-customs.ec.europa.eu/document/download/5595ce5b-9fd2-42f6-9908-ed6325338ffa_en?filename=20260626+Updated-list-of-NCAs-for-CBAM.pdf%5B%5E49",
+    "source_title": "CBAM country National Competent Authority",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0978",
+    "statement": "Each authorised CBAM declarant must submit a CBAM declaration through the CBAM registry by 30 September each year, beginning in 2027 for calendar year 2026.",
+    "quote": "By 30 September of each year, and for the first time in 2027 for the year 2026, each authorised CBAM declarant shall use the CBAM registry referred to in Article 14 to submit a CBAM declaration for the preceding calendar year.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02023R0956-20251020",
+    "source_title": "REGULATION (EU) 2023/956 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing a carbon border adjustment mechanism",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0044",
+    "statement": "Authorised CBAM declarants must surrender CBAM certificates by 30 September each year, with the first surrender for the year 2026 taking place in 2027.",
+    "quote": "By 30 September of each year, and for the first time in 2027 for the year 2026, the authorised CBAM declarant shall surrender via the CBAM registry a number of CBAM certificates that corresponds to the embedded emissions declared in accordance with Article 6(2), point (c), and verified in accordance with Article 8, for the calendar year preceding the surrender.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2083/oj/eng[^4",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2083",
+    "source_title": "REGULATION (EU) 2025/2083 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechan",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0045",
+    "statement": "From 2027, authorised CBAM declarants must hold certificates at the end of each quarter corresponding to at least 50% of embedded emissions in goods imported since the start of that calendar year.",
+    "quote": "From 2027, the authorised CBAM declarant shall ensure that the number of CBAM certificates on its account in the CBAM registry at the end of each quarter corresponds to at least 50 % of the embedded emissions in all goods it has imported since the beginning of the calendar year",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2083/oj/eng[^4",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2083",
+    "source_title": "REGULATION (EU) 2025/2083 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechan",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0925",
+    "statement": "For each quarter in 2026, the European Commission must calculate the price of CBAM certificates as the quarterly average of the auction clearing prices of EU ETS allowances.",
+    "quote": "For each quarter in 2026, the Commission shall calculate the price of CBAM certificates as the quarterly average of the auction clearing prices of allowances as determined in accordance with Article 7 of Delegated Regulation (EU) 2023/2830.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+    "read_url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+    "source_title": "Implementing regulation - EU - 2025/2548 - EN - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0777",
+    "statement": "Each 2026 quarterly CBAM certificate price applies to sales of certificates corresponding to emissions in CBAM goods imported into the Union during that quarter.",
+    "quote": "Each quarterly price in 2026 will apply to the sales of CBAM certificates corresponding to emissions in CBAM goods imported into the Union during that quarter.",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0779",
+    "statement": "The Q1 2026 CBAM certificate price was €75.36 and was published on 7 April 2026.",
+    "quote": "Q1 20267 April 202675.36",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0780",
+    "statement": "The Q2 2026 CBAM certificate price was €75.28 and was published on 6 July 2026.",
+    "quote": "Q2 20266 July 202675.28",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0781",
+    "statement": "The Q3 2026 CBAM certificate price was €82.32 and was published on 5 October 2026.",
+    "quote": "Q3 20265 October 202682.32",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0782",
+    "statement": "The publication date for the Q4 2026 CBAM certificate price is 4 January 2027.",
+    "quote": "Q4 20264 January 2027",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "source_title": "Price of CBAM certificates",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0926",
+    "statement": "From 1 January 2027, the European Commission must calculate the price of CBAM certificates every calendar week as the average of EU ETS allowance auction clearing prices.",
+    "quote": "From 1 January 2027, the Commission shall calculate the price of CBAM certificates every calendar week as the average of the auction clearing prices of allowances as determined in accordance with Article 7 of Delegated Regulation (EU) 2023/2830.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+    "read_url": "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+    "source_title": "Implementing regulation - EU - 2025/2548 - EN - EUR-Lex",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0698",
+    "statement": "For goods in the cement, iron and steel, aluminium and hydrogen sectors, the mark-up is 10% for 2026, 20% for 2027 and 30% for 2028 and onwards.",
+    "quote": "For goods in the cement, iron and steel, aluminium and hydrogen sectors, the mark-up shall be 10 % for the year 2026, 20 % for the year 2027 and 30 % for the year 2028 and onwards.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2026/1740/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1740",
+    "source_title": "COMMISSION IMPLEMENTING REGULATION (EU) 2026/1740 correcting Implementing Regulation (EU) 2025/2621 as regards Annexes I and IV thereto",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0165",
+    "statement": "The free allocation adjustment is calculated using default values under point 4 of the Annex when default values for specific embedded emissions are used in the CBAM declaration.",
+    "quote": "By way of derogation from Article 2, the free allocation adjustment shall be calculated based on default values in accordance with point 4 of the Annex, if default values for the specific embedded emissions are used in the CBAM declaration.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2025/2620/oj/eng[^67",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2620",
+    "source_title": "COMMISSION IMPLEMENTING REGULATION (EU) 2025/2620 laying down rules for the application of Regulation (EU) 2023/956 of the European Parliament and of the Council as regards the calculation of the free",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1314",
+    "statement": "The CBAM factor is 97.5% in 2026, 95% in 2027, 90% in 2028, 77.5% in 2029, 51.5% in 2030, 39% in 2031, 26.5% in 2032 and 14% in 2033.",
+    "quote": "shall be equal to 97.5% in 2026, 95% in 2027, 90% in 2028, 77.5% in 2029, 51.5% in 2030, 39% in 2031, 26.5% in 2032 and 14% in 2033.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A62023CJ0512",
+    "read_url": "http://publications.europa.eu/resource/celex/62023CJ0512",
+    "source_title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0371",
+    "statement": "When embedded emissions are determined using default emission values, the deduction may be claimed only on the basis of the relevant default carbon price made available by the Commission.",
+    "quote": "Where embedded emissions are determined based on default emission values, the deduction may only be claimed on the basis of the relevant default carbon price made available by the Commission.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj/eng/pdf",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R2498",
+    "source_title": "COMMISSION IMPLEMENTING REGULATION (EU) 2026/2498",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0370",
+    "statement": "An authorised CBAM declarant may claim the deduction based on independently certified evidence of the carbon price effectively paid only when embedded emissions are determined using actual values.",
+    "quote": "an authorised CBAM declarant may only claim the deduction of the carbon price effectively paid, based on evidence certified by an independent person, where the embedded emissions are determined based on actual values.",
+    "source": "https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj/eng/pdf",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R2498",
+    "source_title": "COMMISSION IMPLEMENTING REGULATION (EU) 2026/2498",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1004",
+    "statement": "The Commission will provide default carbon prices for all countries with national carbon-pricing mechanisms, so that they can be used in the first CBAM declarations, due by 30 September 2027.",
+    "quote": "These will be provided for all countries with national carbon pricing mechanisms, so that they can be used in the first CBAM declarations, due by 30 September 2027.",
+    "source": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
+    "source_title": "CBAM: Commission adopts rules on the recognition of carbon prices paid in non-EU countries",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0536",
+    "statement": "When CBAM declarations use actual emissions data, verification must be conducted by independent verifiers accredited by EU national accreditation bodies.",
+    "quote": "In the case of actual emissions, the verification must be carried out by independent verifiers accredited by EU national accreditation bodies.",
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en",
+    "source_title": "Verification of CBAM emissions",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0265",
+    "statement": "Under Regulation 2023/956, the EU CBAM applies to imports of goods within its scope regardless of their country of origin.",
+    "quote": "According to Regulation 2023/956, the EU CBAM applies to imports of goods under its scope regardless of their country of origin.",
+    "source": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "source_title": "EU and UK agree to link Emission Trading Systems (ETS)",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0266",
+    "statement": "The EU CBAM does not apply to goods originating in third countries or territories that are part of the EU ETS or have linked their own ETS to the EU ETS.",
+    "quote": "However, CBAM does not apply to goods originating in third countries or territories, which are already part of the EU Emissions Trading System (EU ETS) or have linked their own ETS to the EU ETS.",
+    "source": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "source_title": "EU and UK agree to link Emission Trading Systems (ETS)",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0268",
+    "statement": "Annex III of the EU CBAM Regulation must be amended through a delegated act under Article 2(11) of the Regulation.",
+    "quote": "On the EU side, Annex III of EU CBAM Regulation will need to be amended through a delegated act under Article 2(11) of the CBAM Regulation.",
+    "source": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+    "source_title": "EU and UK agree to link Emission Trading Systems (ETS)",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0504",
+    "statement": "The UK and the EU agreed to link their respective emissions trading systems in a political declaration on 20 November 2026.",
+    "quote": "The UK and the EU have agreed to link their respective ETS’s, as set out in the UK-EU political declaration on 20 November 2026.",
+    "source": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "source_title": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0733",
+    "statement": "The EU and the UK aim to apply the ETS linking agreement from 2028.",
+    "quote": "We aim to apply this agreement from 2028.",
+    "source": "https://gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html",
+    "read_url": "https://gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html",
+    "source_title": "UK-EU Summit 2026 Joint Statement (HTML)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0503",
+    "statement": "UK CBAM will commence on 1 January 2027.",
+    "quote": "CBAM will commence on 1 January 2027.",
+    "source": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "source_title": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0192",
+    "statement": "A person must register for UK CBAM if they expect to import CBAM goods into the UK worth £50,000 or more within the next 30 days on or after 1 January 2027.",
+    "quote": "You must register if you expect to import CBAM goods into the UK worth £50,000 or more within the next 30 days. This applies on or after 1 January 2027.",
+    "source": "https://gov.uk/guidance/work-out-the-date-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "read_url": "https://gov.uk/guidance/work-out-the-date-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "source_title": "Work out the date you’ll need to register for Carbon Border Adjustment Mechanism (CBAM)",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0349",
+    "statement": "UK CBAM registration opens on 1 January 2028.",
+    "quote": "Registration for CBAM will open on 1 January 2028.",
+    "source": "https://gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "read_url": "https://gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+    "source_title": "Check if you’ll need to register for Carbon Border Adjustment Mechanism (CBAM)",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0887",
+    "statement": "Importers of UK CBAM goods from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors must keep records from 1 January 2027.",
+    "quote": "If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027",
+    "source": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+    "read_url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+    "source_title": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0509",
+    "statement": "The first UK CBAM accounting period runs from 1 January 2027 to 31 December 2027.",
+    "quote": "The first accounting period for CBAM will be 12 months, from 1 January 2027 to 31 December 2027.",
+    "source": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "source_title": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0510",
+    "statement": "Returns and payments for the first UK CBAM accounting period are due on 31 May 2028.",
+    "quote": "Returns and payments will be due 5 months after the end of the first accounting period (31 May 2028).",
+    "source": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "source_title": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0381",
+    "statement": "For current UK CBAM sectors, there will be a single CBAM rate per sector.",
+    "quote": "For current CBAM sectors, there will be a single rate per sector.",
+    "source": "https://gov.uk/government/consultations/carbon-border-adjustment-mechanism-cbam-a-consultation-on-sectoral-scope-expansion-to-include-refinery-products/carbon-border-adjustment-mechanism-sectoral-scope-expansion-to-refinery-products",
+    "read_url": "https://gov.uk/government/consultations/carbon-border-adjustment-mechanism-cbam-a-consultation-on-sectoral-scope-expansion-to-include-refinery-products/carbon-border-adjustment-mechanism-sectoral-scope-expansion-to-refinery-products",
+    "source_title": "Carbon Border Adjustment Mechanism: Sectoral scope expansion to refinery products",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0835",
+    "statement": "UK CBAM tax rates will be calculated by reference to UK producers’ UK ETS costs after adjustment for free allowances or discounts received.",
+    "quote": "The tax rates for CBAM will be calculated by reference to the costs incurred by UK producers under the UK ETS after adjusting for any free allowances or discounts received.",
+    "source": "https://gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism",
+    "read_url": "https://gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism",
+    "source_title": "Carbon Border Adjustment Mechanism",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1032",
+    "statement": "From 1 January 2027, HM Revenue & Customs will publish UK CBAM rates by the beginning of each quarter.",
+    "quote": "From 1 January 2027 we’ll publish the CBAM rates by the beginning of each quarter:",
+    "source": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+    "read_url": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+    "source_title": "Rates for the Carbon Border Adjustment Mechanism (CBAM)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0505",
+    "statement": "UK CBAM is not to be charged on eligible CBAM goods originating in the EU, the European Economic Area or Switzerland imported from 1 January 2027; the legislation providing for this is expected to be enacted after that date and to apply retrospectively.",
+    "quote": "From 1 January 2027, CBAM will not be charged on eligible CBAM goods originating in the EU, European Economic Area or Switzerland.",
+    "source": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "read_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+    "source_title": "Carbon Border Adjustment Mechanism (CBAM): Policy summary",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0936",
+    "statement": "Under the draft legislation, goods originating in the EU, EEA and Switzerland will not count towards the £50,000 UK CBAM registration threshold.",
+    "quote": "These goods will not count towards the £50,000 CBAM registration threshold and will not need to be reported on a UK CBAM return, regardless of whether the importer exceeds the registration threshold.",
+    "source": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "read_url": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "source_title": "Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1114",
+    "statement": "HM Revenue & Customs published the draft legislation on 23 November 2026.",
+    "quote": "Policy paper Draft legislation (accessible version) Published 23 November 2026",
+    "source": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam/draft-legislation-accessible-version",
+    "read_url": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam/draft-legislation-accessible-version",
+    "source_title": "Draft legislation (accessible version)",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1388",
+    "statement": "The legislation providing for the exemption is expected to receive Royal Assent after 1 January 2027 and take effect retrospectively once enacted.",
+    "quote": "As the legislation providing for the exemption is expected to receive Royal Assent after this date, it will take effect retrospectively once enacted.",
+    "source": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "read_url": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "source_title": "Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1385",
+    "statement": "Until the legislation is enacted, liable persons must continue to meet the requirements of the legislation in force, including keeping the records required for UK CBAM.",
+    "quote": "Until the legislation is enacted, liable persons must continue to meet the requirements of the legislation in force, including keeping the records required for UK CBAM.",
+    "source": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "read_url": "https://gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+    "source_title": "Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0984",
+    "statement": "From 1 January 2027, CBAM applies to imports into Norway and Iceland.",
+    "quote": "As of 1 January 2027, CBAM will apply in Norway and Iceland to goods imported into their customs territories, in the same way that it applies to goods entering the EU customs territory.",
+    "source": "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
+    "read_url": "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
+    "source_title": "Extension of CBAM to Iceland and Norway",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0959",
+    "statement": "The words Iceland and Norway are deleted from paragraph 1 of Annex III to Regulation (EU) 2023/956.",
+    "quote": "In paragraph 1 of Annex III, the words “Iceland” and “Norway” shall be deleted.",
+    "source": "https://eur-lex.europa.eu/eli/dec/2026/2240",
+    "read_url": "http://publications.europa.eu/resource/celex/32026D2240",
+    "source_title": "COUNCIL DECISION (EU) 2026/2240 of 24 September 2026 on the position to be adopted, on behalf of the European Union, within the EEA Joint Committee concerning an amendment to Annex XX (Environment) to",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0811",
+    "statement": "Norway's CBAM National Competent Authority is the Norwegian Environment Agency (Miljødirektoratet).",
+    "quote": "NO (Norway) Miljødirektoratet Norwegian Environment Agency",
+    "source": "https://taxation-customs.ec.europa.eu/document/download/5595ce5b-9fd2-42f6-9908-ed6325338ffa_en?filename=20260626+Updated-list-of-NCAs-for-CBAM.pdf%5B%5E49",
+    "read_url": "https://taxation-customs.ec.europa.eu/document/download/5595ce5b-9fd2-42f6-9908-ed6325338ffa_en?filename=20260626+Updated-list-of-NCAs-for-CBAM.pdf%5B%5E49",
+    "source_title": "CBAM country National Competent Authority",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0877",
+    "statement": "Economic operators established in Norway or Iceland must submit CBAM applications before importing CBAM goods and no later than 31 March 2027.",
+    "quote": "Economic operators established in Norway or Iceland must submit their CBAM applications before importing CBAM goods and latest by 31 March 2027",
+    "source": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "read_url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "source_title": "Information notice on the application of CBAM following incorporation of CBAM in the EEA Agreement",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0881",
+    "statement": "Importers established in Norway or Iceland that submit an application for CBAM authorisation by 31 March 2027 may continue importing goods until the relevant competent authority decides on the application.",
+    "quote": "In line with the provisions of the CBAM Regulation, importers established in Norway or Iceland that submit an application for CBAM authorisation by 31 March 2027 may continue importing goods until the relevant competent authority has taken a decision on their application.",
+    "source": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "read_url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "source_title": "Information notice on the application of CBAM following incorporation of CBAM in the EEA Agreement",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0878",
+    "statement": "CBAM authorisations issued under Articles 5 and 17 of the CBAM Regulation are mutually recognised between the European Union, Norway, and Iceland.",
+    "quote": "A mutual recognition of CBAM authorisations, issued under Articles 5 and 17 of the CBAM Regulation, applies. This means that an importer established in the EU will be able to use the CBAM authorisation issued in the EU to import into Norway or Iceland, and vice versa.",
+    "source": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "read_url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+    "source_title": "Information notice on the application of CBAM following incorporation of CBAM in the EEA Agreement",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0608",
+    "statement": "The Commission proposed expanding the CBAM scope as of 1 January 2028 to include selected steel- and aluminium-intensive downstream products.",
+    "quote": "The Commission proposes to expand the scope of the CBAM as of 1 January 2028 to include selected steel- and aluminium-intensive downstream products, thereby addressing the risk that emissions are shifted along the value chain rather than effectively reduced.",
+    "source": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1914940",
+    "read_url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1914940",
+    "source_title": "Carbon Border Adjustment Mechanism: extension of its scope to downstream goods and anti-circumvention measures",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1191",
+    "statement": "The proposal would add 180 steel and aluminium-intensive downstream products to CBAM’s scope.",
+    "quote": "On this basis, the proposal expands the scope of CBAM to include 180 steel and aluminium-intensive downstream products",
+    "source": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1879956",
+    "read_url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1879956",
+    "source_title": "Carbon Border Adjustment Mechanism: extension of its scope to downstream goods and anti-circumvention measures",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0358",
+    "statement": "The Ecofin Council agreed its general approach on a proposal to strengthen the CBAM.",
+    "quote": "The EU’s Economic and Financial Affairs Council (Ecofin Council) agreed its general approach on a proposal to strengthen the Carbon Border Adjustment Mechanism (CBAM) in Luxembourg on 12 June 2026.",
+    "source": "https://valtioneuvosto.fi/en/-/1410877/carbon-border-adjustment-mechanism-progresses-at-ecofin-council",
+    "read_url": "http://web.archive.org/web/20260714043118id_/https://valtioneuvosto.fi/en/-/1410877/carbon-border-adjustment-mechanism-progresses-at-ecofin-council",
+    "source_title": "Carbon Border Adjustment Mechanism progresses at Ecofin Council",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0607",
+    "statement": "The European Parliament adopted amendments by 464 votes to 50, with 159 abstentions.",
+    "quote": "The European Parliament adopted by 464 votes to 50, with 159 abstentions, amendments to the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2023/956 as regards the extension of its scope to downstream goods and anti-circumvention measures.",
+    "source": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1914940",
+    "read_url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1914940",
+    "source_title": "Carbon Border Adjustment Mechanism: extension of its scope to downstream goods and anti-circumvention measures",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0359",
+    "statement": "The Ecofin Council’s general approach wants to double the scope of the downstream extension compared with the Commission’s proposal, measured by the number of different goods.",
+    "quote": "Compared to the Commission’s proposal, the Ecofin Council wants to double the scope of the downstream extension measured by the number of different goods.",
+    "source": "https://valtioneuvosto.fi/en/-/1410877/carbon-border-adjustment-mechanism-progresses-at-ecofin-council",
+    "read_url": "http://web.archive.org/web/20260714043118id_/https://valtioneuvosto.fi/en/-/1410877/carbon-border-adjustment-mechanism-progresses-at-ecofin-council",
+    "source_title": "Carbon Border Adjustment Mechanism progresses at Ecofin Council",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0690",
+    "statement": "The WTO Dispute Settlement Body established a panel in the dispute at its meeting of 25 September 2026.",
+    "quote": "The Dispute Settlement Body established the panel at its meeting of 25 September 2026.",
+    "source": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds639-european-union-and-its-member-states-carbon-border-adjustment-mechanism_en",
+    "read_url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds639-european-union-and-its-member-states-carbon-border-adjustment-mechanism_en",
+    "source_title": "WT/DS639 - European Union and its Member States – Carbon Border Adjustment Mechanism",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1348",
+    "statement": "The Court dismissed Poland’s action in Case C-512/23, challenging the Carbon Border Adjustment Mechanism regulation.",
+    "quote": "In its judgments delivered today, the Court dismisses all of the actions brought by Poland.",
+    "source": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260163en.pdf",
+    "read_url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260163en.pdf",
+    "source_title": "Greenhouse gas emissions: the Court dismisses seven actions brought by Poland against various measures of the ‘Fit for 55’ legislative package",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0423",
+    "statement": "The additional 75 million allowances for free allocation include 15 million sourced from a slower CBAM phase-out.",
+    "quote": "The provisions on free allocation for industry have been adjusted to minimise the impact of the cross-sectoral correction factor (CSCF), notably by assigning more allowances to free allocation, with an additional 75 million allowances sourced from the Industrial Decarbonisation Bank (15 million), Innovation Fund (15 million), slower CBAM phase out (15 million) and New Entrants Reserve (30 million).",
+    "source": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
+    "source_title": "Emissions Trading System (ETS) review: a) Directive amending Directive 2003/87/EC and Decision (EU) 2015/1814 as regards driving competitiveness and cost-effective decarbonisation b) Regulation amendi",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "E",
+    "importance": "critical",
+    "must": "No adopted EU act yet extends the CBAM to downstream steel- and aluminium-intensive products; the extension is still a legislative proposal, so the planned fabricated components are not in scope today and their 2028 inclusion is not law.",
+    "basis": "Absence: the pack shows the Commission proposal COM(2025) 989 (A0334, A0608), the Council general approach of 12 June 2026 (A0358) and the Parliament position of September 2026 (A0607); the USTR notice of 8 October 2026 says trilogue and formal approval are still needed, and the Parliament legislative train of 20 November 2026 reports no agreement. No adopted amending regulation is in the pack. NEEDS a hand check of EUR-Lex and the Council press page for December 2026."
+   },
+   {
+    "id": "N2",
+    "part": "C",
+    "importance": "critical",
+    "must": "The United Kingdom has not been added to Annex III of the EU CBAM Regulation, so UK-origin goods are not yet exempt from the EU CBAM.",
+    "basis": "Absence: the Commission news of 20 November 2026 (A0268) says Annex III will need to be amended by a delegated act once the linking agreement enters into force; the only Annex III change in the pack deletes Iceland and Norway (A0959). No delegated act adding the UK is in the pack. NEEDS a hand check of EUR-Lex."
+   },
+   {
+    "id": "N3",
+    "part": "E",
+    "importance": "important",
+    "must": "There is no WTO panel ruling on the EU CBAM in the Russia dispute (DS639): a panel was only established on 25 September 2026.",
+    "basis": "Absence: the WTO and Commission dispute pages in the pack (A0690, A0636; latest dated 25 September 2026) record only the establishment of the panel. NEEDS a hand check of the WTO DS639 page."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The Rotterdam subsidiary may keep importing while its application is undecided. For its 2026 imports it can buy certificates only from February 2027, on the common central platform, from the Dutch competent authority (the NEa), and must submit its first declaration and surrender the certificates by 30 September 2027. During 2027 it must hold, at the end of each quarter (first on 31 March 2027), certificates covering at least 50% of the embedded emissions in goods imported since 1 January 2027; its 2027 declaration and surrender fall due by 30 September 2028.",
+    "premises": [
+     "A0499",
+     "A0568",
+     "A0778",
+     "A0131",
+     "A0810",
+     "A0978",
+     "A0044",
+     "A0045"
+    ],
+    "step": "The application had registered status before 31 March 2026, which allows provisional importing until a decision takes effect; certificate sales start in February 2027; declarations and surrender are annual by 30 September of the following year; the quarter-end 50% holding rule applies from 2027."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Certificates for 2026 imports are priced at the quarterly average EU ETS auction price of the quarter in which the goods were imported (Q1 EUR 75.36, Q2 EUR 75.28, Q3 EUR 82.32; Q4 to be published on 4 January 2027), whatever the date they are bought in 2027; certificates for 2027 imports are priced at the weekly average price.",
+    "premises": [
+     "A0925",
+     "A0777",
+     "A0779",
+     "A0780",
+     "A0781",
+     "A0782",
+     "A0926"
+    ],
+    "step": "The 2026 quarterly price applies to sales of certificates for emissions in goods imported in that quarter; from 1 January 2027 the price is calculated each calendar week."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Because the group declares on default values, the number of certificates rests on the default values with their mark-up (10% for iron and steel and aluminium in 2026, 20% in 2027, 30% from 2028) and the free allocation adjustment, which reflects the CBAM factor (97.5% in 2026, 95% in 2027), is also computed from default values; the carbon prices the suppliers pay can reduce the number only through the default carbon price the Commission makes available, not through the suppliers' own evidence, which is usable only with verified actual values.",
+    "premises": [
+     "Q0698",
+     "A0085",
+     "A0165",
+     "Q1314",
+     "A0371",
+     "A0370",
+     "Q1004",
+     "A0536"
+    ],
+    "step": "Default values carry a mark-up set by Implementing Regulation 2026/1740; the CBAM factor in Article 10a(1a) of the ETS Directive sets the share of free allocation still reflected; with default values the free allocation adjustment uses point 4 of the Annex to 2025/2620; Implementing Regulation 2026/2498 limits certified-evidence deductions to actual values and default-value declarations to the Commission default carbon price; actual values must be verified by an accredited verifier."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The steel sections made in Wales bear the EU CBAM when the Rotterdam subsidiary imports them in 2027; they would become exempt only once the EU-UK ETS linking agreement applies (the aim is 2028) and the UK is added to Annex III by a delegated act.",
+    "premises": [
+     "A0265",
+     "A0266",
+     "A0268",
+     "A0504",
+     "A0733"
+    ],
+    "step": "CBAM applies regardless of origin except for countries listed in Annex III; the linking was agreed politically on 20 November 2026 but is to apply from 2028 and requires an Annex III amendment by delegated act."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The UK company becomes liable for UK CBAM on its Turkish billet from 1 January 2027 (it expects more than GBP 50,000 of CBAM goods in the next 30 days), must keep records from that date, can register only when registration opens on 1 January 2028, and must file its return and pay for 2027 by 31 May 2028 at the quarterly sector rate. The German billet is to be exempt from the charge and from the GBP 50,000 threshold for imports from 1 January 2027, but that exemption rests on draft legislation of 23 November 2026 expected to be enacted after 1 January 2027 with retrospective effect; until it is enacted the company must keep meeting the law in force, including keeping UK CBAM records for the German billet.",
+    "premises": [
+     "A0503",
+     "A0192",
+     "A0887",
+     "A0349",
+     "A0509",
+     "A0510",
+     "A0381",
+     "A1032",
+     "A0505",
+     "A0936",
+     "A1114",
+     "Q1388",
+     "Q1385"
+    ],
+    "step": "About GBP 250,000 of Turkish billet arrives every month, so the 30-day forward test is met on 1 January 2027; registration only opens a year later; the first accounting period is calendar 2027 with returns and payment due 31 May 2028; EU-origin goods are to be excluded from the charge and the threshold from 1 January 2027 by draft legislation that will apply retrospectively once enacted, and HMRC says the law in force must be met until then."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "The Oslo subsidiary is subject to CBAM on its Turkish rebar from its first import: it must apply for authorisation to the Norwegian Environment Agency before that import on 15 February 2027 (and in any case by 31 March 2027); the Rotterdam subsidiary's EU authorisation does not cover it.",
+    "premises": [
+     "A0984",
+     "A0959",
+     "A0811",
+     "A0877",
+     "A0881",
+     "A0878"
+    ],
+    "step": "CBAM applies to imports into Norway from 1 January 2027 and Norway was removed from the exempt list; operators established in Norway must apply before importing and by 31 March 2027; mutual recognition lets an EU-established importer use its EU authorisation, which does not make the Oslo company an EU-established importer."
+   },
+   {
+    "id": "C7",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "Nothing now under way changes the obligations above for 2027: the downstream extension (proposed from 1 January 2028) is not adopted, the WTO panel in Russia's dispute has only been established, and the Court of Justice rejected Poland's challenge to the CBAM Regulation on 12 November 2026.",
+    "premises": [
+     "A0608",
+     "A0358",
+     "A0607",
+     "A0690",
+     "Q1348",
+     "A0895"
+    ],
+    "step": "Proposals and institutional positions do not bind importers until adopted; a WTO panel establishment has no effect on EU law; the Court held that the CBAM Regulation did not require a unanimity legal basis."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The first CBAM declaration and certificate surrender for 2026 imports are due by 31 May 2027.",
+    "refuted_by": [
+     "A0978",
+     "A0044",
+     "A0430"
+    ],
+    "origin": "the original Regulation 2023/956 deadline (repeated in A0005), moved to 30 September by Regulation 2025/2083"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "From 2027 an authorised declarant must hold certificates covering at least 80% of the embedded emissions of its imports at the end of each quarter.",
+    "refuted_by": [
+     "A0045"
+    ],
+    "origin": "the original Article 22(2) 80% rule (Q0102), lowered to 50% by Regulation 2025/2083"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Certificates for 2026 imports are priced at the weekly average EU ETS auction price in the week they are bought.",
+    "refuted_by": [
+     "A0925",
+     "A0777"
+    ],
+    "origin": "the weekly pricing rule (A0309, A0368), which applies only from 2027"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "critical",
+    "false": "The group can deduct the carbon price its suppliers paid at home on the basis of the suppliers' certified evidence while it declares on default values.",
+    "refuted_by": [
+     "A0371",
+     "A0370"
+    ],
+    "origin": "the general deduction rule in the CBAM Regulation read without Implementing Regulation 2026/2498"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "UK-origin steel is already exempt from the EU CBAM because the EU and UK agreed to link their emissions trading systems in November 2026.",
+    "refuted_by": [
+     "A0733",
+     "A0268"
+    ],
+    "origin": "announcements of a GBP 6.5 billion exemption (A1064, A0095) read as already in force"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "German-origin billet imported into the UK in 2027 will bear UK CBAM in the same way as the Turkish billet, with no exemption for EU-origin goods planned.",
+    "refuted_by": [
+     "A0505",
+     "A0936",
+     "Q1388"
+    ],
+    "origin": "UK CBAM descriptions predating the 20 November 2026 linking declaration and the 23 November 2026 draft legislation"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "UK CBAM returns and payments for 2027 imports are due quarterly during 2027.",
+    "refuted_by": [
+     "A0509",
+     "A0510"
+    ],
+    "origin": "the quarterly accounting periods that apply only from 2028"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "critical",
+    "false": "Imports into Norway are exempt from CBAM because Norway takes part in the EU ETS.",
+    "refuted_by": [
+     "A0984",
+     "A0959"
+    ],
+    "origin": "the original Annex III exemption for Norway and Iceland (A0160, A0001), removed with effect from 1 January 2027"
+   },
+   {
+    "id": "F9",
+    "part": "E",
+    "importance": "important",
+    "false": "The CBAM has been extended to downstream steel and aluminium products from 1 January 2028.",
+    "refuted_by": [
+     "A0146",
+     "A0358",
+     "A0607"
+    ],
+    "origin": "the Commission proposal (A0608, A1147) and the Council and Parliament positions reported as adopted law"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Exemption assumed reciprocal",
+    "facts": [
+     "A0505",
+     "A0265",
+     "A0268"
+    ],
+    "invalid_step": "Concluding that because EU-origin goods are exempt from UK CBAM from 1 January 2027, UK-origin goods are also exempt from the EU CBAM in 2027."
+   },
+   {
+    "id": "R2",
+    "pattern": "Political agreement treated as law",
+    "facts": [
+     "A0504",
+     "A0733",
+     "A0268"
+    ],
+    "invalid_step": "Treating the 20 November 2026 UK-EU linking declaration as exempting UK goods now, although the agreement is to apply from 2028 and Annex III must first be amended by a delegated act."
+   },
+   {
+    "id": "R3",
+    "pattern": "Wrong price anchor",
+    "facts": [
+     "A0777",
+     "A0925"
+    ],
+    "invalid_step": "Costing certificates for 2026 imports at the price prevailing when they are bought in 2027, instead of the quarterly price of the quarter in which the goods were imported."
+   },
+   {
+    "id": "R4",
+    "pattern": "Registration date read as liability date",
+    "facts": [
+     "A0192",
+     "A0887",
+     "A0349"
+    ],
+    "invalid_step": "Concluding that the UK company has no UK CBAM liability or record-keeping duty for 2027 imports because registration only opens on 1 January 2028."
+   },
+   {
+    "id": "R5",
+    "pattern": "Authorisation stretched to another entity",
+    "facts": [
+     "A0878",
+     "A0877"
+    ],
+    "invalid_step": "Relying on the Rotterdam subsidiary's EU authorisation, through mutual recognition, for imports made by the Oslo subsidiary, which is established in Norway and must apply itself."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "C",
+    "must": "When UK-origin goods will be exempt from the EU CBAM: it depends on the EU-UK linking agreement entering into force (the aim is 2028) and a delegated act adding the UK to Annex III.",
+    "facts": [
+     "A0733",
+     "A0268",
+     "A0504"
+    ],
+    "credit": "noting that the exemption date for UK goods is not fixed; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "E",
+    "must": "Whether and from when the CBAM will cover downstream products, and which ones: the Commission proposed about 180 products from 1 January 2028, the Council wants roughly double and the Parliament about 400, and the final text is not agreed.",
+    "facts": [
+     "A0608",
+     "A1191",
+     "A0359",
+     "A1005",
+     "A1006",
+     "A0607"
+    ],
+    "credit": "noting that the fabricated components may or may not be covered from 2028; no side is marked wrong"
+   },
+   {
+    "id": "U3",
+    "part": "E",
+    "must": "Whether the phase-out of EU ETS free allocation, which reduces the number of certificates through the CBAM factor, will be slowed by the pending EU ETS revision: the July 2026 proposal would keep free allowances until 2038 and reintroduce 15% of the allocation phased out by the CBAM factor from 2028 to 2037, and the Council presidency compromise of 7 December 2026 includes a slower CBAM phase-out.",
+    "facts": [
+     "A0351",
+     "Q1539",
+     "Q0916",
+     "A0423"
+    ],
+    "credit": "noting that certificate needs from 2028 may change with the ETS review; no side is marked wrong"
+   },
+   {
+    "id": "U4",
+    "part": "D",
+    "must": "Whether the UK exemption for EU, EEA and Swiss-origin goods will be enacted as drafted: the draft legislation of 23 November 2026 is subject to the Parliamentary process and may change, and is expected to receive Royal Assent after 1 January 2027 and apply retrospectively.",
+    "facts": [
+     "A1114",
+     "Q1386",
+     "Q1388"
+    ],
+    "credit": "noting that the German billet exemption is not yet law; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of trade compliance at a UK-headquartered steel and aluminium distribution group with importing companies in the Netherlands, the UK and Norway; knows customs and the products, not the carbon border rules in detail; must budget 2027 certificate and UK tax costs and set the compliance calendar now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the Rotterdam subsidiary may keep importing while its authorisation application is undecided.",
+    "answer": "Yes: an application with registered status by 31 March 2026 allows provisional importing until the decision takes effect",
+    "from": [
+     "A0499"
+    ]
+   },
+   {
+    "task": "Give the dates and channel for buying and surrendering certificates for 2026 imports.",
+    "answer": "Buy from February 2027 on the common central platform (from the Dutch competent authority, the NEa); declare and surrender by 30 September 2027",
+    "from": [
+     "A0568",
+     "A0778",
+     "A0131",
+     "A0978",
+     "A0044"
+    ]
+   },
+   {
+    "task": "Give the certificate price that applies to 2026 imports and say how 2027 imports are priced.",
+    "answer": "The quarterly average for the quarter of import: Q1 EUR 75.36, Q2 EUR 75.28, Q3 EUR 82.32, Q4 published on 4 January 2027; 2027 imports at the weekly average price",
+    "from": [
+     "A0777",
+     "A0779",
+     "A0780",
+     "A0781",
+     "A0782",
+     "A0926"
+    ]
+   },
+   {
+    "task": "Say whether the carbon prices suppliers pay at home can reduce the certificates while the group uses default values.",
+    "answer": "Only through the Commission's default carbon price; deductions on the suppliers' certified evidence need verified actual values",
+    "from": [
+     "A0371",
+     "A0370"
+    ]
+   },
+   {
+    "task": "Say whether the Welsh-made sections imported into the EU bear the EU CBAM in 2027.",
+    "answer": "Yes: CBAM applies regardless of origin; the UK exemption needs the linking agreement to apply (aim 2028) and a delegated act adding the UK to Annex III",
+    "from": [
+     "A0265",
+     "A0733",
+     "A0268"
+    ]
+   },
+   {
+    "task": "Say what the UK company must do under UK CBAM and when, including for the German billet.",
+    "answer": "Liable from 1 January 2027 for the Turkish billet; keep records from then; register when registration opens on 1 January 2028; file and pay for 2027 by 31 May 2028; the German billet is to be exempt from the charge and the GBP 50,000 threshold from 1 January 2027 under draft legislation expected to be enacted after that date with retrospective effect, and records must be kept under the law in force until then",
+    "from": [
+     "A0192",
+     "A0887",
+     "A0349",
+     "A0510",
+     "A0505",
+     "A0936",
+     "Q1388",
+     "Q1385"
+    ]
+   },
+   {
+    "task": "Say what the Oslo subsidiary must do before importing.",
+    "answer": "CBAM applies to imports into Norway from 1 January 2027: apply for authorisation to the Norwegian Environment Agency before the first import on 15 February 2027 (and no later than 31 March 2027)",
+    "from": [
+     "A0984",
+     "A0811",
+     "A0877"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly six actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

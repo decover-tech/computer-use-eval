@@ -1,0 +1,1255 @@
+{
+ "topic": "t-plus-one-settlement",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I head operations at an Irish UCITS management company in Dublin. We run physically replicated equity UCITS ETFs whose share classes are listed on Euronext Dublin, Xetra, the London Stock Exchange and SIX Swiss Exchange. The largest tracks an all-world equity index: about 60% US, 15% EU, 4% UK and 3% Swiss shares, with most of the rest in Asia-Pacific markets including Hong Kong, Australia, South Korea and India. We place all portfolio trades, including US ones, with EU investment firms that classify us as a professional client. We buy the currencies for purchases through FX trades settled in CLS, and we lend portfolio securities through an agent lender. Authorised participants create and redeem shares against cash; because of the Asian holdings, creation orders are placed the day before their trade date and settle two business days after it. Our London-listed distributing share class normally goes ex-dividend in the second week of October.\n\nAs of 8 December 2026, what does the move to shorter securities settlement cycles mean for us, and when? Cover:\n(A) whether any new requirements on how and by when we send trade allocations and confirmations to our EU brokers already apply to us, and if so which, and what else changes, and when, for our EU trading and our Dublin and Xetra lines;\n(B) when our London and Swiss lines and our UK and Swiss holdings move, whether the UK change is already law, what the Swiss change rests on, and what all this means for our October dividend on the London line;\n(C) what measured evidence from the US move shows for trade-date affirmation, settlement fails, clearing-fund requirements, operating costs and the liquidity of European ETFs holding US shares, and whether any European settlement data yet show how far that carries over;\n(D) what timing mismatches remain after Europe moves for our US trades, our FX funding, recalls of lent securities (and whether our lending itself is caught by the new cycles) and our primary-market creations, given when, or whether, Hong Kong, Australia, South Korea and India shorten their cycles;\n(E) whether any of these markets requires or offers same-day settlement, whether we may settle trades or creations on trade date, and with what consequences for us.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0108",
+    "statement": "Commission Delegated Regulation (EU) 2026/1536, amending the CSDR settlement-discipline RTS, starts to apply on 7 December 2026.",
+    "quote": "It shall start to apply from 7 December 2026.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1536/oj/eng/pdf",
+    "read_url": "https://eur-lex.europa.eu/eli/reg_del/2026/1536/oj/eng/pdf",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1536",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0268",
+    "statement": "Professional clients must ensure that the investment firm receives written allocations and written confirmations no later than 23:00 CET on the business day on which the transaction took place.",
+    "quote": "Professional clients shall ensure that the investment firm receives the written allocations and written confirmations referred to in paragraph 1 as soon as possible and by no later than 23:00 CET on the business day on which the transaction has taken place.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1536/oj/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1536",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1536",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0573",
+    "statement": "From 7 December 2026 the use of electronic, standardised communication channels and international messaging standards for allocations and confirmations is mandatory.",
+    "quote": "introduced by the amended RTS on Settlement Discipline, in particular, as of 7 December 2026, the mandatory use of: electronic, standardised communication channels and international messaging standards;",
+    "source": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
+    "read_url": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it",
+    "source_title": "One year to go for T+1 settlement: the regulatory framework is complete, now let’s make it happen",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0110",
+    "statement": "Investment firms must confirm receipt of a professional client's written allocation and confirmation within two hours of receipt.",
+    "quote": "Investment firms shall confirm receipt of the written allocation and of the written confirmation within two hours of that receipt.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1536/oj/eng/pdf",
+    "read_url": "https://eur-lex.europa.eu/eli/reg_del/2026/1536/oj/eng/pdf",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1536",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0817",
+    "statement": "ESMA's revised guidelines on standardised procedures and messaging protocols under Article 6(2) of CSDR apply from 7 December 2026.",
+    "quote": "These guidelines apply from 7 December 2026.",
+    "source": "https://esma.europa.eu/sites/default/files/2026-11/ESMA74-2119945926-3749_Guidelines_on_standardised_procedures_and_messaging_protocols.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2026-11/ESMA74-2119945926-3749_Guidelines_on_standardised_procedures_and_messaging_protocols.pdf",
+    "source_title": "Guidelines On standardised procedures and messaging protocols under Article 6(2) of Regulation (EU) No 909/2014",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0819",
+    "statement": "Those Article 6(2) requirements apply only to relationships between an investment firm and a professional client within the scope of MiFID II.",
+    "quote": "The requirements set out under Article 6(2) of CSDR should apply only to relationships involving an investment firm and a professional client within the scope of MiFID II.",
+    "source": "https://esma.europa.eu/sites/default/files/2026-11/ESMA74-2119945926-3749_Guidelines_on_standardised_procedures_and_messaging_protocols.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2026-11/ESMA74-2119945926-3749_Guidelines_on_standardised_procedures_and_messaging_protocols.pdf",
+    "source_title": "Guidelines On standardised procedures and messaging protocols under Article 6(2) of Regulation (EU) No 909/2014",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0674",
+    "statement": "Regulation (EU) 2025/2075, which shortens the EU settlement cycle to T+1, applies from 11 October 2027.",
+    "quote": "It shall apply from 11 October 2027.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2075/oj/eng[^97",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2075",
+    "source_title": "REGULATION (EU) 2025/2075 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 909/2014 as regards a shorter settlement cycle in the Union",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0669",
+    "statement": "For transactions in transferable securities executed on trading venues, the intended settlement date must be no later than the first business day after trading.",
+    "quote": "As regards transactions in transferable securities referred to in paragraph 1 which are executed on trading venues, the intended settlement date shall be no later than on the first business day after the trading takes place.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2075/oj/eng[^97",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2075",
+    "source_title": "REGULATION (EU) 2025/2075 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 909/2014 as regards a shorter settlement cycle in the Union",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0335",
+    "statement": "The UK government will legislate for T+1 to be mandatory in the UK from 11 October 2027.",
+    "quote": "The government also accepts this recommendation and will legislate for T+1 to be mandatory from this date forward.",
+    "source": "https://gov.uk/government/publications/accelerated-settlement-t1/government-response-to-technical-group-report",
+    "read_url": "https://gov.uk/government/publications/accelerated-settlement-t1/government-response-to-technical-group-report",
+    "source_title": "Government response to Technical Group report",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0074",
+    "statement": "On 20 November 2025, the UK Government published a draft Statutory Instrument proposing T+1 as the UK’s standard settlement cycle from 11 October 2027.",
+    "quote": "On 20 November 2025, the Government published a draft Statutory Instrument, along with a related policy note to make T+1 the standard settlement cycle in the UK from 11 October 2027.",
+    "source": "https://fca.org.uk/markets/about-t1-settlement",
+    "read_url": "https://fca.org.uk/markets/about-t1-settlement",
+    "source_title": "About T+1 settlement",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0963",
+    "statement": "The statutory instrument is subject to the affirmative procedure and requires debate and approval by both Houses of Parliament before it can be made.",
+    "quote": "This SI is subject to the affirmative procedure, meaning it needs to be debated and approved by both Houses of Parliament before it can be made.",
+    "source": "https://gov.uk/government/publications/accelerated-settlement-t1/policy-note-mandating-t1-settlement-in-the-uk",
+    "read_url": "https://gov.uk/government/publications/accelerated-settlement-t1/policy-note-mandating-t1-settlement-in-the-uk",
+    "source_title": "Policy note – Mandating T+1 settlement in the UK",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0624",
+    "statement": "Under the UK implementation plan, settlement instructions must reach the CSD no later than 05:59 UK time on T+1.",
+    "quote": "All settlement instruction submissions to the CSD will be completed as soon as is reasonably practicable and prior to any deadline set by any relevant intermediary, and no later than 05.59 UK time on T+13.",
+    "source": "https://acceleratedsettlement.co.uk/wp-content/uploads/2026/10/AST-Final-report.pdf",
+    "read_url": "https://acceleratedsettlement.co.uk/wp-content/uploads/2026/10/AST-Final-report.pdf",
+    "source_title": "UK Implementation Plan for first day of trading for T+1 settlement – 11th October 2027",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A0199",
+    "statement": "The London Stock Exchange's 2027 Dividend Procedures Timetable introduces an ex-dividend freeze from 4 October 2027 to 18 October 2027, during which no securities will be marked ex-dividend.",
+    "quote": "To avoid this risk, the Dividend Procedures Timetable for 2027 introduces a two-week Ex Dividend freeze from 4 October 2027 to 18 October 2027. During this period, no securities will be marked Ex Dividend.",
+    "source": "https://docs.londonstockexchange.com/resources/lse-notices/2026/12/04/t1-standard-settlement-factsheet-december-2026.pdf",
+    "read_url": "https://docs.londonstockexchange.com/resources/lse-notices/2026/12/04/t1-standard-settlement-factsheet-december-2026.pdf",
+    "source_title": "INTRODUCTION OF T+1 STANDARD SETTLEMENT FACTSHEET",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0115",
+    "statement": "Under the UK T+1 corporate-events standards, the ex-date must be on the same date as the record date.",
+    "quote": "KD1 The ex-date (which begins at the start of the day) must be on the same date as the record date (which is a snapshot taken at the end of the day).",
+    "source": "https://ecb.europa.eu/paym/groups/shared/docs/8577c-t-1-adaptation-plan-corporate-events-uk-euroclear-uk-international-october-2026.pdf",
+    "read_url": "https://ecb.europa.eu/paym/groups/shared/docs/8577c-t-1-adaptation-plan-corporate-events-uk-euroclear-uk-international-october-2026.pdf",
+    "source_title": "T+1 Corporate Events Adaptation Plan",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0198",
+    "statement": "Trades executed on 8 October 2027 under T+2 and on 11 October 2027 under T+1 will both settle on 12 October 2027.",
+    "quote": "Trades executed on Friday 8 October 2027 (T+2) and on Monday 11 October 2027 (T+1) will both settle on Tuesday 12 October 2027.",
+    "source": "https://docs.londonstockexchange.com/resources/lse-notices/2026/12/04/t1-standard-settlement-factsheet-december-2026.pdf",
+    "read_url": "https://docs.londonstockexchange.com/resources/lse-notices/2026/12/04/t1-standard-settlement-factsheet-december-2026.pdf",
+    "source_title": "INTRODUCTION OF T+1 STANDARD SETTLEMENT FACTSHEET",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0830",
+    "statement": "Switzerland and Liechtenstein will move to a T+1 settlement cycle on 11 October 2027.",
+    "quote": "Switzerland and Liechtenstein will move to a T+1 settlement cycle on 11 October 2027, in coordination with the EU and UK and in support of the key objective of a joint migration.",
+    "source": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "read_url": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "source_title": "Recommendations to the Shortening of the Settlement Cycle T+1 in Switzerland and Liechtenstein",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0831",
+    "statement": "Switzerland has no CSDR regulating the settlement cycle; the Swiss market is self-regulated.",
+    "quote": "Unlike the EU and UK, Switzerland does not have a Central Securities Depositories Regulation (CSDR) where the settlement cycle is regulated. Instead, the Swiss market is more self-regulated.",
+    "source": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "read_url": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "source_title": "Recommendations to the Shortening of the Settlement Cycle T+1 in Switzerland and Liechtenstein",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0832",
+    "statement": "Cash equities, fixed income, exchange-traded funds, structured products and warrants are in scope of the Swiss and Liechtenstein move to T+1.",
+    "quote": "The recommendations confirm that cash equities, fixed income securities, exchange‑traded funds, structured products, and warrants are within this scope and will migrate to the T+1 cycle.",
+    "source": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "read_url": "https://six-group.com/dam/download/sites/swiss-sptc/t1/swiss-sptc-tf-t1-recommendations-20251114-final-report.pdf",
+    "source_title": "Recommendations to the Shortening of the Settlement Cycle T+1 in Switzerland and Liechtenstein",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0995",
+    "statement": "Five common industry testing windows are planned for 2027 across the EU, UK and Switzerland, the first from 1 to 12 February 2027.",
+    "quote": "Five common industry testing windows are planned for 2027 across the EU, UK and Switzerland: Window 1: 1–12 February 2027. Window 2: 19–30 April 2027. Window 3: 17–28 May 2027. Window 4: 28 June–9 July 2027. Window 5: 23 August–10 September 2027.",
+    "source": "https://six-group.com/dam/download/securities-services/custody-and-settlement/t-1/tplusone-faq-swiss-value-chain-finalized.pdf",
+    "read_url": "https://six-group.com/dam/download/securities-services/custody-and-settlement/t-1/tplusone-faq-swiss-value-chain-finalized.pdf",
+    "source_title": "T+1 SIX- Switzerland & Liechtenstein Frequently Asked Questions (FAQ)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0705",
+    "statement": "The affirmation rate was 73% at the end of January 2024.",
+    "quote": "This marks a notable improvement from the 73% affirmation rate recorded at the end of January 2024.",
+    "source": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "read_url": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "source_title": "SIFMA, ICI, and DTCC Release “T+1 After Action Report”",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0704",
+    "statement": "After the US move, nearly 95% of transactions met the affirmation criteria by the 9:00 PM ET DTC cutoff on trade date.",
+    "quote": "Nearly 95% of transactions are meeting the affirmation criteria by the 9:00 PM ET cutoff on the trade date, as set by The Depository Trust Company (DTC).",
+    "source": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "read_url": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "source_title": "SIFMA, ICI, and DTCC Release “T+1 After Action Report”",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1020",
+    "statement": "CNS and non-CNS fails remained steady at about 2-3% and did not increase following the US T+1 conversion.",
+    "quote": "maintaining a steady 2–3% rate for CNS and non-CNS fails, which have not increased following the T+1 conversion.",
+    "source": "https://dtcc.com/annuals/2024/files/DTCC-Annual-Report-2024-Print.pdf",
+    "read_url": "http://web.archive.org/web/20260821162851id_/https://www.dtcc.com/annuals/2024/files/DTCC-Annual-Report-2024-Print.pdf",
+    "source_title": "2024 ANNUAL REPORT",
+    "source_kind": "filing",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1151",
+    "statement": "A Federal Reserve paper reports no noticeable change in US settlement fails after the move to T+1, other than during the NYSE trading halts of 4 June 2024.",
+    "quote": "Following the SEC’s implementation of the new settlement speed, there has not been a noticeable change in settlement fails other than trading halts, which were due to technical malfunctions, in the New York Stock Exchange on June 4, 2024.",
+    "source": "https://federalreserve.gov/econres/feds/files/2025101pap.pdf",
+    "read_url": "https://federalreserve.gov/econres/feds/files/2025101pap.pdf",
+    "source_title": "Settlement Speed and Financial Stability",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0706",
+    "statement": "The average NSCC Clearing Fund decreased by US$3.0 billion, or 23%, from the prior three-month T+2 average of US$12.8 billion to US$9.8 billion in a T+1 environment.",
+    "quote": "In a T+1 environment, the NSCC Clearing Fund decreased on average by US$3.0 Billion (23%) from the prior three-month average value of US$12.8 Billion in a T+2 environment to US$9.8 Billion.",
+    "source": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "read_url": "https://dtcc.com/news/2024/september/12/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "source_title": "SIFMA, ICI, and DTCC Release “T+1 After Action Report”",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0655",
+    "statement": "Staff costs of brokers, custodians and investors increased by 10–13% in Europe following the move to T+1 in North America, according to a Value Exchange survey.",
+    "quote": "According to a survey conducted by Value Exchange, following the move to T+1 in North America staff costs of brokers, custodians and investors increased by 10-13% in Europe",
+    "source": "https://parlament.gv.at/dokument/XXVIII/EU/11343/imfname_11452229.pdf",
+    "read_url": "https://parlament.gv.at/dokument/XXVIII/EU/11343/imfname_11452229.pdf",
+    "source_title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 909/2014 as regards a shorter settlement",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0654",
+    "statement": "ESMA analysis found that the liquidity of EU ETFs invested in US equities declined following the US move to T+1.",
+    "quote": "according to ESMA analysis, the liquidity of EU ETFs invested in US equities has declined following the US move to T+1108",
+    "source": "https://parlament.gv.at/dokument/XXVIII/EU/11343/imfname_11452229.pdf",
+    "read_url": "https://parlament.gv.at/dokument/XXVIII/EU/11343/imfname_11452229.pdf",
+    "source_title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 909/2014 as regards a shorter settlement",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0629",
+    "statement": "UK CREST data for Q1 2026 show an approximately 6% gap between the settlement performance of transactions entered for T+1 and those entered for T+2.",
+    "quote": "As can be seen there is a gap (approx 6%) between the settlement performance of T+1 transactions and the performance of T+2 transactions",
+    "source": "https://acceleratedsettlement.co.uk/q1-2026-settlement-and-monitoring-data",
+    "read_url": "http://web.archive.org/web/20260520225729id_/https://acceleratedsettlement.co.uk/q1-2026-settlement-and-monitoring-data/",
+    "source_title": "Q1 2026 Settlement and Monitoring Data",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1105",
+    "statement": "The T+1 Industry Steering Committee recommended completing trade allocations by 7:00 p.m. ET and trade confirmation and affirmation by the DTC cutoff time of 9:00 p.m. ET on trade date.",
+    "quote": "The participating members and associations of the T+1 Steering Committee recommend that trade allocations be completed by 7:00PM Eastern Time (ET), and that trade confirmation and affirmation be completed by the DTC cutoff time of 9:00 PM ET on trade date (T).",
+    "source": "https://cftc.gov/media/10326/GMAC_T+1_Resources_030624/download",
+    "read_url": "https://cftc.gov/media/10326/GMAC_T+1_Resources_030624/download",
+    "source_title": "GMAC T+1 Resources",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0161",
+    "statement": "For US market-on-close orders, EU participants must carry out allocation and affirmation between 22:00 and 03:00 CET.",
+    "quote": "EU market participants would have to undertake the allocation and affirmation processes derived from the execution of “market-on-close” orders out of office hours (between 22:00 and 3:00 AM CET) so that the settlement process can be finalised by 21:30 the next trading day",
+    "source": "https://esma.europa.eu/sites/default/files/2023-10/ESMA74-2119945925-1616_Call_for_evidence_on_the_shortening_of_the_settlement_cycle.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2023-10/ESMA74-2119945925-1616_Call_for_evidence_on_the_shortening_of_the_settlement_cycle.pdf",
+    "source_title": "Call for evidence On shortening the settlement cycle",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0784",
+    "statement": "FX transactions must be dealt, processed, and submitted to CLS no later than 00:00 on settlement day to be included in the CLS settlement cycle.",
+    "quote": "FX transactions must be dealt, processed, and submitted to CLS no later than 00:00 on settlement day (SD) to ensure their inclusion in the CLS settlement cycle.",
+    "source": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "source_title": "HIGH-LEVEL ROADMAP TO T+1 SECURITIES SETTLEMENT IN THE EU",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0216",
+    "statement": "The CLS operational timeline is not expected to change with T+1 implementation in the EU, UK and Switzerland.",
+    "quote": "The EU UK T+1 Testing Taskforce and the swissSPTC T+1 Taskforce understand that the Continuous Linked Settlement (CLS) operational timeline (see Appendix) is not expected to change with the implementation of T+1 in the EU, UK and CH.",
+    "source": "https://eu-t1.eu/wp-content/uploads/2026/09/2026-09-17-EU-UK-CH-T1-Testing-Plan-v.2.pdf",
+    "read_url": "https://eu-t1.eu/wp-content/uploads/2026/09/2026-09-17-EU-UK-CH-T1-Testing-Plan-v.2.pdf",
+    "source_title": "European Union (EU), United Kingdom (UK), and Switzerland (CH) T+1 Testing Plan",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0495",
+    "statement": "Securities lending or borrowing, buy-sell back or sell-buy back and repurchase transactions are exempt from the EU T+1 requirement only when documented as single transactions composed of two linked operations.",
+    "quote": "(d) the following securities financing transactions, provided that they are documented as single transactions composed of two linked operations: (i) securities lending or securities borrowing as defined in Article 3, point (7), of Regulation (EU) 2015/2365",
+    "source": "https://data.consilium.europa.eu/doc/document/PE-23-2025-REV-1/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/PE-23-2025-REV-1/en/pdf",
+    "source_title": "REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL AMENDING REGULATION (EU) NO 909/2014 AS REGARDS A SHORTER SETTLEMENT CYCLE IN THE UNION",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0961",
+    "statement": "The UK draft statutory instrument exempts securities financing transactions from the T+1 requirement.",
+    "quote": "The SI introduces an exemption for securities financing transactions (SFTs), as recommended by the AST.",
+    "source": "https://gov.uk/government/publications/accelerated-settlement-t1/policy-note-mandating-t1-settlement-in-the-uk",
+    "read_url": "https://gov.uk/government/publications/accelerated-settlement-t1/policy-note-mandating-t1-settlement-in-the-uk",
+    "source_title": "Policy note – Mandating T+1 settlement in the UK",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0787",
+    "statement": "The EU industry roadmap recommends a standardised securities-lending recall notification deadline of 17:00 on trade date.",
+    "quote": "Adopt a standardised recall notification request deadline, of 17:00 on Trade Date (T).",
+    "source": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "source_title": "HIGH-LEVEL ROADMAP TO T+1 SECURITIES SETTLEMENT IN THE EU",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0365",
+    "statement": "For the UK market under T+1, the stock-lending recall notification cut-off is 16:00 GMT on trade date.",
+    "quote": "In the context of the UK where the market (stock exchange) closes at 16:30 GMT, the below means that the recall notification issuance cut off time would be 16:00 GMT on trade date or T+0.",
+    "source": "https://islaemea.org/isla-best-practice-handbook/isla-best-practice-handbook/recalls-notifications",
+    "read_url": "http://web.archive.org/web/20250917233106id_/https://www.islaemea.org/isla-best-practice-handbook/isla-best-practice-handbook/recalls-notifications/",
+    "source_title": "Recalls & Notifications",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0783",
+    "statement": "Settling ETF creations on an indicative T+0 basis may cause a long cash breach of the UCITS 20% limit when the creation is larger than 20% of the ETF's assets under management.",
+    "quote": "This may result in a “long” cash breach of the above-mentioned 20% limit under the UCITS Directive when creation size is greater than20% of the ETF’s assets under management (AUM).",
+    "source": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2025-06/High-level_Roadmap_to_T_1_Securities_Settlement_in_the_EU.pdf",
+    "source_title": "HIGH-LEVEL ROADMAP TO T+1 SECURITIES SETTLEMENT IN THE EU",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0185",
+    "statement": "Adopting T+0 settlement for ETFs tracking benchmarks containing APAC securities could result in multiple breaches per day, compared with a handful per year today.",
+    "quote": "adopting the T+0 settlement approach for ETFs tracking benchmarks containing APAC securities could result in multiple breaches per day, compared to a handful per year today.",
+    "source": "https://esma.europa.eu/sites/default/files/2025-07/T_1_Industry_Committee_High_Level_Roadmap_-_Launch_event_presentation.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2025-07/T_1_Industry_Committee_High_Level_Roadmap_-_Launch_event_presentation.pdf",
+    "source_title": "EU T+1 INDUSTRY COMMITTEE HIGH LEVEL ROADMAP LAUNCH EVENT",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1071",
+    "statement": "HKEX targets implementation of T+1 in the Hong Kong cash market in the second half of 2028, subject to market readiness and regulatory approvals.",
+    "quote": "HKEX will target an implementation date in 2H 2028, subject to market readiness and regulatory approvals.",
+    "source": "https://hkex.com.hk/-/media/HKEX-Market/Services/Settlement-and-Depository/Accelerated-Settlement-for-the-Hong-Kong-Cash-Market-T1/T1ConsultationConclusion.pdf",
+    "read_url": "http://web.archive.org/web/20261016110017id_/https://www.hkex.com.hk/-/media/HKEX-Market/Services/Settlement-and-Depository/Accelerated-Settlement-for-the-Hong-Kong-Cash-Market-T1/T1ConsultationConclusion.pdf",
+    "source_title": "Hong Kong’s next steps to T+1 Consultation Conclusions",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1053",
+    "statement": "Korea's draft Roadmap for Shortening the Securities Settlement Cycle (T+1) was announced on 3 November 2026.",
+    "quote": "present the draft Roadmap for Shortening the Securities Settlement Cycle (T+1), announced on November 3",
+    "source": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6526",
+    "read_url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6526",
+    "source_title": "Third Global Core Investor Consultation Held to Discuss T+1 Settlement Roadmap",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1054",
+    "statement": "Korea's transition to T+1 will proceed only after market readiness has been confirmed through at least six months of integrated testing.",
+    "quote": "The transition will proceed only after market readiness has been confirmed through at least six months of integrated testing.",
+    "source": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6526",
+    "read_url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6526",
+    "source_title": "Third Global Core Investor Consultation Held to Discuss T+1 Settlement Roadmap",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0708",
+    "statement": "ASX intends to proceed on the basis that, if a decision is made to move to T+1 settlement, the move should occur after implementation of Release 2 of the CHESS replacement.",
+    "quote": "ASX intends to proceed on the basis that if a decision is made to move to T+1 settlement, it should occur after implementation of Release 2 of CHESS replacement",
+    "source": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
+    "read_url": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
+    "source_title": "ASX Cash Equities Clearing and Settlement Advisory Group Communique",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0709",
+    "statement": "ASX's T+1 go-live is to be at least 12 months after the go-live of CHESS replacement Release 2.",
+    "quote": "with the T+1 go-live date to be at least 12 months after the Release 2 go-live date",
+    "source": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
+    "read_url": "https://asx.com.au/content/dam/asx/about/advisory-group/advisory-group-comminuque-20260401.pdf",
+    "source_title": "ASX Cash Equities Clearing and Settlement Advisory Group Communique",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0432",
+    "statement": "India completed its transition from T+2 to T+1 in January 2023.",
+    "quote": "In the beginning of 2022, India initiated a phased monthly transition from a standard T+2 equity settlement cycle to a T+1 model. This shift was finally completed in January 2023.",
+    "source": "https://esma.europa.eu/sites/default/files/2024-11/ESMA74-2119945925-1969_Report_on_shortening_settlement_cycle.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2024-11/ESMA74-2119945925-1969_Report_on_shortening_settlement_cycle.pdf",
+    "source_title": "ESMA assessment of the shortening of the settlement cycle in the European Union",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0675",
+    "statement": "The Regulation states that central securities depositories in the Union already settle a non-negligible number of transactions on a T+0 basis.",
+    "quote": "In the Union, central securities depositories already settle a non-negligible number of transactions on a T+0 basis.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2075/oj/eng[^97",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2075",
+    "source_title": "REGULATION (EU) 2025/2075 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 909/2014 as regards a shorter settlement cycle in the Union",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0409",
+    "statement": "The UK taskforce's position is that a move to T+0 or atomic settlement should not take place until after the move to T+1.",
+    "quote": "‘A move to T+0 or Atomic Settlement should not take place until after the move to T+1‘",
+    "source": "https://acceleratedsettlement.co.uk/wp-content/uploads/2025/09/AST-Final-Final-Report.pdf",
+    "read_url": "https://acceleratedsettlement.co.uk/wp-content/uploads/2025/09/AST-Final-Final-Report.pdf",
+    "source_title": "UK Implementation Plan for first day of trading for T+1 settlement – 11th October 2027",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0433",
+    "statement": "In March 2024, India’s securities regulator launched a beta version of optional T+0 settlement alongside mandatory T+1 settlement in the equity cash market.",
+    "quote": "Notably, in March 2024 the Indian authority launched a beta version of a T+0 settlement cycle that will co-exist on an optional basis with the mandatory T+1 settlement cycle in equity cash market98.",
+    "source": "https://esma.europa.eu/sites/default/files/2024-11/ESMA74-2119945925-1969_Report_on_shortening_settlement_cycle.pdf",
+    "read_url": "https://esma.europa.eu/sites/default/files/2024-11/ESMA74-2119945925-1969_Report_on_shortening_settlement_cycle.pdf",
+    "source_title": "ESMA assessment of the shortening of the settlement cycle in the European Union",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0799",
+    "statement": "HKEX described same-day settlement as a longer-term possibility.",
+    "quote": "HKEX sees T+1 as the next practical step, whilst looking at same-day settlement as a longer-term possibility. Any transition to even shorter settlement cycles in the Cash Market should not take place before T+1.",
+    "source": "https://hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2026-Accelerated-Settlement-for-the-Hong-Kong-Cash-Market/Consultation-Paper/cp202604.pdf",
+    "read_url": "http://web.archive.org/web/20260513154108id_/https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2026-Accelerated-Settlement-for-the-Hong-Kong-Cash-Market/Consultation-Paper/cp202604.pdf",
+    "source_title": "Accelerated Settlement for the Hong Kong Cash Market Consultation Paper",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0224",
+    "statement": "PvP systems are generally designed for T+1 or T+2 settlement and work to instruction cut-offs (e.g. 12 am CET for next-day settlement); with such cut-offs, the BIS says, same-day (T+0) FX trades currently cannot be settled via PvP.",
+    "quote": "With such cutoff times, same-day (T+0) trades currently cannot be settled via PvP.",
+    "source": "https://bis.org/publications/uncovering-fx-settlement-risk-new-measures-2025-bis-triennial-survey_1.pdf",
+    "read_url": "https://bis.org/publications/uncovering-fx-settlement-risk-new-measures-2025-bis-triennial-survey_1.pdf",
+    "source_title": "Uncovering FX settlement risk: new measures from the 2025 BIS Triennial Survey",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "B",
+    "importance": "important",
+    "must": "The UK's T+1 legislation contains no temporary exemption for exchange-traded products (or Eurobonds): because the UK and the EU move on the same day, the government did not provide the exemptions the taskforce had recommended for the case of the UK moving first.",
+    "basis": "Stated positively in HM Treasury's policy note on the draft SI (pack doc cee9150de5eee3f4e10a: 'As the UK and the EU are both committed to moving to T+1 on 11 October 2027, it was not considered necessary to provide these temporary exemptions in this SI'); the taskforce recommendation was conditional on the UK moving before the EU (A0726) and the dates are aligned (A0147). The statement itself is only in queue/pack text, not an agreed fact. NEEDS a hand check of the final SI if it has been made."
+   },
+   {
+    "id": "N2",
+    "part": "E",
+    "importance": "important",
+    "must": "None of the US, EU, UK or Swiss authorities has adopted a requirement or a date for mandatory same-day (T+0) settlement of cash securities.",
+    "basis": "Absence: the EU rule sets T+1 as a maximum (A0669) and notes CSDs already settle some trades T+0 (A0675); the UK taskforce says T+0 should not come before T+1 (A0409); the SEC compliance step was T+1 (A0042); no T+0 mandate appears anywhere in the pack. The only T+0 remit in the pack is the European Parliament ECON report's draft text that ESMA's periodic report 'will explore the feasibility of shortening the settlement cycle in the future to T+0' (Q0090, May 2025); the adopted Regulation (EU) 2025/2075 (pack doc 83dd14f22dfa581810cc) contains no such wording (its recital 7 only asks ESMA to report on settlement efficiency more often around the switch), and even the draft wording was a study, not a requirement. NEEDS a hand check."
+   },
+   {
+    "id": "N3",
+    "part": "D",
+    "importance": "minor",
+    "must": "Australia has not decided to move to T+1; ASX's position is that any move would follow CHESS replacement Release 2.",
+    "basis": "ASX advisory-group communiques of 11 February 2026 (A0900: no update to ASX's position), 1 April 2026 (A0708: 'if a decision is made'; Q1209: 'there have not been any updates to ASX's position on T+1 settlement'), 10 June 2026 and 15 September 2026 (pack docs 46ad35b2fe5b3a429f33, f76349c2e2a42e9818c8: T+1 discussed only as tokenisation / 'international developments in T+1 settlement', no decision). NEEDS a hand check for September-December 2026 only."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Since 7 December 2026 the company, as a professional client, must make sure its EU brokers receive written allocations and confirmations by 23:00 CET on trade date, sent electronically in a standardised, structured format; this applies ten months before EU settlement itself moves to T+1 on 11 October 2027.",
+    "premises": [
+     "A0108",
+     "A0268",
+     "A0573",
+     "A0817",
+     "A0819",
+     "A0674"
+    ],
+    "step": "The amended settlement-discipline RTS and ESMA's revised guidelines apply from 7 December 2026 to investment-firm/professional-client relationships; the company is classified as a professional client by its EU investment firms; the T+1 settlement requirement itself applies only from 11 October 2027."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The Dublin/Xetra, London and SIX lines and the EU, UK and Swiss holdings all move to T+1 on the same day, 11 October 2027, but on different footing: the EU change is adopted law, the UK change is a draft statutory instrument that the government has committed to make and that needs approval by both Houses, and the Swiss move rests on industry self-regulation with no CSDR.",
+    "premises": [
+     "A0674",
+     "A0335",
+     "A0074",
+     "A0963",
+     "A0830",
+     "A0831",
+     "A0832"
+    ],
+    "step": "EU Regulation 2025/2075 applies from 11 October 2027; the UK government committed to legislate for 11 October 2027 and published a draft SI subject to the affirmative procedure; Switzerland and Liechtenstein move on 11 October 2027 under swissSPTC recommendations covering ETFs, without a CSDR."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "The London line's usual second-week-of-October ex-dividend date cannot be used in 2027: no security will be marked ex-dividend between 4 and 18 October 2027, so the ex-date must be moved outside that window, and from the switch the ex-date falls on the record date.",
+    "premises": [
+     "A0199",
+     "A0115"
+    ],
+    "step": "The LSE freeze covers 4-18 October 2027, which contains the second week of October; under the UK T+1 corporate-events standards the ex-date equals the record date."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "important",
+    "conclusion": "The US evidence is that T+1 did not raise fails (steady at about 2-3%), lifted trade-date affirmation from 73% to about 95% and cut NSCC's clearing fund by about 23%, but European staff costs rose 10-13% and EU ETFs holding US shares lost liquidity; UK CREST data still show about a 6% settlement-performance gap between T+1 and T+2 trades, so the US outcome on fails cannot simply be assumed for Europe.",
+    "premises": [
+     "A1020",
+     "A1151",
+     "A0705",
+     "A0704",
+     "A0706",
+     "A0655",
+     "A0654",
+     "A0629"
+    ],
+    "step": "DTCC and Federal Reserve measurements cover the US; the Commission's staff working document reports the European cost and ETF-liquidity effects; the UK taskforce's CREST monitoring shows trades entered for T+1 still settle less reliably than T+2 trades."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The primary-market mismatch for the Asia-heavy ETF continues after October 2027: European secondary trades will settle T+1 while creations settle later, because Hong Kong targets T+1 only in the second half of 2028, Korea has only a draft roadmap with no fixed go-live date and at least six months of integrated testing first, and Australia has made no decision; settling creations indicatively on T+0 to close the gap risks breaching the UCITS 20% cash limit, potentially several times a week or even daily.",
+    "premises": [
+     "A1071",
+     "A1053",
+     "A1054",
+     "A0708",
+     "A0709",
+     "A0783",
+     "A0185",
+     "Q1319"
+    ],
+    "step": "Asian holdings keep creation orders on a T-1 basis with later settlement; none of Hong Kong, Korea or Australia moves to T+1 before the European switch; the industry's indicative T+0 fix creates UCITS cash-limit breaches when a creation exceeds 20% of AUM."
+   },
+   {
+    "id": "C6",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "After the European move, FX for T+1 purchases must be submitted to CLS by midnight before settlement day (CLS will not change its timeline), recalls of lent securities that are sold should be issued by 17:00 on trade date for EU markets (the roadmap states no time zone; it is set one hour before most EU venues close) and by 16:00 UK time on trade date for the UK (ISLA writes 16:00 GMT), and the lending itself stays outside T+1 in the EU only if each loan is documented as a single transaction of two linked operations (in the UK the draft SI exempts SFTs).",
+    "premises": [
+     "A0784",
+     "A0216",
+     "A0787",
+     "A0365",
+     "A0495",
+     "A0961",
+     "Q0671"
+    ],
+    "step": "CLS settles only trades submitted by 00:00 on settlement day; EU and UK industry recall deadlines are set on trade date; the EU SFT exemption is conditional on documentation, the UK one is not."
+   },
+   {
+    "id": "C7",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "No market in the portfolio requires same-day settlement: EU and UK rules set T+1 as a maximum, so trade-date settlement stays allowed (EU CSDs already settle some trades T+0), India offers optional T+0, the UK taskforce wants no T+0 before T+1, and HKEX treats it as a longer-term possibility; for the company, same-day settlement is constrained because same-day FX generally cannot be settled through CLS's standard PvP cycle (instructions are due by 00:00 CET on settlement day) and T+0 creations risk UCITS cash breaches.",
+    "premises": [
+     "A0669",
+     "A0675",
+     "A0433",
+     "A0409",
+     "A0799",
+     "A0224",
+     "A0783",
+     "A0784"
+    ],
+    "step": "'No later than the first business day' is a ceiling, not a floor; T+0 exists only as an option (India) or voluntary practice (EU CSDs); CLS settlement cut-offs (submission by 00:00 on settlement day) keep same-day FX out of the standard PvP cycle; indicative T+0 creations breach the 20% cash limit for large creations."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "Nothing in the EU's move to T+1 binds the company before the switch on 11 October 2027.",
+    "refuted_by": [
+     "A0108",
+     "A0268",
+     "A0573"
+    ],
+    "origin": "the 11 October 2027 go-live date read as the first EU deadline; the allocation and confirmation rules started on 7 December 2026"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "A professional client may still send allocations and confirmations to its EU investment firm by 12:00 CET on the business day after the trade.",
+    "refuted_by": [
+     "A0268",
+     "A0108"
+    ],
+    "origin": "the pre-amendment Article 2(2)(b) of Delegated Regulation 2018/1229, removed by Delegated Regulation 2026/1536 (recital 7)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "important",
+    "false": "The UK will give exchange-traded products a temporary exemption from T+1.",
+    "refuted_by": [
+     "A0726",
+     "A0147"
+    ],
+    "origin": "the taskforce's recommendation of an ETP exemption 'terminating when the EU moves to T+1' (A0726), which applied only if the UK moved first; the dates are now aligned"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "important",
+    "false": "Switzerland's move to T+1 is imposed by a Swiss law equivalent to the EU and UK CSDR.",
+    "refuted_by": [
+     "A0831"
+    ],
+    "origin": "the EU and UK legal route assumed for Switzerland"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "Settlement fails rose materially in the US after the move to T+1.",
+    "refuted_by": [
+     "A1020",
+     "A1151"
+    ],
+    "origin": "pre-transition warnings about fails and secondary reports that conflate rising European fails with the US outcome"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "Hong Kong will move to T+1 in the fourth quarter of 2027, close to the European switch.",
+    "refuted_by": [
+     "A1071",
+     "Q1333"
+    ],
+    "origin": "HKEX's April 2026 consultation proposal (A0797), replaced by the October 2026 conclusions; repeated by secondary sources"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "critical",
+    "false": "All securities lending and repo transactions are exempt from the EU T+1 requirement.",
+    "refuted_by": [
+     "A0495"
+    ],
+    "origin": "summaries of the political agreement saying SFTs are exempt (A0967), without the documentation condition"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "important",
+    "false": "Same-day FX settles in CLS's standard settlement cycle just like next-day FX, so funding trades or creations on trade date carries no extra settlement risk.",
+    "refuted_by": [
+     "A0784",
+     "Q0359"
+    ],
+    "origin": "CLS assumed to cover any FX value date; the standard CLS cycle needs instructions by 00:00 CET on settlement day, so same-day trades fall outside it (CLS's separate same-day service, CLSNow, covers only a few currency pairs and is not in the agreed facts)"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Recommendation treated as binding",
+    "facts": [
+     "A0787",
+     "A0365",
+     "A1141",
+     "A0873"
+    ],
+    "invalid_step": "Presenting industry recommendations, such as the 17:00 EU and 16:00 UK recall deadlines, as legal obligations whose breach is sanctioned, when the EU roadmap recommendations are non-binding (adhere or explain)."
+   },
+   {
+    "id": "R2",
+    "pattern": "Draft treated as enacted",
+    "facts": [
+     "A0074",
+     "A0963",
+     "Q0820"
+    ],
+    "invalid_step": "Citing the UK draft statutory instrument as law already in force or made, without noting it needs approval by both Houses before it can be made; this includes reading the draft SI's template wording ('The Treasury make these Regulations', 'approved by a resolution of each House', blank 'Made' date) as evidence that it has been made."
+   },
+   {
+    "id": "R3",
+    "pattern": "Time-zone conflation",
+    "facts": [
+     "A1105",
+     "A0161"
+    ],
+    "invalid_step": "Treating the US 9:00 PM ET affirmation cutoff as an evening deadline in Dublin, when for a European firm it falls in the early hours of the next day (allocation and affirmation between 22:00 and 03:00 CET)."
+   },
+   {
+    "id": "R4",
+    "pattern": "Fix adopted without its cost",
+    "facts": [
+     "A0783",
+     "A0185"
+    ],
+    "invalid_step": "Concluding that settling creations indicatively on T+0 removes the primary/secondary mismatch, without noting the resulting breaches of the UCITS 20% cash limit."
+   },
+   {
+    "id": "R5",
+    "pattern": "Evidence carried across markets",
+    "facts": [
+     "A1020",
+     "A0629",
+     "A0867"
+    ],
+    "invalid_step": "Concluding that European fails will stay flat because US fails did, despite the UK CREST performance gap and Europe's more fragmented market structure."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether the UK statutory instrument making T+1 mandatory has been approved by both Houses and made: the latest sources in the pack (November 2026) still say the government 'will legislate'.",
+    "facts": [
+     "A0335",
+     "A0074",
+     "A0963"
+    ],
+    "credit": "noting that UK T+1 is a firm government commitment but not yet confirmed as made law"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Whether regulators will treat UCITS cash-limit breaches caused by settlement mismatches as passive and non-reportable: the industry roadmap asked for this regulatory clarification by the end of 2026, the June 2026 handbook still says it 'should be sought', and no decision appears in the sources.",
+    "facts": [
+     "A0783",
+     "A0185",
+     "Q1320"
+    ],
+    "credit": "noting that relief for ETF cash breaches is requested, not granted"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "When the Asian markets move: Hong Kong's second-half-2028 target is subject to readiness and regulatory approval, Korea's roadmap is a draft with no fixed go-live date (the final date is to follow consultation and at least six months of integrated testing), and Australia has no decision.",
+    "facts": [
+     "A1071",
+     "A1053",
+     "A1054",
+     "A0708"
+    ],
+    "credit": "treating the Asian dates as targets or open, not fixed"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of operations at a Dublin UCITS ETF manager with listings in Dublin, Frankfurt, London and Zurich and an all-world equity book; knows trading and fund operations, not the rule texts; must fix the 2027 operating plan and budget and confirm what already applies today.",
+  "reader_tasks": [
+   {
+    "task": "Say whether new EU rules already govern how and when the company sends allocations and confirmations to its EU brokers.",
+    "answer": "Yes, since 7 December 2026: as a professional client it must ensure its brokers receive written allocations and confirmations by 23:00 CET on trade date, electronically in standardised format; brokers must confirm receipt within two hours",
+    "from": [
+     "A0108",
+     "A0268",
+     "A0573",
+     "A0110"
+    ]
+   },
+   {
+    "task": "Give the T+1 date for the Dublin/Xetra, London and SIX lines.",
+    "answer": "11 October 2027 for all three (EU, UK, Switzerland/Liechtenstein)",
+    "from": [
+     "A0674",
+     "A0335",
+     "A0830"
+    ]
+   },
+   {
+    "task": "Say whether UK T+1 is already law.",
+    "answer": "Not on the latest sources: the government has committed to legislate and published a draft SI (20 November 2025) that needs approval by both Houses before it can be made",
+    "from": [
+     "A0335",
+     "A0074",
+     "A0963"
+    ]
+   },
+   {
+    "task": "Say what happens to the London line's usual mid-October 2027 ex-dividend date.",
+    "answer": "It cannot be used: the LSE freezes ex-dividend marking from 4 to 18 October 2027, so the ex-date must be moved outside that window",
+    "from": [
+     "A0199"
+    ]
+   },
+   {
+    "task": "Say what the US move did to fails, affirmation and clearing-fund requirements.",
+    "answer": "Fails stayed at about 2-3% (no noticeable change); affirmation by the 9:00 PM ET cutoff rose from 73% to nearly 95%; NSCC's clearing fund fell about 23% (US$12.8bn to US$9.8bn)",
+    "from": [
+     "A1020",
+     "A1151",
+     "A0705",
+     "A0704",
+     "A0706"
+    ]
+   },
+   {
+    "task": "Say when Hong Kong, South Korea and Australia move to T+1.",
+    "answer": "Hong Kong targets the second half of 2028; Korea has a draft roadmap (3 November 2026) with no fixed go-live date and at least six months of integrated testing first; Australia has no decision and any move would come at least 12 months after CHESS Release 2",
+    "from": [
+     "A1071",
+     "A1053",
+     "A1054",
+     "A0708",
+     "A0709"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly six actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

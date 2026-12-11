@@ -1,0 +1,158 @@
+[
+ {
+  "type": "replaces",
+  "from": "A134",
+  "to": "A283",
+  "note": "Alphabet raised 2026 CapEx guidance from $175-185B (Feb 2026) to $180-190B (Apr 2026)"
+ },
+ {
+  "type": "replaces",
+  "from": "A047",
+  "to": "A134",
+  "note": "Alphabet raised 2026 guidance to $195-205B (Jul 2026); kept unchanged on the Q3 2026 call (A317)"
+ },
+ {
+  "type": "replaces",
+  "from": "A251",
+  "to": "A233",
+  "note": "Meta raised 2026 outlook from $115-135B (Jan) to $125-145B (Apr), citing component (memory) pricing"
+ },
+ {
+  "type": "replaces",
+  "from": "A268",
+  "to": "A251",
+  "note": "Meta narrowed 2026 outlook to $130-145B (Jul)"
+ },
+ {
+  "type": "replaces",
+  "from": "A279",
+  "to": "A268",
+  "note": "Meta narrowed 2026 outlook to $135-145B (Oct 2026); current position"
+ },
+ {
+  "type": "replaces",
+  "from": "A070",
+  "to": "A247",
+  "note": "Amazon 2026 capex outlook moved from about $200B (Feb 2026) to about $220B cash capex; the 29 Oct 2026 release says it 'continue[s] to expect' $220B, so the raise was earlier in 2026 (the release that first gave it is not in the pack)"
+ },
+ {
+  "type": "replaces",
+  "from": "A059",
+  "to": "A308",
+  "note": "Microsoft CY2026 expectation moved from ~$190B (Apr) to ~$175B (Jul) because future datacenter leases shift from finance to operating leases; itself replaced by Q512 (Oct 2026)."
+ },
+ {
+  "type": "depends_on",
+  "from": "A059",
+  "to": "A058",
+  "note": "The lease reclassification follows from extending datacenter building lives from 15 to 25 years from FY27"
+ },
+ {
+  "type": "depends_on",
+  "from": "A059",
+  "to": "A351",
+  "note": "Finance leases enter capex at commencement; operating leases never do"
+ },
+ {
+  "type": "replaces",
+  "from": "A174",
+  "to": "A311",
+  "note": "Oracle FY2026 actual capex $55,663M gross ($48B net cash outlay, A110) replaces the March 2026 expectation of $50B"
+ },
+ {
+  "type": "replaces",
+  "from": "A348",
+  "to": "A061",
+  "note": "Microsoft guided FY27 Q1 capex above $50B in July 2026; actual was $45.2B because third-party capacity deliveries slipped"
+ },
+ {
+  "type": "replaces",
+  "from": "A013",
+  "to": "A108",
+  "note": "Amazon lengthened server lives to six years from Jan 2024, then shortened a subset back to five years from Jan 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "A288",
+  "to": "A117",
+  "note": "Microsoft leases not yet commenced: $92.7B at 30 Jun 2025 -> $329.1B at 30 Jun 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "A288",
+  "to": "A184",
+  "note": "Not-yet-commenced leases stay off the balance sheet until commencement"
+ },
+ {
+  "type": "depends_on",
+  "from": "A110",
+  "to": "A111",
+  "note": "Oracle's $48B FY26 figure is net cash outlay, defined net of financing flows and customer prepayments"
+ },
+ {
+  "type": "depends_on",
+  "from": "A097",
+  "to": "A211",
+  "note": "BEA's data-center investment is built on Census construction data, which covers buildings only"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No numeric 2027 capex figure from Alphabet, Microsoft or Meta found in the pack; Meta evidence only in queue; to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Meta 2025 10-K and Oracle FY2026 10-K are not in the pack, so their lease commitments not yet commenced are not covered (scenario excludes them)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q512",
+  "to": "A059",
+  "note": "Microsoft lowered its CY2026 capex expectation from ~$175B to ~$170B on the 28 Oct 2026 FY27 Q1 call because of third-party (3P) capacity delays; current position"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q512",
+  "to": "A348",
+  "note": "The same 3P capacity delays left FY27 Q1 capex at $45.2B against the >$50B guided in July (A061)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q512",
+  "to": "Q513",
+  "note": "The delayed 3P capacity deliveries shift into H2 FY27 (Jan-Jun 2027), when capex is expected to accelerate"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q327",
+  "to": "Q326",
+  "note": "Amazon's lease-back and parent guarantee are terms of the 11 Nov 2026 Blackstone Digital JV contribution agreement (24.9% Amazon / 75.1% BXDC, $5.0B gross value, Q332)"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Closing of the Amazon-Blackstone Digital JV is not evidenced in the pack (agreement 11 Nov 2026, terminable if not closed by 31 Dec 2026: Q329); see U3"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "Oracle's FY27 net cash outlay for capex (~$70B, June 2026 Q4 FY26 slides 3dcd46) was extracted by one model only; no FY27 capex figure is gold"
+ },
+ {
+  "type": "absent",
+  "from": null,
+  "to": null,
+  "note": "No Amazon statement on 2027 capital spending in agreed or queue facts (no Amazon Q3 2026 call transcript in the pack)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q231",
+  "to": "Q278",
+  "note": "Oracle's 2 Nov 2026 common stock offering (~$9.9B net) and ~$10.0B notes (Q232) carry out the $10B equity + $10B debt FY27-FY30 funding set at its 28 Oct 2026 Investor Day; Oracle's 20 Nov 2026 statement calls it its final capital raise"
+ }
+]

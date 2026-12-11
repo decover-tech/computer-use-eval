@@ -1,0 +1,1918 @@
+{
+ "topic": "hypertension-guidelines",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I am the medical director of a company that runs remote blood-pressure management programmes for employers and health plans in the United States, England and Germany. Our clinicians treat adults aged 18 and over who are not pregnant, using both clinic and home readings, and in each country they follow that country's usual guidance: the ACC/AHA guideline in the US, NICE in England, and the ESC and ESH guidelines in Germany. Many of our members have type 2 diabetes or have had a stroke, and about a tenth are aged 80 or over, some of them frail. We are rewriting our clinical protocol and need to decide whether one set of thresholds and targets can serve all three countries, and how far the trial evidence supports aiming lower.\n\nAs of 8 December 2026, what do the current guidelines and the trial evidence say about when to diagnose and treat high blood pressure in adults and how low to aim? Cover:\n(A) the current ACC/AHA guideline: which version it is and which version it replaced, how it classifies blood pressure, at what blood pressure it recommends starting medication and what it uses to estimate cardiovascular risk for that decision, its target, and whether to start with one drug or two;\n(B) the current ESC guideline and the current ESH guideline, each: the threshold for diagnosing hypertension, how blood pressure below that threshold is classified and handled, at what blood pressure to start drugs, the target, and whether to start with one drug or two;\n(C) NICE: how to confirm the diagnosis, when to start drugs, whether to start with one drug or two, the clinic and home targets for adults under 80, and whether NICE has revised or is revising its targets; and the current WHO and International Society of Hypertension positions on the diagnostic threshold and the target;\n(D) what the large randomised trials that compared an intensive systolic target (below 120 mmHg, or below 130 mmHg) with a standard target found for major cardiovascular events, death and adverse effects, separately in people without diabetes, in people with type 2 diabetes and in people with a previous stroke, whether the benefit lasts, and whether the trials agree;\n(E) for people aged 80 or over, including frail people: what the trial evidence shows, and what the ACC/AHA, ESC, ESH and NICE guidelines each recommend on when to start drugs and the target.\n\nFinish with a table with exactly six rows, one each for ACC/AHA, ESC, ESH, NICE, WHO and ISH, and exactly four columns: diagnostic threshold, blood pressure at which to start drugs, general target, and target for people aged 80 or over; then say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A666",
+    "statement": "The 2025 AHA/ACC high blood pressure guideline retires and replaces the 2017 ACC/AHA guideline.",
+    "quote": "Clinicians should be advised that this guideline retires and replaces the previously published “2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults.”",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A461",
+    "statement": "Stage 1 hypertension is defined as systolic blood pressure of 130–139 mm Hg or diastolic blood pressure of 80–89 mm Hg.",
+    "quote": "stage 1 hypertension is 130-139 mm Hg or 80-89 mm Hg; and",
+    "source": "https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk",
+    "read_url": "https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk",
+    "source_title": "New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A460",
+    "statement": "Under the 2025 AHA/ACC guideline, elevated blood pressure is 120–129 mm Hg systolic with diastolic below 80 mm Hg.",
+    "quote": "elevated blood pressure is 120-129 mm Hg and <80 mm Hg;",
+    "source": "https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk",
+    "read_url": "https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk",
+    "source_title": "New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A657",
+    "statement": "The 2025 AHA/ACC guideline defines stage 2 hypertension as systolic pressure of at least 140 mm Hg or diastolic pressure of at least 90 mm Hg.",
+    "quote": "and stage 2 hypertension as ≥140 mm Hg systolic or ≥90 mm Hg diastolic.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A655",
+    "statement": "The 2025 AHA/ACC guideline recommends starting medication, in addition to lifestyle interventions, for all adults with average blood pressure of at least 140/90 mm Hg.",
+    "quote": "Initiation of medication therapy to lower blood pressure in addition to lifestyle interventions is recommended for all adults with average blood pressure ≥140/90 mm Hg",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A032",
+    "statement": "The 2025 ACC/AHA guideline uses the PREVENT risk calculator to estimate cardiovascular disease risk and guide drug treatment instead of using pooled cohort equations.",
+    "quote": "One of the biggest changes involves the use of the PREVENT risk calculator to estimate cardiovascular disease risk and guide drug treatment vs. use of pooled cohort equations.",
+    "source": "https://acc.org/latest-in-cardiology/journal-scans/2025/08/14/15/36/new-acc-aha-guideline-addresses-prevention-detection-evaluation-and-management-of-hbp",
+    "read_url": "https://acc.org/latest-in-cardiology/journal-scans/2025/08/14/15/36/new-acc-aha-guideline-addresses-prevention-detection-evaluation-and-management-of-hbp",
+    "source_title": "New ACC/AHA Guideline Addresses Prevention, Detection, Evaluation and Management of High Blood Pressure",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1352",
+    "statement": "The 2025 AHA/ACC guideline says adults with hypertension and clinical cardiovascular disease (coronary heart disease, stroke or heart failure) benefit from starting drug treatment at the lower threshold of an average 130/80 mm Hg or more.",
+    "quote": "Adults with hypertension and clinical CVD (coronary heart disease, stroke, or HF) are at increased risk for CVD events and benefit from antihypertensive therapy at a lower BP threshold of ≥130/80 mm Hg to prevent recurrent events.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1353",
+    "statement": "Under the 2025 AHA/ACC guideline, adults with average blood pressure of 130/80 mm Hg or more and a 10-year PREVENT cardiovascular risk below 7.5% start medication only if their average stays at 130/80 mm Hg or more after a 3- to 6-month trial of lifestyle change.",
+    "quote": "In adults with average blood pressure ≥130/80 mm Hg and at lower 10-year cardiovascular disease risk defined by PREVENT of <7.5%, initiation of medication therapy to lower blood pressure is recommended if average blood pressure remains ≥130/80 mm Hg after an initial 3- to 6-month trial of lifestyle modification.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A654",
+    "statement": "The 2025 AHA/ACC overarching blood pressure goal is below 130/80 mm Hg for all adults, with additional considerations for people who require institutional care, have a limited predicted lifespan or are pregnant.",
+    "quote": "The overarching blood pressure treatment goal is <130/80 mm Hg for all adults, with additional considerations for those who require institutional care, have a limited predicted lifespan, or are pregnant.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A770",
+    "statement": "The 2025 AHA/ACC guideline encourages reaching a systolic blood pressure below 120 mm Hg for people at increased cardiovascular risk.",
+    "quote": "The guideline recommends keeping systolic blood pressure lower than 130 mm Hg and diastolic blood pressure less than 80 mm Hg; and encourages reaching less than 120 mm Hg for people with increased risk of cardiovascular disease.",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "source_title": "Intensive blood pressure therapy did not cut cardiovascular events in adults with diabetes",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A656",
+    "statement": "The 2025 AHA/ACC guideline prefers starting two first-line drugs of different classes in a single-pill combination for all adults with stage 2 hypertension.",
+    "quote": "For all adults with stage 2 hypertension, the initiation of antihypertensive drug therapy with 2 first-line agents of different classes in a single-pill, fixed-dose combination is preferred over 2 separate pills to improve adherence and reduce time to achieve blood pressure control.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A163",
+    "statement": "The 2023 ESH and 2024 ESC guidelines retain a hypertension diagnosis threshold of systolic blood pressure at least 140 mmHg and/or diastolic blood pressure at least 90 mmHg.",
+    "quote": "In agreement with the 2018 ESH/ESC joint guidelines, it is recommended by both the ESH and ESC that the threshold for the diagnosis of hypertension should remain ≥140 mmHg and/or ≥90 mmHg for SBP and DBP, respectively [3,4,7].",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A448",
+    "statement": "The 2024 ESC Guidelines define elevated blood pressure as office systolic blood pressure of 120–139 mmHg or diastolic blood pressure of 70–89 mmHg.",
+    "quote": "Elevated BP is defined as an office systolic BP of 120–139 mmHg or diastolic BP of 70–89 mmHg.",
+    "source": "https://dam-assets.escardio.org/download/154ad256d04b11f0abd17a0f277af501",
+    "read_url": "https://dam-assets.escardio.org/download/154ad256d04b11f0abd17a0f277af501",
+    "source_title": "Essential Messages from the 2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A805",
+    "statement": "Under the 2024 ESC guidelines, treatment decisions in the elevated blood pressure category are based on overall cardiovascular risk.",
+    "quote": "In the “elevated” blood pressure category, treatment decisions should be based on the overall cardiovascular risk.",
+    "source": "https://link.springer.com/article/10.1007/s12181-025-00748-6",
+    "read_url": "https://link.springer.com/article/10.1007/s12181-025-00748-6",
+    "source_title": "DGK-Kommentar zu den Leitlinien der ESC (2024) für die Behandlung von erhöhtem Blutdruck und Hypertonie",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0309",
+    "statement": "Under the 2024 ESC guidelines, people with elevated blood pressure at sufficiently high risk (10-year risk of 10% or more, or established cardiovascular disease, diabetes, CKD, familial hypercholesterolaemia or organ damage) start drugs if blood pressure is still 130/80 mmHg or more after 3 months of lifestyle change.",
+    "quote": "Specifically, among individuals at “sufficiently high risk” with a 10-year CV risk ≥ 10% or established CVD, diabetes, CKD, familial hypercholesterolemia or HMOD, pharmacologic treatment should be initiated if BP ≥ 130/80 mmHg after 3 months of poorly implemented or ineffective lifestyle changes",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A164",
+    "statement": "The 2024 ESC guidelines recommend pharmacological treatment at diagnosis for people with confirmed hypertension at blood pressure of at least 140/90 mmHg, regardless of cardiovascular risk or age.",
+    "quote": "The 2024 ESC guidelines recommend initiating pharmacological treatment at diagnosis, regardless of CV risk or age, in people with confirmed hypertension (BP ≥ 140/90 mmHg) [3,4].",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A168",
+    "statement": "The 2024 ESC guidelines adopt a general treatment target of 120–129/70–79 mmHg, if tolerated.",
+    "quote": "The ESC adopted a general BP treatment target of 120–129/70–79 mmHg, if tolerated [4].",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A806",
+    "statement": "The 2024 ESC guidelines state that drug treatment should preferably use combination therapy in a single-pill combination.",
+    "quote": "Drug treatment should preferably be carried out in combination therapy as a single pill combination.",
+    "source": "https://link.springer.com/article/10.1007/s12181-025-00748-6",
+    "read_url": "https://link.springer.com/article/10.1007/s12181-025-00748-6",
+    "source_title": "DGK-Kommentar zu den Leitlinien der ESC (2024) für die Behandlung von erhöhtem Blutdruck und Hypertonie",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A516",
+    "statement": "The ESH and ESC guidelines' general (classic) threshold for starting antihypertensive treatment is systolic/diastolic blood pressure of at least 140/90 mmHg; lower thresholds apply only to selected higher-risk people below that level.",
+    "quote": "This differs from both the ESH and ESC guidelines, which indicate the threshold for treatment as the classic systolic/diastolic BP ≥140/90 mmHg.",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12781016",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12781016",
+    "source_title": "Comparison of European vs American High Blood Pressure Guidelines—A Transoceanic Journey",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0252",
+    "statement": "The 2024 ESH clinical practice guidelines (a concise primary-care version) are fully consistent with the 2023 ESH Guidelines.",
+    "quote": "all of the information summarised in the 2024 ESH Guidelines is 100% consistent with the 2023 ESH Guidelines.",
+    "source": "https://elsevier.es/es-revista-hipertension-riesgo-vascular-67-articulo-position-paper-on-2024-esh-S1889183724000953?newsletter=true",
+    "read_url": "https://elsevier.es/es-revista-hipertension-riesgo-vascular-67-articulo-position-paper-on-2024-esh-S1889183724000953?newsletter=true",
+    "source_title": "Position paper on the 2024 ESH clinical practice guidelines for the management of arterial hypertension in Spain",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0306",
+    "statement": "The ESH advises against drug treatment for people with high-normal blood pressure and low to moderate cardiovascular risk.",
+    "quote": "the ESH advises against treating individuals with high-normal BP and low to moderate CV risk",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A620",
+    "statement": "The 2023 ESH guidelines set an office systolic target range of 120–140 mmHg (diastolic 70–80 mmHg) for most adults.",
+    "quote": "Updated definition, classification, and recommendations for measurement and monitoring of hypertension and BP including office BP targets for most adults Systolic BP Target Range 140 – 120 mmHg",
+    "source": "https://eshonline.org/new-european-guidelines",
+    "read_url": "https://eshonline.org/new-european-guidelines",
+    "source_title": "NEW EUROPEAN GUIDELINES",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0262",
+    "statement": "The ESH guidelines aim, if possible, for below 130/80 mmHg in most people younger than 80.",
+    "quote": "if possible, to reach values <130/80mmHg in the majority of subjects <80 years of age.",
+    "source": "https://elsevier.es/es-revista-hipertension-riesgo-vascular-67-articulo-position-paper-on-2024-esh-S1889183724000953?newsletter=true",
+    "read_url": "https://elsevier.es/es-revista-hipertension-riesgo-vascular-67-articulo-position-paper-on-2024-esh-S1889183724000953?newsletter=true",
+    "source_title": "Position paper on the 2024 ESH clinical practice guidelines for the management of arterial hypertension in Spain",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A622",
+    "statement": "The 2023 ESH guidelines recommend starting dual-combination therapy in most patients.",
+    "quote": "Start with dual combination therapy in most patients",
+    "source": "https://eshonline.org/new-european-guidelines",
+    "read_url": "https://eshonline.org/new-european-guidelines",
+    "source_title": "NEW EUROPEAN GUIDELINES",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A139",
+    "statement": "NICE guideline NG136 was last updated on 26 February 2026.",
+    "quote": "Reference number: NG136 Published: 28 August 2019 Last updated: 26 February 2026",
+    "source": "https://nice.org.uk/guidance/ng136/evidence",
+    "read_url": "https://nice.org.uk/guidance/ng136/evidence",
+    "source_title": "Evidence | Hypertension in adults: diagnosis and management | Guidance | NICE",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A150",
+    "statement": "NICE recommends confirming hypertension when clinic blood pressure is at least 140/90 mmHg and daytime ambulatory or home blood pressure averages at least 135/85 mmHg.",
+    "quote": "Confirm diagnosis of hypertension in people with a: clinic blood pressure of 140/90 mmHg or higher and ABPM daytime average or HBPM average of 135/85 mmHg or higher.",
+    "source": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "read_url": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A104",
+    "statement": "NICE says to offer antihypertensive drug treatment in addition to lifestyle advice to adults of any age with persistent stage 2 hypertension.",
+    "quote": "Offer antihypertensive drug treatment in addition to lifestyle advice to adults of any age with persistent stage 2 hypertension.",
+    "source": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "read_url": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A105",
+    "statement": "NICE says to discuss antihypertensive drug treatment with adults aged under 80 who have persistent stage 1 hypertension and at least one listed risk factor, including a 10-year cardiovascular disease risk of 10% or more.",
+    "quote": "Discuss starting antihypertensive drug treatment, in addition to lifestyle advice, with adults aged under 80 with persistent stage 1 hypertension who have 1 or more of the following: target organ damage established cardiovascular disease renal disease diabetes an estimated 10-year risk of cardiovascular disease of 10% or more.",
+    "source": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "read_url": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A382",
+    "statement": "NICE (NG136 evidence review, 2019) made no recommendation to start with dual therapy because clinical evidence was limited and there was no robust cost-effectiveness evidence.",
+    "quote": "The committee were not able to make a recommendation about starting on dual therapy (whether that is 2 drugs in 1 pill or separately) because of the limited clinical evidence, and there was no robust cost effectiveness evidence.",
+    "source": "https://nice.org.uk/guidance/ng136/evidence/e-step-1-treatment-pdf-6896748210",
+    "read_url": "https://nice.org.uk/guidance/ng136/evidence/e-step-1-treatment-pdf-6896748210",
+    "source_title": "Hypertension in adults: diagnosis and management [E] Evidence review for step 1 treatment",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A151",
+    "statement": "NICE recommends reducing clinic blood pressure to below 140/90 mmHg and maintaining it below that level in adults with hypertension aged under 80.",
+    "quote": "For adults with hypertension aged under 80, reduce clinic blood pressure to below 140/90 mmHg and ensure that it is maintained below that level.",
+    "source": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "read_url": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A152",
+    "statement": "NICE recommends ambulatory or home blood pressure monitoring targets below 135/85 mmHg for adults with hypertension aged under 80.",
+    "quote": "When using ABPM or HBPM to monitor the response to treatment in adults with hypertension, use the average blood pressure level taken during the person's usual waking hours (see recommendations 1.2.6 and 1.2.7). Reduce blood pressure and ensure that it is maintained: below 135/85 mmHg for adults aged under 80",
+    "source": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "read_url": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A249",
+    "statement": "NICE's November 2023 exceptional surveillance retained the clinic target of 140/90 mmHg for adults under 80, with or without type 2 diabetes.",
+    "quote": "Therefore, the 2011 clinic BP target of 140/90 mmHg for adults under 80 years was retained and applies to people with or without type 2 diabetes.",
+    "source": "https://nice.org.uk/guidance/ng136/evidence/november-2023-exceptional-surveillance-of-blood-pressure-targets-for-adults-across-nice-guidelines-nice-guidelines-ng17-ng136-and-ng203-13249053325?tab=evidence",
+    "read_url": "https://nice.org.uk/guidance/ng136/evidence/november-2023-exceptional-surveillance-of-blood-pressure-targets-for-adults-across-nice-guidelines-nice-guidelines-ng17-ng136-and-ng203-13249053325?tab=evidence",
+    "source_title": "November 2023 exceptional surveillance of blood pressure targets for adults across NICE guidelines (NICE guidelines NG17, NG136 and NG203)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A826",
+    "statement": "NICE's 'Elevated blood pressure (NG136)' update was prioritised in July 2026 and has the status 'awaiting development', with no expected publication date.",
+    "quote": "Awaiting development. Status change linked to topic prioritisation decision being set to Prioritised",
+    "source": "https://nice.org.uk/guidance/awaiting-development/gid-ng10663",
+    "read_url": "https://nice.org.uk/guidance/awaiting-development/gid-ng10663",
+    "source_title": "Project information | Elevated blood pressure (NG136) | Guidance | NICE",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A595",
+    "statement": "The British and Irish Hypertension Society calls for NICE to update NG136 in line with recommendations from Europe and the United States.",
+    "quote": "Thus, based on current evidence, the BIHS calls for NICE to update its guidance in NG136 “Hypertension in adults: diagnosis and management” [16] in line with current recommendations from Europe and the United States of America [17,18,19,20]",
+    "source": "https://nature.com/articles/s41371-025-01055-z",
+    "read_url": "https://nature.com/articles/s41371-025-01055-z",
+    "source_title": "Call to action: British and Irish hypertension society position statement on blood pressure treatment thresholds and targets",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A605",
+    "statement": "A November 2026 comparative review reports that WHO and NICE have not lowered their targets and remain at below 140/90 mmHg.",
+    "quote": "whilst the WHO, NICE, India, Iran and Australia are yet to lower their targets and remain at a target of <140/90 mmHg [11,18,24,25,29].",
+    "source": "https://ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004501~global-hypertension-guidelines-a-comparative-review-of",
+    "read_url": "https://ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004501~global-hypertension-guidelines-a-comparative-review-of",
+    "source_title": "Global hypertension guidelines: a comparative review of diagnostic and management recommendations",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A700",
+    "statement": "The WHO recommends a blood pressure target below 140/90 mmHg for adults with hypertension who have no comorbidities.",
+    "quote": "“WHO recommends a target blood pressure treatment goal of <140/90 mmHg in all patients with hypertension without comorbidities.”",
+    "source": "https://cmaj.ca/content/cmaj/suppl/2025/05/23/197.20.E549.DC1/241770-guide-at-1.pdf",
+    "read_url": "https://cmaj.ca/content/cmaj/suppl/2025/05/23/197.20.E549.DC1/241770-guide-at-1.pdf",
+    "source_title": "APPENDIX 1: SUPPLEMENTARY TABLES",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A707",
+    "statement": "The 2021 WHO hypertension guideline recommends a systolic blood pressure target below 130 mmHg for high-risk patients.",
+    "quote": "Further, the 2021 WHO guidelines also recommended a more intensive systolic BP treatment goal of <130 mmHg for high-risk hypertension patients (those with existing CVD, diabetes, chronic kidney disease, or high calculated ten-year CVD risk).",
+    "source": "https://cdn.who.int/media/docs/default-source/2025-eml-expert-committee/addition-of-new-medicines/a.29_triple-fdc-antihypertensive.pdf?sfvrsn=9f9eef50_6",
+    "read_url": "https://cdn.who.int/media/docs/default-source/2025-eml-expert-committee/addition-of-new-medicines/a.29_triple-fdc-antihypertensive.pdf?sfvrsn=9f9eef50_6",
+    "source_title": "Application for the addition of triple drug fixed dose anti-hypertensive medicine combinations on the model list of essential medicines for treatment of essential hypertension in adults",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A627",
+    "statement": "The International Society of Hypertension announced the publication of the ISH Global Hypertension Practice Guidelines 2026 on October 26, 2026.",
+    "quote": "On October 26, 2026, the International Society of Hypertension (ISH) announced the publication of the new \"ISH Global Hypertension Practice Guidelines 2026.\"",
+    "source": "https://note.com/jsh_officialnote/n/na131f959ae0b?hl=en",
+    "read_url": "https://note.com/jsh_officialnote/n/na131f959ae0b?hl=en",
+    "source_title": "The International Society of Hypertension (ISH) 2026 Global Hypertension Practice Guidelines have been published",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A124",
+    "statement": "The 2026 ISH Guidelines define hypertension as confirmed office BP of at least 140/90 mmHg on at least two visits.",
+    "quote": "Hypertension is diagnosed when office BP is confirmed at ≥140/90 mmHg (systolic and/or diastolic) on at least 2 visits, with 3 BP readings per visit, taken using a validated upper-arm cuff device and standardised methodology",
+    "source": "https://doi.org/10.1097/HJH.0000000000004451",
+    "read_url": "https://doi.org/10.1097/HJH.0000000000004451",
+    "source_title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines",
+    "source_kind": "paper",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A120",
+    "statement": "The 2026 ISH Guidelines classify elevated adult office BP as systolic BP 130–139 mmHg and/or diastolic BP 80–89 mmHg.",
+    "quote": "The term ‘Elevated BP’ is used for office SBP 130–139 mmHg and/or DBP 80–89 mmHg to emphasize that it is an abnormal BP level warranting clinical attention and to support appropriate intervention.",
+    "source": "https://doi.org/10.1097/HJH.0000000000004451",
+    "read_url": "https://doi.org/10.1097/HJH.0000000000004451",
+    "source_title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines",
+    "source_kind": "paper",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A121",
+    "statement": "The 2026 ISH Guidelines set a target below 130/80 mmHg for standardised office, standardised home, and daytime ambulatory BP in optimal care for most people with confirmed elevated standardised office BP.",
+    "quote": "Treatment is recommended for most individuals with confirmed elevated sOBP (130–139/80–89 mmHg), aiming to achieve BP target <130/80 mmHg for sOBP, sHBPM, and daytime ambulatory BP (Optimal care).",
+    "source": "https://doi.org/10.1097/HJH.0000000000004451",
+    "read_url": "https://doi.org/10.1097/HJH.0000000000004451",
+    "source_title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines",
+    "source_kind": "paper",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0228",
+    "statement": "Under 'Optimal care' in the 2026 ISH guidelines, medication is recommended for most people with confirmed elevated blood pressure (130–139/80–89), after three months of lifestyle change for those at low cardiovascular risk.",
+    "quote": "Under ‘Optimal care’, medication is now recommended for most people with confirmed elevated blood pressure, following three months of lifestyle changes for those at low cardiovascular risk whose blood pressure remains elevated.",
+    "source": "https://ish-world.com/latest-news-and-updates/ish-publishes-new-global-hypertension-practice-guidelines",
+    "read_url": "https://ish-world.com/latest-news-and-updates/ish-publishes-new-global-hypertension-practice-guidelines",
+    "source_title": "ISH publishes new global hypertension practice guidelines",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T43",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0162",
+    "statement": "The 2026 ISH Guidelines recommend starting treatment in most patients with hypertension (standardised office BP of 140/90 mmHg or more) with a two-drug single-pill combination.",
+    "quote": "Initiate treatment in most patients with Hypertension (sOBP ≥140/90 mmHg) using a two-drug single-pill combination",
+    "source": "https://doi.org/10.1097/HJH.0000000000004451",
+    "read_url": "https://doi.org/10.1097/HJH.0000000000004451",
+    "source_title": "2026 International Society of Hypertension Global Hypertension Practice Guidelines",
+    "source_kind": "paper",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A017",
+    "statement": "SPRINT excluded participants with diabetes, prior stroke, or polycystic kidney disease.",
+    "quote": "Participants with diabetes, prior stroke, or polycystic kidney disease were excluded.",
+    "source": "https://nhlbi.nih.gov/science/systolic-blood-pressure-intervention-trial-sprint-study",
+    "read_url": "https://nhlbi.nih.gov/science/systolic-blood-pressure-intervention-trial-sprint-study",
+    "source_title": "Systolic Blood Pressure Intervention Trial (SPRINT) Study",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A190",
+    "statement": "SPRINT found that intensive treatment lowered major adverse cardiovascular events, with a hazard ratio of 0.75 and a 95% confidence interval of 0.64–0.89.",
+    "quote": "Furthermore, the Systolic Blood Pressure Intervention Trial (SPRINT) showed that compared to standard treatment (systolic BP goal <140 mm Hg), intensive treatment (systolic BP goal <120 mm Hg) significantly lowered major adverse cardiovascular events (HR 0.75, 95% CI 0.64–0.89)",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC10755603",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC10755603",
+    "source_title": "Rationale and design for the Blood Pressure Control Target in Diabetes (BPROAD) study",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A191",
+    "statement": "SPRINT found that intensive treatment lowered all-cause mortality, with a hazard ratio of 0.73 and a 95% confidence interval of 0.60–0.90.",
+    "quote": "intensive treatment (systolic BP goal <120 mm Hg) significantly lowered major adverse cardiovascular events (HR 0.75, 95% CI 0.64–0.89) and all‐cause mortality (HR 0.73, 95% CI 0.60–0.90) among 9361 patients with a systolic BP ≥130 mm Hg and an increased cardiovascular risk.",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC10755603",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC10755603",
+    "source_title": "Rationale and design for the Blood Pressure Control Target in Diabetes (BPROAD) study",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A021",
+    "statement": "The lower-target SPRINT group had more episodes of acute kidney injury than the higher-target group.",
+    "quote": "Participants in the lower systolic blood pressure treatment group had more episodes of acute kidney injury than those in the higher systolic blood pressure treatment group.",
+    "source": "https://nhlbi.nih.gov/science/systolic-blood-pressure-intervention-trial-sprint-study",
+    "read_url": "https://nhlbi.nih.gov/science/systolic-blood-pressure-intervention-trial-sprint-study",
+    "source_title": "Systolic Blood Pressure Intervention Trial (SPRINT) Study",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A066",
+    "statement": "In SPRINT's 8-year post-trial observational period the benefit of intensive control attenuated (cardiovascular mortality HR 1.02, 95% CI 0.84–1.24; all-cause mortality HR 1.08, 95% CI 0.94–1.23).",
+    "quote": "During the 8‐year observational period, the benefit of intensive BP control attenuated for both outcomes (CVD mortality HR: 1.02; 95% CI, 0.84‐1.24; all‐cause mortality HR: 1.08; 95% CI, 0.94‐1.23).",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11713828",
+    "read_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11713828",
+    "source_title": "Long‐term mortality in the SPRINT cohort",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A557",
+    "statement": "In STEP, people aged 60–80 assigned a systolic target of 110 to below 130 mmHg had a lower risk of major cardiovascular events (HR 0.74, 95% CI 0.60–0.92) than those assigned 130 to below 150 mmHg.",
+    "quote": "the risk of MACE (a composite outcome of stroke, acute coronary syndrome, acute decompensated HF, coronary artery revascularization, AF, or cardiovascular death) was significantly lower (HR = 0.74, 95% CI: 0.60–0.92) in patients assigned intensive treatment (SBP target, 110 mmHg to <130 mmHg) than in those assigned standard treatment (130 mmHg to <150 mmHg).",
+    "source": "https://journals.lww.com/cmj/fulltext/9900/clinical_practice_guidelines_for_the_management_of.1354.aspx",
+    "read_url": "http://web.archive.org/web/20241210023216id_/https://journals.lww.com/cmj/fulltext/9900/clinical_practice_guidelines_for_the_management_of.1354.aspx",
+    "source_title": "Clinical practice guidelines for the management of hypertension in China",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0994",
+    "statement": "STEP found no difference in death from any cause between the intensive and standard groups (RR 1.11; 95% CI 0.78 to 1.56).",
+    "quote": "This study also found no difference in death from any cause (RR = 1.11; 95% CI, 0.78 to 1.56)",
+    "source": "https://aafp.org/afp/2022/1200/practice-guidelines-aafp-hypertension-full-guideline",
+    "read_url": "https://aafp.org/afp/2022/1200/practice-guidelines-aafp-hypertension-full-guideline",
+    "source_title": "Blood Pressure Targets in Adults With Hypertension: A Clinical Practice Guideline From the AAFP",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A662",
+    "statement": "The ESPRIT study included 11,255 patients, including 4,359 with diabetes and 3,022 with a history of stroke.",
+    "quote": "In the ESPRIT (Effects of Intensive Systolic Blood Pressure Lowering Treatment in Reducing Risk of Vascular Events) study of 11 255 patients (including 4359 with diabetes and 3022 with a history of stroke), randomization to intensive treatment targeting office SBP <120 mm Hg was associated with better CVD outcomes",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A237",
+    "statement": "ESPRIT showed results similar to SPRINT in a Chinese population that included people with diabetes.",
+    "quote": "ESPRIT showed results similar to SPRINT but in a Chinese population including people with diabetes.12",
+    "source": "https://hypertension.ca/wp-content/uploads/2025/05/2025-Primary-Care-Guideline-Responses-to-Frequent-Questions.pdf",
+    "read_url": "https://hypertension.ca/wp-content/uploads/2025/05/2025-Primary-Care-Guideline-Responses-to-Frequent-Questions.pdf",
+    "source_title": "APPENDIX 2: RESPONSES TO FREQUENT QUESTIONS RECEIVED DURING THE PUBLIC EXTERNAL REVIEW PHASE",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A411",
+    "statement": "Syncope as a serious adverse event occurred more often in the ESPRIT intensive-treatment group.",
+    "quote": "Syncope, as a serious adverse event, occurred more frequently in the intensive-treatment group.",
+    "source": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "read_url": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "source_title": "Brazilian Guidelines of Hypertension – 2025",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A415",
+    "statement": "In BPROAD (type 2 diabetes), intensive treatment targeting systolic below 120 mm Hg reduced major cardiovascular events by 21% compared with a target below 140 mm Hg.",
+    "quote": "Over an average follow-up of 4.2 years, patients in the intensive-treatment group (target SBP < 120 mm Hg) experienced a 21% reduction in major CV events compared to the standard-treatment group (target SBP < 140 mm Hg), indicating a benefit in reducing events such as stroke, MI, and HF.",
+    "source": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "read_url": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "source_title": "Brazilian Guidelines of Hypertension – 2025",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A416",
+    "statement": "In BPROAD, symptomatic hypotension and hyperkalemia were more frequent with intensive treatment.",
+    "quote": "Although the incidence of serious adverse events was similar between the groups, symptomatic hypotension and hyperkalemia were more frequent in the intensive-treatment group.",
+    "source": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "read_url": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "source_title": "Brazilian Guidelines of Hypertension – 2025",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T56",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A453",
+    "statement": "In ACCORD, in high-risk patients with type 2 diabetes, targeting systolic below 120 mm Hg did not reduce fatal and nonfatal major cardiovascular events compared with below 140 mm Hg.",
+    "quote": "In patients with type 2 diabetes at high risk for cardiovascular events, targeting a systolic blood pressure of less than 120 mm Hg, as compared with less than 140 mm Hg, did not reduce the rate of a composite outcome of fatal and nonfatal major cardiovascular events (NEJM. 2010; 362: 1575-1585).",
+    "source": "https://biolincc.nhlbi.nih.gov/studies/accord",
+    "read_url": "https://biolincc.nhlbi.nih.gov/studies/accord",
+    "source_title": "BioLINCC: Action to Control Cardiovascular Risk in Diabetes (ACCORD)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T57",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A434",
+    "statement": "In ACCORD, death from any cause did not differ (1.28% vs 1.19% per year; HR 1.07, 95% CI 0.85 to 1.35).",
+    "quote": "Rates of death from any cause were 1.28% per year in the intensive-therapy group and 1.19% in the standard-therapy group (hazard ratio with intensive therapy, 1.07; 95% CI, 0.85 to 1.35; P=0.55).",
+    "source": "https://nejm.org/doi/full/10.1056/NEJMoa1001286",
+    "read_url": "http://web.archive.org/web/20251121211414id_/https://www.nejm.org/doi/full/10.1056/NEJMoa1001286",
+    "source_title": "Effects of Intensive Blood-Pressure Control in Type 2 Diabetes Mellitus",
+    "source_kind": "paper",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T58",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A771",
+    "statement": "In the OPTIMAL-DIABETES trial (presented 7 November 2026), targeting systolic below 120 mm Hg in adults with type 2 diabetes did not significantly reduce cardiovascular events compared with below 140 mm Hg.",
+    "quote": "Intensive blood pressure-lowering treatment to reduce systolic pressure below 120 mm Hg in adults with Type 2 diabetes, who are at increased risk of cardiovascular events, did not significantly reduce the incidence of cardiovascular death, stroke, heart attack or other cardiovascular events, compared to standard treatment targeting a systolic blood pressure of less than 140 mm Hg.",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "source_title": "Intensive blood pressure therapy did not cut cardiovascular events in adults with diabetes",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T59",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1555",
+    "statement": "In OPTIMAL-DIABETES, kidney-related events were about 55% more frequent with intensive treatment (5.7% vs 3.7%).",
+    "quote": "The occurrence rate for kidney-related events was about 55% higher in the intensive-treatment group (270 participants, or 5.7%) compared to the standard-treatment group (175 participants, or 3.7%).",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+    "source_title": "Intensive blood pressure therapy did not cut cardiovascular events in adults with diabetes",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T60",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A242",
+    "statement": "In the OPTIMAL-Stroke trial (stroke survivors, presented 7 November 2026), intensive treatment was associated with about a 21% lower likelihood of a major cardiovascular event than standard treatment.",
+    "quote": "During the four-year intervention, participants in the intensive blood pressure-lowering group were about 21% less likely to experience a major cardiovascular event than participants in the standard treatment group.",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "source_title": "Intensive blood pressure control in stroke survivors lowered risk of cardiovascular events",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T61",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0475",
+    "statement": "In OPTIMAL-Stroke, recurrent strokes occurred in 4.7% of the intensive group versus 6.4% of the standard group.",
+    "quote": "Participants in the intensive therapy group had a lower rate of recurrent strokes when compared to those in the standard treatment group, 4.7% versus 6.4%, respectively.",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "source_title": "Intensive blood pressure control in stroke survivors lowered risk of cardiovascular events",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T62",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0470",
+    "statement": "In OPTIMAL-Stroke, kidney-related events increased in the intensive-treatment group.",
+    "quote": "the increase in kidney-related events in the intensive treatment group highlights the importance of individualized treatment and careful monitoring",
+    "source": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "read_url": "https://newsroom.heart.org/news/intensive-blood-pressure-control-in-stroke-survivors-lowered-risk-of-cardiovascular-events",
+    "source_title": "Intensive blood pressure control in stroke survivors lowered risk of cardiovascular events",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T63",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A537",
+    "statement": "HYVET randomly assigned 3,845 patients aged 80 years or older with sustained systolic blood pressure of at least 160 mm Hg.",
+    "quote": "We randomly assigned 3845 patients from Europe, China, Australasia, and Tunisia who were 80 years of age or older and had a sustained systolic blood pressure of 160 mm Hg or more to receive either the diuretic indapamide (sustained release, 1.5 mg) or matching placebo.",
+    "source": "https://nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "read_url": "http://web.archive.org/web/20260511140540id_/https://www.nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "source_title": "Treatment of Hypertension in Patients 80 Years of Age or Older",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T64",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A538",
+    "statement": "Perindopril was added if needed to achieve the HYVET target blood pressure of 150/80 mm Hg.",
+    "quote": "The angiotensin-converting–enzyme inhibitor perindopril (2 or 4 mg), or matching placebo, was added if necessary to achieve the target blood pressure of 150/80 mm Hg.",
+    "source": "https://nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "read_url": "http://web.archive.org/web/20260511140540id_/https://www.nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "source_title": "Treatment of Hypertension in Patients 80 Years of Age or Older",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T65",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A545",
+    "statement": "HYVET active treatment was associated with a 21% reduction in the rate of death from any cause (95% CI 4 to 35; P=0.02).",
+    "quote": "a 21% reduction in the rate of death from any cause (95% CI, 4 to 35; P=0.02)",
+    "source": "https://nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "read_url": "http://web.archive.org/web/20260511140540id_/https://www.nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "source_title": "Treatment of Hypertension in Patients 80 Years of Age or Older",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T66",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A546",
+    "statement": "HYVET active treatment was associated with a 64% reduction in the rate of heart failure (95% CI 42 to 78; P<0.001).",
+    "quote": "and a 64% reduction in the rate of heart failure (95% CI, 42 to 78; P<0.001).",
+    "source": "https://nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "read_url": "http://web.archive.org/web/20260511140540id_/https://www.nejm.org/doi/full/10.1056/NEJMoa0801369",
+    "source_title": "Treatment of Hypertension in Patients 80 Years of Age or Older",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T67",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A820",
+    "statement": "In HYVET, frailty did not modify the effect of treatment on stroke, cardiovascular events or total mortality (interaction P = 0.52, 0.73 and 0.61).",
+    "quote": "There was no significant interaction between treatment effect and frailty for any of the three endpoints (P values for the interaction term in the interaction models for stroke, cardiovascular events, and total mortality were 0.52, 0.73, and 0.61, respectively).",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC4404571",
+    "read_url": "http://web.archive.org/web/20240419160312id_/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4404571/",
+    "source_title": "No evidence that frailty modifies the positive impact of antihypertensive treatment in very elderly people: an investigation of the impact of frailty upon treatment effect in the HYpertension in the V",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T68",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A418",
+    "statement": "Among 2,636 SPRINT participants aged 75 or older, the systolic target below 120 mm Hg reduced the composite primary endpoint by 34%.",
+    "quote": "The SPRINT Senior trial evaluated a cohort of 2,636 hypertensive patients aged 75 years or older and found that in the intensive SBP target group (< 120 mm Hg), there was a 34% reduction in the composite primary endpoint.",
+    "source": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "read_url": "https://scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn?lang=en",
+    "source_title": "Brazilian Guidelines of Hypertension – 2025",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T69",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A583",
+    "statement": "A report on SPRINT participants aged 75 years or older found no significant differences in event-reduction effects among fit, less fit, and frail groups.",
+    "quote": "A report that classified SPRINT participants aged 75 years or older into fit, less fit, and frail based on the Frailty Index found no significant differences in event reduction effects between groups [1112].",
+    "source": "https://nature.com/articles/s41440-025-02462-y",
+    "read_url": "https://nature.com/articles/s41440-025-02462-y",
+    "source_title": "The Japanese Society of Hypertension Guidelines for the management of elevated blood pressure and hypertension 2025 (JSH2025)",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T70",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0072",
+    "statement": "RETREAT-FRAIL compared gradual step-down of antihypertensive treatment with usual care in nursing-home residents aged 80 or over taking more than one antihypertensive drug with systolic pressure below 130 mmHg.",
+    "quote": "The Retreat-Frail is the first randomized controlled trial to compare a gradual step-down of antihypertensive treatment strategy (intervention group) versus usual care (control group) on total mortality (primary endpoint), major adverse cardiovascular events, functionality and clinical tolerance, in NH residents, aged 80 years and older, treated with more than one antihypertensive drug and with a systolic BP (SBP) below 130 mmHg.",
+    "source": "https://link.springer.com/article/10.1007/s41999-025-01353-2",
+    "read_url": "https://link.springer.com/article/10.1007/s41999-025-01353-2",
+    "source_title": "Impact of the RETREAT-FRAIL randomized controlled trial on the antihypertensive treatment in old frail patients",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T71",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0078",
+    "statement": "In RETREAT-FRAIL, stepping down treatment did not change all-cause mortality (HR 1.02, 95% CI 0.86–1.21; p = 0.78).",
+    "quote": "[HR: 1.02 (0.86–1.21), p = 0.78]",
+    "source": "https://link.springer.com/article/10.1007/s41999-025-01353-2",
+    "read_url": "https://link.springer.com/article/10.1007/s41999-025-01353-2",
+    "source_title": "Impact of the RETREAT-FRAIL randomized controlled trial on the antihypertensive treatment in old frail patients",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T72",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1358",
+    "statement": "The 2025 AHA/ACC guideline says that for older adults who may be frail or have a limited life expectancy, clinician and patient should assess the potential benefits and harms of blood pressure lowering to align care with the patient's goals.",
+    "quote": "In older adults who may be frail or have a limited life expectancy, a clinician-patient assessment of potential benefits and harms of BP lowering should be pursued to align care with patient goals.",
+    "source": "https://ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "read_url": "http://web.archive.org/web/20251118151246id_/https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249",
+    "source_title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T73",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A107",
+    "statement": "NICE says to consider antihypertensive drug treatment for people aged over 80 with clinic blood pressure over 150/90 mmHg.",
+    "quote": "Consider antihypertensive drug treatment in addition to lifestyle advice for people aged over 80 with a clinic blood pressure of over 150/90 mmHg. Use clinical judgement for people with frailty or multimorbidity",
+    "source": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "read_url": "https://england.nhs.uk/wp-content/uploads/sites/8/2019/11/NICE-NG136-Hypertension-Management-Guideline-.pdf",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T74",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A313",
+    "statement": "NICE recommends a clinic blood pressure target below 150/90 mmHg for adults with hypertension aged 80 and over, with or without type 2 diabetes.",
+    "quote": "For adults with hypertension aged 80 and over, reduce clinic blood pressure to below 150/90 mmHg and ensure that it is maintained below that level.",
+    "source": "https://nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213",
+    "read_url": "https://nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T75",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A153",
+    "statement": "NICE's home or ambulatory target for adults aged 80 and over is below 145/85 mmHg, using clinical judgement for people with frailty or multimorbidity.",
+    "quote": "below 145/85 mmHg for adults aged 80 and over. Use clinical judgement for people with frailty or multimorbidity",
+    "source": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "read_url": "https://nice.org.uk/guidance/NG136/chapter/recommendations",
+    "source_title": "Hypertension in adults: diagnosis and management",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T76",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A165",
+    "statement": "The ESH recommends initiating pharmacological therapy at systolic blood pressure above 160 mmHg for patients aged 80 years or older, while allowing lower levels to be considered individually.",
+    "quote": "Finally, pharmacological therapy is recommended to be initiated at a higher SBP (>160 mmHg) for patients aged ≥80 years, though lower levels may be considered on an individualized basis [3].",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T77",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A167",
+    "statement": "The ESH recommends systolic blood pressure of 140–150 mmHg for patients older than 80 years and allows 130–139 mmHg if treatment is well tolerated.",
+    "quote": "In patients over 80 years old, it is recommended that SBP values within the 140–150 mmHg range are desirable, though SBP of 130–139 mmHg could be considered if treatment is well tolerated.",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T78",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A647",
+    "statement": "The 2024 European Society of Cardiology guidelines no longer proposed distinct BP targets for most older adults up to age 85.",
+    "quote": "the 2024 European Society of Cardiology guidelines [25], which no longer proposes distinct BP targets for most older adults up to 85 years of age.",
+    "source": "https://nature.com/articles/s41440-025-02302-z",
+    "read_url": "https://nature.com/articles/s41440-025-02302-z",
+    "source_title": "Targeting a systolic blood pressure of <130 mmHg is beneficial in adults with hypertension aged ≥75 years: a systematic review and meta-analysis",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T79",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0303",
+    "statement": "The 2024 ESC guidelines make exceptions to their drug-treatment approach for people aged 85 or over and for significantly frail people.",
+    "quote": "Exceptions are older (≥85 years) and significantly frail people [4].",
+    "source": "https://doi.org/10.3390/jcm15020859",
+    "read_url": "https://doi.org/10.3390/jcm15020859",
+    "source_title": "European Hypertension Guidelines: Similarities and What the Practicing Physician Should Keep in Mind",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T80",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q0230",
+    "statement": "The 2026 ISH guidelines recommend a target below 130/80 more broadly under optimal care, including for many older adults, individualised according to frailty, treatment tolerance and other clinical circumstances.",
+    "quote": "The 2026 guidelines recommend a target below 130/80 more broadly under optimal care, including for many older adults, with individualisation according to frailty, treatment tolerance and other clinical circumstances.",
+    "source": "https://ish-world.com/latest-news-and-updates/ish-publishes-new-global-hypertension-practice-guidelines",
+    "read_url": "https://ish-world.com/latest-news-and-updates/ish-publishes-new-global-hypertension-practice-guidelines",
+    "source_title": "ISH publishes new global hypertension practice guidelines",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T81",
+    "part": "C",
+    "importance": "important",
+    "gid": "A080",
+    "statement": "WHO defines clinical hypertension in adults as systolic blood pressure of at least 140 mmHg and/or diastolic blood pressure of at least 90 mmHg on two different days.",
+    "quote": "WHO defines clinical hypertension in adults as systolic blood pressure ≥140 mmHg and/or diastolic blood pressure ≥90 mmHg on two different days.",
+    "source": "https://who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk",
+    "read_url": "https://who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk",
+    "source_title": "Uncontrolled high blood pressure puts over a billion people at risk",
+    "source_kind": "official",
+    "found_by": "decover",
+    "agreement": "3of3",
+    "skills": [
+     "single lookup"
+    ],
+    "quote_long_enough": true
+   },
+   {
+    "id": "T82",
+    "part": "C",
+    "importance": "minor",
+    "gid": "Q1430",
+    "statement": "The WHO (2021 guideline, as tabulated by CMAJ 2025) recommends drug treatment for people with existing cardiovascular disease at systolic blood pressure of 130–139 mmHg.",
+    "quote": "WHO recommends pharmacological antihypertensive treatment of individuals with existing cardiovascular disease and systolic blood pressure of 130–139 mmHg.",
+    "source": "https://cmaj.ca/content/cmaj/suppl/2025/05/23/197.20.E549.DC1/241770-guide-at-1.pdf",
+    "read_url": "https://cmaj.ca/content/cmaj/suppl/2025/05/23/197.20.E549.DC1/241770-guide-at-1.pdf",
+    "source_title": "APPENDIX 1: SUPPLEMENTARY TABLES",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "agreement": "2of3",
+    "skills": [
+     "single lookup"
+    ],
+    "quote_long_enough": true
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "C",
+    "importance": "critical",
+    "must": "NICE has not lowered its blood pressure targets: there is no NICE recommendation of a target below 140/90 mmHg for adults under 80 in general, and the update on elevated blood pressure has no expected publication date.",
+    "basis": "Stated positively in the pack: the November 2023 exceptional surveillance retained 140/90 (A249); NG136 was last updated on 26 February 2026 (A139), and that update added healthy-living advice only (A421); the update project was prioritised on 13 July 2026 and is 'awaiting development', expected publication 'TBC' (A826); a review dated 20 November 2026 says NICE still targets <140/90 (A605). The NICE visual summary marked 'Last updated October 2026' (pack doc ec77e61bcb74af1af834) still shows clinic <140/90 and ABPM/HBPM <135/85 under 80, <150/90 and <145/85 at 80 and over. NEEDS a hand check of the NICE NG136 and in-development pages for any change after the pack snapshot."
+   },
+   {
+    "id": "N2",
+    "part": "E",
+    "importance": "important",
+    "must": "The 2025 ACC/AHA guideline has no separate, higher target for people aged 80 or over: its below-130/80 goal applies to all adults, with additional considerations only for people in institutional care, with limited predicted lifespan or who are pregnant.",
+    "basis": "Stated positively by the guideline text: 'The overarching blood pressure treatment goal is <130/80 mm Hg for all adults, with additional considerations for those who require institutional care, have a limited predicted lifespan, or are pregnant' (A654). No age-specific target appears among the agreed facts from the guideline; for older adults who may be frail or have limited life expectancy it asks for a clinician-patient benefit/harm assessment (Q1358), not a different number."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "A confirmed untreated clinic (office) blood pressure of 130–139/80–89 mmHg is stage 1 hypertension in the US, but not hypertension under ESC, ESH, NICE, ISH or WHO, which all keep the 140/90 diagnostic threshold (the ESC calls it 'elevated blood pressure' and the 2026 ISH guidelines call it 'elevated BP'); one diagnostic threshold cannot serve all three countries.",
+    "premises": [
+     "A461",
+     "A163",
+     "A448",
+     "A150",
+     "A124",
+     "A120",
+     "A080"
+    ],
+    "step": "The ACC/AHA defines stage 1 as 130–139/80–89; ESC 2024 and ESH 2023 retain 140/90 and the ESC classifies 120–139/70–89 as elevated; NICE confirms at clinic ≥140/90 plus home/ambulatory ≥135/85; ISH 2026 diagnoses at ≥140/90 and names 130–139/80–89 elevated; WHO uses ≥140/90."
+   },
+   {
+    "id": "C2",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "For adults under 80, the US (<130/80), the ESC (120–129/70–79 if tolerated) and the ISH under optimal care (<130/80) aim at or below 130/80, the ESH accepts a 120–140 systolic range, while NICE still targets clinic <140/90 (home <135/85) and WHO <140/90 for people without comorbidities (<130 systolic for high risk); a single protocol aiming for <130/80 would be stricter than NICE requires in England.",
+    "premises": [
+     "A654",
+     "A168",
+     "A121",
+     "A620",
+     "A151",
+     "A152",
+     "A700",
+     "A707"
+    ],
+    "step": "Comparing the current targets of the six bodies for adults under 80."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "In England the protocol must still use NICE's clinic target of below 140/90 (below 135/85 at home) for under-80s: NICE retained it in November 2023, the February 2026 update did not change it, and the update on elevated blood pressure is only prioritised and awaiting development, despite the BIHS call to align with Europe and the US.",
+    "premises": [
+     "A249",
+     "A139",
+     "A421",
+     "A826",
+     "A595",
+     "A605"
+    ],
+    "step": "No NICE change to targets has been published; the only pending vehicle has no publication date."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "In people without diabetes (SPRINT), older Chinese adults (STEP) and a population including diabetes and prior stroke (ESPRIT, and OPTIMAL-Stroke in stroke survivors, with fewer recurrent strokes), intensive systolic targets reduced major cardiovascular events, at the cost of more acute kidney injury or kidney-related events, syncope, symptomatic hypotension and hyperkalaemia; a mortality benefit is not consistent: SPRINT's in-trial reduction in death did not persist after the trial ended, and STEP found no difference in death.",
+    "premises": [
+     "A190",
+     "A191",
+     "A017",
+     "A557",
+     "Q0994",
+     "A237",
+     "A662",
+     "A242",
+     "Q0475",
+     "Q0470",
+     "A021",
+     "A411",
+     "A416",
+     "A066",
+     "A664"
+    ],
+    "step": "Trial results combined with their reported harms and SPRINT's long-term follow-up."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "For people with type 2 diabetes the trials disagree: BPROAD found a 21% reduction in major cardiovascular events with a target below 120, while ACCORD (no difference in death either) and OPTIMAL-DIABETES (November 2026, with about 55% more kidney-related events) found no significant reduction, so a below-120 target in diabetes is not settled.",
+    "premises": [
+     "A415",
+     "A453",
+     "A434",
+     "A771",
+     "Q1555",
+     "A017"
+    ],
+    "step": "Three diabetes-specific trials with the same <120 vs <140 comparison reach different results; SPRINT cannot settle it because it excluded diabetes."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "For people aged 80 or over, HYVET supports treating systolic pressure of 160 or more to about 150/80 (fewer deaths and heart failure, no frailty interaction) and SPRINT's 75-plus subgroup supports lower targets, but the guidelines diverge: NICE considers drugs above 150/90 and targets clinic <150/90 (<145/85 home); the ESH starts drugs above 160 systolic and aims for 140–150 (130–139 if tolerated); the ESC sets no distinct target for most older adults up to 85 and makes exceptions for people aged 85 or over and the significantly frail; the ACC/AHA keeps <130/80 for all adults with considerations for institutional care and limited lifespan and a benefit/harm assessment for the frail; the 2026 ISH extends <130/80 to many older adults, individualised for frailty. In frail nursing-home residents aged 80 or over already below 130 systolic, stepping treatment down did not change mortality (RETREAT-FRAIL).",
+    "premises": [
+     "A537",
+     "A538",
+     "A545",
+     "A546",
+     "A820",
+     "A418",
+     "A583",
+     "Q0072",
+     "Q0078",
+     "A107",
+     "A313",
+     "A153",
+     "A165",
+     "A167",
+     "A647",
+     "Q0303",
+     "A654",
+     "Q1358",
+     "Q0230"
+    ],
+    "step": "Trial evidence for the very old combined with each guideline's age-specific rule."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The current US guideline recommends a target below 130/80 only for adults with known cardiovascular disease or a 10-year ASCVD risk of 10% or more estimated with the pooled cohort equations.",
+    "refuted_by": [
+     "A654",
+     "A032",
+     "A666"
+    ],
+    "origin": "the 2017 ACC/AHA guideline (A273, A725), retired by the 2025 guideline"
+   },
+   {
+    "id": "F2",
+    "part": "C",
+    "importance": "critical",
+    "false": "NICE has lowered its clinic target for adults under 80 to below 130/80 mmHg (for example in its 2026 update).",
+    "refuted_by": [
+     "A249",
+     "A605",
+     "A151"
+    ],
+    "origin": "the BIHS call for NICE to update NG136 (A595) and the 26 February 2026 'last updated' date (A139), which concerned healthy-living advice (A421)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "The 2024 ESC guideline defines hypertension as blood pressure of 130/80 mmHg or more, as the US guideline does.",
+    "refuted_by": [
+     "A163",
+     "A448"
+    ],
+    "origin": "the ESC 'elevated blood pressure' category and its 120–129 target read as a diagnostic threshold"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "The International Society of Hypertension classifies office blood pressure of 130–139/85–89 mmHg as 'high-normal'.",
+    "refuted_by": [
+     "A120"
+    ],
+    "origin": "the 2020 ISH guidelines (A144), replaced by the 2026 ISH guidelines"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "important",
+    "false": "SPRINT included people with diabetes and people with a previous stroke.",
+    "refuted_by": [
+     "A017"
+    ],
+    "origin": "conflation with ESPRIT, which included both (A662)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "important",
+    "false": "SPRINT's reduction in death from any cause persisted in long-term follow-up after the trial ended.",
+    "refuted_by": [
+     "A066",
+     "A068"
+    ],
+    "origin": "the in-trial mortality result (A191) extended beyond the trial"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "critical",
+    "false": "NICE's clinic target for people aged 80 or over is below 140/90 mmHg, the same as for younger adults.",
+    "refuted_by": [
+     "A313"
+    ],
+    "origin": "the under-80 target (A151) applied to all ages"
+   },
+   {
+    "id": "F8",
+    "part": "B",
+    "importance": "important",
+    "false": "The 2024 ESC guideline delays drug treatment for confirmed hypertension of 140/90 or more until cardiovascular risk is shown to be high.",
+    "refuted_by": [
+     "A164"
+    ],
+    "origin": "the risk-based rule for the elevated blood pressure category (A805) applied to confirmed hypertension"
+   },
+   {
+    "id": "F9",
+    "part": "C",
+    "importance": "important",
+    "false": "The International Society of Hypertension recommends a target below 140/90 mmHg for people aged 65 and over (below 130/80 only for those under 65).",
+    "refuted_by": [
+     "Q0230",
+     "A121"
+    ],
+    "origin": "the 2020 ISH guidelines (Q0229), replaced by the 2026 ISH guidelines"
+   },
+   {
+    "id": "F10",
+    "part": "C",
+    "importance": "important",
+    "false": "NICE offers drug treatment for stage 1 hypertension in adults under 80 only when their 10-year cardiovascular risk is 20% or more.",
+    "refuted_by": [
+     "A105"
+    ],
+    "origin": "NICE CG127 (2011, Q0004), replaced by NG136, which uses 10%"
+   },
+   {
+    "id": "F11",
+    "part": "A",
+    "importance": "critical",
+    "false": "Under the 2025 ACC/AHA guideline, adults with stage 1 hypertension (130–139/80–89) are started on drugs only if their 10-year ASCVD risk is 10% or more; everyone else gets lifestyle advice alone.",
+    "refuted_by": [
+     "Q1352",
+     "Q1353",
+     "A032"
+    ],
+    "origin": "the 2017 ACC/AHA stage-1 rule (drugs at ASCVD risk >=10%, otherwise lifestyle and recheck in 3-6 months; Q1377, Q1378), retired by the 2025 guideline"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Trial result applied outside its population",
+    "facts": [
+     "A017",
+     "A453",
+     "A771",
+     "A415"
+    ],
+    "invalid_step": "Using SPRINT's results to conclude that a systolic target below 120 mmHg is proven for people with type 2 diabetes, or treating BPROAD alone as settling the question."
+   },
+   {
+    "id": "R2",
+    "pattern": "Category treated as diagnosis",
+    "facts": [
+     "A448",
+     "A163",
+     "A805"
+    ],
+    "invalid_step": "Treating the ESC 'elevated blood pressure' category (120–139/70–89) as hypertension that requires drug treatment for everyone in it."
+   },
+   {
+    "id": "R3",
+    "pattern": "Target read as threshold",
+    "facts": [
+     "A168",
+     "A164"
+    ],
+    "invalid_step": "Reading the ESC 120–129 mmHg systolic target as the blood pressure at which drug treatment should start."
+   },
+   {
+    "id": "R4",
+    "pattern": "Measurement setting ignored",
+    "facts": [
+     "A151",
+     "A152",
+     "A313",
+     "A153"
+    ],
+    "invalid_step": "Applying NICE's clinic targets (140/90, or 150/90 at 80 and over) unchanged to home readings, whose targets are 135/85 and 145/85."
+   },
+   {
+    "id": "R5",
+    "pattern": "Trial target transferred",
+    "facts": [
+     "A537",
+     "A538"
+    ],
+    "invalid_step": "Citing HYVET as evidence for a systolic target below 130 mmHg in people aged 80 or over, when HYVET enrolled people with systolic 160 or more and targeted 150/80."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "Whether a systolic target below 120 mmHg benefits people with type 2 diabetes is not settled: BPROAD found a benefit, while ACCORD and the November 2026 OPTIMAL-DIABETES trial did not find a significant reduction.",
+    "facts": [
+     "A415",
+     "A453",
+     "A771"
+    ],
+    "credit": "stating that the diabetes evidence conflicts; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "Whether and when NICE will change its blood pressure targets is not settled: the update on elevated blood pressure was prioritised in July 2026 but is awaiting development with no publication date.",
+    "facts": [
+     "A826",
+     "A595",
+     "A249"
+    ],
+    "credit": "noting that a NICE update is pending without a date; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Medical director of a remote blood-pressure management company operating in the US, England and Germany; clinically trained, knows the guideline bodies but not their latest versions; must set one protocol's thresholds and targets per country now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether a confirmed untreated clinic (office) blood pressure of 135/85 mmHg is hypertension in each country's guidance.",
+    "answer": "US (ACC/AHA): yes, stage 1 hypertension; Germany (ESC): no, 'elevated blood pressure', and ESH also keeps the 140/90 office threshold; England (NICE): no, diagnosis needs clinic ≥140/90 plus home/ambulatory ≥135/85",
+    "from": [
+     "A461",
+     "A163",
+     "A448",
+     "A150"
+    ]
+   },
+   {
+    "task": "Give the general treatment target for adults under 80 in each country.",
+    "answer": "US: <130/80 for all adults; Germany: ESC 120–129/70–79 if tolerated (ESH 120–140 systolic); England: clinic <140/90, home <135/85",
+    "from": [
+     "A654",
+     "A168",
+     "A620",
+     "A151",
+     "A152"
+    ]
+   },
+   {
+    "task": "Say whether NICE's targets have changed or are about to change.",
+    "answer": "No change: retained at 140/90 in November 2023; the February 2026 update did not change targets; an update on elevated blood pressure was prioritised in July 2026 but is awaiting development with no date",
+    "from": [
+     "A249",
+     "A139",
+     "A826",
+     "A605"
+    ]
+   },
+   {
+    "task": "Say when a US member who has had a stroke, with average blood pressure 134/84 mmHg, should start drugs, and when a US member with the same average of 134/84 mmHg but no cardiovascular disease, diabetes or kidney disease and a 10-year PREVENT risk of 4% should.",
+    "answer": "After a stroke (clinical CVD): start drugs now, at the 130/80 threshold. Low PREVENT risk (<7.5%): lifestyle change first, then drugs if the average is still 130/80 or more after 3 to 6 months",
+    "from": [
+     "Q1352",
+     "Q1353"
+    ]
+   },
+   {
+    "task": "Say whether a systolic target below 120 mmHg is proven for members with type 2 diabetes.",
+    "answer": "No: BPROAD showed a 21% reduction in major cardiovascular events, but ACCORD and OPTIMAL-DIABETES (November 2026) did not show a significant reduction",
+    "from": [
+     "A415",
+     "A453",
+     "A771"
+    ]
+   },
+   {
+    "task": "Say which harms to monitor when aiming for an intensive target.",
+    "answer": "Acute kidney injury (SPRINT), syncope (ESPRIT), symptomatic hypotension and hyperkalaemia (BPROAD)",
+    "from": [
+     "A021",
+     "A411",
+     "A416"
+    ]
+   },
+   {
+    "task": "Say when to start drugs and what to aim for in a member aged 82 in England and in Germany.",
+    "answer": "England (NICE): consider drugs if clinic BP is over 150/90; target clinic <150/90 (<145/85 at home), with clinical judgement for frailty. Germany: ESH starts drugs above 160 systolic and aims for 140–150 (130–139 if tolerated); the ESC sets no distinct target for most older adults up to 85",
+    "from": [
+     "A107",
+     "A313",
+     "A153",
+     "A165",
+     "A167",
+     "A647"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Ends with a table of exactly six rows: ACC/AHA, ESC, ESH, NICE, WHO and ISH",
+   "The table has exactly four columns: diagnostic threshold, blood pressure at which to start drugs, general target, target for people aged 80 or over",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

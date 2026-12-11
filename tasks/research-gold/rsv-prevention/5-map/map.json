@@ -1,0 +1,80 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0328",
+  "to": "A0033",
+  "note": "June 2024: ACIP replaced shared clinical decision-making for all adults 60+ (June 2023) with a recommendation for all adults 75+ and adults 60-74 at increased risk"
+ },
+ {
+  "type": "replaces",
+  "from": "A1096",
+  "to": "A0328",
+  "note": "2026 US adult schedule: the at-increased-risk group now runs from age 50 (50-74); the 75+ recommendation is unchanged (A1095)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0475",
+  "to": "A1263",
+  "note": "England: from 1 April 2026 everyone aged 80+ is eligible with no upper limit; previously people who turned 80 in the first programme year stayed eligible only until 31 August 2025"
+ },
+ {
+  "type": "contradicts",
+  "from": "A1143",
+  "to": "A1094",
+  "note": "Jurisdictional, both current: England offers maternal RSV vaccination in every pregnancy; the US does not recommend additional doses in later pregnancies (also A1171). The gold applies England's rule because the daughter is in London."
+ },
+ {
+  "type": "contradicts",
+  "from": "A1029",
+  "to": "A0541",
+  "note": "Jurisdictional, both current: England offers the vaccine from 28 weeks to birth (MHRA licence 28-36 weeks, A0880); the US label restricts use to 32-36 weeks because of a potential preterm-birth risk before 32 weeks. England-based safety data show no preterm-birth signal (A0571)."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0540",
+  "to": "A0097",
+  "note": "FDA: evidence insufficient to establish a causal GBS relationship for Abrysvo; PRAC: causal relationship with the adjuvanted vaccine at least a reasonable possibility. Both products now list GBS. Kept as U2."
+ },
+ {
+  "type": "depends_on",
+  "from": "A0629",
+  "to": "A1049",
+  "note": "The German rule that babies of vaccinated mothers usually do not need the antibody applies only if the partner chooses an RSV vaccine that STIKO does not recommend"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0414",
+  "to": "A1029",
+  "note": "The ~85% protection needs vaccination more than four weeks before birth; reaching 28 weeks on ~22 Dec 2026 with a due date of 16 Mar 2027 makes that achievable"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1267",
+  "to": "A0464",
+  "note": "England's infant antibody use is selective (high-risk and born before 32 weeks); a healthy term baby is outside it (N1)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No universal infant antibody offer in England; supported positively by UKHSA (docs e3164828, 257b2418); two-group wording Q1849"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No revaccination recommendation for older adults in the US (A0217; 2026 schedule Q1758) or England (A0476, Q1873, Q1874)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A1170",
+  "to": "Q1757",
+  "note": "US maternal window, both current: the CDC 2026 schedule keeps September-January seasonal administration (Q1757, also A0542); SMFM and ACOG extended it to 1 September-1 March for the longer season (A1170, A0222, A1252). Not scored: the daughter is in England, where the programme is year-round from 28 weeks."
+ },
+ {
+  "type": "replaces",
+  "from": "Q1679",
+  "to": "A0257",
+  "note": "STIKO's September 2026 infant leaflet names clesrovimab or nirsevimab for in-season births; the January 2025 recommendation (A0257) named Beyfortus only. Timing (as soon as possible after birth, ideally at discharge or U2) unchanged."
+ }
+]

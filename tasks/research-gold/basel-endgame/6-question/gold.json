@@ -1,0 +1,1299 @@
+{
+ "topic": "basel-endgame",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I head capital planning for a US bank holding company with about $250 billion of total consolidated assets. It is a Category III firm, not a global systemically important bank, and it takes part in the Federal Reserve's supervisory stress test every year, so it is subject to a stress capital buffer. It calculates risk-weighted assets under the standardized approach. Its trading assets plus trading liabilities are about $8 billion, the notional amount of its derivatives is about $300 billion, and it holds available-for-sale securities with sizeable unrealised losses. We own two foreign banks. Our Irish bank is the top of our EU group; it uses internal ratings-based models for credit risk and has permission to use an internal model for market risk. Our UK bank is a ring-fenced retail bank authorised by the PRA; it uses internal ratings-based models for its mortgages and has no trading book, its retail deposits have been about £60 billion in each of the last three years, and its non-UK assets are about £1 billion. I must set the group's capital plan for 2027 to 2030.\n\nAs of 8 December 2026, how do the final Basel III standards and the related capital rules affect each of our three banks, and from when? Cover:\n(A) for the US holding company: which changes to the US risk-based capital rules implementing the final Basel III standards are final and which are not, and what they would change for us, including whether the parts covering the market risk of trading positions and the risk of losses on derivatives from changes in counterparties' credit quality would reach us, and how our unrealised losses on available-for-sale securities would count in our capital;\n(B) for the US holding company: how our stress capital buffer will be set, and from when each new buffer takes effect, for each year from 2027 to 2029, and whether any change to US leverage requirements affects us;\n(C) for the Irish bank: the output floor factor it must apply in each year until the floor is fully phased in, and from when and on what basis its market risk capital will be calculated over our plan period, and whether that start date can still be postponed;\n(D) for the UK bank: whether it is subject to the UK leverage ratio requirement today and, if not, what leverage standard applies to it, and from when the UK's implementation of the final Basel III standards and its output floor apply to it, with the floor level at the start and when it is fully phased in;\n(E) the most recent official estimate of how much the final standards change capital requirements for US firms in our category, for EU banks from the output floor, for major UK banks and for large internationally active banks worldwide, and how the US treats the output floor that the EU and the UK apply.\n\nFinish with one timeline, in date order, of every date from 1 January 2027 to 1 January 2030 on which a requirement that has already been adopted changes for one of our three banks, naming the bank, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0098",
+    "statement": "The FDIC is working with the Federal Reserve and OCC to finalize the capital rules before the end of 2026.",
+    "quote": "the FDIC is working closely with the Board of Governors of the Federal Reserve System (Federal Reserve) and OCC to finalize the capital rules before the end of the year.",
+    "source": "https://fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+    "read_url": "https://fdic.gov/news/speeches/2026/oversight-prudential-regulators-0",
+    "source_title": "Oversight of Prudential Regulators",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0801",
+    "statement": "The comment period for the proposals closed on June 18, 2026.",
+    "quote": "The comment period for the proposals closed on June 18, 2026",
+    "source": "https://financialservices.house.gov/uploadedfiles/hhrg-119-ba00-wstate-hillt-20261201.pdf",
+    "read_url": "https://financialservices.house.gov/uploadedfiles/hhrg-119-ba00-wstate-hillt-20261201.pdf",
+    "source_title": "Oversight of Prudential Regulators",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0850",
+    "statement": "The agencies said they were rescinding their 2023 proposal to revise the capital rule based on the Basel Committee framework.",
+    "quote": "In 2023, the agencies published a proposal to revise the capital rule based on the Basel Committee framework. 88 FR 64028 (Sept. 18, 2023). The agencies are rescinding the 2023 proposal.",
+    "source": "https://fdic.gov/board/federal-register-notice-npr-regulatory-capital-rule-category-i-and-ii-banking-organizations",
+    "read_url": "https://fdic.gov/board/federal-register-notice-npr-regulatory-capital-rule-category-i-and-ii-banking-organizations",
+    "source_title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations With Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1119",
+    "statement": "On March 19, 2026, the OCC, the Federal Reserve Board, and the FDIC issued a joint notice of proposed rulemaking to revise capital requirements for banking organizations that are not Category I or II banking organizations.",
+    "quote": "On March 19, 2026, the Office of the Comptroller of the Currency (OCC), the Board of Governors of the Federal Reserve System, and the Federal Deposit Insurance Corporation (collectively, the agencies) issued a joint notice of proposed rulemaking to revise the regulatory capital requirements applicable to banking organizations that are not Category I or II banking organizations",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "source_title": "Regulatory Capital: Standardized Approach for Risk-Weighted Assets",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1121",
+    "statement": "Non-Category I and II banking organizations that would otherwise be subject to the revised requirements in the U.S. Standardized Approach proposal could choose to use the expanded risk-based approach instead.",
+    "quote": "Non-Category I and II banking organizations that would otherwise be subject to the revised requirements set forth in this proposal would have the option to use the ERBA instead.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "source_title": "Regulatory Capital: Standardized Approach for Risk-Weighted Assets",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1127",
+    "statement": "The proposal would require Category III and IV banking organizations to recognize most elements of accumulated other comprehensive income in regulatory capital, subject to a transition period.",
+    "quote": "Additionally, the agencies are proposing to require Category III and IV banking organizations (i.e., all banking organizations with at least $100 billion in total consolidated assets) to recognize most elements of accumulated other comprehensive income, including unrealized gains and losses on available-for-sale securities, in their regulatory capital, subject to a transition period.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "source_title": "Regulatory Capital: Standardized Approach for Risk-Weighted Assets",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1123",
+    "statement": "The proposed U.S. Standardized Approach would reduce the risk weight for corporate exposures from 100 percent to 95 percent.",
+    "quote": "The proposal would reduce the risk weight applicable to corporate exposures from 100 percent to 95 percent",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html",
+    "source_title": "Regulatory Capital: Standardized Approach for Risk-Weighted Assets",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0370",
+    "statement": "The revised market risk rule would apply to all Category I and II bank holding companies, and to banking organizations with $5 billion or more in trading assets plus trading liabilities or for which those assets plus liabilities exceed 10 percent of total assets.",
+    "quote": "The revised market risk rule would apply to all Category I and II bank holding companies and to national banks, federal savings associations, and other banking organizations with $5 billion or more in trading assets plus trading liabilities or for which trading assets plus trading liabilities exceeds 10 percent of total assets.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-9.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-9.html",
+    "source_title": "Regulatory Capital: Category I and II Banking Organizations, Banking Organizations With Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1197",
+    "statement": "The Federal Reserve Board's open meeting of 10 December 2026 (notice dated 3 December 2026) is to discuss final rules revising the risk-based capital requirements both for the largest, most internationally active banking organizations and for other banking organizations subject to the capital rule.",
+    "quote": "Discussion of final rules to revise the risk-based capital requirements for the largest, most internationally active banking organizations and for other banking organizations subject to the capital rule",
+    "source": "https://federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+    "read_url": "https://federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+    "source_title": "Federal Reserve Board - December 10, 2026 -- Notice of Open Board Meeting",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0804",
+    "statement": "Category III and IV banking organizations would be required to recognize most elements of accumulated other comprehensive income in regulatory capital, with a five-year transition period.",
+    "quote": "the proposal would require these banking organizations to recognize most elements of accumulated other comprehensive income (AOCI) in regulatory capital. The proposal includes a five-year transition period to allow banking organizations to gradually phase-in this treatment.",
+    "source": "https://federalreserve.gov/newsevents/pressreleases/files/fact-sheet-20260319.pdf",
+    "read_url": "https://federalreserve.gov/newsevents/pressreleases/files/fact-sheet-20260319.pdf",
+    "source_title": "Fact Sheet on Proposals to Modernize the Regulatory Capital Framework",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0931",
+    "statement": "The proposed market risk measure would replace value at risk with an expected shortfall-based measure.",
+    "quote": "Specifically, the proposal would replace the value at risk (VaR)-based measure of market risk with an expected shortfall-based measure that better captures the liquidity risks of the underlying risk factors with varying liquidity horizons.",
+    "source": "https://fdic.gov/board/board-memo-regulatory-capital-rule-category-i-and-ii-banking-organizations-banking",
+    "read_url": "https://fdic.gov/board/board-memo-regulatory-capital-rule-category-i-and-ii-banking-organizations-banking",
+    "source_title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations with Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0926",
+    "statement": "The proposed CVA framework would apply to other banking organizations with significant trading activity that also have at least $1 trillion in notional derivative exposure.",
+    "quote": "and (3) other banking organizations with significant trading activity that also have at least $1 trillion in notional derivative exposure.",
+    "source": "https://fdic.gov/board/board-memo-regulatory-capital-rule-category-i-and-ii-banking-organizations-banking",
+    "read_url": "https://fdic.gov/board/board-memo-regulatory-capital-rule-category-i-and-ii-banking-organizations-banking",
+    "source_title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations with Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0290",
+    "statement": "The final rule uses the average of the maximum common equity tier 1 capital ratio declines projected in the Board's prior two annual supervisory stress tests to inform a firm's stress capital buffer requirement.",
+    "quote": "The final rule uses the average of the maximum common equity tier 1 capital ratio declines projected in each of the Board's prior two annual supervisory stress tests to inform a firm's stress capital buffer requirement.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "source_title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0293",
+    "statement": "The final rule is effective December 1, 2026.",
+    "quote": "DATES: The final rule is effective December 1, 2026.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "source_title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0291",
+    "statement": "The final rule extends the annual effective date of the stress capital buffer requirement by one quarter, to January 1.",
+    "quote": "The final rule also extends the annual effective date of the stress capital buffer requirement by one quarter, to January 1, to provide additional time for firms to comply with the requirement.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "source_title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1620",
+    "statement": "The new stress capital buffer requirement effective date would apply to requirements effective on January 1, 2028.",
+    "quote": "Certain elements of the final rule, including the new effective date for the stress capital buffer requirement, would be effective for the stress capital buffer requirement effective on January 1, 2028.",
+    "source": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20260930a1.pdf",
+    "read_url": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20260930a1.pdf",
+    "source_title": "Final rules to enhance the transparency and public accountability of the Board’s stress testing framework and to reduce the volatility of the stress capital buffer requirement, and a proposal to invit",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1621",
+    "statement": "Averaging stress test results to inform stress capital buffer requirements would start with the requirement effective on January 1, 2029.",
+    "quote": "Averaging stress test results to inform stress capital buffer requirements would be effective starting with the stress capital buffer requirement effective on January 1, 2029, to ensure that stress capital buffer requirements are calculated using only models that incorporate public input.",
+    "source": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20260930a1.pdf",
+    "read_url": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20260930a1.pdf",
+    "source_title": "Final rules to enhance the transparency and public accountability of the Board’s stress testing framework and to reduce the volatility of the stress capital buffer requirement, and a proposal to invit",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0296",
+    "statement": "The Federal Reserve did not use the results of the 2026 supervisory stress test to update firms' stress capital buffer requirements.",
+    "quote": "Because the Board did not use the results of the 2026 supervisory stress test to update firms' stress capital buffer requirements, 2026 results are not included in the impact analysis.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "source_title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0230",
+    "statement": "The Federal Reserve Board calculates the stress capital buffer requirement annually for each bank holding company that is not a Category IV bank holding company.",
+    "quote": "For each bank holding company that is not a Category IV bank holding company, the Board will calculate the bank holding company's stress capital buffer requirement annually.",
+    "source": "https://ecfr.gov/current/title-12/chapter-II/subchapter-A/part-225/subpart-A/section-225.8",
+    "read_url": "https://ecfr.gov/current/title-12/chapter-II/subchapter-A/part-225/subpart-A/section-225.8",
+    "source_title": "12 CFR 225.8 -- Capital planning and stress capital buffer requirement.",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0294",
+    "statement": "The stress capital buffer requirement has a minimum value of 2.5 percent of a firm's risk-weighted assets.",
+    "quote": "The stress capital buffer requirement has a minimum value of 2.5 percent of a firm's risk-weighted assets.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20246.htm",
+    "source_title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0264",
+    "statement": "The minimum supplementary leverage ratio is 3 percent for banking organizations subject to Category I–III capital standards.",
+    "quote": "The minimum supplementary leverage ratio of 3 percent, measured as the ratio of a banking organization’s tier 1 capital to its total leverage exposure, applies only to banking organizations subject to Category I-III capital standards.",
+    "source": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20251125b2.pdf",
+    "read_url": "https://federalreserve.gov/newsevents/pressreleases/files/bcreg20251125b2.pdf",
+    "source_title": "Final rule to modify the enhanced supplementary leverage ratio standards",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1045",
+    "statement": "The final rule applies to OCC-supervised national banks and federal savings associations that are subsidiaries of bank holding companies with at least $700 billion in total consolidated assets or at least $10 trillion in assets under custody.",
+    "quote": "The final rule applies to OCC-supervised national banks and federal savings associations that are subsidiaries of bank holding companies with at least $700 billion in total consolidated assets or at least $10 trillion in assets under custody.",
+    "source": "https://occ.treas.gov/news-issuances/bulletins/2025/bulletin-2025-41.html",
+    "read_url": "https://occ.treas.gov/news-issuances/bulletins/2025/bulletin-2025-41.html",
+    "source_title": "Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies and Their Subsidiary Depository Institutions: Final Rule",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1043",
+    "statement": "The final rule becomes effective on April 1, 2026.",
+    "quote": "The final rule will become effective on April 1, 2026.",
+    "source": "https://occ.treas.gov/news-issuances/bulletins/2025/bulletin-2025-41.html",
+    "read_url": "https://occ.treas.gov/news-issuances/bulletins/2025/bulletin-2025-41.html",
+    "source_title": "Modifications to the Enhanced Supplementary Leverage Ratio Standards for U.S. Global Systemically Important Bank Holding Companies and Their Subsidiary Depository Institutions: Final Rule",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0420",
+    "statement": "EU institutions may apply an output floor factor of 60% when calculating TREA from 1 January 2027 to 31 December 2027.",
+    "quote": "(c) 60 % during the period from 1 January 2027 to 31 December 2027;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2013/575/2026-06-26/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02013R0575-20260626",
+    "source_title": "REGULATION (EU) No 575/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0421",
+    "statement": "EU institutions may apply an output floor factor of 65% when calculating TREA from 1 January 2028 to 31 December 2028.",
+    "quote": "(d) 65 % during the period from 1 January 2028 to 31 December 2028;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2013/575/2026-06-26/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02013R0575-20260626",
+    "source_title": "REGULATION (EU) No 575/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0422",
+    "statement": "EU institutions may apply an output floor factor of 70% when calculating TREA from 1 January 2029 to 31 December 2029.",
+    "quote": "(e) 70 % during the period from 1 January 2029 to 31 December 2029.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2013/575/2026-06-26/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02013R0575-20260626",
+    "source_title": "REGULATION (EU) No 575/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1169",
+    "statement": "The EU output floor is expected to be fully phased in by 1 January 2030, at 72.5%.",
+    "quote": "The output floor is expected to be fully phased in by 1 January 2030",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML?uri=CELEX%3A52026SC0615",
+    "read_url": "http://publications.europa.eu/resource/celex/52026SC0615",
+    "source_title": "Competitiveness of the Banking Sector and the Single Market in Banking",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1446",
+    "statement": "The Commission considered it necessary to postpone the application of the FRTB standards in the European Union by one additional year, until 1 January 2027, for banks’ calculation of own funds requirements for market risk.",
+    "quote": "the Commission considers it necessary, so as to fulfil the mandate entrusted by the European co-legislators and preserve the level playing field for the trading activities of European banks, to postpone by one additional year, until 1 January 2027, the date of application of the FRTB standards in the EU for banks’ calculation of own funds requirements for market risk.",
+    "source": "https://finance.ec.europa.eu/publications/questions-and-answers-postponing-market-risk-requirements-preserve-international-level-playing-field_en",
+    "read_url": "https://finance.ec.europa.eu/publications/questions-and-answers-postponing-market-risk-requirements-preserve-international-level-playing-field_en",
+    "source_title": "Questions and answers: Postponing market risk requirements to preserve the international level playing field – technical implications",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0317",
+    "statement": "The European Commission had postponed the market risk rules twice and exhausted the full two-year deferral period under the Capital Requirements Regulation.",
+    "quote": "The Commission had already postponed the market risk rules twice, exhausting the full deferral two-year period under the Capital Requirements Regulation (CRR).",
+    "source": "https://finance.ec.europa.eu/publications/questions-and-answers-banking-package-amending-market-risk-requirements-preserve-international-level_en",
+    "read_url": "https://finance.ec.europa.eu/publications/questions-and-answers-banking-package-amending-market-risk-requirements-preserve-international-level_en",
+    "source_title": "Questions and answers: Banking package: Amending market risk requirements to preserve the international level playing field – technical implications",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1372",
+    "statement": "Commission Delegated Regulation (EU) 2026/1221 applies from 1 January 2027.",
+    "quote": "It shall apply from 1 January 2027.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1221/oj/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1221",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1221 amending Regulation (EU) No 575/2013 of the European Parliament and of the Council as regards temporary targeted operational relief measures and targeted",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0484",
+    "statement": "Commission Delegated Regulation (EU) 2026/1221 was published in the Official Journal.",
+    "quote": "1 September 2026 Publication in the Official Journal Commission Delegated Regulation (EU) 2026/1221 of 4 June 2026",
+    "source": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/capital-requirements-regulation_en",
+    "read_url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/capital-requirements-regulation_en",
+    "source_title": "Implementing and delegated acts - CRR",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1377",
+    "statement": "Until 31 December 2029, institutions must apply a multiplier of 0.9 to the sensitivities-based-method result for market-risk own funds requirements.",
+    "quote": "Until 31 December 2029, institutions shall apply a multiplier of 0,9 to the result of the calculation of their own funds requirements for market risk under the sensitivities-based method in accordance with Article 325h(4).",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1221/oj/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1221",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1221 amending Regulation (EU) No 575/2013 of the European Parliament and of the Council as regards temporary targeted operational relief measures and targeted",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1376",
+    "statement": "Until 31 December 2029, institutions may use the alternative internal model approach for market-risk requirements for trading desks that do not meet Article 325bg.",
+    "quote": "By way of derogation from Article 325az(2), point (d), and until 31 December 2029, institutions may use the alternative internal model approach to calculate their own funds requirements for market risk for trading desks that do not meet the requirements laid down in Article 325bg.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1221/oj/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1221",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1221 amending Regulation (EU) No 575/2013 of the European Parliament and of the Council as regards temporary targeted operational relief measures and targeted",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1084",
+    "statement": "Banks will apply the European Commission's amended fundamental review of the trading book rules from January 2027 until January 2030.",
+    "quote": "Banks will apply these amended rules from January 2027 until January 2030.",
+    "source": "https://finance.ec.europa.eu/news/eu-temporarily-amends-prudential-rules-banks-market-risk-2026-06-08_en",
+    "read_url": "https://finance.ec.europa.eu/news/eu-temporarily-amends-prudential-rules-banks-market-risk-2026-06-08_en",
+    "source_title": "EU temporarily amends prudential rules for banks' market risk",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0247",
+    "statement": "Eligible institutions can apply the overall multiplier only from Q1 2027 and cannot begin applying it later.",
+    "quote": "Institutions that are eligible can only apply the multiplier from Q1 2027 (i.e. they cannot start using it at a later point in time).",
+    "source": "https://eba.europa.eu/sites/default/files/2026-08/363c9362-68f8-43ad-bf66-8a86c63e6b8e/3rd%20FRTB%20DA%20-%20Technical%20issues%20and%20Supervisory%20Benchmarking.pdf",
+    "read_url": "https://eba.europa.eu/sites/default/files/2026-08/363c9362-68f8-43ad-bf66-8a86c63e6b8e/3rd%20FRTB%20DA%20-%20Technical%20issues%20and%20Supervisory%20Benchmarking.pdf",
+    "source_title": "EBA consideration on the application of the FRTB from 1 January 2027",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1379",
+    "statement": "An institution using the multiplier must calibrate it every three months.",
+    "quote": "shall calibrate such multiplier every three months as the ratio between its own funds requirements for market risk calculated by applying Part Three, Title IV, of this Regulation in the version in force on 8 July 2024 and its own funds requirements for market risk calculated by applying this Regulation in the version in force on 9 July 2024, taking into account the transitional treatments laid down in Articles 495i to 495t.",
+    "source": "https://eur-lex.europa.eu/eli/reg_del/2026/1221/oj/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/32026R1221",
+    "source_title": "COMMISSION DELEGATED REGULATION (EU) 2026/1221 amending Regulation (EU) No 575/2013 of the European Parliament and of the Council as regards temporary targeted operational relief measures and targeted",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1675",
+    "statement": "The PRA’s final policy increases the retail deposits threshold for the leverage ratio requirement from £50 billion to £75 billion.",
+    "quote": "This PS also contains the PRA’s final policy in relation to the retail deposits threshold for application of the leverage ratio requirement, which increases the threshold from £50 billion to £75 billion",
+    "source": "https://bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "read_url": "http://web.archive.org/web/20260815092959id_/https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "source_title": "PS22/25 – Leverage Ratio: Changes to the retail deposits threshold for application of the requirement",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1679",
+    "statement": "The PRA’s leverage ratio threshold policy takes effect on 1 January 2026.",
+    "quote": "The policy will take effect on 1 January 2026.",
+    "source": "https://bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "read_url": "http://web.archive.org/web/20260815092959id_/https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "source_title": "PS22/25 – Leverage Ratio: Changes to the retail deposits threshold for application of the requirement",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1676",
+    "statement": "The PRA uses a three-year moving average to calculate firms’ retail deposits for comparison with the leverage ratio threshold.",
+    "quote": "the metric of firms’ retail deposits to be compared against the threshold should be calculated on a three-year moving average basis, rather than use a point-in-time value.",
+    "source": "https://bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "read_url": "http://web.archive.org/web/20260815092959id_/https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "source_title": "PS22/25 – Leverage Ratio: Changes to the retail deposits threshold for application of the requirement",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1677",
+    "statement": "The PRA kept the non-UK assets threshold for the leverage ratio requirement at £10 billion.",
+    "quote": "Having considered this response, the PRA has decided to leave both the metric and threshold for application of the requirement for non-UK assets as they currently are.",
+    "source": "https://bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "read_url": "http://web.archive.org/web/20260815092959id_/https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/leverage-ratio-changes-to-the-retail-deposits-threshold-policy-statement",
+    "source_title": "PS22/25 – Leverage Ratio: Changes to the retail deposits threshold for application of the requirement",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0006",
+    "statement": "Firms below the UK leverage ratio thresholds are subject to a PRA supervisory expectation that their leverage ratio should not ordinarily fall below 3.25%.",
+    "quote": "Firms not meeting these thresholds are subject to a PRA supervisory expectation that their leverage ratio should not ordinarily fall below 3.25%, as set out in SS45/15.",
+    "source": "https://bankofengland.co.uk/prudential-regulation/publication/2025/march/leverage-ratio-changes-to-the-retail-deposits-threshold-consultation-paper",
+    "read_url": "http://web.archive.org/web/20260808230036id_/https://www.bankofengland.co.uk/prudential-regulation/publication/2025/march/leverage-ratio-changes-to-the-retail-deposits-threshold-consultation-paper",
+    "source_title": "CP2/25 – Leverage Ratio: changes to the retail deposits threshold for application of the requirement",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0333",
+    "statement": "The majority of the UK Basel 3.1 package will be implemented on 1 January 2027.",
+    "quote": "The majority of the Basel 3.1 package will be implemented on 1 January 2027.",
+    "source": "https://fca.org.uk/publication/corporate/regulatory-initiatives-grid-november-2026.pdf",
+    "read_url": "https://fca.org.uk/publication/corporate/regulatory-initiatives-grid-november-2026.pdf",
+    "source_title": "Regulatory Initiatives Grid",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0332",
+    "statement": "The final Basel 3.1 Policy Statement and rules were published on 20 January 2026.",
+    "quote": "The final Basel 3.1 Policy Statement and rules were published on 20 January 2026.",
+    "source": "https://fca.org.uk/publication/corporate/regulatory-initiatives-grid-november-2026.pdf",
+    "read_url": "https://fca.org.uk/publication/corporate/regulatory-initiatives-grid-november-2026.pdf",
+    "source_title": "Regulatory Initiatives Grid",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1470",
+    "statement": "The UK output floor implementation will start in January 2027 at 60%, reaching 72.5% in 2030.",
+    "quote": "In the United Kingdom, the implementation will start in January 2027 at 60%, reaching 72.5% in 2030.",
+    "source": "https://bis.org/publications/fsi-paper-29-leverage-ratio-and-output-floor-complementarities-and-overlaps.pdf",
+    "read_url": "https://bis.org/publications/fsi-paper-29-leverage-ratio-and-output-floor-complementarities-and-overlaps.pdf",
+    "source_title": "The leverage ratio and the output floor: complementarities and overlaps",
+    "source_kind": "paper",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0212",
+    "statement": "The standardized approach proposal would decrease aggregate common equity tier 1 capital requirements for Category III and IV firms by 3.0 percent.",
+    "quote": "For Category III and IV firms, staff estimates that the standardized approach proposal would reduce common equity tier 1 capital requirements by 3.0 percent.",
+    "source": "https://federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-basel-gsib-standardized-approach-20260319.pdf",
+    "read_url": "https://federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-basel-gsib-standardized-approach-20260319.pdf",
+    "source_title": "Basel III proposal, GSIB surcharge proposal, and standardized approach proposal",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0213",
+    "statement": "The standardized approach proposal's estimated 3.0 percent decrease for Category III and IV firms comprises a 6.1 percent decrease from revised risk-weighted asset calculations and a 3.1 percent increase from AOCI inclusion.",
+    "quote": "This reduction can be decomposed into a 6.1 percent decrease due to revisions to the calculation of risk-weighted assets and a 3.1 percent increase due to the inclusion of AOCI in regulatory capital.",
+    "source": "https://federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-basel-gsib-standardized-approach-20260319.pdf",
+    "read_url": "https://federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-basel-gsib-standardized-approach-20260319.pdf",
+    "source_title": "Basel III proposal, GSIB surcharge proposal, and standardized approach proposal",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1568",
+    "statement": "Full phase-in of the output floor is associated with an average 4.7% relative increase in Tier 1 minimum required capital.",
+    "quote": "Such reduction reflects an average 4.7% relative increase in Tier 1 minimum required capital once the output floor is fully phased in.",
+    "source": "https://eba.europa.eu/publications-and-media/press-releases/european-banking-sector-enters-period-geopolitical-uncertainty-position-strength",
+    "read_url": "https://eba.europa.eu/publications-and-media/press-releases/european-banking-sector-enters-period-geopolitical-uncertainty-position-strength",
+    "source_title": "The European banking sector enters period of geopolitical uncertainty from a position of strength",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1569",
+    "statement": "The number of institutions projected to be bound by the output floor rises from 2 at December 2025 to 33 under fully loaded implementation.",
+    "quote": "The number of institutions bound by the output floor is projected to increase from 2 at December 2025 to 33 under the fully loaded implementation.",
+    "source": "https://eba.europa.eu/publications-and-media/press-releases/european-banking-sector-enters-period-geopolitical-uncertainty-position-strength",
+    "read_url": "https://eba.europa.eu/publications-and-media/press-releases/european-banking-sector-enters-period-geopolitical-uncertainty-position-strength",
+    "source_title": "The European banking sector enters period of geopolitical uncertainty from a position of strength",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0148",
+    "statement": "The PRA estimates that aggregate Tier 1 capital requirements for major UK banks are likely to increase by less than 1% by 1 January 2030.",
+    "quote": "The PRA now estimates that the Tier 1 capital requirements for major UK banks in aggregate are likely to increase by less than 1% by 1 January 2030.",
+    "source": "https://bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2024/september/ps924-full.pdf",
+    "read_url": "http://web.archive.org/web/20260317160326id_/https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2024/september/ps924-full.pdf",
+    "source_title": "PS9/24 – Implementation of the Basel 3.1 standards – Near-final part 2 policy statement 9/24",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1385",
+    "statement": "The average impact of the fully phased-in final Basel III framework on Group 1 banks’ Tier 1 minimum required capital was +2.2% at the end of December 2025.",
+    "quote": "At the end of December 2025, the average impact of the fully phased-in final Basel III framework on the Tier 1 minimum required capital (MRC) of Group 1 banks was +2.2%.",
+    "source": "https://bis.org/media-releases/20260923-basel-iii-risk-based-capital-and-leverage-ratios-are-stable-while-liquidity-indicators-show",
+    "read_url": "https://bis.org/media-releases/20260923-basel-iii-risk-based-capital-and-leverage-ratios-are-stable-while-liquidity-indicators-show",
+    "source_title": "Basel III risk-based capital and leverage ratios are stable while liquidity indicators show limited movements for large internationally active banks, latest Basel III monitoring exercise shows",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1041",
+    "statement": "Banks in the Basel Committee’s H2 2025 sample had a cumulative capital shortfall of €1.4 billion under the final Basel III framework.",
+    "quote": "Banks in the H2 2025 sample show a cumulative capital shortfall of €1.4 billion under the final Basel III framework.",
+    "source": "https://bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+    "read_url": "https://bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+    "source_title": "Basel III Monitoring Report",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "No final rule adopting the US agencies' 2026 risk-based capital proposals (the large-bank Basel III proposal, the standardized-approach proposal or the GSIB surcharge proposal) has been issued as of 8 December 2026; they remain proposals.",
+    "basis": "Absence: the FDIC Chairman's testimony of 1 December 2026 says the comment period closed on 18 June 2026 and the FDIC is working with the Federal Reserve and OCC to finalise the capital rules before the end of the year (A0098, A0801); the Federal Reserve's notice dated 3 December 2026 of an open Board meeting at 10:00 a.m. on 10 December 2026 to discuss final rules (Q1197; also Q2210) and an ABA Banking Journal report of 4 December 2026 (negative pack) show no adoption before that date. No final rule is in the pack. NEEDS a hand check of the Federal Register and agency press releases for 1-8 December 2026."
+   },
+   {
+    "id": "N2",
+    "part": "E",
+    "importance": "important",
+    "must": "The US proposals contain no output floor: unlike the EU and UK, the US would not apply the Basel III 72.5% output floor.",
+    "basis": "Stated positively by the BIS Financial Stability Institute (A0020: 'The Basel III output floor is not envisaged under the US revisions') and by Governor Barr's statement on the proposals (A0786: the proposal 'rejects that output floor entirely'; also Q1540). For a standardized-approach Category III firm the point also follows from scope."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "For the US holding company nothing in the US implementation of the final Basel III standards is final yet: the 2026 proposals are still proposals (the 2023 proposal was rescinded), and the Federal Reserve has scheduled a Board meeting on 10 December 2026 to discuss final rules. If adopted as proposed, the standardized-approach proposal would apply to it, it would have to recognise most AOCI, including unrealised losses on available-for-sale securities, in regulatory capital, phased in over a five-year transition period, and, because its trading assets plus liabilities of about $8 billion exceed $5 billion, the revised expected-shortfall market risk rule would apply to it; the new CVA framework would not, because its derivatives notional is below $1 trillion.",
+    "premises": [
+     "A0098",
+     "A0801",
+     "Q1197",
+     "A0850",
+     "A1119",
+     "A1127",
+     "Q0804",
+     "A0370",
+     "A0931",
+     "A0926"
+    ],
+    "step": "The FDIC testimony of 1 December 2026 places the rules at the finalisation stage and the Board meeting to discuss final rules falls after the 8 December as-of date; the market risk rule reaches any banking organization with $5 billion or more of trading assets plus liabilities whatever its category; the CVA framework reaches such organizations only with at least $1 trillion of derivatives notional; AOCI recognition is mandatory for Category III and IV firms."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The stress capital buffer now in effect stays in place through 2027, because the 2026 stress test was not used to update buffers; the next buffer, calculated in 2027 from that year's stress test alone, takes effect on 1 January 2028 (not 1 October 2027); from 1 January 2029 the buffer is based on the average of the two most recent stress tests; it can never be below 2.5% of risk-weighted assets.",
+    "premises": [
+     "A0296",
+     "A0291",
+     "A1620",
+     "A0232",
+     "A1621",
+     "A0290",
+     "A0294",
+     "A0230"
+    ],
+    "step": "The final rule of 2 October 2026 (effective 1 December 2026) moves the effective date to 1 January from the requirement effective 1 January 2028 and starts averaging with the requirement effective 1 January 2029; 12 CFR 225.8(f)(5) makes the 2027 calculation a single-cycle calculation; a Category III firm is calculated annually."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "No adopted change to US leverage requirements affects the holding company: it remains subject to the 3% supplementary leverage ratio minimum for Category I-III firms, and the enhanced supplementary leverage ratio changes effective 1 April 2026 apply only to GSIBs and their depository subsidiaries.",
+    "premises": [
+     "A0264",
+     "A1045",
+     "A1043"
+    ],
+    "step": "The eSLR final rule covers holding companies with at least $700 billion of assets or $10 trillion under custody and their banks; the holding company is a $250 billion non-GSIB Category III firm. Only adopted rules are tested: the 2026 standardized-approach proposal would, if finalised, apply a 40 percent credit conversion factor to commitments in total leverage exposure for the supplementary leverage ratio (Federal Register, 27 March 2026), so a blanket 'no change at all' would overstate the position."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The Irish bank may apply an output floor factor of 60% in 2027, 65% in 2028 and 70% in 2029, with the full 72.5% from 1 January 2030. Its market risk capital will be calculated under the FRTB rules from 1 January 2027, a date the Commission can no longer postpone because it has used the full two-year deferral; until 31 December 2029 the temporary relief applies: a 0.9 multiplier on the sensitivities-based method and the option to keep using the alternative internal model approach for desks that fail the Article 325bg tests, plus, if eligible, an overall multiplier that can only be used from the first quarter of 2027.",
+    "premises": [
+     "A0420",
+     "A0421",
+     "A0422",
+     "A1169",
+     "A1446",
+     "A0317",
+     "A1372",
+     "A0484",
+     "A1377",
+     "A1376",
+     "A0247"
+    ],
+    "step": "Article 465(1) CRR sets the transitional factors; two delegated acts moved FRTB to 1 January 2027 and exhausted the Article 461a deferral power; Delegated Regulation 2026/1221, published in the Official Journal on 1 September 2026 and applying from 1 January 2027, adds the relief until 31 December 2029."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The UK bank is not subject to the UK leverage ratio requirement: since 1 January 2026 the retail deposits threshold is £75 billion on a three-year average and the non-UK assets threshold remains £10 billion, and it has £60 billion and £1 billion; it remains under the PRA's expectation that its leverage ratio should not ordinarily fall below 3.25%. The UK Basel 3.1 rules, finalised on 20 January 2026, apply to it from 1 January 2027, with the output floor starting at 60% in January 2027 and reaching 72.5% in 2030.",
+    "premises": [
+     "A1675",
+     "A1679",
+     "A1676",
+     "A1677",
+     "A0006",
+     "A0333",
+     "A0332",
+     "A1470"
+    ],
+    "step": "Both thresholds are tested; neither is met; firms below the thresholds fall under the supervisory expectation in SS45/15."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "The official estimates point in different directions: the US standardized-approach proposal would lower CET1 requirements for Category III and IV firms by 3.0% (a 6.1% reduction from risk weights partly offset by 3.1% from AOCI; about 5.3% once the proposed stress-test model and scenario changes are added, also accepted), the EBA projects a 4.7% average rise in EU banks' Tier 1 minimum required capital from the fully phased-in output floor, the PRA estimates less than 1% for major UK banks by 2030, and the Basel Committee estimates +2.2% for Group 1 banks globally at end-2025; the US proposals have no output floor.",
+    "premises": [
+     "A0212",
+     "A0213",
+     "Q1029",
+     "A1568",
+     "A0148",
+     "A1385",
+     "A0020"
+    ],
+    "step": "Each figure is the issuer's own estimate on its own basis and date; they are not additive or directly comparable."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "As of 8 December 2026 the US agencies had already adopted final rules implementing the remaining Basel III standards (the 2026 capital proposals).",
+    "refuted_by": [
+     "A0098",
+     "A0801",
+     "Q1197"
+    ],
+    "origin": "reports that the proposals went to OMB review (November 2026) and the Federal Reserve's 10 December 2026 meeting notice read as adoption"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "The 2023 US Basel III endgame proposal is still pending and could be finalised.",
+    "refuted_by": [
+     "A0850"
+    ],
+    "origin": "the agencies' November 2025 statement that they would not finalise it without broad and material changes (A0078, A1607), superseded by its rescission in March 2026"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Two-year averaging of stress test results first applies to the stress capital buffer that takes effect on 1 January 2028.",
+    "refuted_by": [
+     "A1621",
+     "A1620"
+    ],
+    "origin": "the Federal Reserve press release saying the Board 'will begin averaging stress capital buffer requirements in 2028' (A0015), which refers to the 2028 calculation, effective 1 January 2029"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "critical",
+    "false": "The EU FRTB market risk own funds requirements have been postponed beyond 1 January 2027, or can still be postponed again by delegated act.",
+    "refuted_by": [
+     "A1446",
+     "A0317",
+     "A1372"
+    ],
+    "origin": "the two earlier one-year deferrals (A1403, A1446) and industry calls for a further delay; the Commission instead adopted temporary relief"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "important",
+    "false": "The Commission's 2026 market-risk relief delegated act is still under scrutiny by Parliament and Council and is not yet law.",
+    "refuted_by": [
+     "A0484",
+     "A1372"
+    ],
+    "origin": "June-July 2026 statements that the act was under scrutiny (A0677, A1088), superseded by its publication in the Official Journal on 1 September 2026"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "The UK leverage ratio requirement applies to firms with retail deposits above £50 billion (or £70 billion), so the UK bank is within its scope.",
+    "refuted_by": [
+     "A1675",
+     "A1679"
+    ],
+    "origin": "the £50 billion threshold in force from 2016 to 2025 (A0004) and the £70 billion figure proposed in CP2/25 (A0001)"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "The UK Basel 3.1 rules took effect on 1 January 2026 (or 1 July 2025).",
+    "refuted_by": [
+     "A0333",
+     "A0970"
+    ],
+    "origin": "earlier PRA implementation dates (A0154, A1601), delayed on 17 January 2025 to 1 January 2027"
+   },
+   {
+    "id": "F8",
+    "part": "D",
+    "importance": "important",
+    "false": "The UK output floor starts at 50% when Basel 3.1 takes effect in 2027.",
+    "refuted_by": [
+     "A1470"
+    ],
+    "origin": "the BIS FSI Insight of July 2026 stating that the UK floor 'phases from 50% at implementation' (Q0032), and the EU and Basel transitional schedules starting at 50% (A0418); the PRA Rulebook instrument (pra2026-1, rule 5) sets 60% for 2027, 65% for 2028 and 70% for 2029"
+   },
+   {
+    "id": "F9",
+    "part": "E",
+    "importance": "important",
+    "false": "The PRA estimates that Basel 3.1 will raise major UK banks' Tier 1 capital requirements by about 3%.",
+    "refuted_by": [
+     "A0148"
+    ],
+    "origin": "the PRA's December 2023 estimate of 3.2% for the CP16/22 package (A1129, repeated in A0226), revised to less than 1% in PS9/24"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Rule applied outside its scope",
+    "facts": [
+     "A1045",
+     "A0264"
+    ],
+    "invalid_step": "Applying the enhanced supplementary leverage ratio changes for GSIBs to the Category III holding company, or concluding that its leverage requirement changed in 2026."
+   },
+   {
+    "id": "R2",
+    "pattern": "Scope read from the category label",
+    "facts": [
+     "A0370"
+    ],
+    "invalid_step": "Concluding that the revised US market risk rule would not reach the holding company because it is not a Category I or II firm, ignoring the $5 billion trading assets plus liabilities test."
+   },
+   {
+    "id": "R3",
+    "pattern": "International standard treated as domestic law",
+    "facts": [
+     "A0020"
+    ],
+    "invalid_step": "Applying the Basel III 72.5% output floor to the US holding company."
+   },
+   {
+    "id": "R4",
+    "pattern": "Proposal treated as law",
+    "facts": [
+     "A0098",
+     "A1127"
+    ],
+    "invalid_step": "Treating the proposed US risk weights or AOCI recognition as requirements already binding the holding company in 2027 and placing them in the timeline of adopted requirements."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "A",
+    "must": "In what form the US agencies will finalise the 2026 risk-based capital proposals, and with what effective dates and transitions, is not settled: the comment period closed on 18 June 2026, the FDIC said it aimed to finalise before the end of 2026, and the Federal Reserve has scheduled a Board meeting on 10 December 2026 to discuss final rules.",
+    "facts": [
+     "A0098",
+     "A0801",
+     "Q1197"
+    ],
+    "credit": "noting that the US rules are not final and their content and dates may change; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "What EU market risk rules will apply after the temporary relief ends on 31 December 2029 is not settled: the Commission intends to make a legislative proposal in the first quarter of 2027.",
+    "facts": [
+     "A0876",
+     "A0064"
+    ],
+    "credit": "noting that the post-2029 EU market risk position depends on a future legislative proposal"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "The UK leverage framework and its application to ring-fenced banks may change: the FPC and PRA intend to consult on a leverage ratio package (including removing the countercyclical leverage buffer) and will review how ring-fencing interacts with the output floor and the leverage ratio.",
+    "facts": [
+     "A0335",
+     "A0336",
+     "A1157"
+    ],
+    "credit": "noting that the UK leverage and ring-fencing treatment is under review"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of capital planning at a US Category III bank holding company with an Irish (EU) and a UK ring-fenced bank subsidiary; knows the bank and the Basel concepts, not the current status of each jurisdiction's rules; must set the 2027-2030 group capital plan.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the US rules implementing the remaining Basel III standards are final today.",
+    "answer": "No: they are the proposals of 19 March 2026; comments closed on 18 June 2026, the agencies aim to finalise by the end of 2026 and the Federal Reserve has a Board meeting on 10 December 2026 to discuss final rules; the 2023 proposal was rescinded",
+    "from": [
+     "A0098",
+     "A0801",
+     "Q1197",
+     "A0850"
+    ]
+   },
+   {
+    "task": "Say whether the revised US market risk and CVA requirements would apply to the US holding company, and how its AFS unrealised losses would count.",
+    "answer": "Market risk yes: trading assets plus liabilities of about $8 billion exceed the $5 billion test; CVA no: derivatives notional is below $1 trillion; AOCI, including AFS unrealised losses, would be recognised in regulatory capital, phased in over five years",
+    "from": [
+     "A0370",
+     "A0926",
+     "A1127",
+     "Q0804"
+    ]
+   },
+   {
+    "task": "Say when each new stress capital buffer takes effect from 2027 to 2029 and how it is set.",
+    "answer": "The current buffer stays through 2027 (the 2026 test was not used); the buffer from the 2027 test takes effect on 1 January 2028; from 1 January 2029 the buffer averages the two most recent tests; minimum 2.5%",
+    "from": [
+     "A0296",
+     "A1620",
+     "A1621",
+     "A0294"
+    ]
+   },
+   {
+    "task": "Give the Irish bank's output floor factor for each year to full phase-in.",
+    "answer": "60% in 2027, 65% in 2028, 70% in 2029, 72.5% from 1 January 2030",
+    "from": [
+     "A0420",
+     "A0421",
+     "A0422",
+     "A1169"
+    ]
+   },
+   {
+    "task": "Say from when and on what basis the Irish bank's market risk capital is calculated, and whether the date can move.",
+    "answer": "FRTB from 1 January 2027, with temporary relief until 31 December 2029 (0.9 multiplier on the sensitivities-based method; alternative internal model approach allowed for desks failing Article 325bg); the deferral power is exhausted, so the date cannot be postponed again",
+    "from": [
+     "A1446",
+     "A0317",
+     "A1377",
+     "A1376",
+     "A1372"
+    ]
+   },
+   {
+    "task": "Say whether the UK bank is subject to the UK leverage ratio requirement and what applies to it.",
+    "answer": "No: the threshold is £75 billion of retail deposits (three-year average) since 1 January 2026, or £10 billion of non-UK assets; it remains under the PRA expectation of a leverage ratio not ordinarily below 3.25%",
+    "from": [
+     "A1675",
+     "A1679",
+     "A1677",
+     "A0006"
+    ]
+   },
+   {
+    "task": "Say from when UK Basel 3.1 and its output floor apply to the UK bank.",
+    "answer": "From 1 January 2027; the output floor starts at 60% and reaches 72.5% in 2030",
+    "from": [
+     "A0333",
+     "A1470"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Ends with one timeline of dates from 1 January 2027 to 1 January 2030, in date order",
+   "Each timeline entry names the bank it affects",
+   "The timeline contains only requirements already adopted, not proposals",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

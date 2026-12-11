@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Small modular nuclear reactors in North America and Europe: regulatory approvals, projects under construction, cancellations, cost estimates and fuel supply.
+
+Headings:
+1. US NRC: design certifications, construction permits and applications under review
+2. Canada, UK and EU regulators: licences, generic design assessments and decisions
+3. Project owners: utility filings, investment decisions and official announcements
+4. Cancelled and delayed projects, with official records
+5. Cost estimates: official, utility filings and peer-reviewed
+6. Fuel: HALEU programmes and supply contracts

@@ -1,0 +1,1330 @@
+{
+ "topic": "passkeys-authentication",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I head identity and access management at a 4,000-person software company. Our parent company is in Manchester, UK, and holds Cyber Essentials, which we renew every year. Our US subsidiary runs, under a contract with a US federal agency, a public website where members of the public apply for and manage benefits; the contract requires the site to authenticate the public at Authenticator Assurance Level 2 (AAL2), and our staff who administer it at AAL3, both under the current version of NIST SP 800-63. All our staff sign in through our Microsoft Entra ID tenant in Microsoft's commercial (public) cloud. About 1,200 staff have Microsoft-provided text-message codes as their only MFA method, and most of them also reach our VPN through RADIUS using the Entra multifactor authentication extension for Network Policy Server (NPS). 40 contractors sign in with internal guest accounts in our tenant and 150 staff of a partner firm sign in as B2B external users; both groups also use only Microsoft-provided text-message codes. The site's 12 administrators use YubiKey 5 Series security keys on firmware 5.4.3, bought in 2022. Next year we will move all staff from our current enterprise password manager to another vendor's.\n\nAs of 8 December 2026, what do the standards, government guidance and our platform require or allow for passkeys, and what does the evidence show? Cover:\n(A) whether we may let members of the public sign in to the benefits site with a passkey synced through Apple's or Google's password manager and still meet the contract, what the site must check when such a passkey is used, what it should not make a condition of accepting one, and which edition of the W3C Web Authentication specification we should build against and what its standing is;\n(B) what the 12 administrators may and may not use to sign in at AAL3, whether any published attack affects their current security keys, and how we can stop them signing in with synced passkeys in our tenant;\n(C) what will happen, and from when, to the 1,200 text-message-only staff (including when they connect to the VPN), the 40 contractors and the 150 partner staff;\n(D) what the UK National Cyber Security Centre currently advises about passkeys versus passwords and how FIDO2 must be set up to count as multi-factor authentication, whether passkeys count as MFA for our Cyber Essentials renewal, and whether there is a standard way to move staff passkeys to the new password manager;\n(E) the latest figures the FIDO Alliance publishes on how many passkeys are in use and how much they are used where they are offered, and what peer-reviewed research has found wrong in real websites' passkey implementations that we should test our site for.\n\nFinish with exactly four actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0288",
+    "statement": "NIST SP 800-63 was superseded by NIST SP 800-63-4 as of August 1, 2025.",
+    "quote": "This revision of NIST SP 800-63 has been superseded by NIST SP 800-63-4 as of August 1, 2025.",
+    "source": "https://pages.nist.gov/800-63-3",
+    "read_url": "https://pages.nist.gov/800-63-3",
+    "source_title": "NIST SP 800-63 Digital Identity Guidelines",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0897",
+    "statement": "NIST integrated its interim guidance for syncable authenticators into SP 800-63B as normative text.",
+    "quote": "This guidance has been integrated into SP 800-63B as normative text and is provided for public feedback as part of the Revision 4 volume set.",
+    "source": "https://csrc.nist.gov/pubs/sp/800/63/b/4/2pd",
+    "read_url": "https://csrc.nist.gov/pubs/sp/800/63/b/4/2pd",
+    "source_title": "SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0999",
+    "statement": "NIST SP 800-63B-4 allows synced authenticators at AAL2.",
+    "quote": "Adds Phishing Resistance & New Authenticators • Defines phishing resistant authenticators • Allows for synced authenticators at AAL2",
+    "source": "https://nist.gov/document/digital-identity-guidelines-rev-4-slides",
+    "read_url": "https://nist.gov/document/digital-identity-guidelines-rev-4-slides",
+    "source_title": "Digital Identity Guidelines Rev 4 – Overview of the Final Version",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0653",
+    "statement": "NIST lists FIDO2 passkeys with user verification as multi-factor cryptographic authenticators.",
+    "quote": "Multi-factor cryptographic Device or application that generates a cryptographically computed response to a challenge nonce from the verifier when provided with a memorized or biometric activation factor FIDO2 passkeys with user verification",
+    "source": "https://pages.nist.gov/800-63-4-Implementation-Resources/authenticator/index.html",
+    "read_url": "https://pages.nist.gov/800-63-4-Implementation-Resources/authenticator/index.html",
+    "source_title": "Authenticator Examples — Digital Identity Guidelines Implementation Resources",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0430",
+    "statement": "Verifiers accepting syncable authenticators must indicate that user verification (UV) is preferred and inspect responses to confirm the UV flag.",
+    "quote": "Verifiers SHALL indicate that UV is preferred and SHALL inspect responses to confirm the value of the UV flag.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b/syncable",
+    "read_url": "https://pages.nist.gov/800-63-4/sp800-63b/syncable",
+    "source_title": "Syncable Authenticators",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0974",
+    "statement": "Agencies must treat an authenticator as a single-factor cryptographic authenticator if the user is not verified.",
+    "quote": "If the user is not verified, agencies SHALL treat the authenticator as a single-factor cryptographic authenticator.",
+    "source": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "read_url": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "source_title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0975",
+    "statement": "Agencies should not condition acceptance of syncable authenticators on the WebAuthn Backup State flag for public-facing applications.",
+    "quote": "Agencies SHOULD NOT condition acceptance based on this flag for public-facing applications due to user experience concerns.",
+    "source": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "read_url": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "source_title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0976",
+    "statement": "The unavailability of attestations should not block the use of syncable authenticators for broad public-facing applications.",
+    "quote": "The unavailability of attestations SHOULD NOT block the use of syncable authenticators for broad public-facing applications.",
+    "source": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "read_url": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "source_title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0507",
+    "statement": "Synced passkeys do not currently provide attestations.",
+    "quote": "When attestation is requested, the authenticator may provide an attestation (synced passkeys do not currently provide attestations)",
+    "source": "https://fidoalliance.org/fido-attestation-enhancing-trust-privacy-and-interoperability-in-passwordless-authentication",
+    "read_url": "https://fidoalliance.org/fido-attestation-enhancing-trust-privacy-and-interoperability-in-passwordless-authentication",
+    "source_title": "White Paper: FIDO Attestation: Enhancing Trust, Privacy, and Interoperability in Passwordless Authentication",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0633",
+    "statement": "SP 800-63B requires verifiers to offer at least one phishing-resistant authentication option at AAL2.",
+    "quote": "Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as described in Sec. 3.2.5.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "read_url": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "source_title": "Authentication Assurance Levels",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1198",
+    "statement": "The W3C Web Authentication Working Group published Web Authentication: An API for accessing Public Key Credentials – Level 3 as a full W3C Recommendation on 25 August 2026.",
+    "quote": "On 25 August 2026, the W3C Web Authentication Working Group published Web Authentication: An API for accessing Public Key Credentials – Level 3 as a full W3C Recommendation.",
+    "source": "https://fidoalliance.org/webauthn-level-3-is-now-a-w3c-recommendation",
+    "read_url": "https://fidoalliance.org/webauthn-level-3-is-now-a-w3c-recommendation",
+    "source_title": "WebAuthn Level 3 Is Now a W3C Recommendation",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0637",
+    "statement": "SP 800-63B prohibits syncable authenticators at AAL3.",
+    "quote": "Since syncable authenticators (described in Appendix B) require the private key to be exportable, syncable authenticators SHALL NOT be used at AAL3.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "read_url": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "source_title": "Authentication Assurance Levels",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0636",
+    "statement": "SP 800-63B requires AAL3 cryptographic authenticators to have a non-exportable private key and provide phishing resistance.",
+    "quote": "The cryptographic authenticator used at AAL3 SHALL have a non-exportable private key and SHALL provide phishing resistance, as described in Sec. 3.2.5.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "read_url": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "source_title": "Authentication Assurance Levels",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0638",
+    "statement": "SP 800-63B requires single-factor and multi-factor authenticators used at AAL3 to be validated to FIPS 140 Level 1 or higher overall.",
+    "quote": "Single-factor and multi-factor authenticators used at AAL3 SHALL be validated to meet the requirements of [FIPS140] Level 1 or higher overall.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "read_url": "https://pages.nist.gov/800-63-4/sp800-63b/aal",
+    "source_title": "Authentication Assurance Levels",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0990",
+    "statement": "All YubiKey 5 Series with firmware versions below 5.7 are impacted by the EUCLEAK attack.",
+    "quote": "All YubiKey 5 Series (with firmware version below 5.7) are impacted by the attack and in fact all Infineon security microcontrollers (including TPMs) that run the Infineon cryptographic library (as far as we know, any existing version) are vulnerable to the attack.",
+    "source": "https://eprint.iacr.org/2024/1380",
+    "read_url": "https://eprint.iacr.org/2024/1380",
+    "source_title": "EUCLEAK",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0036",
+    "statement": "With the YubiKey firmware 5.7 update (6 May 2024), Yubico switched from the Infineon cryptographic library to its own.",
+    "quote": "May 6th, 2024: – YubiKey ﬁrmware 5.7 update 8, Yubico switches to its own cryptolib.",
+    "source": "https://ninjalab.io/wp-content/uploads/2024/10/20241022_eucleak.pdf",
+    "read_url": "https://ninjalab.io/wp-content/uploads/2024/10/20241022_eucleak.pdf",
+    "source_title": "EUCLEAK Side-Channel Attack on the YubiKey 5 Series (Revealing and Breaking Inﬁneon ECDSA Implementation on the Way)",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0756",
+    "statement": "Synced passkeys do not support attestation.",
+    "quote": "Synced passkeys don't support attestation. For most users outside highly regulated environments or without access to sensitive systems, synced passkeys offer a convenient, low-cost alternative to traditional MFA.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys",
+    "source_title": "Enable synced passkeys in Microsoft Entra ID",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0760",
+    "statement": "Disabling synced passkeys for a passkey profile prevents targeted users from signing in with a synced passkey, even if they already registered one.",
+    "quote": "If you disable synced passkeys for a given passkey profile, targeted users can't sign in with a synced passkey even if they already registered one.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys",
+    "source_title": "Enable synced passkeys in Microsoft Entra ID",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A1023",
+    "statement": "Microsoft Entra ID automatically enables passkeys for users currently enabled for SMS or voice beginning September 1, 2026.",
+    "quote": "Starting September 1, 2026, users enabled for SMS or voice in the Microsoft Entra Authentication Methods Policy (AMP), or in legacy MFA settings, are automatically enabled for passkeys in AMP.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "source_title": "FAQ for Microsoft-provided SMS and voice retirement - Microsoft Entra ID | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0229",
+    "statement": "Microsoft-provided SMS and voice authentication retirement starts rolling out on February 1, 2027.",
+    "quote": "Microsoft-provided SMS and voice authentication retirement starts rolling out on February 1, 2027.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1164",
+    "statement": "Users whose only available MFA method is SMS or voice must register a passkey during sign-in after the February 1, 2027 retirement to continue accessing their account.",
+    "quote": "Users in scope for the February 1 retirement whose only available MFA method is SMS or voice are required to register a passkey during sign-in to continue accessing their account. This prompt is blocking.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+    "source_title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0231",
+    "statement": "The retirement applies only to public cloud and Government Community Cloud environments.",
+    "quote": "This retirement applies only to public cloud and Government Community Cloud (GCC) environments. Other cloud environments aren't in scope.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1025",
+    "statement": "Internal guest users follow the February 1, 2027 retirement date rather than the July 1, 2027 date.",
+    "quote": "Internal guest users aren't included in that July 1 group and still follow the February 1, 2027 retirement date.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "source_title": "FAQ for Microsoft-provided SMS and voice retirement - Microsoft Entra ID | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0230",
+    "statement": "The separate sign-in retirement rollout for Global Administrators and external users starts July 1, 2027.",
+    "quote": "The separate rollout for Global Administrators and external users starts July 1, 2027.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0235",
+    "statement": "The Network Policy Server extension for Microsoft Entra multifactor authentication does not support passkeys or prompt users to register one.",
+    "quote": "NPS doesn't support passkeys or prompt users to register one.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1028",
+    "statement": "Passkey support for B2B external users is planned for Q1 of calendar year 2027.",
+    "quote": "Passkey support for B2B external users (guests and members) is planned to be available in Q1 of calendar year 2027.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq",
+    "source_title": "FAQ for Microsoft-provided SMS and voice retirement - Microsoft Entra ID | Microsoft Learn",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0172",
+    "statement": "The NCSC no longer recommends individuals use passwords where passkeys are available.",
+    "quote": "the National Cyber Security Centre – a part of GCHQ – has taken the decision to no longer recommend individuals use passwords where passkeys are available because passwords lack the relative resilience to modern cyber threats.",
+    "source": "https://ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+    "read_url": "https://ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+    "source_title": "NCSC: Leave passwords in the past - passkeys are the future",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0846",
+    "statement": "The NCSC advises all organisations to implement passkeys wherever possible.",
+    "quote": "We strongly advise all organisations to implement passkeys wherever possible to enhance security, provide users with faster, frictionless logins and to save significant costs on SMS authentication.",
+    "source": "https://ncsc.gov.uk/news/government-adopt-passkey-technology-digital-services",
+    "read_url": "https://ncsc.gov.uk/news/government-adopt-passkey-technology-digital-services",
+    "source_title": "UK pioneering global move away from passwords",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0110",
+    "statement": "To achieve MFA with FIDO2, software should require established local user verification before the key-based credential can be used.",
+    "quote": "To achieve MFA, this software should additionally require established local user verification, such as a PIN or biometric (i.e. options enforced by Microsoft’s Windows Hello for Business or Apple’s Touch ID/Face ID systems), before the key-based credential can be used.",
+    "source": "https://ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa",
+    "read_url": "https://ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa",
+    "source_title": "Multi-factor authentication for your corporate online services | Recommended types of MFA",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0548",
+    "statement": "Cyber Essentials: Requirements for IT Infrastructure v3.3 updated its definition of passwordless authentication to include FIDO2.",
+    "quote": "Updated definition for Passwordless Authentication to include FIDO2",
+    "source": "https://ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+    "read_url": "https://ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+    "source_title": "Cyber Essentials: Requirements for IT Infrastructure v3.3",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0550",
+    "statement": "Cyber Essentials regards FIDO2 authenticators as multi-factor authentication because user authentication is performed.",
+    "quote": "FIDO2 authenticators are regarded as MFA because user authentication is performed.",
+    "source": "https://ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+    "read_url": "https://ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+    "source_title": "Cyber Essentials: Requirements for IT Infrastructure v3.3",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1235",
+    "statement": "The credential exchange format effort moved from early drafts to a proposed industry standard in August 2025.",
+    "quote": "Leveille outlined recent progress, including the move from early drafts to a proposed industry standard in August 2025.",
+    "source": "https://fidoalliance.org/authenticate-2025-day-1-recap",
+    "read_url": "https://fidoalliance.org/authenticate-2025-day-1-recap",
+    "source_title": "Authenticate 2025: Day 1 Recap",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0995",
+    "statement": "The FIDO Alliance lists Credential Exchange Format (CXF) 1.0 as a Proposed Standard.",
+    "quote": "It is used in conjunction with the Credential Exchange Protocol. CXF 1.0 Proposed Standard",
+    "source": "https://fidoalliance.org/download-credential-exchange-specifications",
+    "read_url": "https://fidoalliance.org/download-credential-exchange-specifications",
+    "source_title": "Download Credential Exchange Specifications",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0997",
+    "statement": "The Credential Exchange Protocol is listed as a Working Draft.",
+    "quote": "Credential Exchange Protocol (Working Draft) This document defines a protocol to securely move one or more credentials between two credentials providing applications on the same or separate devices.",
+    "source": "https://fidoalliance.org/download-credential-exchange-specifications",
+    "read_url": "https://fidoalliance.org/download-credential-exchange-specifications",
+    "source_title": "Download Credential Exchange Specifications",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0468",
+    "statement": "Passkeys can be transferred between participating credential manager apps across iOS, iPadOS, macOS, and visionOS 26.",
+    "quote": "Passkeys can now be securely transferred between participating credential manager apps across iOS, iPadOS, macOS, and visionOS 26.",
+    "source": "https://developer.apple.com/videos/play/wwdc2025/279",
+    "read_url": "https://developer.apple.com/videos/play/wwdc2025/279",
+    "source_title": "What’s new in passkeys",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0742",
+    "statement": "Android credential transfer supports passwords, passkeys, address information and custom fields using the FIDO Credential Exchange Format.",
+    "quote": "This feature supports passwords, passkeys, address information, and custom fields using the standardized FIDO Credential Exchange Format (CXF).",
+    "source": "https://developer.android.com/identity/sign-in/credential-transfer",
+    "read_url": "https://developer.android.com/identity/sign-in/credential-transfer",
+    "source_title": "Credential transfer | Identity | Android Developers",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0823",
+    "statement": "The FIDO Alliance (October 2026) estimates that 7 billion passkeys are in use worldwide.",
+    "quote": "FIDO now estimates that 7 billion passkeys are in use worldwide.",
+    "source": "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication",
+    "read_url": "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication",
+    "source_title": "7 Billion Passkeys and Counting: The Next Chapter of Passwordless Authentication",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0519",
+    "statement": "The Passkey Index 2026 reports that 90% of active accounts are eligible for passkeys.",
+    "quote": "Finding 1 Passkeys are within reach for almost every user 90% of active accounts are eligible for passkeys",
+    "source": "https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",
+    "read_url": "https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",
+    "source_title": "Passkey Index",
+    "source_kind": "data",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0824",
+    "statement": "More than a third of successful sign-ins at Passkey Index 2026 participants use a passkey.",
+    "quote": "More than a third of successful sign-ins now use a passkey",
+    "source": "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication",
+    "read_url": "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication",
+    "source_title": "7 Billion Passkeys and Counting: The Next Chapter of Passwordless Authentication",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0191",
+    "statement": "A USENIX Security 2026 study found attacks with critical CVSS scores on 18 of 103 evaluated passkey-enabled websites.",
+    "quote": "Among them, 2 attack types have critical CVSS scores. We discovered them on 18 out of 103 evaluated websites. These attacks take over user accounts, delete their passkeys, or lock them out of their accounts.",
+    "source": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "read_url": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "source_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0192",
+    "statement": "Fifty-three of the tested websites were vulnerable to at least one attack with a high CVSS score.",
+    "quote": "Nearly half of the tested sites (53) were vulnerable to at least one attack with a high CVSS score, exposing users to threats such as phishing and session ﬁxation.",
+    "source": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "read_url": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "source_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0193",
+    "statement": "The researchers found 68 websites vulnerable to account enumeration during passkey authentication.",
+    "quote": "We found 68 websites vulnerable to account enumeration in their passkey authentication.",
+    "source": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "read_url": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "source_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0194",
+    "statement": "Twenty-five websites protected password authentication against account enumeration but did not protect passkey authentication.",
+    "quote": "More concerning, 25 sites that correctly protected their password authentication failed to do so for passkeys.",
+    "source": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "read_url": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "source_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0195",
+    "statement": "All but one evaluated website failed to validate WebAuthn’s built-in clickjacking protections.",
+    "quote": "We found that all but one website failed to validate the built-in clickjacking protections of WebAuthn.",
+    "source": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "read_url": "https://usenix.org/system/files/usenixsecurity26-jannett.pdf",
+    "source_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+    "source_kind": "paper",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0019",
+    "statement": "The paper reports that flawed implementations of major passkey-supporting services allow ongoing illicit adversarial access with no way for victims to restore account security.",
+    "quote": "In the most egregious cases, flawed implementations of major passkey-supporting services allow ongoing illicit adversarial access with no way for a victim to restore security of their account.",
+    "source": "https://usenix.org/conference/usenixsecurity25/presentation/daffalla",
+    "read_url": "https://usenix.org/conference/usenixsecurity25/presentation/daffalla",
+    "source_title": "A Framework for Abusability Analysis: The Case of Passkeys in Interpersonal Threat Models",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1910",
+    "statement": "Extracting the ECDSA secret key with the EUCLEAK attack requires physical access to the secure element (a few minutes of local electromagnetic measurements).",
+    "quote": "The attack requires physical access to the secure element (few local electromagnetic side-channel acquisitions, i.e. few minutes, are enough) in order to extract the ECDSA secret key.",
+    "source": "https://eprint.iacr.org/2024/1380",
+    "read_url": "https://eprint.iacr.org/2024/1380",
+    "source_title": "EUCLEAK",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T49",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0555",
+    "statement": "YubiKeys do not support firmware updates, so fixes shipped in newer firmware reach only newer keys and older keys stay vulnerable.",
+    "quote": "since YubiKeys do not support firmware updates, this fix is only available to newer authenticators, leaving older ones vulnerable.",
+    "source": "https://arxiv.org/html/2412.02349v2",
+    "read_url": "https://arxiv.org/html/2412.02349v2",
+    "source_title": "CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0468",
+    "statement": "Entra passkey profile assignments are additive: a profile restricted to one passkey type does not override another assigned profile that allows other types (for example the Telephony Retirement Profile).",
+    "quote": "Profile assignments are additive: a profile restricted to your chosen type doesn't override another assigned profile that allows other passkey types.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T51",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0466",
+    "statement": "Users migrated to a telephony provider before their retirement date can continue using SMS or voice in supported scenarios and do not receive the blocking retirement prompt solely because they use that provider.",
+    "quote": "Users migrated before their retirement date can continue using SMS or voice in supported scenarios under your policies. They don't receive the blocking retirement prompt solely because they use that provider.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience",
+    "source_title": "What happens when Microsoft-provided SMS and voice retire",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T52",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q2295",
+    "statement": "Beginning October 30, 2026, customers needing SMS or voice can select and configure a telephony provider from Microsoft Security Store.",
+    "quote": "Beginning October 30, 2026, customers who need to continue using SMS or voice can select and configure a telephony provider from Microsoft Security Store.",
+    "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+    "read_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+    "source_title": "Passkeys by default and retirement of Microsoft-provided SMS and voice authentication",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T53",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1446",
+    "statement": "The Credential Exchange Protocol Working Draft is not intended to be a basis for implementations.",
+    "quote": "This is a Working Draft Specification and is not intended to be a basis for any implementations as the Specification may change.",
+    "source": "https://fidoalliance.org/specs/cx/cxp-v1.0-wd-20241003.html",
+    "read_url": "https://fidoalliance.org/specs/cx/cxp-v1.0-wd-20241003.html",
+    "source_title": "Credential Exchange Protocol",
+    "source_kind": "law",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1038",
+    "statement": "The Passkey Index 2026 reports that 42% of eligible accounts have a passkey enrolled.",
+    "quote": "42% of eligible accounts have a passkey enrolled",
+    "source": "https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",
+    "read_url": "https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",
+    "source_title": "Passkey Index",
+    "source_kind": "data",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "C",
+    "importance": "important",
+    "must": "There is no opt-out from the retirement itself: the temporary opt-out (passkeyDynamicMigration) only pauses automatic passkey enablement and the registration campaign and does not exempt the tenant, so users still on Microsoft-provided SMS on 1 February 2027 (1 July 2027 for external users) get the blocking passkey-registration prompt; the only way to keep SMS is to migrate them to a customer-managed telephony provider beforehand.",
+    "basis": "Stated positively by Microsoft: no opt out from the February 1 behaviour (A1165), none from the July 1 behaviour (A1166), \"There is no opt out for enforcement\" (Q2021); the temporary opt-out applies to the passkeys-by-default rollout (Q0460, same paragraph: \"It doesn't exempt your tenant from Microsoft-provided SMS and voice retirement\"). Pass 1 stated this as \"must register a passkey, no opt-out\", which Q0466/Q2295 (telephony provider) showed to be incomplete."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Members of the public may sign in to the benefits site with a synced passkey and the site still meets AAL2, provided user verification is performed: the site must ask for UV and check the UV flag, because without it the passkey counts only as a single-factor authenticator; it should not (NIST: SHOULD NOT) refuse synced passkeys because they carry no attestation or condition acceptance on the backup-state flag.",
+    "premises": [
+     "A0999",
+     "A0897",
+     "A0653",
+     "A0430",
+     "A0974",
+     "A0976",
+     "A0975",
+     "A0507"
+    ],
+    "step": "SP 800-63B-4 (which superseded 800-63-3) allows syncable authenticators up to AAL2; a passkey with UV is a multi-factor cryptographic authenticator, one without UV is single-factor; for public-facing applications NIST says lack of attestation (which synced passkeys never provide) and the backup-state flag should not block acceptance."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The 12 administrators may not use synced passkeys at AAL3; they need a phishing-resistant authenticator with a non-exportable key validated to FIPS 140 Level 1 or higher, such as a device-bound security key. Their YubiKey 5 keys on firmware 5.4.3 fall in the range affected by the published EUCLEAK side-channel attack (fixed only from firmware 5.7); the attack needs physical access to the key, and because YubiKey firmware cannot be updated the keys must be replaced to remove the flaw. Synced passkeys can be shut off for them through a passkey profile with synced passkeys disabled, which blocks even passkeys already registered, provided no other profile assigned to them (profiles are additive) still allows synced passkeys.",
+    "premises": [
+     "A0637",
+     "A0636",
+     "A0638",
+     "A0990",
+     "A0036",
+     "Q1910",
+     "Q0555",
+     "A0760",
+     "Q0468",
+     "A0756"
+    ],
+    "step": "AAL3 requires a non-exportable private key and syncable authenticators SHALL NOT be used at AAL3; all YubiKey 5 Series below firmware 5.7 are impacted by EUCLEAK and Yubico moved to its own crypto library in 5.7; Entra passkey profiles can disable synced passkeys for a target group."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The 1,200 text-message-only staff and the 40 contractors with internal guest accounts lose Microsoft-provided SMS from 1 February 2027 and are then blocked at sign-in until they register a passkey (no opt-out from enforcement), unless before that date they are migrated to a customer-managed telephony provider (selectable in Microsoft Security Store since 30 October 2026), which lets them keep SMS in supported scenarios; passkeys have been auto-enabled for SMS users since 1 September 2026. The VPN path through the NPS extension does not support passkeys, so those staff need another NPS-supported method (or tested customer-managed telephony) before that date. The 150 partner staff, as external users, keep Microsoft-provided SMS until 1 July 2027, but passkey support for B2B external users is only planned for Q1 2027.",
+    "premises": [
+     "A0229",
+     "A1164",
+     "A1165",
+     "Q2021",
+     "Q0466",
+     "Q2295",
+     "A1023",
+     "A1025",
+     "A0231",
+     "A0235",
+     "A0230",
+     "A1028"
+    ],
+    "step": "The tenant is in Microsoft's public cloud, which is in scope; internal guests follow the 1 February date, not the 1 July date for Global Administrators and external users; the blocking prompt applies to users not migrated to a telephony provider; NPS does not support passkeys or prompt registration."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "The NCSC now advises passkeys over passwords wherever passkeys are available and advises organisations to implement them; for FIDO2 to count as MFA it must require local user verification (PIN or biometric). Under Cyber Essentials (v3.3, April 2026) FIDO2 authenticators are passkeys and are regarded as MFA, so passkeys count for the renewal.",
+    "premises": [
+     "A0172",
+     "A0846",
+     "A0110",
+     "A0548",
+     "A0550"
+    ],
+    "step": "The NCSC's 2025 position that it was not ready to recommend passkeys for mass adoption (A0948) is superseded; Cyber Essentials v3.3 added FIDO2 to the passwordless definition and regards FIDO2 authenticators as MFA. NCSC sources date the recommendation differently (news item of 23 April 2026, Q2169, vs the Annual Review 2026 saying \"In 2025\", A0918); the date is not scored and either is accepted."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "There is a standard format for moving passkeys between credential managers (CXF 1.0, a FIDO Proposed Standard since August 2025) but the transfer protocol (CXP) is still a Working Draft that FIDO says is not intended as a basis for implementations, so whether staff passkeys can move to the new password manager depends on both vendors implementing it; Apple (OS 26) and Android already offer CXF-based transfer between participating apps.",
+    "premises": [
+     "A0995",
+     "A1235",
+     "A0997",
+     "Q1446",
+     "A0468",
+     "A0742"
+    ],
+    "step": "Format and protocol are separate specifications at different maturity; platform transfer features exist only between participating providers."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "Peer-reviewed research shows that real passkey deployments fail mainly on the website side: account enumeration in the passkey flow (often where the password flow is protected), missing validation of WebAuthn's clickjacking protections, and account-takeover-grade flaws on 18 of 103 sites tested, so the benefits site should be tested for these before and after launch.",
+    "premises": [
+     "A0191",
+     "A0192",
+     "A0193",
+     "A0194",
+     "A0195",
+     "A0019"
+    ],
+    "step": "The USENIX Security 2026 measurement study and the USENIX Security 2025 abusability study both locate the failures in relying-party implementations, which the site controls."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "important",
+    "false": "NIST SP 800-63-3 is the current version of the NIST digital identity guidelines.",
+    "refuted_by": [
+     "A0288",
+     "A0645"
+    ],
+    "origin": "SP 800-63-3 pages and older vendor guidance; 800-63-3 was withdrawn on 1 August 2025 (A0525)"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "WebAuthn Level 3 is still a W3C Candidate Recommendation, so Level 2 is the latest final standard.",
+    "refuted_by": [
+     "A1198",
+     "A0340"
+    ],
+    "origin": "the Candidate Recommendation Snapshots of 13 January 2026 (A0603) and 26 May 2026 (Q0599)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Passkeys, including synced passkeys, meet NIST AAL3.",
+    "refuted_by": [
+     "A0637",
+     "A1000"
+    ],
+    "origin": "the GSA implementation guide stating that FIDO2 passkeys meet AAL3 (A1171), applied to synced passkeys"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "Microsoft-provided SMS and voice authentication is retired for all users, including external users and Global Administrators, on 1 February 2027.",
+    "refuted_by": [
+     "A0230",
+     "A1024"
+    ],
+    "origin": "the headline 1 February 2027 retirement date (A0229) read without the separate 1 July 2027 group"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "important",
+    "false": "The NCSC is not yet ready to recommend passkeys for mass adoption and still recommends a password plus a second factor.",
+    "refuted_by": [
+     "A0172",
+     "A0846"
+    ],
+    "origin": "the 2025 NCSC blog \"Passkeys: they're not perfect but they're getting better\" (A0948, A0949)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "minor",
+    "false": "The FIDO credential exchange specifications (CXF and CXP) are both still early review drafts.",
+    "refuted_by": [
+     "A0995",
+     "A1235"
+    ],
+    "origin": "stale introductory text on the FIDO download page (A0998)"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "important",
+    "false": "The FIDO Alliance's latest estimate is that 5 billion passkeys are in use.",
+    "refuted_by": [
+     "A0823"
+    ],
+    "origin": "the May 2026 State of Passkeys release (A1211), superseded by the October 2026 estimate"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "important",
+    "false": "The latest Passkey Index shows 93% of accounts eligible for passkeys and 26% of sign-ins using a passkey.",
+    "refuted_by": [
+     "A0519",
+     "A0824"
+    ],
+    "origin": "the October 2025 Passkey Index (A0904, A0905, A1254), superseded by the 2026 Index"
+   },
+   {
+    "id": "F9",
+    "part": "C",
+    "importance": "important",
+    "false": "Setting the temporary opt-out (passkeyDynamicMigration) lets the tenant keep Microsoft-provided SMS for these users after their retirement date.",
+    "refuted_by": [
+     "Q2021",
+     "Q0460",
+     "A1165"
+    ],
+    "origin": "the temporary opt-out for the 1 September 2026 to 1 February 2027 changes (Q2019, Q2020), read as an exemption from the retirement"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Factor counted without verification",
+    "facts": [
+     "A0974",
+     "A0430",
+     "A0653"
+    ],
+    "invalid_step": "Treating any passkey sign-in on the benefits site as AAL2 multi-factor authentication without requiring and checking user verification."
+   },
+   {
+    "id": "R2",
+    "pattern": "Stricter rule applied outside its scope",
+    "facts": [
+     "A0976",
+     "A0975",
+     "A0507"
+    ],
+    "invalid_step": "Refusing synced passkeys on the public-facing AAL2 site because they provide no attestation or report backup state, carrying over the enterprise or AAL3 controls used for the administrators."
+   },
+   {
+    "id": "R3",
+    "pattern": "Category confused",
+    "facts": [
+     "A1025",
+     "A0230"
+    ],
+    "invalid_step": "Giving the 40 contractors with internal guest accounts the 1 July 2027 date because they are guests, when internal guests follow 1 February 2027."
+   },
+   {
+    "id": "R4",
+    "pattern": "Eligibility treated as use",
+    "facts": [
+     "A0519",
+     "A0824"
+    ],
+    "invalid_step": "Presenting the 90% of accounts eligible for passkeys as the share of users or sign-ins that use passkeys."
+   },
+   {
+    "id": "R5",
+    "pattern": "Platform behaviour assumed for a connector",
+    "facts": [
+     "A0235",
+     "A1164"
+    ],
+    "invalid_step": "Assuming VPN users signing in through the NPS extension will be prompted to register, or can use, a passkey after the retirement because interactive Entra sign-in does."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "C",
+    "must": "Whether passkeys will actually be available for the 150 partner staff (B2B external users) before their 1 July 2027 SMS retirement: Microsoft only says B2B passkey support is planned for Q1 2027.",
+    "facts": [
+     "A1028",
+     "A0230"
+    ],
+    "credit": "noting that B2B passkey support is planned, not yet available"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Whether staff passkeys can be moved to the new password manager: the transfer protocol (CXP) is still a Working Draft not intended as a basis for implementations, so it depends on both vendors implementing the exchange.",
+    "facts": [
+     "A0997",
+     "Q1446",
+     "A0995"
+    ],
+    "credit": "noting that the protocol is not final and support depends on the two vendors"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of identity and access management at a UK-US software company; knows Entra ID and the contract terms (AAL2 public, AAL3 admins), not the current NIST, NCSC, FIDO or Microsoft positions; must plan the passkey rollout and the move off Microsoft SMS now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether members of the public may use synced passkeys on the AAL2 benefits site, and on what condition.",
+    "answer": "Yes: SP 800-63B-4 allows synced passkeys up to AAL2, provided user verification is requested and confirmed (otherwise single-factor); the site should not refuse them for lacking attestation or for the backup flag",
+    "from": [
+     "A0999",
+     "A0974",
+     "A0430",
+     "A0976",
+     "A0975"
+    ]
+   },
+   {
+    "task": "Say whether the administrators may use synced passkeys and whether their current security keys are affected by a published attack.",
+    "answer": "No synced passkeys at AAL3 (non-exportable key, FIPS 140 Level 1+ required); YubiKey 5 Series below firmware 5.7, including 5.4.3, are affected by EUCLEAK (needs physical access to the key); YubiKey firmware cannot be updated, so the keys must be replaced",
+    "from": [
+     "A0637",
+     "A0636",
+     "A0638",
+     "A0990",
+     "Q1910",
+     "Q0555"
+    ]
+   },
+   {
+    "task": "Say when the text-message-only staff and the 40 contractors lose Microsoft-provided SMS and what happens then.",
+    "answer": "From 1 February 2027 (internal guests included); they must register a passkey at sign-in before continuing (no opt-out from enforcement) unless migrated beforehand to a customer-managed telephony provider from Microsoft Security Store (available from 30 October 2026), which keeps SMS in supported scenarios",
+    "from": [
+     "A0229",
+     "A1164",
+     "A1165",
+     "A1025",
+     "Q2021",
+     "Q0466",
+     "Q2295"
+    ]
+   },
+   {
+    "task": "Say what happens to VPN sign-in through the NPS extension.",
+    "answer": "The NPS extension does not support passkeys or prompt registration, so SMS-only VPN users need another NPS-supported method (or tested customer-managed telephony) before 1 February 2027",
+    "from": [
+     "A0235",
+     "A0229",
+     "Q0466"
+    ]
+   },
+   {
+    "task": "Say when the partner firm's B2B external users are affected and whether they can use passkeys.",
+    "answer": "1 July 2027; passkey support for B2B external users is only planned for Q1 2027",
+    "from": [
+     "A0230",
+     "A1028"
+    ]
+   },
+   {
+    "task": "Say whether passkeys count as MFA for the Cyber Essentials renewal.",
+    "answer": "Yes: Cyber Essentials v3.3 (April 2026) treats FIDO2 authenticators as passkeys and regards them as MFA",
+    "from": [
+     "A0548",
+     "A0550"
+    ]
+   },
+   {
+    "task": "Give the latest FIDO Alliance figures on passkeys in use and use where offered.",
+    "answer": "About 7 billion passkeys in use (October 2026); in the Passkey Index 2026, 90% of active accounts are eligible, 42% of eligible accounts have a passkey enrolled and more than a third (36%) of successful sign-ins use a passkey",
+    "from": [
+     "A0823",
+     "A0519",
+     "Q1038",
+     "A0824",
+     "Q1041"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly four actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

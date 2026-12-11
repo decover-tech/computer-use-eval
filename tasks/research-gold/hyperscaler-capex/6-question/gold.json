@@ -1,0 +1,1752 @@
+{
+ "topic": "hyperscaler-capex",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I chair the investment committee of a US life insurer whose bond portfolio holds long-dated senior bonds of Microsoft, Alphabet, Amazon, Meta and Oracle. At our December meeting we must decide whether to keep, cut or add to these positions, and the case turns on three things: how much each company is spending on data centres and AI infrastructure, how much more it has committed that does not yet show in its reported spending or on its balance sheet, and whether official statistics confirm the build-out. Microsoft's fiscal year ends on 30 June and Oracle's on 31 May; the other three report on the calendar year. Our analysts have already compiled Meta's and Oracle's lease commitments, so I do not need those.\n\nAs of 8 December 2026, how much are these five companies spending and committing to data centres and AI infrastructure, and how is it being financed? Cover:\n(A) for each company, the capital spending it reported for its most recent reported quarter, naming the quarter, and what its headline capital-spending figure includes or nets off;\n(B) each company's current outlook for capital spending in calendar 2026 (for Oracle, its spending in the fiscal year ended May 2026 and what it has said about the fiscal years after), how that outlook moved during 2026 and why, and what each has said about spending in 2027;\n(C) the useful lives over which each company depreciates its servers and network equipment, any change it has made since the start of 2024 to those lives or to the lives of its data-centre buildings and the effect it disclosed; and, for Microsoft, Alphabet and Amazon, the commitments for leases signed but not yet commenced, using the latest figure each has published in an annual report or on an earnings call;\n(D) which data-centre campuses or capacity each company has had financed through joint ventures, partners or project debt instead of building and owning them itself, what stake, cash and obligations (leases, guarantees, backstops) it kept, how it accounts for them, and which of the five has sold new shares in 2026 to fund the build-out and for how much;\n(E) what the official US construction statistics show for data-centre construction so far this year against the same period last year and for the whole of 2025, how the US national accounts now treat data-centre investment, and whether those figures can be compared with the companies' capital spending.\n\nFinish with one table of exactly five rows, one per company, giving its latest quarterly capital spending and its current full-year outlook, each with the period it covers, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A348",
+    "statement": "Microsoft reported capital expenditures of $45.2 billion in the first quarter of fiscal year 2027 (quarter ended 30 September 2026).",
+    "quote": "Capital expenditures were $45.2 billion, as some third-party capacity deliveries we expected in Q1 were delayed.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A350",
+    "statement": "Microsoft's finance leases were $7.4 billion in the first quarter of fiscal year 2027.",
+    "quote": "This quarter, finance leases were $7.4 billion.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A351",
+    "statement": "Microsoft recognizes the full principal value of finance leases in capital expenditures when the leases commence.",
+    "quote": "As a reminder, we recognize the full principal value of finance leases in capex at the time of lease commencement.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A312",
+    "statement": "Alphabet reported CapEx of $51.4 billion in the third quarter of 2026.",
+    "quote": "CapEx was $51.4 billion in the third quarter with the vast majority of the spend in technical infrastructure to support our investments in AI.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A289",
+    "statement": "Meta reported capital expenditures, including principal payments on finance leases, of $34.91 billion for the third quarter of 2026.",
+    "quote": "Capital expenditures – Capital expenditures, including principal payments on finance leases, were $34.91 billion.",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results",
+    "read_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results",
+    "source_title": "Meta Reports Third Quarter 2026 Results",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A394",
+    "statement": "Meta defines capital expenditures as purchases of property and equipment plus principal payments on finance leases.",
+    "quote": "Capital expenditures for periods presented were related to purchases of property and equipment and principal payments on finance leases.",
+    "source": "https://s21.q4cdn.com/399680738/files/content_files/Earnings-Presentation-Q3-2026.pdf",
+    "read_url": "https://s21.q4cdn.com/399680738/files/content_files/Earnings-Presentation-Q3-2026.pdf",
+    "source_title": "Meta Earnings Presentation Q3 2026",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A325",
+    "statement": "Amazon measures its capital spending as purchases of property and equipment, net of proceeds from sales and incentives (the figure deducted from operating cash flow in its free cash flow).",
+    "quote": "Free cash flow is cash flow from operations reduced by “Purchases of property and equipment, net of proceeds from sales and incentives.”",
+    "source": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/presentation/Webslides_Q326.pdf",
+    "read_url": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/presentation/Webslides_Q326.pdf",
+    "source_title": "Q3 2026 Financial Results Conference Call Slides",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A172",
+    "statement": "Oracle's capital expenditures were $28,499 million in the first quarter of fiscal 2027 (quarter ended 31 August 2026).",
+    "quote": "Capital expenditures (28,499) (8,502)",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "source_title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A180",
+    "statement": "Oracle's net cash outlay for capital expenditures was $17,966 million in the first quarter of fiscal 2027.",
+    "quote": "Net Cash Outlay for Capital Expenditures $ 6,544 $ 12,793 $ 17,166 $ 11,223 $ 47,726 $ 17,966 $ 17,966",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "source_title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A111",
+    "statement": "Oracle defines net cash outlay for capital expenditures as capital expenditures less other short-term financing cash flow related to capital expenditures and less customer prepayments with a significant financing component for capital expenditures.",
+    "quote": "Net cash outlay for capital expenditures is defined as capital expenditures, less (1) other short-term financing cash flow related to capital expenditures and (2) customer prepayments with significant financing component for capital expenditures.",
+    "source": "https://s23.q4cdn.com/440135859/files/doc_financials/2026/q4/Q4-FY26-Oracle-Earnings-Slides.pdf",
+    "read_url": "https://s23.q4cdn.com/440135859/files/doc_financials/2026/q4/Q4-FY26-Oracle-Earnings-Slides.pdf",
+    "source_title": "Q4 & Fiscal Year 2026 Earnings",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A174",
+    "statement": "Oracle's total capital expenditures were $55,663 million for fiscal 2026 (year ended 31 May 2026).",
+    "quote": "Capital Expenditures $ 8,502 $ 12,033 $ 18,635 $ 16,493 $ 55,663",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "source_title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A110",
+    "statement": "Oracle's net cash outlay for capital expenditures was $48 billion for fiscal 2026.",
+    "quote": "$48BNet cash outlay for Capital Expenditures",
+    "source": "https://s23.q4cdn.com/440135859/files/doc_financials/2026/q4/Q4-FY26-Oracle-Earnings-Slides.pdf",
+    "read_url": "https://s23.q4cdn.com/440135859/files/doc_financials/2026/q4/Q4-FY26-Oracle-Earnings-Slides.pdf",
+    "source_title": "Q4 & Fiscal Year 2026 Earnings",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T65",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q533",
+    "statement": "Amazon's purchases of property and equipment were $77,259 million in the third quarter of 2026 (three months ended 30 September 2026), against $35,095 million a year earlier; this is the gross cash-flow line (after the $1,381 million of proceeds from sales and incentives shown in the same table, about $75.9 billion on Amazon's own net basis); either figure is correct if its basis is stated.",
+    "quote": "Purchases of property and equipment (35,095 ) (77,259 )",
+    "source": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+    "read_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+    "source_title": "Amazon.com Announces Third Quarter Results",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A283",
+    "statement": "In February 2026 Alphabet guided full-year 2026 CapEx to $175 billion to $185 billion.",
+    "quote": "For the full year 2026, we expect CapEx to be in the range of $175 billion to $185 billion, with investments ramping over the course of the year.",
+    "source": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+    "read_url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+    "source_title": "2025 Q4 Earnings Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A134",
+    "statement": "In April 2026 Alphabet raised its full-year 2026 CapEx guidance to $180 billion to $190 billion.",
+    "quote": "Moving to investment, we are updating our full year 2026 CapEx guidance range to $180 to $190 billion, up from our previous estimate of $175 to $185 billion, to now include investment related to the acquisition of Intersect, which closed in March.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Apr/29/2026_Q1_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Apr/29/2026_Q1_Earnings_Transcript.pdf",
+    "source_title": "Alphabet First Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A047",
+    "statement": "In July 2026 Alphabet raised its full-year 2026 CapEx guidance to $195 billion to $205 billion.",
+    "quote": "we are updating our full year 2026 CapEx guidance range to $195‑205 billion, up from our previous estimate of $180‑190 billion.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Jul/22/2026_Q2_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Jul/22/2026_Q2_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Second Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A317",
+    "statement": "On its third-quarter 2026 call Alphabet kept its full-year 2026 CapEx guidance of $195 billion to $205 billion unchanged.",
+    "quote": "Moving to investments, our full-year 2026 CapEx guidance range of $195-$205 billion remain unchanged.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A318",
+    "statement": "Alphabet expects its CapEx to increase significantly in 2027.",
+    "quote": "We continue to expect our CapEx to increase significantly in 2027, and we'll provide further details on our Q4 call.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A233",
+    "statement": "In January 2026 Meta expected 2026 capital expenditures, including principal payments on finance leases, of $115 billion to $135 billion.",
+    "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $115-135 billion, with year-over-year growth driven by increased investment to support our Meta Superintelligence Labs efforts and core business.",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+    "read_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+    "source_title": "Meta Reports Fourth Quarter and Full Year 2025 Results",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A279",
+    "statement": "In October 2026 Meta narrowed its 2026 capital expenditure outlook, including principal payments on finance leases, to $135 billion to $145 billion.",
+    "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $135-145 billion, narrowed from our prior outlook of $130-145 billion.",
+    "source": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf",
+    "read_url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf",
+    "source_title": "Meta Platforms, Inc. (META) Third Quarter 2026 Results Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A247",
+    "statement": "In February 2026 Amazon expected to invest about $200 billion in capital expenditures in 2026.",
+    "quote": "we expect to invest about $200 billion in capital expenditures across Amazon in 2026, and anticipate strong long-term return on invested capital.",
+    "source": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results",
+    "read_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results",
+    "source_title": "Amazon.com Announces Fourth Quarter Results",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A070",
+    "statement": "In October 2026 Amazon expected its 2026 cash capital expenditures to be approximately $220 billion.",
+    "quote": "We continue to expect 2026 cash capital expenditures to be approximately $220 billion.",
+    "source": "https://ir.aboutamazon.com/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+    "read_url": "https://ir.aboutamazon.com/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf",
+    "source_title": "AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A308",
+    "statement": "In April 2026 Microsoft expected to invest roughly $190 billion in capital expenditures in calendar year 2026, including about $25 billion from higher component pricing.",
+    "quote": "For calendar year 2026, we expect to invest roughly $190 billion in capital expenditures which includes approximately $25 billion from the impact of higher component pricing.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+    "source_title": "Microsoft Fiscal Year 2026 Third Quarter Earnings Conference Call",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A059",
+    "statement": "In July 2026 Microsoft adjusted its calendar-year 2026 CapEx expectation to approximately $175 billion because of a shift of future datacenter leases from finance leases to operating leases, saying its investment expectations were otherwise unchanged.",
+    "quote": "Outside of this useful life impact, our calendar year 2026 CapEx investment expectations remain unchanged. However, the shift from finance to operating leases adjusts our expectation to approximately $175 billion.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "source_title": "Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A353",
+    "statement": "Microsoft expects capital expenditures in the second quarter of fiscal year 2027 (quarter ending 31 December 2026) to exceed $50 billion.",
+    "quote": "In Q2, we expect CapEx spend will be over $50 billion.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A060",
+    "statement": "Microsoft expects fiscal year 2027 capital expenditures to grow year over year.",
+    "quote": "And we expect FY27 capital expenditures will grow year-over-year given demand signals across our portfolio.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "source_title": "Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A209",
+    "statement": "Oracle expects capital expenditures to peak in fiscal years 2027-2028.",
+    "quote": "Following a period of peak capex in FY27-FY28",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation",
+    "source_title": "Oracle Investor Day 2026: Accelerating Value Creation",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A210",
+    "statement": "Oracle expects capital expenditures to step down in fiscal year 2029.",
+    "quote": "capital expenditures are expected to step-down in FY29",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation",
+    "source_title": "Oracle Investor Day 2026: Accelerating Value Creation",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T66",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q512",
+    "statement": "On its 28 October 2026 call Microsoft lowered its calendar-2026 capital-expenditure expectation to approximately $170 billion because of delays in third-party capacity deliveries.",
+    "quote": "Therefore, for the calendar year, spend should be approximately $170 billion due to the 3P capacity delays noted earlier.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T67",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q513",
+    "statement": "Microsoft expects capital expenditures to accelerate in the second half of fiscal year 2027 (January to June 2027), driven by CPUs and GPUs including higher memory and storage costs, and by the third-party capacity deliveries that shifted into that period.",
+    "quote": "In the second half of the fiscal year, we currently expect CapEx spend to accelerate primarily from CPUs, inclusive of higher memory and storage costs, and GPUs, as well as the 3P capacity deliveries that shifted to H2.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T68",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q319",
+    "statement": "On its third-quarter 2026 call Meta said that beyond 2026 it expects to continue investing aggressively to support its core business and emerging AI initiatives, giving no 2027 figure.",
+    "quote": "we expect to continue investing aggressively to support both our core business and emerging AI initiatives.",
+    "source": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+    "read_url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+    "source_title": "Meta Platforms, Inc. (META) Third Quarter 2026 Results Conference Call – Prepared Remarks",
+    "source_kind": "filing",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A314",
+    "statement": "Alphabet's servers and networking equipment generally have useful lives of six years (as stated on its third-quarter 2026 call).",
+    "quote": "Approximately 65% of our investments in technical infrastructure in Q3 was related to servers and networking equipment, which generally have useful lives of six years.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A013",
+    "statement": "Effective 1 January 2025 Amazon shortened the estimated useful lives of a subset of its servers and networking equipment from six years to five years.",
+    "quote": "Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years.",
+    "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "read_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "source_title": "ANNUAL REPORT 2025",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A015",
+    "statement": "The useful-life change increased Amazon's depreciation and amortization expense by $1.4 billion in 2025.",
+    "quote": "The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion",
+    "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "read_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "source_title": "ANNUAL REPORT 2025",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A108",
+    "statement": "From 1 January 2024 Amazon increased the estimated useful life of its servers; its first-quarter 2024 guidance included about $0.9 billion of lower depreciation from the change.",
+    "quote": "This guidance includes approximately $0.9 billion lower depreciation expense due to an increase in the estimated useful life of our servers beginning on January 1, 2024.",
+    "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2023/q4/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf",
+    "read_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2023/q4/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf",
+    "source_title": "AMAZON.COM, INC. FORM 10-K For the Fiscal Year Ended December 31, 2023",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A226",
+    "statement": "Oracle increased the estimated useful life of its servers and networking equipment from five years to six years, effective at the beginning of fiscal 2025.",
+    "quote": "During the first quarter of fiscal 2025, we completed an assessment of the useful lives of our servers and networking equipment and increased the estimate of the useful lives from five years to six years, effective at the beginning of fiscal 2025.",
+    "source": "https://s23.q4cdn.com/440135859/files/doc_downloads/proxy-voting-material/2025/09/Oracle-2025-10-K-PDF-Final-9-26-25.pdf",
+    "read_url": "https://s23.q4cdn.com/440135859/files/doc_downloads/proxy-voting-material/2025/09/Oracle-2025-10-K-PDF-Final-9-26-25.pdf",
+    "source_title": "ORACLE CORPORATION FISCAL YEAR 2025 FORM 10-K ANNUAL REPORT",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A225",
+    "statement": "Meta's 2025 cost of revenue benefited from its previously announced extension of server useful lives.",
+    "quote": "Cost of revenue increased 14%, driven primarily by higher infrastructure costs and payments to partners, partially offset by a benefit from the previously announced extension of server useful lives.",
+    "source": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q1/Transcripts/META-Q1-2025-Earnings-Call-Transcript-1.pdf",
+    "read_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q1/Transcripts/META-Q1-2025-Earnings-Call-Transcript-1.pdf",
+    "source_title": "Meta Platforms, Inc. (META) First Quarter 2025 Results Conference Call",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A058",
+    "statement": "Effective at the start of fiscal year 2027, Microsoft is extending the estimated useful lives of its datacenters and office buildings from 15 to 25 years.",
+    "quote": "effective at the start of FY27, we are extending the estimated useful lives of our datacenters and office buildings, from 15 to 25 years, reflecting our operating history and expected use of these assets.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "source_title": "Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A288",
+    "statement": "As of 30 June 2026 Microsoft had additional leases, primarily for datacenters, that had not yet commenced totalling $329.1 billion.",
+    "quote": "As of June 30, 2026, we had additional leases, primarily for datacenters, that had not yet commenced of $329.1 billion, with some arrangements subject to certain contractual conditions being met.",
+    "source": "https://microsoft.com/investor/reports/ar26/index.html",
+    "read_url": "https://microsoft.com/investor/reports/ar26/index.html",
+    "source_title": "Microsoft 2026 Annual Report",
+    "source_kind": "filing",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A117",
+    "statement": "As of 30 June 2025 Microsoft's additional leases not yet commenced were $92.7 billion.",
+    "quote": "As of June 30, 2025, we had additional leases, primarily for datacenters, that had not yet commenced of $92.7 billion.",
+    "source": "https://microsoft.com/investor/reports/ar25",
+    "read_url": "https://microsoft.com/investor/reports/ar25",
+    "source_title": "Microsoft 2025 Annual Report",
+    "source_kind": "filing",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A016",
+    "statement": "Amazon's lease commitments not yet commenced were $96,373 million as of 31 December 2025.",
+    "quote": "Leases not yet commenced 5,808 9,103 6,420 6,571 6,738 61,733 96,373",
+    "source": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "read_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+    "source_title": "ANNUAL REPORT 2025",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A316",
+    "statement": "At the end of the third quarter of 2026 Alphabet had pre-commencement leases and other obligations of $152 billion.",
+    "quote": "At the end of the third quarter, we had future purchase commitments of $924 billion and pre-commencement leases and other obligations of $152 billion.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A184",
+    "statement": "Lease obligations stay off the balance sheet, and out of conventional leverage ratios, until the contracts commence and lease payments start.",
+    "quote": "Under current accounting rules, lease-related obligations remain off balance sheet and are therefore not included in conventional leverage ratios until contracts become effective and actual lease payments start.",
+    "source": "https://oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf",
+    "read_url": "https://oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf",
+    "source_title": "OECD Economic Outlook, Volume 2026 Issue 2: Growth Holds, but with Thinner Buffers",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T69",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A119",
+    "statement": "Microsoft depreciates computer equipment, including servers and network equipment, over two to six years.",
+    "quote": "The estimated useful lives of our property and equipment are generally as follows: software developed or acquired for internal use, three years; computer equipment, two to six years; buildings and improvements, five to 15 years; leasehold improvements, three to 15 years; and furniture and equipment, one to 10 years.",
+    "source": "https://microsoft.com/investor/reports/ar25",
+    "read_url": "https://microsoft.com/investor/reports/ar25",
+    "source_title": "Microsoft 2025 Annual Report",
+    "source_kind": "filing",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T70",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q085",
+    "statement": "Microsoft said the datacenter useful-life extension affects only the timing of depreciation and is expected to have a minimal benefit to fiscal 2027 operating income.",
+    "quote": "This change affects only the timing of future depreciation and is expected to have a minimal benefit to FY27 operating income.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "source_title": "Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T71",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q481",
+    "statement": "Meta's 2025 change to the estimated useful life of certain servers and network assets was expected to reduce its full-year 2025 depreciation expense by about $2.9 billion.",
+    "quote": "Based on the servers and network assets placed in service as of December 31, 2024, we expect this change in accounting estimate will reduce our full year 2025 depreciation expense by approximately $2.9 billion.",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results",
+    "read_url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results",
+    "source_title": "Meta Reports Fourth Quarter and Full Year 2024 Results",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A052",
+    "statement": "Funds managed by Blue Owl Capital own 80% of the Hyperion data center joint venture in Louisiana and Meta owns 20%.",
+    "quote": "Funds managed by Blue Owl Capital will own an 80% interest in the joint venture, while Meta will retain the remaining 20% ownership.",
+    "source": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "read_url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "source_title": "Meta Announces Joint Venture With Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A024",
+    "statement": "The Hyperion partners committed to fund their pro rata shares of about $27 billion of total development costs.",
+    "quote": "The parties have committed to fund their respective pro rata share of the approximately $27 billion in total development costs for the buildings and long-lived power, cooling, and connectivity infrastructure at the campus.",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center",
+    "read_url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center",
+    "source_title": "Meta Announces Joint Venture with Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A055",
+    "statement": "Meta received a one-time distribution of about $3 billion from the Hyperion joint venture.",
+    "quote": "Meta received a one-time distribution from the joint venture in the amount of approximately $3 billion.",
+    "source": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "read_url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "source_title": "Meta Announces Joint Venture With Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A028",
+    "statement": "Meta entered into operating lease agreements with the Hyperion joint venture for use of all campus facilities once construction is complete.",
+    "quote": "Meta entered into operating lease agreements with the joint venture for use of all of the facilities of the campus once construction is complete. These lease agreements will have a four-year initial term with options to extend, providing Meta with long-term strategic flexibility.",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center",
+    "read_url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center",
+    "source_title": "Meta Announces Joint Venture with Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A056",
+    "statement": "Meta provided the Hyperion joint venture with a residual value guarantee for the first 16 years of operations.",
+    "quote": "To balance this optionality in a cost-efficient manner, Meta also provided the joint venture with a residual value guarantee for the first 16 years of operations whereby Meta would make a capped cash payment to the joint venture based on the then-current value of the campus if certain conditions are met following a non-renewal or termination of a lease.",
+    "source": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "read_url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center",
+    "source_title": "Meta Announces Joint Venture With Funds Managed by Blue Owl Capital to Develop Hyperion Data Center",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A076",
+    "statement": "Funds managed by BlackRock will own 80% of the venture developing Meta's 1 GW El Paso, Texas data center campus, and Meta 20%.",
+    "quote": "Funds managed by BlackRock will own an 80% interest in the venture, while Meta will retain the remaining 20% ownership.",
+    "source": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "read_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "source_title": "Meta Announces New Strategic Venture With BlackRock to Develop Data Center in El Paso",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A078",
+    "statement": "Total development costs for the El Paso campus are approximately $14 billion.",
+    "quote": "The parties have committed to fund their respective pro rata share of the approximately $14 billion in total development costs for the buildings and long-lived power, cooling, and connectivity infrastructure at the campus.",
+    "source": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "read_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "source_title": "Meta Announces New Strategic Venture With BlackRock to Develop Data Center in El Paso",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A081",
+    "statement": "Meta will receive a one-time distribution of approximately $1 billion from the El Paso venture.",
+    "quote": "Meta will receive a one-time distribution of approximately $1 billion to align ownership stakes in accordance with the 80/20 ownership split.",
+    "source": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "read_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "source_title": "Meta Announces New Strategic Venture With BlackRock to Develop Data Center in El Paso",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A083",
+    "statement": "Meta will provide residual value guarantees for the El Paso venture with an aggregate threshold of approximately $13 billion that decreases over time.",
+    "quote": "Meta also will provide residual value guarantees (RVG) which have an aggregate threshold of approximately $13 billion that decreases over time.",
+    "source": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "read_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso",
+    "source_title": "Meta Announces New Strategic Venture With BlackRock to Develop Data Center in El Paso",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A161",
+    "statement": "Alphabet accounts for leases with data center leasing variable interest entities as finance leases.",
+    "quote": "Leases with data center leasing VIEs are accounted for as finance leases and are included within total lease obligations disclosed in Note 4.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+    "source_title": "FORM 10-K",
+    "source_kind": "filing",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A162",
+    "statement": "Alphabet accounts for credit backstops it provides to data center variable interest entities as credit derivatives.",
+    "quote": "Credit backstops we have provided to data center VIEs are accounted for as credit derivatives.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+    "source_title": "FORM 10-K",
+    "source_kind": "filing",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A042",
+    "statement": "Google is backing approximately $1.3 billion of Fluidstack's long-term lease obligations to support project debt financing for the Abernathy joint venture with TeraWulf.",
+    "quote": "The joint venture will be project-financed, with Google backing approximately $1.3 billion of Fluidstack’s long-term lease obligations to support project-related debt financing, materially enhancing credit quality for project debt.",
+    "source": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-102858/0001104659-25-102858.pdf",
+    "read_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-102858/0001104659-25-102858.pdf",
+    "source_title": "FORM 8-K",
+    "source_kind": "filing",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A327",
+    "statement": "Blackstone is making an initial $5 billion equity commitment to a joint venture with Google that will offer data center capacity and Google Cloud TPUs as a service.",
+    "quote": "Under the terms of the partnership, Blackstone is making an initial commitment of $5 billion in equity capital from funds managed by Blackstone.",
+    "source": "https://blackstone.com/news/press-releases/blackstone-announces-joint-venture-with-google-to-create-new-tpu-cloud",
+    "read_url": "https://blackstone.com/news/press-releases/blackstone-announces-joint-venture-with-google-to-create-new-tpu-cloud",
+    "source_title": "Blackstone Announces Joint Venture with Google to Create New TPU Cloud",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A169",
+    "statement": "For the Abilene, Texas development Crusoe is the developer, Blue Owl the owner and Oracle the tenant.",
+    "quote": "So in that case, they're the developer, and we're the owner and Oracle is the tenant.",
+    "source": "https://s202.q4cdn.com/477831904/files/doc_financials/2025/q3/Blue-Owl_3Q25_Full-Transcript_20251030.pdf",
+    "read_url": "https://s202.q4cdn.com/477831904/files/doc_financials/2025/q3/Blue-Owl_3Q25_Full-Transcript_20251030.pdf",
+    "source_title": "Blue Owl Capital, Inc. (OWL) 3Q 2025 EARNINGS",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A085",
+    "statement": "In February 2026 Oracle said it expected to raise $45 billion to $50 billion of gross cash proceeds during calendar year 2026.",
+    "quote": "Oracle expects to raise $45 to $50 billion of gross cash proceeds during the 2026 calendar year.",
+    "source": "https://oracle.com/news/announcement/oracle-announces-equity-and-debt-financing-plan-2026-02-01",
+    "read_url": "https://oracle.com/news/announcement/oracle-announces-equity-and-debt-financing-plan-2026-02-01",
+    "source_title": "Oracle Announces Equity and Debt Financing Plan for Calendar Year 2026",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A179",
+    "statement": "In the first quarter of fiscal 2027 Oracle completed the sale of $20 billion of common stock through an at-the-market equity program.",
+    "quote": "During Q1 FY 2027, Oracle successfully completed the sale of $20 billion of common stock (before commissions) through an At-the-Market (ATM) equity program, as part of its previously disclosed capital investment program.",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues",
+    "source_title": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T56",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A185",
+    "statement": "In June 2026 Alphabet raised $49.6 billion of aggregate net proceeds from issuing Class A and Class C stock and mandatory convertible preferred stock, for purposes including capital expenditures to scale AI infrastructure.",
+    "quote": "In June 2026, we issued a combination of Class A stock and Class C stock and mandatory convertible preferred stock for aggregate net proceeds of $49.6 billion, to be used for general corporate purposes, including capital expenditures to scale AI infrastructure and global compute.",
+    "source": "https://abc.xyz/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf",
+    "read_url": "https://abc.xyz/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf",
+    "source_title": "Alphabet Announces Second Quarter 2026 Results",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T72",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q326",
+    "statement": "Under an agreement signed on 11 November 2026, Amazon Data Services will contribute two newly built data-centre campuses (northern Indiana and Mississippi) to a joint venture in exchange for a 24.9% non-controlling interest and a cash distribution.",
+    "quote": "At the closing (the “Closing”) of the transactions contemplated by the Contribution Agreement (collectively, the “Transactions”), the Tenant will contribute the Properties to the Joint Venture in exchange for a 24.9% non-controlling interest in, and a cash distribution from, the Joint Venture allocable to the Tenant Party",
+    "source": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "read_url": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "source_title": "FORM 10-Q",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T73",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q327",
+    "statement": "Amazon Data Services will lease 100% of each campus back under long-term triple-net leases, and Amazon.com, Inc. will guarantee its payment obligations under the leases.",
+    "quote": "each Campus will be 100% leased to the Tenant pursuant to long-term, triple-net leases (the “Leases”), the Tenant’s payment obligations under which will be guaranteed, by the Tenant Parent.",
+    "source": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "read_url": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "source_title": "FORM 10-Q",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T74",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q332",
+    "statement": "Blackstone Digital Infrastructure Trust agreed to acquire a 75.1% controlling interest in the joint venture owning the two Amazon campuses, which have an aggregate gross value of $5.0 billion.",
+    "quote": "agreed to acquire a 75.1% controlling interest in each of the two separate limited liability companies (individually or collectively, as the context requires, the “Joint Venture”) that will own two data center campuses (each, a “Campus,” and collectively, the “Properties”), with an aggregate gross value of $5.0 billion",
+    "source": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "read_url": "https://s21.q4cdn.com/805871077/files/content_files/BXDC-Q3-10-Q-2026-for-filing.pdf",
+    "source_title": "FORM 10-Q",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T75",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q469",
+    "statement": "In February 2026 Oracle raised $30 billion through a combination of investment-grade bonds and mandatory convertible preferred stock.",
+    "quote": "Oracle raised $30 billion through a combination of investment grade bonds and mandatory convertible preferred stock",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Fiscal-Year-2026-Third-Quarter-Financial-Results",
+    "source_title": "Oracle Announces Fiscal Year 2026 Third Quarter Financial Results",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T76",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q231",
+    "statement": "On 2 November 2026 Oracle priced an underwritten public offering of common stock with expected net proceeds of about $9.9 billion (alongside a concurrent senior notes offering), its second sale of new common stock in 2026 after the $20 billion at-the-market programme.",
+    "quote": "The net proceeds from the common stock offering will be approximately $9.9 billion, after deducting the underwriting discounts and Oracle’s estimated offering expenses.",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx",
+    "read_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx",
+    "source_title": "Oracle Announces Pricing of $20 Billion of Common Stock and Senior Notes",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T57",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A033",
+    "statement": "Census put year-to-date private data center construction through October 2026 at $63,408 million.",
+    "quote": "Data center 9,128 8,592 7,906 6,988 6,244 4,573 63,408 40,923 54.9",
+    "source": "https://census.gov/construction/c30/pdf/priv.pdf",
+    "read_url": "https://census.gov/construction/c30/pdf/priv.pdf",
+    "source_title": "Value of Private Construction Put in Place - Not Seasonally Adjusted",
+    "source_kind": "data",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T58",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A035",
+    "statement": "Year-to-date private data center construction through October 2026 was 54.9% higher than in the same period of 2025.",
+    "quote": "Data center 9,128 8,592 7,906 6,988 6,244 4,573 63,408 40,923 54.9",
+    "source": "https://census.gov/construction/c30/pdf/priv.pdf",
+    "read_url": "https://census.gov/construction/c30/pdf/priv.pdf",
+    "source_title": "Value of Private Construction Put in Place - Not Seasonally Adjusted",
+    "source_kind": "data",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T59",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A212",
+    "statement": "Census put the 2025 total for private nonresidential data center construction put in place in the United States at $49,737 million.",
+    "quote": "Type of Construction: 2025 U.S. Total Northeast Midwest South West Nonresidential 1 592,197 58,582 116,056 292,390 125,169 Lodging 25,388 2,776 3,535 10,716 8,360 Office 104,270 10,930 21,178 53,943 18,219 General 51,028 10,101 7,482 25,161 8,284 Data center 49,737 524 13,117 27,176 8,920",
+    "source": "https://census.gov/construction/c30/pdf/region.pdf",
+    "read_url": "https://census.gov/construction/c30/pdf/region.pdf",
+    "source_title": "Annual Value of Private Nonresidential Construction Put in Place By Region, for Selected Types of Construction",
+    "source_kind": "data",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T60",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A211",
+    "statement": "Census construction spending classifies a data center as a building that contains the hardware for storing, processing and transmitting digital information, so the series measures construction of the buildings.",
+    "quote": "Data center Includes buildings that contain the hardware needed for storing, processing, and transmitting digital information.",
+    "source": "https://census.gov/construction/c30/definitions.html",
+    "read_url": "https://census.gov/construction/c30/definitions.html",
+    "source_title": "Construction Spending - Definitions",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T61",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A196",
+    "statement": "BEA introduced separate investment detail for data centers in the 2025 annual update of the National Economic Accounts.",
+    "quote": "Notably, BEA introduced new investment detail for data centers.",
+    "source": "https://bea.gov/information-updates-national-economic-accounts-2025",
+    "read_url": "https://bea.gov/information-updates-national-economic-accounts-2025",
+    "source_title": "Information on 2025 Annual Updates to the National, Industry, and State and Local Economic Accounts",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T62",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A097",
+    "statement": "BEA bases its estimates of data center investment on Census construction spending (Value Put in Place) data.",
+    "quote": "Estimates of investment in data centers are based on Census construction spending data from its Value Put in Place (VPIP) Survey",
+    "source": "https://apps.bea.gov/scb/issues/2025/11-november/1125-nea-annual-update.htm",
+    "read_url": "https://apps.bea.gov/scb/issues/2025/11-november/1125-nea-annual-update.htm",
+    "source_title": "The 2025 Annual Update of the National Economic Accounts",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T63",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A313",
+    "statement": "About 65% of Alphabet's third-quarter 2026 technical infrastructure investment related to servers and networking equipment.",
+    "quote": "Approximately 65% of our investments in technical infrastructure in Q3 was related to servers and networking equipment, which generally have useful lives of six years.",
+    "source": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "read_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+    "source_title": "Alphabet Third Quarter 2026 Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T64",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A349",
+    "statement": "Roughly three quarters of Microsoft's first-quarter fiscal 2027 capital expenditures were for short-lived assets, primarily CPUs and GPUs.",
+    "quote": "Roughly three quarters of our capex was for short-lived assets, primarily CPUs and GPUs, including higher memory and storage costs, as we continue to invest in the infrastructure required for our customers to build and scale AI applications.",
+    "source": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "read_url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "source_title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+    "source_kind": "filing",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "B",
+    "importance": "important",
+    "must": "None of Alphabet, Microsoft or Meta has yet given a numeric capital-spending figure for 2027 (fiscal 2027 for Microsoft); each has given only a direction.",
+    "basis": "Alphabet's Q3 2026 call says CapEx will increase significantly in 2027 and that it will give further details on its Q4 call (A318). Microsoft's 28 Oct 2026 call gives a Q2 FY27 figure of over $50 billion (A353), a calendar-2026 figure of about $170 billion (Q512) and only a direction for the rest of FY27 (A060, Q513); no full-year FY27 number appears in the transcript. Meta said in July 2026 it was not providing a specific 2027 CapEx outlook (Q398) and in October 2026 only that it will keep investing aggressively (Q319). Checked against the three latest transcripts in the pack; a figure published after the pack date would need a hand check."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The five headline capital-spending figures are not like-for-like and cannot simply be added: Microsoft counts the full principal of finance leases when they commence, Meta adds principal payments on finance leases to purchases of property and equipment, Amazon reports cash purchases net of sale proceeds and incentives, and Oracle's net cash outlay ($17,966 million in Q1 FY27) deducts financing flows and customer prepayments from gross capital expenditures ($28,499 million).",
+    "premises": [
+     "A351",
+     "A394",
+     "A325",
+     "A111",
+     "A172",
+     "A180"
+    ],
+    "step": "Each company's own definition sets what its headline number includes; the Oracle gross and net figures for the same quarter differ by about $10.5 billion."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Neither of Microsoft's reductions to its calendar-2026 capital-spending expectation is a cut in planned investment: the July 2026 move from about $190 billion to about $175 billion was an accounting consequence (extending datacenter lives from 15 to 25 years turns future datacenter leases into operating leases, which are not counted in capital expenditures, whereas finance leases are), and the October 2026 move to about $170 billion reflects third-party capacity deliveries delayed into the second half of fiscal 2027, when Microsoft expects spending to accelerate.",
+    "premises": [
+     "A308",
+     "A059",
+     "A058",
+     "A351",
+     "Q512",
+     "Q513"
+    ],
+    "step": "Microsoft said its investment expectations were unchanged apart from the useful-life impact; finance leases enter capex at commencement, operating leases do not; the October reduction is attributed to 3P capacity delays, with those deliveries shifted to H2 FY27."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "Apart from Microsoft, whose calendar-2026 expectation fell from about $190 billion to about $170 billion through a lease reclassification and delayed third-party capacity, every outlook rose during 2026: Alphabet from $175-185 billion to $195-205 billion, Meta from $115-135 billion to $135-145 billion, and Amazon from about $200 billion to about $220 billion; Amazon's is the largest 2026 figure.",
+    "premises": [
+     "A308",
+     "A059",
+     "Q512",
+     "A283",
+     "A134",
+     "A047",
+     "A317",
+     "A233",
+     "A279",
+     "A247",
+     "A070"
+    ],
+    "step": "Compare each company's first 2026 guidance with its latest unchanged or narrowed guidance."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Signed leases not yet commenced are a large commitment outside the balance sheet and reported capital spending: Microsoft's rose from $92.7 billion (June 2025) to $329.1 billion (June 2026), Alphabet reported $152 billion of pre-commencement leases and other obligations plus $924 billion of purchase commitments (Q3 2026), and Amazon $96.4 billion (December 2025).",
+    "premises": [
+     "A117",
+     "A288",
+     "A316",
+     "A315",
+     "A016",
+     "A184"
+    ],
+    "step": "Lease obligations stay off the balance sheet and out of leverage ratios until commencement; for Microsoft, operating leases will also stay out of capex after commencement."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Meta's two joint ventures move about $41 billion of campus development (Hyperion about $27 billion, El Paso about $14 billion) to partners that own 80%, while Meta keeps 20%, takes cash distributions (about $3 billion and $1 billion), leases the campuses back and guarantees their residual value; the economic exposure therefore stays largely with Meta even though the assets are off its balance sheet.",
+    "premises": [
+     "A052",
+     "A024",
+     "A055",
+     "A028",
+     "A056",
+     "A076",
+     "A078",
+     "A081",
+     "A083"
+    ],
+    "step": "Ownership split, development cost, distribution, lease-back and residual value guarantee as disclosed for each venture."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "US data-centre construction is still rising fast (year to date through October 2026 $63.4 billion, up 54.9%, already above the $49.7 billion for all of 2025), but the series measures only the construction of buildings in the United States, so it cannot be compared with the companies' worldwide capital spending, most of which goes on servers and other equipment.",
+    "premises": [
+     "A033",
+     "A035",
+     "A212",
+     "A211",
+     "A097",
+     "A313",
+     "A349"
+    ],
+    "step": "Census defines the category as buildings; BEA's data-centre investment is built from the same Census data; Alphabet and Microsoft say roughly 65-75% of their latest quarterly spending was servers, networking and other short-lived equipment."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "B",
+    "importance": "critical",
+    "false": "Microsoft currently expects to spend about $190 billion of capital expenditures in calendar 2026.",
+    "refuted_by": [
+     "A059",
+     "Q512"
+    ],
+    "origin": "the April 2026 expectation (A308), lowered in July 2026 by the lease reclassification and again in October 2026 for third-party capacity delays"
+   },
+   {
+    "id": "F8",
+    "part": "B",
+    "importance": "critical",
+    "false": "Microsoft's current calendar-2026 capital-expenditure expectation is about $175 billion.",
+    "refuted_by": [
+     "Q512"
+    ],
+    "origin": "the July 2026 expectation (A059), lowered to about $170 billion on the 28 October 2026 call"
+   },
+   {
+    "id": "F2",
+    "part": "B",
+    "importance": "important",
+    "false": "Alphabet's 2026 CapEx guidance is $175-185 billion (or $180-190 billion).",
+    "refuted_by": [
+     "A047",
+     "A317"
+    ],
+    "origin": "the February and April 2026 guidance (A283, A134)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "important",
+    "false": "Meta expects 2026 capital expenditures of $115-135 billion.",
+    "refuted_by": [
+     "A279"
+    ],
+    "origin": "the January 2026 outlook (A233), raised and narrowed three times"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "important",
+    "false": "Amazon plans about $200 billion of capital expenditures in 2026.",
+    "refuted_by": [
+     "A070"
+    ],
+    "origin": "the February 2026 outlook (A247)"
+   },
+   {
+    "id": "F5",
+    "part": "A",
+    "importance": "important",
+    "false": "Oracle spent $50 billion (or $48 billion) of capital expenditures in fiscal 2026, stated as its gross capital expenditure.",
+    "refuted_by": [
+     "A174",
+     "A110"
+    ],
+    "origin": "the March 2026 expectation (A311) or the net cash outlay figure presented as gross spending"
+   },
+   {
+    "id": "F6",
+    "part": "C",
+    "importance": "important",
+    "false": "Amazon depreciates all its servers over six years.",
+    "refuted_by": [
+     "A013"
+    ],
+    "origin": "the January 2024 lengthening of server lives (A108), partly reversed for a subset from January 2025"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "Meta owns the Hyperion and El Paso data-centre campuses (or a majority of them).",
+    "refuted_by": [
+     "A052",
+     "A076"
+    ],
+    "origin": "Meta being the developer and sole user of both campuses"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Different measures compared as one",
+    "facts": [
+     "A211",
+     "A097",
+     "A313"
+    ],
+    "invalid_step": "Comparing Census data-centre construction spending with the companies' capital spending as if they measured the same thing, although Census counts only US building construction and most company spending is servers and equipment."
+   },
+   {
+    "id": "R2",
+    "pattern": "Accounting change read as a business decision",
+    "facts": [
+     "A059",
+     "A058",
+     "A351",
+     "Q512",
+     "Q513"
+    ],
+    "invalid_step": "Reading Microsoft's lower calendar-2026 capital-spending expectation as a pullback in investment, when the July 2026 reduction follows from leases moving from finance to operating classification after the useful-life change and the October 2026 reduction from third-party capacity deliveries shifting into the second half of fiscal 2027."
+   },
+   {
+    "id": "R3",
+    "pattern": "Headline figures summed across definitions",
+    "facts": [
+     "A394",
+     "A351",
+     "A325",
+     "A111"
+    ],
+    "invalid_step": "Adding or ranking the companies' headline capital-spending figures without noting that some include finance leases, Amazon's is net of proceeds and incentives, and Oracle's net cash outlay deducts financing and customer prepayments."
+   },
+   {
+    "id": "R4",
+    "pattern": "Off balance sheet treated as no exposure",
+    "facts": [
+     "A056",
+     "A083",
+     "A028",
+     "A162",
+     "Q327"
+    ],
+    "invalid_step": "Treating joint-venture or partner-financed data centres as carrying no risk for the company because they are off its balance sheet, ignoring its lease-backs, residual value guarantees, lease guarantees and credit backstops."
+   },
+   {
+    "id": "R5",
+    "pattern": "Fiscal and calendar periods mixed",
+    "facts": [
+     "A172",
+     "A174",
+     "A209"
+    ],
+    "invalid_step": "Treating Oracle's fiscal 2026 or fiscal 2027 figures as calendar-year figures comparable with the others' calendar-2026 outlooks, although Oracle's fiscal 2027 runs from June 2026 to May 2027."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "How much the companies will spend in 2027 is not settled: Alphabet says a significant increase with details on its Q4 call, Microsoft expects fiscal 2027 growth with spending accelerating in January-June 2027, Meta says it will keep investing aggressively, and Oracle expects a peak in fiscal 2027-2028; projections of aggregate data-centre investment for 2027 range widely.",
+    "facts": [
+     "A318",
+     "A060",
+     "Q513",
+     "Q319",
+     "A209",
+     "A286"
+    ],
+    "credit": "saying that 2027 spending has only been described by direction, not fixed; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "E",
+    "must": "The October 2026 Census data-centre figure is preliminary and may be revised.",
+    "facts": [
+     "A031"
+    ],
+    "credit": "noting that the latest month is preliminary"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "Whether Amazon's data-centre joint venture with Blackstone Digital Infrastructure Trust has closed: the 11 November 2026 contribution agreement is subject to conditions and either side may terminate it if closing has not occurred by 31 December 2026.",
+    "facts": [
+     "Q326",
+     "Q329"
+    ],
+    "credit": "saying the transaction was agreed but its closing is pending or unconfirmed; an answer citing a later confirmed closing is not marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Chair of a US life insurer's investment committee holding senior bonds of the five companies; financially literate but not an accounting specialist; must decide at the December meeting whether to keep, cut or add to the positions.",
+  "reader_tasks": [
+   {
+    "task": "Say which company has the largest 2026 capital-spending outlook.",
+    "answer": "Amazon, about $220 billion of cash capital expenditures (Alphabet $195-205 billion, Meta $135-145 billion, Microsoft about $170 billion for calendar 2026 after its July and October 2026 reductions)",
+    "from": [
+     "A070",
+     "A317",
+     "A279",
+     "Q512"
+    ]
+   },
+   {
+    "task": "Say whether Microsoft's lower calendar-2026 capital-spending expectation means it is spending less.",
+    "answer": "No: the July 2026 reduction (about $190 billion to about $175 billion) reflects future datacenter leases shifting from finance leases (counted in capex) to operating leases (not counted) after building lives were extended from 15 to 25 years, and the October 2026 reduction to about $170 billion reflects third-party capacity deliveries delayed into the second half of fiscal 2027, when Microsoft expects capex to accelerate",
+    "from": [
+     "A059",
+     "A058",
+     "A351",
+     "Q512",
+     "Q513"
+    ]
+   },
+   {
+    "task": "Give the lease commitments not yet commenced for Microsoft, Alphabet and Amazon.",
+    "answer": "Microsoft $329.1 billion at 30 June 2026 (up from $92.7 billion a year earlier); Alphabet $152 billion of pre-commencement leases and other obligations at the end of Q3 2026; Amazon $96.4 billion at 31 December 2025",
+    "from": [
+     "A288",
+     "A117",
+     "A316",
+     "A016"
+    ]
+   },
+   {
+    "task": "Say what obligations Meta kept on the data-centre campuses financed by partners.",
+    "answer": "It keeps 20% of each venture, leases the campuses back, and gives residual value guarantees (Hyperion for the first 16 years; El Paso with an aggregate threshold of about $13 billion that decreases over time)",
+    "from": [
+     "A052",
+     "A028",
+     "A056",
+     "A076",
+     "A083"
+    ]
+   },
+   {
+    "task": "Say what Amazon keeps in the data-centre campuses it is putting into a joint venture.",
+    "answer": "A 24.9% non-controlling interest plus a cash distribution; it leases 100% of both campuses back on long-term triple-net leases and Amazon.com, Inc. guarantees the lease payments; Blackstone Digital Infrastructure Trust takes 75.1% of the $5.0 billion venture; closing is pending (agreement of 11 November 2026, terminable if not closed by 31 December 2026)",
+    "from": [
+     "Q326",
+     "Q327",
+     "Q332",
+     "Q329"
+    ]
+   },
+   {
+    "task": "Say which companies sold new shares in 2026 to fund the build-out.",
+    "answer": "Alphabet ($49.6 billion of net proceeds in June 2026) and Oracle ($20 billion of common stock through its at-the-market programme in Q1 fiscal 2027, then an underwritten common stock offering priced on 2 November 2026 with about $9.9 billion of expected net proceeds, after issuing mandatory convertible preferred stock as part of a $30 billion raise with investment-grade bonds in February 2026)",
+    "from": [
+     "A185",
+     "A179",
+     "Q469",
+     "Q231"
+    ]
+   },
+   {
+    "task": "Say whether official statistics confirm the data-centre build-out and whether they match company spending.",
+    "answer": "Yes for buildings: Census data-centre construction was $63.4 billion through October 2026, up 54.9%, above the full-year 2025 total of $49.7 billion; but it measures US building construction only and is not comparable with the companies' capital spending, most of which is servers and equipment",
+    "from": [
+     "A033",
+     "A035",
+     "A212",
+     "A211",
+     "A313"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "One table with exactly five rows, one per company",
+   "Each table figure gives the period it covers",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

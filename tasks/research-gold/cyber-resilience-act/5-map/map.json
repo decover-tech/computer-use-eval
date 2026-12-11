@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "A639",
+  "to": "A421",
+  "note": "Delegated Regulation 2023/2444 moved the application of RED Delegated Regulation 2022/30 from 1 Aug 2024 to 1 Aug 2025 (consolidated text: A653)"
+ },
+ {
+  "type": "replaces",
+  "from": "A278",
+  "to": "A503",
+  "note": "PLD corrigendum of 7 May 2026 changed Article 2(1) from \"after 9 December 2026\" to \"after 8 December 2026\""
+ },
+ {
+  "type": "replaces",
+  "from": "A278",
+  "to": "A506",
+  "note": "Same corrigendum; A506 quotes the uncorrected EUR-Lex text"
+ },
+ {
+  "type": "replaces",
+  "from": "A258",
+  "to": "A213",
+  "note": "Implementing Decision C(2026) 7861 of 10 Nov 2026 extended all vertical and some horizontal deadlines of M/606 by three months, replacing the 30 Oct 2026 vertical target"
+ },
+ {
+  "type": "replaces",
+  "from": "A258",
+  "to": "Q0076",
+  "note": "Commission FAQ of 4 Sep 2026 still gave 30 Oct 2026 for the vertical standards; amended on 10 Nov 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A351",
+  "to": "A649",
+  "note": "From 11 Dec 2027 the CRA replaces RED Article 3(3)(d)-(f) for radio equipment placed on the market; 2022/30 repealed by 2026/339 (A515)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A365",
+  "to": "A464",
+  "note": "CRA fines follow the general date of application, not the 11 Sep 2026 reporting date"
+ },
+ {
+  "type": "depends_on",
+  "from": "A297",
+  "to": "A457",
+  "note": "A standard gives presumption of conformity only once its reference is published in the OJ"
+ },
+ {
+  "type": "depends_on",
+  "from": "A701",
+  "to": "A702",
+  "note": "CERT-Bund is the coordinating CSIRT because product-security decisions are taken in Germany"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0878",
+  "to": "Q0875",
+  "note": "BSI enforcement powers come from the national implementing act adopted by the Bundestag in Oct 2026; promulgation/entry into force not in the pack (U3)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0878",
+  "to": "A512",
+  "note": "The Federal Government had already named the BSI to the Commission as notifying and market-surveillance authority (Oct 2025)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A500",
+  "to": "A116",
+  "note": "The single NIS2/CRA report exists only in the Digital Omnibus proposal; current position is dual reporting (A529)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A481",
+  "to": "A135",
+  "note": "BSI page says EU certification is mandatory for Annex IV products; ENISA says EUCC is not mandatory even for critical products. Under the CRA certification becomes mandatory only through a delegated act (A556), none in the pack. Not decisive for the class II X2."
+ },
+ {
+  "type": "contradicts",
+  "from": "A402",
+  "to": "A683",
+  "note": "A paper says cloud computing is excluded; the definition of a product with digital elements includes its remote data processing solutions. Resolved: standalone cloud services are outside, a product's remote data processing is inside."
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No OJ citation of a CRA harmonised standard found in the pack; to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": null,
+  "note": "No adopted EUCC presumption delegated act found in the pack; to be checked by hand"
+ }
+]

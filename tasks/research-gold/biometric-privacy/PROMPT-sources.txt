@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: The law on collecting face, fingerprint and other biometric data from consumers and employees in the United States and the European Union: statutes, amendments, regulator fines, settlements and court decisions.
+
+Headings:
+1. Illinois: the Biometric Information Privacy Act, its 2024 amendment, and court decisions on damages and retroactivity
+2. Other US states: Texas, Washington (including the My Health My Data Act), Colorado and other state laws covering biometric data
+3. European Union: GDPR rules and guidance on biometric data, and AI Act rules on biometric identification and categorisation
+4. Regulator enforcement: fines and orders by EU data protection authorities, the FTC and state attorneys general, including against Clearview AI
+5. Settlements and verdicts in biometric privacy cases, with court records
+6. Consent, retention and employee-monitoring requirements, and official guidance on them

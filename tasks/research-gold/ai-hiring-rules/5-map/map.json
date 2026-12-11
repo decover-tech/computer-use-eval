@@ -1,0 +1,116 @@
+[
+ {
+  "type": "replaces",
+  "from": "A304",
+  "to": "A454",
+  "note": "Regulation (EU) 2026/1744 of 8 July 2026 (in force 27 July 2026, A483) moved the Annex III high-risk application date from 2 August 2026 to 2 December 2027 (also replaces A378)"
+ },
+ {
+  "type": "replaces",
+  "from": "A304",
+  "to": "A523",
+  "note": "The adopted text fixes 2 December 2027; the proposal’s link to a Commission decision on support measures (A523, A524) was not kept"
+ },
+ {
+  "type": "replaces",
+  "from": "A168",
+  "to": "A339",
+  "note": "SB 26-189 (signed 14 May 2026) repealed and reenacted SB 24-205, whose effective date had been delayed to 30 June 2026 by SB 25B-004 (A521); new application date 1 January 2027 (A627)"
+ },
+ {
+  "type": "replaces",
+  "from": "A168",
+  "to": "A080",
+  "note": "SB 24-205 deployer duties such as annual review are not in the reenacted text (see N1)"
+ },
+ {
+  "type": "replaces",
+  "from": "A184",
+  "to": "A557",
+  "note": "CFPB withdrew Circular 2024-06 with effect from 12 May 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "A013",
+  "to": "A012",
+  "note": "Executive Order 14110, which directed DOL guidance on AI in hiring, was revoked on 20 January 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "A332",
+  "to": "A187",
+  "note": "SB 947 Assembly amendments removed the private right of action and delayed operation to 1 July 2027 (A333, A195); enforcement by Labor Commissioner, AG or local prosecutors"
+ },
+ {
+  "type": "depends_on",
+  "from": "A046",
+  "to": "A171",
+  "note": "The Colorado enforcement bar lasts until rulemaking is complete (rules adopted 19 Nov 2026, not yet final) and the court rules on xAI’s preliminary-injunction motion"
+ },
+ {
+  "type": "depends_on",
+  "from": "A587",
+  "to": "A582",
+  "note": "The proposed IDHR notice rules implement the statutory notice duty in force since 1 January 2026 (A580); the statute requires notice to an employee (IHRA 2-101(A) does not list job applicants other than apprenticeship applicants), while the proposed rules extend notice to prospective employees through job postings (A587, A589). Unresolved: U2"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0413",
+  "to": "A331",
+  "note": "The EEOC voted 2-1 on 8 December 2026 to approve the final rule rescinding the Uniform Guidelines’ selection standards (incl. the four-fifths rule, A479), which A331 had only scheduled; effective 30 days after Federal Register publication (Q0415); Title VII disparate-impact liability remains (Q0419). Trap: F10"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1127",
+  "to": "Q0089",
+  "note": "Illinois SB 3777 was signed on 31 July 2026 and takes effect on 1 June 2027, not 1 January 2027 as the June 2026 passage release said (Q0088, Q0089)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0553",
+  "to": "Q0488",
+  "note": "Regulation 2026/1744 replaced Article 111(2): the transitional exemption for high-risk systems already on the market now runs to the Chapter III application date (2 December 2027 for Annex III), judged by the first placing of the type on the Union market, instead of 2 August 2026 (Q0488). The Council text quoted in Q0364 is a pre-adoption draft and was not used. Trap: R6"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1096",
+  "to": "A580",
+  "note": "The Illinois effect-based AI prohibition and zip-code ban (Q1096, Q1097) are in Public Act 103-0804, in force since 1 January 2026"
+ },
+ {
+  "type": "contradicts",
+  "from": "A468",
+  "to": "A150",
+  "note": "N.D. Cal. (Mobley) allows applicants’ ADEA disparate-impact claims; N.D. Ala., bound by the 11th Circuit, does not. Unresolved: U4"
+ },
+ {
+  "type": "contradicts",
+  "from": "A035",
+  "to": "A483",
+  "note": "EP page says Council adoption still needed; Council adopted on 29 June 2026 (A368) and the act entered into force on 27 July 2026. Resolved: adopted"
+ },
+ {
+  "type": "contradicts",
+  "from": "A572",
+  "to": "A016",
+  "note": "EEOC publications page still lists the 2022 ADA and 2023 Title VII AI technical-assistance documents, while the pack holds them only as archived copies. Their current status is not settled from the pack; left out of gold"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No impact-assessment or audit duty in SB 26-189 full text; adopted rules not in pack, to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No federal preemption statute in the pack; to be checked by hand"
+ },
+ {
+  "type": "contradicts",
+  "from": "A232",
+  "to": null,
+  "note": "A232 (Commission Art. 112 report, 20.5.2026) says the rules on enforcing Chapter II apply from 2 August 2026; the Commission prohibited-practices guidelines (26049c97, para 430) and Art. 113(b) of Regulation 2024/1689 (single-model facts only) apply the penalty chapter (Chapter XII) from 2 August 2025. Resolved in gold: T04/C1 state the enforcement date without calling it the penalty date; both dates are accepted"
+ }
+]

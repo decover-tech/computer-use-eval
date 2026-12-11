@@ -1,0 +1,1049 @@
+url,title,found_by,n_products,runs,marked_secondary
+https://blog.google/innovation-and-ai/technology/safety-security/google-passkeys-update-april-2024,"Passkeys, Cross-Account Protection and new ways we’re protecting your accounts",chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/4/2pd,NIST SP 800-63-4 Second Public Draft: Digital Identity Guidelines [superseded draft],chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://developer.apple.com/videos/play/wwdc2025/279,What’s new in passkeys,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://fidoalliance.org/download-credential-exchange-specifications,Credential Exchange Specifications index,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://fidoalliance.org/specifications/download,FIDO Authentication Specifications index,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-ps-errata-20260309.html,Credential Exchange Format (CXF) 1.0 Proposed Standard with Errata,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxp-v1.0-wd-20240522.html,Credential Exchange Protocol (CXP) 1.0 Working Draft [earlier superseded draft],chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://fidoalliance.org/specs/fido-v2.2-ps-20250714/fido-client-to-authenticator-protocol-v2.2-ps-20250714.html,Client to Authenticator Protocol (CTAP) 2.2 Proposed Standard,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://ncsc.gov.uk/blogs/passkeys-are-more-secure-than-traditional-ways-to-log-in,Passkeys are more secure than traditional ways to log in,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/passkeys-aren%E2%80%99t-the-finish-line-eliminating-fallbacks-and-fixing-recovery/3627345,Passkeys aren’t the finish line: eliminating fallbacks and fixing recovery,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf,M-22-09: Moving the U.S. Government Toward Zero Trust Cybersecurity Principles,chatgpt;claude;decover;perplexity,4,chatgpt;claude;decover;perplexity,0
+https://aboutamazon.com/news/retail/amazon-passwordless-sign-in-passkey,Amazon is making it easier and safer for you to access your account with passwordless sign-in,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://bitwarden.com/help/storing-passkeys,Autofill Passkeys,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf,CISA Fact Sheet: Implementing Phishing-Resistant MFA,claude;decover;perplexity,3,claude;decover;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/b/4/final,NIST SP 800-63B-4 Authentication and Authenticator Management (final),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/b/upd2/final,NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management [superseded],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://cyber.gov.au/ism/2026-09/guidelines-for-system-access,Information Security Manual — Guidelines for system access,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://cyber.gov.au/publication/implementing-multi-factor-authentication,Implementing multi-factor authentication,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://cyber.gov.au/publication/personal-cyber-security-handbook/use-passkeys,Use passkeys,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://developer.android.com/identity/sign-in/credential-manager,About Credential Manager,claude;decover;perplexity,3,claude;decover;perplexity,0
+https://developer.apple.com/passkeys,Passkeys Overview,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://developers.google.com/identity/passkeys,Passkeys,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://developers.google.com/identity/passkeys/supported-environments,Passkey support on Android and Chrome,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf,"Technical Implementation Guidance on Cybersecurity Risk-Management Measures, version 1.0",chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication,7 Billion Passkeys and Counting: The Next Chapter of Passwordless Authentication,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/fido-alliance-launches-passkey-index-revealing-significant-passkey-uptake-and-business-benefits,"FIDO Alliance Launches Passkey Index, Revealing Significant Passkey Uptake and Business Benefits",chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/five-billion-passkeys-a-milestone-not-a-finish-line,"Five Billion Passkeys: A Milestone, Not a Finish Line",chatgpt;claude;decover,3,chatgpt;claude;decover,0
+https://fidoalliance.org/passkey-adoption-doubles-in-2024-more-than-15-billion-online-accounts-can-leverage-passkeys,"Passkey Adoption Doubles in 2024: More than 15 Billion Online Accounts Can Leverage Passkeys (incl. Google ""800 million accounts"" figure)",claude;decover;perplexity,3,claude;decover;perplexity,0
+https://fidoalliance.org/passkey-index-2026,Passkey Index 2026,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-ps-20250814.html,Credential Exchange Format (CXF) 1.0 Proposed Standard,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-wd-20240522.html,Credential Exchange Format (CXF) 1.0 Working Draft [superseded draft],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-wd-20241003.html,Credential Exchange Format (CXF) 1.0 Working Draft [superseded draft],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxp-v1.0-wd-20241003.html,Credential Exchange Protocol (CXP) 1.0 Working Draft [work in progress],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/fido-v2.3-ps-20260226/fido-client-to-authenticator-protocol-v2.3-ps-20260226.html,Client to Authenticator Protocol (CTAP) 2.3 Proposed Standard,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/specs/fido-v2.3-rd-20251023/fido-client-to-authenticator-protocol-v2.3-rd-20251023.html,Client to Authenticator Protocol (CTAP) 2.3 Review Draft [superseded draft],chatgpt;claude;decover,3,chatgpt;claude;decover,0
+https://fidoalliance.org/specs/hybrid/proximity-exchange-protocol-v1.0-wd-20260717.html,Proximity Exchange Protocol v1.0 Working Draft [work in progress; formerly CTAP hybrid transport],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/webauthn-level-3-is-now-a-w3c-recommendation,WebAuthn Level 3 Is Now a W3C Recommendation (FIDO announcement),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://fidoalliance.org/wp-content/uploads/2025/10/FIDO-Passkey-Index-October-2025.pdf,Passkey Index 2025 [earlier benchmark],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://fidoalliance.org/wp-content/uploads/2026/05/The-State-of-Passkeys-Global-Consumer-and-Workforce-Report-1.pdf,The State of Passkeys 2026: Global Consumer and Workforce Report [full report PDF],chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement,Passkeys by default and retirement of Microsoft-provided SMS and voice authentication,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2,How to enable passkeys (FIDO2) in Microsoft Entra ID,claude;decover;perplexity,3,claude;decover;perplexity,0
+https://learn.microsoft.com/en-us/windows/apps/develop/security/third-party,Plugin passkey manager support (Windows 11 third-party passkey provider API),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://learn.microsoft.com/en-us/windows/security/identity-protection/passkeys,Passkeys on Windows,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://microsoft.com/en-us/security/blog/2024/12/12/convincing-a-billion-users-to-love-passkeys-ux-design-insights-from-microsoft-to-boost-adoption-and-security,Convincing a billion users to love passkeys: UX design insights from Microsoft (98% vs 32%; 99% registration completion),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://microsoft.com/en-us/security/blog/2025/05/01/pushing-passkeys-forward-microsofts-latest-updates-for-simpler-safer-sign-ins,"Pushing passkeys forward: Microsoft's latest updates for simpler, safer sign-ins (nearly 1 million passkeys registered daily; 98% vs 32% success; passwordless by default)",claude;decover;perplexity,3,claude;decover;perplexity,0
+https://microsoft.com/en-us/security/blog/2026/07/13/microsoft-entra-id-security-updates-passkeys-are-the-default-authentication-method-in-entra-id,Microsoft Entra ID security updates: Passkeys are the default authentication method in Entra ID,chatgpt;claude;decover,3,chatgpt;claude;decover,0
+https://ncsc.gov.uk/paper/traditional-user-and-fido2-credentials-personal-use,Comparing the security properties of traditional user credentials and FIDO2 credentials for personal use,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://ncsc.gov.uk/passkeys,Passkeys: what you need to know,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://ndss-symposium.org/ndss-paper/a-security-and-usability-analysis-of-local-attacks-against-fido2,A Security and Usability Analysis of Local Attacks Against FIDO2,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://pages.nist.gov/800-63-4,NIST SP 800-63-4 Digital Identity Guidelines (final; online suite & background),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://pages.nist.gov/800-63-4/sp800-63b/syncable,"NIST SP 800-63B-4, Appendix B: Syncable Authenticators",chatgpt;claude;decover,3,chatgpt;claude;decover,0
+https://security.googleblog.com/2023/05/so-long-passwords-thanks-for-all-phish.html,"So long passwords, thanks for all the phish",claude;decover;perplexity,3,claude;decover;perplexity,0
+https://security.googleblog.com/2024/05/passkeys-on-your-phone-computer-and-security-keys.html,"Your Google Account allows you to create passkeys on your phone, computer and security keys",claude;decover;perplexity,3,claude;decover;perplexity,0
+https://support.1password.com/export,Export data from 1Password,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://support.1password.com/save-use-passkeys-windows,Save and sign in with passkeys on Windows,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks,Pass the Passkey: A Novel Attack Surface in Passwordless Authentication,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://usenix.org/conference/usenixsecurity25/presentation/daffalla,A Framework for Abusability Analysis: The Case of Passkeys in Interpersonal Threat Models,chatgpt;claude;perplexity,3,chatgpt;claude;perplexity,0
+https://usenix.org/conference/usenixsecurity26/presentation/daffalla,“Maybe there’s only one passkey?”: Challenges Investigating and Remediating Adversarial Passkeys,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://usenix.org/conference/usenixsecurity26/presentation/jannett,The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://w3.org/TR/2026/CR-webauthn-3-20260526,"Web Authentication: An API for accessing Public Key Credentials — Level 3, Candidate Recommendation Snapshot [superseded draft]",chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://w3.org/TR/2026/REC-webauthn-3-20260825,Web Authentication: An API for accessing Public Key Credentials — Level 3,chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://w3.org/TR/2026/WD-webauthn-4-20260915,"Web Authentication: An API for accessing Public Key Credentials — Level 4, First Public Working Draft [work in progress]",chatgpt;decover;perplexity,3,chatgpt;decover;perplexity,0
+https://w3.org/news/2026/web-authentication-an-api-for-accessing-public-key-credentials-level-3-is-now-a-w3c-recommendation,Web Authentication: An API for accessing Public Key Credentials Level 3 is now a W3C Recommendation (news),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://yubico.com/support/security-advisories/ysa-2024-03,Security Advisory YSA-2024-03 (also relevant to section 6),claude;decover;perplexity,3,claude;decover;perplexity,0
+https://1password.com/blog/post-quantum-passkeys,Launching post-quantum safe passkeys,decover;perplexity,2,decover;perplexity,0
+https://arstechnica.com/security/2025/08/new-research-claiming-passkeys-can-be-stolen-is-pure-nonsense,Unpacking Passkeys Pwned: Possibly the most specious research in decades,decover;perplexity,2,decover;perplexity,0
+https://arxiv.org/abs/2412.02349,"CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2 [preprint, earlier version]",chatgpt;decover,2,chatgpt;decover,0
+https://arxiv.org/abs/2609.03789,Beyond the Trust Boundary: A Critical Reassessment of the FIDO2 Threat Model [preprint],chatgpt;decover,2,chatgpt;decover,0
+https://bitwarden.com/blog/security-vendors-join-forces-to-make-passkeys-more-portable-for-everyone,Security vendors join forces to make passkeys more portable (CXP support on iOS 26),claude;decover,2,claude;decover,0
+https://bitwarden.com/help/import-data,Import Data,decover;perplexity,2,decover;perplexity,0
+https://blog.google/products-and-platforms/platforms/android/switch-password-managers,Securely switch password managers on Android,decover;perplexity,2,decover;perplexity,0
+https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2024/241001_Nutzung_Passkeys.html,Login-Verfahren: BSI empfiehlt die Nutzung von Passkeys,decover;perplexity,2,decover;perplexity,0
+https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/250930_Passkey_CommunityDraft.html,Passkey: Community Draft zur TR-03188 Passkey Server zur Kommentierung veröffentlicht,decover;perplexity,2,decover;perplexity,0
+https://bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html,Passkeys – anmelden ohne Passwort,decover;perplexity,2,decover;perplexity,0
+https://cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf,Mobile Communications Best Practice Guidance,chatgpt;decover,2,chatgpt;decover,0
+https://csrc.nist.gov/pubs/sp/800/63/3/upd2/final,NIST SP 800-63-3: Digital Identity Guidelines [superseded by SP 800-63-4],chatgpt;decover,2,chatgpt;decover,0
+https://csrc.nist.gov/pubs/sp/800/63/4/final,"SP 800-63-4, Digital Identity Guidelines",decover;perplexity,2,decover;perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/b/4/2pd,NIST SP 800-63B-4 Second Public Draft: Digital Identity Guidelines — Authentication and Authenticator Management [superseded draft],chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gc.ca/en/alerts-advisories/al26-028-ongoing-help-desk-voice-phishing-campaign-targeting-canadian-organizations,AL26-028: Ongoing help-desk voice-phishing campaign targeting Canadian organizations,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gc.ca/en/guidance/cyber-security-considerations-passkeys-itsap30033,Cyber security considerations for passkeys (ITSAP.30.033),chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gc.ca/en/guidance/guidance-securely-configuring-authorization-authentication-frameworks-itsp40063,Guidance on securely configuring authorization and authentication frameworks (ITSP.40.063),chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gc.ca/en/guidance/secure-your-accounts-and-devices-multi-factor-authentication-itsap30030,Secure your accounts and devices with multi-factor authentication (ITSAP.30.030),chatgpt;perplexity,2,chatgpt;perplexity,0
+https://cyber.gov.au/publication/small-business-cyber-security-handbook/securing-accounts-and-identities,Securing accounts and identities,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://dashlane.com/blog/passkey-report-2025,Passkey Power 20 (2025),decover;perplexity,2,decover;perplexity,0
+https://dashlane.com/blog/passkey-report-2026,"[^319]: Passkey Adoption Statistics 2026: Power 20, https://www.dashlane.com/blog/passkey-report-2026",decover;perplexity,2,decover;perplexity,0
+https://dashlane.com/press-releases/dashlane-passkey-power-20-report-adoption-gap-emerges,"[^320]: Dashlane Report Names Google, GitHub and HubSpot as Passkey Leaders, yet Adoption Gap Emerges, https://www.dashlane.com/press-releases/dashlane-passkey-power-20-report-adoption-gap-emerges",decover;perplexity,2,decover;perplexity,0
+https://developer.android.com/identity/passkeys/architecture,Choose the right passkey implementation,claude;decover,2,claude;decover,0
+https://developer.android.com/identity/passkeys/sign-in-with-passkeys,Sign in with a passkey,claude;decover,2,claude;decover,0
+https://developer.apple.com/documentation/authenticationservices/ascredentialexportmanager,ASCredentialExportManager,chatgpt;decover,2,chatgpt;decover,0
+https://developer.apple.com/documentation/authenticationservices/authenticating-people-by-using-passkeys-in-browser-apps,Authenticating people by using passkeys in browser apps,chatgpt;decover,2,chatgpt;decover,0
+https://developer.apple.com/documentation/authenticationservices/supporting-passkeys,Supporting passkeys,claude;decover,2,claude;decover,0
+https://developer.apple.com/videos/play/wwdc2022/10092,Meet passkeys (WWDC22),claude;decover,2,claude;decover,0
+https://developers.google.com/identity/passkeys/case-studies,"[^310]: Case Studies & Featured Apps, https://developers.google.com/identity/passkeys/case-studies",decover;perplexity,2,decover;perplexity,0
+https://developers.google.com/identity/passkeys/case-studies/dashlane,"[^312]: Password manager Dashlane sees 70% increase in conversion rate for signing-in with passkeys compared to passwords, https://developers.google.com/identity/passkeys/case-studies/dashlane",decover;perplexity,2,decover;perplexity,0
+https://dl.acm.org/doi/10.1145/3576915.3623063,"[^345]: Evaluating the Security Posture of Real-World FIDO2 Deployments, https://dl.acm.org/doi/10.1145/3576915.3623063",decover;perplexity,2,decover;perplexity,0
+https://dl.acm.org/doi/10.1145/3634737.3661138,"[^348]: Quantum-Safe Account Recovery for WebAuthn, https://dl.acm.org/doi/10.1145/3634737.3661138",decover;perplexity,2,decover;perplexity,0
+https://doi.org/10.6028/NIST.SP.800-63B-4,NIST SP 800-63B-4: Digital Identity Guidelines: Authentication and Authenticator Management,chatgpt;claude,2,chatgpt;claude,0
+https://enisa.europa.eu/topics/cyber-hygiene,Cyber Hygiene,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://eur-lex.europa.eu/eli/reg/2024/1183/oj,Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework,chatgpt;decover,2,chatgpt;decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng,Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555 as regards technical and methodological requirements of cybersecurity risk-managemen,chatgpt;decover,2,chatgpt;decover,0
+https://fidoalliance.org/fido-alliance-champions-widespread-passkey-adoption-and-a-passwordless-future-on-world-passkey-day-2025,"[^292]: FIDO Alliance Champions Widespread Passkey Adoption and a Passwordless Future on World Passkey Day 2025, https://fidoalliance.org/fido-alliance-champions-widespread-passkey-adoption-and-a-pass",decover;perplexity,2,decover;perplexity,0
+https://fidoalliance.org/recap-fido-tokyo-seminar-2025-toward-a-passwordless-world-deepening-japans-leadership-and-deployment,"[^286]: Recap: FIDO Tokyo Seminar 2025 – Toward a Passwordless World: Deepening Japan's Leadership and Deployment, https://fidoalliance.org/recap-fido-tokyo-seminar-2025-toward-a-passwordless-world-de",decover;perplexity,2,decover;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-errata-20260309.html,Credential Exchange Format (CXF) 1.0 Errata,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-rd-20250313.html,Credential Exchange Format (CXF) 1.0 Review Draft [superseded draft],chatgpt;decover,2,chatgpt;decover,0
+https://fidoalliance.org/specs/fido-v2.2-ps-20250228/fido-client-to-authenticator-protocol-v2.2-ps-20250228.html,CTAP 2.2 Proposed Standard (earlier edition) [superseded],claude;perplexity,2,claude;perplexity,0
+https://fidoalliance.org/specs/fido-v2.3.1-wd-20260529/fido-client-to-authenticator-protocol-v2.3.1-wd-20260529.html,Client to Authenticator Protocol (CTAP) 2.3.1 Working Draft [work in progress],chatgpt;perplexity,2,chatgpt;perplexity,0
+https://fidoalliance.org/specs/fidoserver/fido-server-v2.3-rd-20260226.html,"FIDO2 Server Requirements, WebAuthn Level 3 and CTAP2.3",chatgpt;decover,2,chatgpt;decover,0
+https://fidoalliance.org/the-state-of-passkeys-2026-global-consumer-and-workforce-report,The State of Passkeys 2026: Global Consumer and Workforce Report,chatgpt;decover,2,chatgpt;decover,0
+https://fidoalliance.org/white-paper-replacing-password-only-authentication-with-passkeys-in-the-enterprise,Replacing Password-Only Authentication with Passkeys in the Enterprise,chatgpt;decover,2,chatgpt;decover,0
+https://fidoalliance.org/wp-content/uploads/2024/10/FIDO-Consumer-Barometer-2024-27.08.24.pdf,FIDO Consumer Barometer 2024 (deck),decover;perplexity,2,decover;perplexity,0
+https://fidoalliance.org/wp-content/uploads/2025/04/World-Password-Day-2025-Final.pdf,"[^294]: Consumer Password & Passkey Trends, https://fidoalliance.org/wp-content/uploads/2025/04/World-Password-Day-2025-Final.pdf",decover;perplexity,2,decover;perplexity,0
+https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf,"[^276]: Passkey Index, https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf",decover;perplexity,2,decover;perplexity,0
+https://fidoalliance.org/wpd-report-2025-consumer-password-passkey-trends,"[^293]: Consumer Password and Passkey Trends: World Passkey Day 2025, https://fidoalliance.org/wpd-report-2025-consumer-password-passkey-trends",decover;perplexity,2,decover;perplexity,0
+https://gov.uk/guidance/using-a-passkey-to-sign-in-to-govuk-one-login,Using a passkey to sign in to GOV.UK One Login,chatgpt;decover,2,chatgpt;decover,0
+https://hidekazu-konishi.com/entry/synced_passkeys_under_nist_sp_800_63b_4_on_aws.html,Synced Passkeys Under NIST SP 800-63B-4 on AWS,claude;perplexity,2,claude;perplexity,0
+https://idmanagement.gov/playbooks/altauthn,Phishing-Resistant Authenticator Playbook,chatgpt;decover,2,chatgpt;decover,0
+https://ieeexplore.ieee.org/document/11129342,CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://labs.sqrx.com/passkeys-pwned-0dbddb7ade1a,Passkeys Pwned (technical blog),decover;perplexity,2,decover;perplexity,0
+https://labs.sqrx.com/recap-of-our-passkeys-pwned-talk-at-def-con-2a56356e3835,"Recap of Our ""Passkeys Pwned"" Talk at DEF CON (response to critics)",claude;decover,2,claude;decover,0
+https://learn.microsoft.com/en-us/entra/fundamentals/whats-new,Microsoft Entra releases and announcements,decover;perplexity,2,decover;perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-authenticator-passkey,Enable passkeys in Authenticator,claude;decover,2,claude;decover,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys,Enable synced passkeys in Microsoft Entra ID,decover;perplexity,2,decover;perplexity,0
+https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/passkeymanager,Passkey Manager sample (WebAuthn Plugin APIs),claude;perplexity,2,claude;perplexity,0
+https://link.springer.com/chapter/10.1007/978-3-030-84252-9_5,"[^336]: Provable Security Analysis of FIDO2, https://link.springer.com/chapter/10.1007/978-3-030-84252-9_5",decover;perplexity,2,decover;perplexity,0
+https://login.gov/help/create-account/authentication-methods/face-or-touch-unlock,Login.gov Help: Face or touch unlock (passkey),claude;decover,2,claude;decover,0
+https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20presentations/Shourya%20Pratap%20Singh%20Jonny%20Lin%20Daniel%20Seetoh%20-%20Passkeys%20Pwned%20Turning%20WebAuthn%20Against%20Itself.pdf,Passkeys Pwned: Turning WebAuthn Against Itself (DEF CON 33 slides) [disputed by FIDO-community critics],claude;decover,2,claude;decover,0
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-34348,Security Update Guide: CVE-2026-34348,decover;perplexity,2,decover;perplexity,0
+https://ncsc.gov.uk/collection/annual-review-2026/building-strong-foundations/passkeys-beyond-passwords,Passkeys: moving beyond passwords (NCSC Annual Review 2026),decover;perplexity,2,decover;perplexity,0
+https://ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-03-keeping-pace-with-evolving-technology/passkeys,Passkeys (NCSC Annual Review 2025),decover;perplexity,2,decover;perplexity,0
+https://ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future,NCSC: Leave passwords in the past - passkeys are the future,decover;perplexity,2,decover;perplexity,0
+https://ncsc.gov.uk/sites/default/files/2026-04/Passkeys-the-promise-of-a-simpler-and-safer-alternative-to-passwords.pdf,Passkeys: the promise of a simpler and safer alternative to passwords,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://ncsc.gov.uk/sites/default/files/2026-04/Passkeys-theyre-not-perfect-but-theyre-getting-better.pdf,Passkeys: they’re not perfect but they’re getting better,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://ncsc.gov.uk/sites/default/files/2026-05/Passkeys-are-more-secure-than-traditional-ways-to-log-in.pdf,Passkeys are more secure than traditional ways to log in [PDF],chatgpt;claude,2,chatgpt;claude,0
+https://ncsc.gov.uk/sites/default/files/2026-05/Passkeys-what-you-need-to-know.pdf,Passkeys: what you need to know (public guidance PDF),claude;decover,2,claude;decover,0
+https://ndss-symposium.org/wp-content/uploads/2026-f656-paper.pdf,"[^362]: Anchors of Trust: A Usability Study on User Awareness, Consent, and Control in Cross-Device Authentication, https://www.ndss-symposium.org/wp-content/uploads/2026-f656-paper.pdf",decover;perplexity,2,decover;perplexity,0
+https://nhimg.org/fido-credential-exchange-passkey-portability-guide,FIDO Credential Exchange Passkey Portability Guide,claude;decover,2,claude;decover,0
+https://ninjalab.io/wp-content/uploads/2024/10/20241022_eucleak.pdf,"EUCLEAK: Side-Channel Attack on the YubiKey 5 Series (technical paper, rev.)",claude;decover,2,claude;decover,0
+https://okta.com/blog/threat-intelligence/vishing-actors-target-microsoft-entra-passkey-enrollment-,"[^397]: Vishing actors target Entra passkey enrollment, https://www.okta.com/blog/threat-intelligence/vishing-actors-target-microsoft-entra-passkey-enrollment-/",decover;perplexity,2,decover;perplexity,0
+https://pages.nist.gov/800-63-4-Implementation-Resources,Implementation Resources for SP 800-63 Revision 4 (Implementation Resource Hub),decover;perplexity,2,decover;perplexity,0
+https://pages.nist.gov/800-63-4-Implementation-Resources/faqs,Digital Identity Guidelines Implementation Resources: Frequently Asked Questions,chatgpt;decover,2,chatgpt;decover,0
+https://pages.nist.gov/800-63-4/sp800-63b/authenticators,"NIST SP 800-63B-4, Authenticators",chatgpt;decover,2,chatgpt;decover,0
+https://proofpoint.com/us/blog/threat-insight/dont-phish-let-me-down-fido-authentication-downgrade,Don't Phish-let Me Down: FIDO Authentication Downgrade (Evilginx phishlet; Entra ID),claude;decover,2,claude;decover,0
+https://proton.me/support/pass-use-passkeys,"[^263]: How to use Proton Pass passkeys, https://proton.me/support/pass-use-passkeys",decover;perplexity,2,decover;perplexity,0
+https://security.googleblog.com/2022/10/SecurityofPasskeysintheGooglePasswordManager.html,Security of Passkeys in the Google Password Manager,claude;perplexity,2,claude;perplexity,0
+https://security.googleblog.com/2023/05/making-authentication-faster-than-ever.html,Making authentication faster than ever: passkeys vs. passwords,claude;perplexity,2,claude;perplexity,0
+https://securityweek.com/passkey-login-bypassed-via-webauthn-process-manipulation,Passkey Login Bypassed via WebAuthn Process Manipulation,claude;perplexity,2,claude;perplexity,0
+https://specterops.io/resources/pass-the-passkey,"[^393]: Pass-the-Passkey Family of Attacks - SpecterOps, https://specterops.io/resources/pass-the-passkey",decover;perplexity,2,decover;perplexity,0
+https://support.1password.com/save-use-passkeys,"[^247]: Save and sign in with passkeys in your browser, https://support.1password.com/save-use-passkeys",decover;perplexity,2,decover;perplexity,0
+https://support.apple.com/en-us/102195,About the security of passkeys,claude;decover,2,claude;decover,0
+https://support.dashlane.com/hc/en-us/articles/32779418812050-Import-your-data-to-Dashlane-using-the-Credential-Exchange-Protocol-CXP,Import your data to Dashlane using the Credential Exchange Protocol (CXP),chatgpt;decover,2,chatgpt;decover,0
+https://support.google.com/accounts/answer/13548313,Sign in with a passkey instead of a password,chatgpt;decover,2,chatgpt;decover,0
+https://support.microsoft.com/en-us/accounts-billing/security/create-save-passkey,Create and save a passkey,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-11-expands-passkey-manager-support/4467572,"Windows 11 expands passkey manager support (1Password, Bitwarden plugins GA)",claude;decover,2,claude;decover,0
+https://usenix.org/conference/usenixsecurity25/presentation/islam,Detecting Compromise of Passkey Storage on the Cloud,chatgpt;perplexity,2,chatgpt;perplexity,0
+https://usenix.org/system/files/soups2025-lassak.pdf,From TOTPs to Security Keys: Studying the Reality of Passwordless FIDO2 Authentication With PIN and Biometrics in a Corporate Environment,claude;decover,2,claude;decover,0
+https://usenix.org/system/files/usenixsecurity25-daffalla.pdf,A Framework for Abusability Analysis (PDF),claude;decover,2,claude;decover,0
+https://usenix.org/system/files/usenixsecurity26-jannett.pdf,The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web (PASSKEYS-RADAR),claude;decover,2,claude;decover,0
+https://w3.org/TR/2019/REC-webauthn-1-20190304,Web Authentication: An API for accessing Public Key Credentials Level 1,decover;perplexity,2,decover;perplexity,0
+https://w3.org/TR/2021/REC-webauthn-2-20210408,Web Authentication: An API for accessing Public Key Credentials Level 2,decover;perplexity,2,decover;perplexity,0
+https://w3.org/TR/2026/CR-webauthn-3-20260113,"Web Authentication: An API for accessing Public Key Credentials — Level 3, Candidate Recommendation Snapshot [superseded draft]",chatgpt;decover,2,chatgpt;decover,0
+https://w3.org/TR/webauthn-2,Web Authentication: An API for accessing Public Key Credentials — Level 2 [superseded by Level 3],chatgpt;claude,2,chatgpt;claude,0
+https://w3.org/standards/history/webauthn-3,[^115]: Web Authentication: An API for accessing Public Key Credentials - Level 3 publication history,decover;perplexity,2,decover;perplexity,0
+https://yubico.com/support/security-advisories/ysa-2024-02,Security Advisory YSA-2024-02: FIDO Relying Party Enumeration,decover;perplexity,2,decover;perplexity,0
+https://yubico.com/support/security-advisories/ysa-2025-02,Security Advisory YSA-2025-02: FIDO PIN/UV Auth Protocol Two Out of Conformance,decover;perplexity,2,decover;perplexity,0
+https://yubico.com/support/security-advisories/ysa-2026-02,Security Advisory YSA-2026-02: webauthn-server-core User Impersonation,decover;perplexity,2,decover;perplexity,0
+http://cyber.gov.au/protect-yourself/secure-your-accounts/passkeys,Passkeys,decover,1,decover,0
+http://dashlane.com/blog/passkey-report,Passkey Power 20 (2024),decover,1,decover,0
+http://fidoalliance.org/specs/fido-v2.3.1-wd-20260529/fido-client-to-authenticator-protocol-v2.3.1-wd-20260529.html,"Client to Authenticator Protocol (CTAP) 2.3.1, Working Draft",decover,1,decover,0
+http://login.gov/partners/faq,Partner FAQ,decover,1,decover,0
+http://microsoft.com/en-us/security/blog/2026/05/07/world-passkey-day-advancing-passwordless-authentication,World Passkey Day: Advancing passwordless authentication,decover,1,decover,0
+http://newsroom.paypal-corp.com/2025-01-23-Solving-the-Convenience-and-Security-Equation,"[^315]: Article: Solving the Convenience and Security Equation, http://newsroom.paypal-corp.com/2025-01-23-Solving-the-Convenience-and-Security-Equation",decover,1,decover,0
+http://newsroom.paypal-corp.com/2025-01-23-Solving-the-Convenience-and-Security-Equation[^315,Solving the Convenience and Security Equation,decover,1,decover,0
+http://nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication,Multi-Factor Authentication (Small Business Cybersecurity Corner),decover,1,decover,0
+https://1password.com/blog/fido-alliance-import-export-passkeys-draft-specs,Coming soon: Securely import and export passkeys — original draft-specification announcement,perplexity,1,perplexity,0
+https://1password.com/blog/import-autofill-organize-whats-new-in-1password-this-quarter,"Import, autofill, organize: what’s new in 1Password this quarter",chatgpt,1,chatgpt,0
+https://1password.com/blog/passkeys-2fa-totp-differences,Passkeys vs. 2FA and TOTP: What are the differences?,perplexity,1,perplexity,0
+https://1password.com/blog/passkeys-story-metrics,"[^321]: 1Password’s record-breaking growth in passkey adoption, https://1password.com/blog/passkeys-story-metrics",decover,1,decover,0
+https://1password.com/blog/passkeys-story-metrics[^321,1Password's record-breaking growth in passkey adoption,decover,1,decover,0
+https://1password.community/developers-blog-53/portability-without-compromise-1password-helps-author-a-new-standard-for-secure-credential-transfer-23166,Portability without compromise: 1Password helps author a new standard for secure credential transfer (CXF),claude,1,claude,0
+https://1password.community/industry-perspectives-15/the-state-of-passkeys-in-2025-23219,The State of Passkeys in 2025,decover,1,decover,0
+https://4sysops.com/archives/microsoft-entra-march-2026-passkeys-ga-backup-preview-and-hybrid-security-fix,Microsoft Entra March 2026: Passkeys GA,claude,1,claude,0
+https://aboutamazon.com/news/retail/amazon-passwordless-sign-in-passkey?ascsubtag=__COM_CLICK_ID__%7Ce8b5353f-008b-4b7d-9252-f4e61dd91038%7Cdtp%7Ccn&tag=cnet-buy-button-20,"[^305]: Amazon is making it easier and safer for you to access your account with passwordless sign-in, https://www.aboutamazon.com/news/retail/amazon-passwordless-sign-in-passkey?ascsubtag=__COM_CLICK",decover,1,decover,0
+https://aboutamazon.com/news/retail/amazon-passwordless-sign-in-passkey[^305,Amazon is making it easier and safer for you to access your account with passwordless sign-in,decover,1,decover,0
+https://android-developers.googleblog.com/2024/11/maintain-strong-user-relationships-with-restore-credentials.html,Introducing Restore Credentials: Effortless account restoration for Android apps,decover,1,decover,0
+https://android-developers.googleblog.com/2024/11/maintain-strong-user-relationships-with-restore-credentials.html?debug=true,"[^218]: Android Developers Blog: Introducing Restore Credentials: Effortless account restoration for Android apps, https://android-developers.googleblog.com/2024/11/maintain-strong-user-relationships-",decover,1,decover,0
+https://anoni.net/news/en/2026/10/passkey-attestation-debate,The passkey attestation debate (FSA guideline effective 15 Oct 2025; end-June 2026 target),claude,1,claude,0
+https://anvilsecure.com/wp-content/uploads/2026/10/Demystifying-Passkeys-Under-Attack_Anvil-Secure_Whitepaper_2026-10-01.pdf,"[^399]: DemystifyingPasskeys: UnderAttack - anvilsecure.com, https://www.anvilsecure.com/wp-content/uploads/2026/10/Demystifying-Passkeys-Under-Attack_Anvil-Secure_Whitepaper_2026-10-01.pdf",decover,1,decover,0
+https://anvilsecure.com/wp-content/uploads/2026/10/Demystifying-Passkeys-Under-Attack_Anvil-Secure_Whitepaper_2026-10-01.pdf[^399,Demystifying Passkeys: Under Attack (white paper),decover,1,decover,0
+https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC35,Circular 26EC35 on strengthened authentication,decover,1,decover,0
+https://arstechnica.com/gadgets/2026/09/android-can-now-securely-migrate-your-logins-between-password-managers,Android can now securely migrate your logins between password managers,decover,1,decover,0
+https://arstechnica.com/security/2024/12/passkey-technology-is-elegant-but-its-most-definitely-not-usable-security,"Passkey technology is elegant, but it's most definitely not usable security",decover,1,decover,0
+https://arstechnica.com/security/2026/08/heres-why-the-new-pass-ta-key-attack-is-mostly-a-nothingburger,New Pass-ta-key attack reveals all the things we didn't know about passkeys,decover,1,decover,0
+https://arxiv.org/abs/2412.02349[^373,CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2,decover,1,decover,0
+https://arxiv.org/abs/2604.20826,An Analysis of Attack Vectors Against FIDO2 Authentication [preprint],chatgpt,1,chatgpt,0
+https://arxiv.org/abs/2609.03789[^377,Beyond the Trust Boundary: A Critical Reassessment of the FIDO2 Threat Model,decover,1,decover,0
+https://arxiv.org/html/2412.02349v2,CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2 — revised author manuscript,perplexity,1,perplexity,0
+https://arxiv.org/html/2501.07380v1,"[^374]: Device-Bound vs. Synced Credentials:A Comparative Evaluation of Passkey Authentication, https://arxiv.org/html/2501.07380v1",decover,1,decover,0
+https://arxiv.org/html/2501.07380v1[^374,Device-Bound vs. Synced Credentials: A Comparative Evaluation of Passkey Authentication,decover,1,decover,0
+https://arxiv.org/html/2511.06028,"[^375]: Cryptographic Binding Should Not Be Optional: A Formal-Methods Analysis of FIDO UAF Channel Binding, https://arxiv.org/html/2511.06028",decover,1,decover,0
+https://arxiv.org/html/2511.06028[^375,Cryptographic Binding Should Not Be Optional: A Formal-Methods Analysis of FIDO UAF Channel Binding,decover,1,decover,0
+https://arxiv.org/html/2604.20826,"[^376]: An Analysis of Attack Vectors Against FIDO2 Authentication, https://arxiv.org/html/2604.20826",decover,1,decover,0
+https://arxiv.org/html/2604.20826[^376,An Analysis of Attack Vectors Against FIDO2 Authentication,decover,1,decover,0
+https://arxiv.org/pdf/2601.06554,"QES-Backed Virtual FIDO2 Authenticators: Architectural Options for Secure, Synchronizable WebAuthn Credentials [preprint]",claude,1,claude,0
+https://auth0.com/docs/authenticate/database-connections/passkeys,Passkey Authentication for Database Connections,decover,1,decover,0
+https://authenticatecon.com/authenticate-2026-day-1-recap,"[^284]: Authenticate 2026: Day 1 Recap - Authenticate, https://authenticatecon.com/authenticate-2026-day-1-recap",decover,1,decover,0
+https://authenticatecon.com/authenticate-2026-day-1-recap[^284,Authenticate 2026: Day 1 Recap,decover,1,decover,0
+https://biometricupdate.com/202505/microsoft-is-seeing-1m-passkey-registrations-daily,Microsoft is seeing 1M passkey registrations daily,decover,1,decover,0
+https://biometricupdate.com/202509/bitwarden-among-first-to-implement-fido-credential-exchange-standards-on-ios-26,Bitwarden among first to implement FIDO credential exchange standards on iOS 26,decover,1,decover,0
+https://biometricupdate.com/202607/microsoft-and-google-push-passkeys-deeper-into-workplace-authentication,Microsoft and Google push passkeys deeper into workplace authentication,decover,1,decover,0
+https://biometricupdate.com/202609/uk-rolls-out-passkeys-for-gov-uk-one-login,UK rolls out passkeys for GOV.UK One Login,decover,1,decover,0
+https://biometricupdate.com/202610/fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum,FIDO Alliance counts 7 billion passkeys as adoption gains momentum,claude,1,claude,0
+https://biometricupdate.com/202610/gains-in-passkey-adoption-as-primary-authentication-option-lag-behind-availability,Gains in passkey adoption as primary authentication option lag behind availability,decover,1,decover,0
+https://biometricupdate.com/202610/nist-launches-resource-hub-to-support-sp-800-63-4-implementation,NIST launches resource hub to support SP 800-63-4 implementation,perplexity,1,perplexity,0
+https://biometricupdate.com/202610/passkeys-move-from-availability-to-everyday-use-fido-index-finds,"Passkeys move from availability to everyday use, FIDO Index finds",decover,1,decover,0
+https://bitwarden.com/blog/integrate-bitwarden-native-passkeys,"[^256]: Integrate Bitwarden with Windows and macOS for native passkey creation and use, https://bitwarden.com/blog/integrate-bitwarden-native-passkeys",decover,1,decover,0
+https://bitwarden.com/blog/integrate-bitwarden-native-passkeys[^256,Integrate Bitwarden with Windows and macOS for native passkey creation and use,decover,1,decover,0
+https://bitwarden.com/en-gb/blog/security-vendors-join-forces-to-make-passkeys-more-portable-for-everyone,Security vendors join forces to make passkeys more portable for everyone,chatgpt,1,chatgpt,0
+https://bitwarden.com/help/export-your-data,Export Vault Data,decover,1,decover,0
+https://bitwarden.com/help/import-from-1password,Import data from 1Password,chatgpt,1,chatgpt,0
+https://bitwarden.com/help/login-with-passkeys,Log in & Unlock with Passkeys,perplexity,1,perplexity,0
+https://bitwarden.com/help/setup-two-step-login-fido,Passkey Two-Step Login,perplexity,1,perplexity,0
+https://bitwarden.com/resources/security-survey-developer-secrets-and-the-future-of-passkeys,Security Survey: Developer Secrets and the Future of Passkeys,decover,1,decover,0
+https://bleepingcomputer.com/news/security/amazon-says-175-million-customers-now-use-passkeys-to-log-in,Amazon says 175 million customers now use passkeys,claude,1,claude,0
+https://bleepingcomputer.com/news/security/entra-passkey-enrollment-vishing-targets-microsoft-365-users,Entra passkey enrollment vishing targets Microsoft 365 users,perplexity,1,perplexity,0
+https://bleepingcomputer.com/news/security/major-password-managers-can-leak-logins-in-clickjacking-attacks,Major password managers can leak logins in clickjacking attacks,decover,1,decover,0
+https://bleepingcomputer.com/news/security/new-downgrade-attack-can-bypass-fido-auth-in-microsoft-entra-id,"[^383]: New downgrade attack can bypass FIDO auth in Microsoft Entra ID, https://www.bleepingcomputer.com/news/security/new-downgrade-attack-can-bypass-fido-auth-in-microsoft-entra-id",decover,1,decover,0
+https://bleepingcomputer.com/news/security/new-downgrade-attack-can-bypass-fido-auth-in-microsoft-entra-id[^383,New downgrade attack can bypass FIDO auth in Microsoft Entra ID,decover,1,decover,1
+https://bleepingcomputer.com/news/security/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys,New Pass-ta-key attacks let malware hijack Google-synced passkeys,decover,1,decover,0
+https://bleepingcomputer.com/news/security/windows-11-now-supports-3rd-party-apps-for-native-passkey-management,Windows 11 now supports 3rd-party apps for native passkey management,decover,1,decover,0
+https://blog.fndsec.net/2024/07/23/hook-line-and-sinker-phishing-windows-hello-for-business,"[^380]: Hook, Line and Sinker: Phishing Windows Hello for Business, https://blog.fndsec.net/2024/07/23/hook-line-and-sinker-phishing-windows-hello-for-business",decover,1,decover,0
+https://blog.fndsec.net/2024/07/23/hook-line-and-sinker-phishing-windows-hello-for-business[^380,"Hook, Line and Sinker: Phishing Windows Hello for Business",decover,1,decover,0
+https://blog.google/innovation-and-ai/technology/safety-security/google-survey-digital-security-2025,Our latest scams survey sees changing online security habits,perplexity,1,perplexity,0
+https://blog.google/innovation-and-ai/technology/safety-security/how-to-set-up-passkey,"[^197]: Sign in quickly and securely with passkeys., https://blog.google/innovation-and-ai/technology/safety-security/how-to-set-up-passkey",decover,1,decover,0
+https://blog.google/innovation-and-ai/technology/safety-security/how-to-set-up-passkey[^197,Sign in quickly and securely with passkeys.,decover,1,decover,0
+https://blog.google/innovation-and-ai/technology/safety-security/passkeys-default-google-accounts,Passkeys are now enabled by default for Google users,decover,1,decover,0
+https://blog.google/technology/safety-security/google-passkeys-update-april-2024,"[^308]: Google shares update on passkeys and new ways to protect accounts, https://blog.google/technology/safety-security/google-passkeys-update-april-2024/",decover,1,decover,0
+https://blog.google/technology/safety-security/google-passkeys-update-april-2024/[^308,Google shares update on passkeys and new ways to protect accounts,decover,1,decover,0
+https://blog.google/technology/safety-security/google-password-manager-passkeys-update-september-2024,Sync passkeys securely across your devices,decover,1,decover,0
+https://blog.google/technology/safety-security/passkeys-default-google-accounts,Passkeys default for personal Google Accounts,claude,1,claude,0
+https://blog.syss.com/posts/pass-the-passkeys,Pass the Passkey: When Passwordless Authentication Meets Its Achilles' Heel,decover,1,decover,0
+https://blog.timcappalli.me/p/webauthn-3,Web Authentication API (WebAuthn) Level 3,claude,1,claude,0
+https://blueprint.asd.gov.au/configuration/entra-id/protection/conditional-access/authentication-strengths,ASD's Blueprint for Secure Cloud: Entra ID authentication strengths (Passkeys (FIDO2) as phishing-resistant MFA),claude,1,claude,0
+https://bnm.gov.my/documents/20124/938039/pd-rmit-sep26.pdf,Risk Management in Technology (reissued),decover,1,decover,0
+https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250411-3-EN/20250411-3-EN.pdf,E-banking security circular,decover,1,decover,0
+https://bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/TR-03188_Passkey_260630.html,Sichere Online-Angebote: TR-03188 Passkey Server veröffentlicht,decover,1,decover,0
+https://bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Infopakete/NIS-2-MFA/NIS-2-MFA_node.html,"#nis2know: Multi-Faktor-Authentisierung, kontinuierliche Authentifizierung und gesicherte Kommunikation",decover,1,decover,0
+https://bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/Kryptografie-hinter-Passkey/kryptografie-hinter-passkey_node.html,Die Kryptografie hinter Passkey,perplexity,1,perplexity,0
+https://bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03188/tr-03188.html,BSI TR-03188 Passkey Server — version 1,perplexity,1,perplexity,0
+https://bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03188/BSI-TR-03188.html,BSI TR-03188 Passkey Server Draft,decover,1,decover,0
+https://bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03188/BSI-TR-03188_V1.pdf?__blob=publicationFile&v=7,"BSI TR-03188: Technische Richtlinie Passkey Server, Version 1.0",decover,1,decover,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03159/TR-03159-2.pdf?__blob=publicationFile&v=1,"BSI TR-03159-2, Mobile Identities — Part 2: EAC and FIDO based mobile identities",chatgpt,1,chatgpt,0
+https://bsi.bund.de/SharedDocs/Downloads/EN/BSI/requirements/Requirements-Smartphones.pdf?__blob=publicationFile&v=1,Requirements for OEM regarding smartphones,chatgpt,1,chatgpt,0
+https://bsp.gov.ph/Regulations/Issuances/2025/1213.pdf,Circular No. 1213,decover,1,decover,0
+https://bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=7950&MType=MediaReleases,BSP rule on stronger authentication strengthens user protection,decover,1,decover,0
+https://bugzilla.mozilla.org/show_bug.cgi?id=1922357,"Bug 1922357 (CVE-2024-9956, Firefox for Android)",decover,1,decover,0
+https://businesswire.com/news/home/20250915119188/en/Bitwarden-Leads-FIDO-Alliance-Credential-Exchange-Standards-for-Passkey-Portability-on-iOS-26,"[^257]: Bitwarden Leads FIDO Alliance Credential Exchange Standards for Passkey Portability on iOS 26, https://www.businesswire.com/news/home/20250915119188/en/Bitwarden-Leads-FIDO-Alliance-Credential",decover,1,decover,0
+https://businesswire.com/news/home/20250915119188/en/Bitwarden-Leads-FIDO-Alliance-Credential-Exchange-Standards-for-Passkey-Portability-on-iOS-26[^257,Bitwarden Leads FIDO Alliance Credential Exchange Standards for Passkey Portability on iOS 26,decover,1,decover,0
+https://businesswire.com/news/home/20260728388256/en/Bitwarden-Surpasses-15-Million-Users-and-80000-Businesses-as-Identity-Protection-Needs-Expand-Across-Passwords-Passkeys-and-Secrets,"[^322]: Bitwarden Surpasses 15 Million Users and 80,000 Businesses as Identity Protection Needs Expand Across Passwords, Passkeys, and Secrets, https://www.businesswire.com/news/home/20260728388256/en",decover,1,decover,0
+https://businesswire.com/news/home/20260728388256/en/Bitwarden-Surpasses-15-Million-Users-and-80000-Businesses-as-Identity-Protection-Needs-Expand-Across-Passwords-Passkeys-and-Secrets[^322,"Bitwarden Surpasses 15 Million Users and 80,000 Businesses",decover,1,decover,0
+https://cadeproject.org/updates/w3c-proposes-web-authentication-level-3-as-a-web-standard,W3C proposes Web Authentication Level 3 as a web standard (20 July 2026 proposal),claude,1,claude,0
+https://canada.ca/en/government/system/digital-government/guideline-multi-factor-authentication.html?wbdisable=true,Guideline on Multi-Factor Authentication,decover,1,decover,0
+https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/security/Microsoft-Digital-Defense-Report-2025.pdf,"[^307]: Microsoft Digital Defense Report 2025, https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/security/Microsoft-Digital-Defense-Rep",decover,1,decover,0
+https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/security/Microsoft-Digital-Defense-Report-2025.pdf[^307,Microsoft Digital Defense Report 2025,decover,1,decover,0
+https://cisa.gov/MFA,More than a Password (MFA hub),decover,1,decover,0
+https://cisa.gov/news-events/alerts/2022/10/31/cisa-releases-guidance-phishing-resistant-and-numbers-matching-multifactor-authentication,CISA Releases Guidance on Phishing-Resistant and Numbers Matching Multifactor Authentication,perplexity,1,perplexity,0
+https://cisa.gov/news-events/cybersecurity-advisories/aa23-320a,"Scattered Spider, AA23-320A",decover,1,decover,0
+https://cisa.gov/resources-tools/resources/phishing-resistant-multifactor-authentication-mfa-success-story-usdas-fast-identity-online-fido,"[^34]: Phishing-Resistant Multifactor Authentication (MFA) Success Story: USDA’s Fast IDentity Online (FIDO) Implementation, https://www.cisa.gov/resources-tools/resources/phishing-resistant-multifact",decover,1,decover,0
+https://cisa.gov/resources-tools/resources/phishing-resistant-multifactor-authentication-mfa-success-story-usdas-fast-identity-online-fido[^34,Phishing-Resistant MFA Success Story: USDA's FIDO Implementation,decover,1,decover,0
+https://cisa.gov/resources-tools/services/hybrid-identity-solutions-guidance-hisg,CISA Hybrid Identity Solutions Guidance (HISG): recommends supporting syncable or device-bound passkeys in public-facing applications,claude,1,claude,0
+https://cisa.gov/sites/default/files/2023-01/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf,Implementing Phishing-Resistant MFA,chatgpt,1,chatgpt,0
+https://cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf,Zero Trust Maturity Model v2,decover,1,decover,0
+https://cisa.gov/sites/default/files/2024-03/SCuBA-Hybrid%20Identity%20Solutions%20Guidance.pdf,SCuBA Hybrid Identity Solutions Guidance,decover,1,decover,0
+https://cisa.gov/sites/default/files/2025-12/guidance-mobile-communications-best-practices_508c.pdf,Mobile Communications Best Practice Guidance (revised),decover,1,decover,0
+https://cisa.gov/sites/default/files/publications/MFA-Fact-Sheet-Jan22-508.pdf,Multi-Factor Authentication Fact Sheet,perplexity,1,perplexity,0
+https://cnil.fr/sites/cnil/files/2025-03/recommandation_relative_a_l_authentification_multifacteur.pdf,Recommandation relative à l'authentification multifacteur (consultation draft),decover,1,decover,0
+https://cnil.fr/sites/default/files/2025-05/recommandation_relative_a_l_authentification_multifacteur.pdf,Recommandation relative à l'authentification multifacteur (final),decover,1,decover,0
+https://coast.noaa.gov/data/authentication/login_gov_guide.html,NOAA Office for Coastal Management: How to Create Your Login.gov Account (passkey setup guide),claude,1,claude,0
+https://computer.org/csdl/proceedings-article/acsac/2025/941400a308/2emRjlQ1ZxS,"[^361]: False Promises of Passwordless: Defeating Windows Hello through TPM Misuses, https://www.computer.org/csdl/proceedings-article/acsac/2025/941400a308/2emRjlQ1ZxS",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/acsac/2025/941400a308/2emRjlQ1ZxS[^361,False Promises of Passwordless: Defeating Windows Hello through TPM Misuses,decover,1,decover,0
+https://computer.org/csdl/proceedings-article/euros-p/2025/949300b034/29yCJ5u8CxG,"[^358]: CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2, https://www.computer.org/csdl/proceedings-article/euros-p/2025/949300b034/29yCJ5u8CxG",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/euros-p/2025/949300b034/29yCJ5u8CxG[^358,CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2,decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2023/933600a674/1OXGS0fwmGc,"FIDO2, CTAP 2.1, and WebAuthn 2: Provable Security and Post-Quantum Instantiation — IEEE Symposium on Security and Privacy 2023",perplexity,1,perplexity,0
+https://computer.org/csdl/proceedings-article/sp/2023/933600a978/1OXH7unZr2g,"[^342]: Token meets Wallet: Formalizing Privacy and Revocation for FIDO2, https://www.computer.org/csdl/proceedings-article/sp/2023/933600a978/1OXH7unZr2g",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2023/933600a978/1OXH7unZr2g[^342,Token meets Wallet: Formalizing Privacy and Revocation for FIDO2,decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2025/223600d694/26hiVFn4hGw,"[^355]: EUCLEAK Side-Channel Attack on the YubiKey 5 Series (Revealing and Breaking Infineon ECDSA Implementation on the Way), https://www.computer.org/csdl/proceedings-article/sp/2025/223600d694/26hi",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2025/223600d694/26hiVFn4hGw[^355,EUCLEAK Side-Channel Attack on the YubiKey 5 Series (Revealing and Breaking Infineon ECDSA Implementation on the Way),decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2026/606500a394/2bojvn4Kzy8,"[^365]: No Password, No Problem? A Large-Scale Field Study of Passkey Adoption and Usage, https://www.computer.org/csdl/proceedings-article/sp/2026/606500a394/2bojvn4Kzy8",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2026/606500a394/2bojvn4Kzy8[^365,"No Password, No Problem? A Large-Scale Field Study of Passkey Adoption and Usage",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2026/606500b016/2bojvPT2h68,"[^366]: The Passkey Promise: A Comparative Usability Study of MFA Methods, https://www.computer.org/csdl/proceedings-article/sp/2026/606500b016/2bojvPT2h68",decover,1,decover,0
+https://computer.org/csdl/proceedings-article/sp/2026/606500b016/2bojvPT2h68[^366,The Passkey Promise: A Comparative Usability Study of MFA Methods,decover,1,decover,0
+https://computing.co.uk/news/2026/security/forget-passwords-passkeys-are-the-future-says-ncsc,"NCSC: Forget passwords, passkeys are the future",claude,1,claude,0
+https://content.govdelivery.com/accounts/USNIST/bulletins/42c1f8c,Digital Identity Guidelines: Implementation Resource Hub Now Available,perplexity,1,perplexity,0
+https://corbado.com/blog/japan-fsa-passkeys-phishing-resistant-mfa,Japan FSA Passkeys: Push for Phishing-Resistant MFA (16 Apr 2026 FSA campaign),claude,1,claude,0
+https://corbado.com/blog/keepassxc-passkeys,KeePassXC Passkeys: Analysis of Sign-Ups and Logins,decover,1,decover,0
+https://corbado.com/blog/passkey-index-2026-enrollment-vs-usage,Passkey Index 2026: Why Usage lags Enrollment,decover,1,decover,0
+https://corbado.com/blog/proximity-exchange-protocol-pxp,PXP: Proximity Exchange Protocol for Passkeys & IDs,perplexity,1,perplexity,0
+https://corbado.com/blog/webauthn-level-4,"WebAuthn Level 4: Features, Status & Browser Outlook",decover,1,decover,0
+https://corbado.com/passkey-benchmark-2026,"[^328]: Passkey Benchmark 2026 by Corbado, https://www.corbado.com/passkey-benchmark-2026",decover,1,decover,0
+https://corbado.com/passkey-benchmark-2026[^328,Passkey Benchmark 2026,decover,1,decover,0
+https://csa.gov.sg/alerts-and-advisories/advisories/ad-2026-011,Understanding Passwordless Authentication (AD-2026-011),decover,1,decover,0
+https://csrc.nist.gov/News/2024/giving-nist-sp-80063b-a-boost,Giving NIST SP 800-63B a Boost: NIST SP 800-63B Supplement for Incorporating Syncable Authenticators,perplexity,1,perplexity,0
+https://csrc.nist.gov/News/2024/updated-security-requirements-for-protecting-cui,"[^19]: NIST Issues Updated Security Requirements for Protecting CUI, https://csrc.nist.gov/News/2024/updated-security-requirements-for-protecting-cui",decover,1,decover,0
+https://csrc.nist.gov/News/2024/updated-security-requirements-for-protecting-cui[^19,NIST Issues Updated Security Requirements for Protecting CUI,decover,1,decover,0
+https://csrc.nist.gov/csrc/media/Presentations/2022/multi-factor-authentication-and-sp-800-63-digital/images-media/Federal_Cybersecurity_and_Privacy_Forum_15Feb2022_NIST_Update_Multi-Factor_Authentication_and_SP800-63_Digital_Identity_%20Guidelines.pdf,NIST Update: Multi-Factor Authentication and SP 800-63 Digital Identity Guidelines,perplexity,1,perplexity,0
+https://csrc.nist.gov/csrc/media/Projects/protecting-controlled-unclassified-information/Call%20for%20comments%20Nov%202023/CUI_Comments_FIDOAlliance_Jan22_2024.pdf,"Comments on NIST SP 800-171 Revision 3, including phishing-resistant authentication requirements",perplexity,1,perplexity,0
+https://csrc.nist.gov/files/pubs/sp/800/63/4/final/docs/5_key_changes_graphic-digital_identity_r4.png[^1,"5 Key Changes graphic, Digital Identity Rev. 4",decover,1,decover,0
+https://csrc.nist.gov/glossary/term/syncable_authenticators,Syncable authenticators — glossary entry and links to current and predecessor definitions,perplexity,1,perplexity,0
+https://csrc.nist.gov/news/2024/giving-nist-sp-80063b-a-boost,"[^24]: Giving NIST SP 800-63B a Boost, https://csrc.nist.gov/news/2024/giving-nist-sp-80063b-a-boost",decover,1,decover,0
+https://csrc.nist.gov/news/2024/giving-nist-sp-80063b-a-boost[^24,Giving NIST SP 800-63B a Boost,decover,1,decover,0
+https://csrc.nist.gov/news/2024/nist-sp-800-63-4-2pd-digital-identity-guidelines,2PD announcement,decover,1,decover,0
+https://csrc.nist.gov/news/2025/nist-revises-digitial-identity-guidelines-sp-800-6,"[^10]: NIST Revises Digitial Identity Guidelines, https://csrc.nist.gov/news/2025/nist-revises-digitial-identity-guidelines-sp-800-6",decover,1,decover,0
+https://csrc.nist.gov/news/2025/nist-revises-digitial-identity-guidelines-sp-800-6[^10,NIST Revises Digital Identity Guidelines,decover,1,decover,0
+https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final,"SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations",decover,1,decover,0
+https://csrc.nist.gov/pubs/sp/800/171/r3/final,"SP 800-171 Rev. 3, Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations",decover,1,decover,0
+https://csrc.nist.gov/pubs/sp/800/63/4/ipd,SP 800-63-4 (Initial Public Draft),decover,1,decover,0
+https://csrc.nist.gov/pubs/sp/800/63/4/iprd,"SP 800-63-4 (Draft, earliest entry in document history)",decover,1,decover,0
+https://csrc.nist.gov/pubs/sp/800/63/A/4/final,SP 800-63A-4: Digital Identity Guidelines — Identity Proofing and Enrollment — final,perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/B/4/ipd,NIST SP 800-63B-4 Initial Public Draft: Digital Identity Guidelines — Authentication and Authenticator Management [superseded draft],chatgpt,1,chatgpt,0
+https://csrc.nist.gov/pubs/sp/800/63/C/4/final,SP 800-63C-4: Digital Identity Guidelines — Federation and Assertions — final,perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/a/4/2pd,"SP 800-63A-4: Identity Proofing and Enrollment — second public draft, superseded",perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/a/4/final,"SP 800-63A-4, Digital Identity Guidelines: Identity Proofing and Enrollment",decover,1,decover,0
+https://csrc.nist.gov/pubs/sp/800/63/b/4/ipd,"SP 800-63B-4: Authentication and Lifecycle Management — initial public draft, superseded",perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/b/sup/final,SP 800-63B Supplement 1: Incorporating Syncable Authenticators into NIST SP 800-63B — predecessor guidance,perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/c/4/2pd,"SP 800-63C-4: Federation and Assertions — second public draft, superseded",perplexity,1,perplexity,0
+https://csrc.nist.gov/pubs/sp/800/63/c/4/final,"SP 800-63C-4, Digital Identity Guidelines: Federation and Assertions",decover,1,decover,0
+https://csrc.nist.rip/external/nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.2pd.pdf,NIST SP 800-63B-4 2pd PDF (mirror) [draft; superseded],claude,1,claude,0
+https://cve.org/CVERecord?id=CVE-2024-9956,CVE Record: CVE-2024-9956,decover,1,decover,0
+https://cve.org/CVERecord?id=CVE-2026-144661,CVE Record: CVE-2026-144661 (Bitwarden extension RP ID accepts sibling subdomains),decover,1,decover,0
+https://cve.org/CVERecord?id=CVE-2026-147388,"CVE Record: CVE-2026-147388 (Psono Client extensions, untrusted WebAuthn origin)",decover,1,decover,0
+https://cve.org/CVERecord?id=CVE-2026-34348,CVE Record: CVE-2026-34348 (Windows Event Logging Service Information Disclosure),decover,1,decover,0
+https://cve.org/CVERecord?id=CVE-2026-46419,CVE Record: CVE-2026-46419,decover,1,decover,0
+https://cyber.gc.ca/en/alerts-advisories/al26-010-cyber-criminals-social-engineering-enabled-compromise-enterprise-saas-environments,AL26-010: Cyber criminals use social engineering to enable compromise of enterprise SaaS environments,chatgpt,1,chatgpt,0
+https://cyber.gc.ca/en/guidance/cyber-security-considerations-passkeys-itsap30033?wbdisable=true,Cyber security considerations for passkeys (ITSAP.30.033),decover,1,decover,0
+https://cyber.gc.ca/en/guidance/defending-against-adversary-middle-threats-phishing-resistant-multi-factor-authentication-itsm30031,Defending against adversary-in-the-middle threats with phishing-resistant multi-factor authentication (ITSM.30.031),decover,1,decover,0
+https://cyber.gc.ca/en/guidance/protect-your-devices-sms-blasters-itsap00104,Protect your devices from SMS blasters (ITSAP.00.104),chatgpt,1,chatgpt,0
+https://cyber.gc.ca/en/guidance/smishing-protect-yourself-sms-attacks-itsap00103,Smishing: Protect yourself from SMS attacks (ITSAP.00.103),chatgpt,1,chatgpt,0
+https://cyber.gc.ca/en/guidance/steps-effectively-deploying-multi-factor-authentication-mfa-itsap00105,Steps for effectively deploying multi-factor authentication — ITSAP.00.105,perplexity,1,perplexity,0
+https://cyber.gov.au/guidance/learn-about-ransomware,Learn about ransomware,chatgpt,1,chatgpt,0
+https://cyber.gov.au/ism/2026-09/cyber-security-terminology,"Cyber security terminology — Information Security Manual, September 2026 edition",perplexity,1,perplexity,0
+https://cyber.gov.au/publication/essential-eight-maturity-model-faq,Essential Eight maturity model FAQ,perplexity,1,perplexity,0
+https://cyber.gov.au/publication/personal-cyber-security-handbook,Personal Cyber Security Handbook,chatgpt,1,chatgpt,0
+https://cyber.gov.au/publication/personal-cyber-security-handbook/core-cyber-security-tips,Core cyber security tips,chatgpt,1,chatgpt,0
+https://cyber.gov.au/resources-business-and-government/essential-cyber-security/essential-eight/essential-eight-maturity-model,Essential Eight maturity model,decover,1,decover,0
+https://cyber.gov.au/sites/default/files/2026-11/Information%20security%20manual%20%28December%202026%29.pdf,Information Security Manual,chatgpt,1,chatgpt,0
+https://cyberinsider.com/new-downgrade-attack-threatens-security-of-fido-passkeys,New Downgrade Attack Threatens Security of FIDO Passkeys,claude,1,claude,0
+https://darkreading.com/cybersecurity-operations/downgrade-attack-phishing-kits-bypass-fido,Downgrade Attack Allows Phishing Kits to Bypass FIDO,decover,1,decover,0
+https://dashlane.com/blog/passkey-report-2026[^319,The 2026 Dashlane Passkey Power 20,decover,1,decover,0
+https://dashlane.com/press-releases/dashlane-passkey-power-20-report-adoption-gap-emerges[^320,"Dashlane Report Names Google, GitHub and HubSpot as Passkey Leaders, yet Adoption Gap Emerges",decover,1,decover,0
+https://datatracker.ietf.org/doc/draft-ietf-cose-split-signing-algs,draft-ietf-cose-split-signing-algs-02: Split Signing Algorithms for COSE,decover,1,decover,0
+https://datatracker.ietf.org/doc/rfc9700,"[^158]: RFC 9700 - Best Current Practice for OAuth 2.0 Security, https://datatracker.ietf.org/doc/rfc9700",decover,1,decover,0
+https://datatracker.ietf.org/doc/rfc9700[^158,RFC 9700: Best Current Practice for OAuth 2.0 Security,decover,1,decover,0
+https://denniskniep.github.io/posts/14-fido-cross-device-phishing,"[^390]: FIDO Cross Device Phishing |, https://denniskniep.github.io/posts/14-fido-cross-device-phishing",decover,1,decover,0
+https://denniskniep.github.io/posts/14-fido-cross-device-phishing[^390,FIDO Cross Device Phishing,decover,1,decover,0
+https://developer.android.com/identity/passkeys/create-passkeys,"[^205]: Create a passkey, https://developer.android.com/identity/passkeys/create-passkeys",decover,1,decover,0
+https://developer.android.com/identity/passkeys/create-passkeys[^205,Create a passkey,decover,1,decover,0
+https://developer.android.com/identity/passkeys/manage-passkeys,"[^207]: Manage passkeys, https://developer.android.com/identity/passkeys/manage-passkeys",decover,1,decover,0
+https://developer.android.com/identity/passkeys/manage-passkeys[^207,Manage passkeys,decover,1,decover,0
+https://developer.android.com/identity/passkeys/sign-in-with-passkeys[^206,Sign in with a passkey,decover,1,decover,0
+https://developer.android.com/identity/sign-in/credential-manager-faq,Credential Manager FAQ,claude,1,claude,0
+https://developer.android.com/identity/sign-in/credential-provider,Credential provider integration (Android 14+),claude,1,claude,0
+https://developer.android.com/identity/sign-in/credential-transfer,Credential transfer,decover,1,decover,0
+https://developer.android.com/identity/sign-in/restore-credentials-implementation,"[^209]: Implement Restore Credentials with Credential Manager, https://developer.android.com/identity/sign-in/restore-credentials-implementation",decover,1,decover,0
+https://developer.android.com/identity/sign-in/restore-credentials-implementation[^209,Implement Restore Credentials with Credential Manager,decover,1,decover,0
+https://developer.android.com/identity/sign-in/restore-credentials?hl=en,About Restore Credentials,decover,1,decover,0
+https://developer.apple.com/documentation/AuthenticationServices/ASCredentialImportManager,ASCredentialImportManager,chatgpt,1,chatgpt,0
+https://developer.apple.com/documentation/AuthenticationServices/ASCredentialProviderViewController,ASCredentialProviderViewController,decover,1,decover,0
+https://developer.apple.com/documentation/BundleResources/Information-Property-List/NSExtension/NSExtensionAttributes/ASCredentialProviderExtensionCapabilities,ASCredentialProviderExtensionCapabilities,chatgpt,1,chatgpt,0
+https://developer.apple.com/documentation/authenticationservices/asauthorizationaccountcreationprovider,ASAuthorizationAccountCreationProvider,decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/ascredentialimportmanager,ASCredentialImportManager,decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/asimportablecredential,ASImportableCredential,decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/asimportablecredential/passkey,ASImportableCredential.Passkey,chatgpt,1,chatgpt,0
+https://developer.apple.com/documentation/authenticationservices/asimportableitem,ASImportableItem,decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/aspasskeycredentialrequest,ASPasskeyCredentialRequest,decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/connecting-to-a-service-with-passkeys,Connecting to a service with passkeys,perplexity,1,perplexity,0
+https://developer.apple.com/documentation/authenticationservices/performing-fast-account-creation-with-passkeys,Performing fast account creation with passkeys (sample code),decover,1,decover,0
+https://developer.apple.com/documentation/authenticationservices/public-private-key-authentication,Public-Private Key Authentication,decover,1,decover,0
+https://developer.apple.com/news?id=21mnmxow,Q&A with the Apple passkeys team,perplexity,1,perplexity,0
+https://developer.apple.com/videos/play/wwdc2021/10106,Move beyond passwords (WWDC21),claude,1,claude,0
+https://developer.apple.com/videos/play/wwdc2022/10092[^166,Meet passkeys – WWDC22,decover,1,decover,0
+https://developer.apple.com/videos/play/wwdc2023/10263,Deploy passkeys at work – WWDC23,decover,1,decover,0
+https://developer.apple.com/videos/play/wwdc2024/10125,Streamline sign-in with passkey upgrades and credential managers – WWDC24,decover,1,decover,0
+https://developer.chrome.com/blog/automatic-passkey-creation-android,Automatic passkey creation in Chrome for Android,decover,1,decover,0
+https://developer.chrome.com/blog/io25-web-identity?hl=en,Reshaping user authentication and identity verification,decover,1,decover,0
+https://developer.chrome.com/blog/passkeys-gpm-desktop?hl=en,"[^217]: Chrome to sync passkeys on Google Password Manager between desktop and Android, https://developer.chrome.com/blog/passkeys-gpm-desktop?hl=en",decover,1,decover,0
+https://developer.chrome.com/blog/passkeys-gpm-desktop?hl=en%5B%5E217,Chrome to sync passkeys on Google Password Manager between desktop and Android,decover,1,decover,0
+https://developer.chrome.com/blog/passkeys-gpm-ios,Passkeys on Google Password Manager are now available on iOS 17 or later,decover,1,decover,0
+https://developer.chrome.com/blog/signal-api-android,Signal API for passkeys available on Chrome for Android,decover,1,decover,0
+https://developer.chrome.com/docs/identity/passkeys,Passkeys,decover,1,decover,0
+https://developer.chrome.com/docs/identity/webauthn-signal-api,Keep passkeys consistent with credentials on your server with the Signal API,decover,1,decover,0
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API,Web Authentication API - Web APIs,decover,1,decover,0
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/Attestation_and_Assertion,"[^245]: Attestation and Assertion - Web APIs, https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/Attestation_and_Assertion",decover,1,decover,0
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/Attestation_and_Assertion[^245,Attestation and Assertion - Web APIs,decover,1,decover,0
+https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys,Passkeys - Security,decover,1,decover,0
+https://developers.google.com/identity/passkeys/case-studies/dashlane[^312,Password manager Dashlane sees 70% increase in conversion rate for signing-in with passkeys,decover,1,decover,0
+https://developers.google.com/identity/passkeys/case-studies/mercari,"[^311]: Mercari’s passkey authentication speeds up sign-in 3.9 times, https://developers.google.com/identity/passkeys/case-studies/mercari",decover,1,decover,0
+https://developers.google.com/identity/passkeys/case-studies/mercari[^311,Mercari's passkey authentication speeds up sign-in 3.9 times,decover,1,decover,0
+https://developers.google.com/identity/passkeys/case-studies[^310,Case Studies & Featured Apps,decover,1,decover,0
+https://developers.google.com/identity/passkeys/developer-guides,Passkeys developer guide for relying parties,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/developer-guides/server-authentication,Server-side passkey authentication,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/developer-guides/server-introduction,Introduction to server-side passkey implementation,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/developer-guides/server-registration,Server-side passkey registration,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/developer-guides/upgrades,Promote passkey upgrades in Google Password Manager,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/use-cases,Passkeys use cases,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/ux/user-interface-design,Passkeys user interface design,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys/ux/user-journeys,Passkeys user journeys,perplexity,1,perplexity,0
+https://developers.google.com/identity/passkeys[^189,Passkeys (implementation guides),decover,1,decover,0
+https://developers.googleblog.com/en/how-kayak-reduced-sign-in-time-by-50-and-improved-security-with-passkeys,"[^314]: How KAYAK reduced sign in time by 50% and improved security with passkeys - Google Developers Blog, https://developers.googleblog.com/en/how-kayak-reduced-sign-in-time-by-50-and-improved-secur",decover,1,decover,0
+https://developers.googleblog.com/en/how-kayak-reduced-sign-in-time-by-50-and-improved-security-with-passkeys/[^314,How KAYAK reduced sign in time by 50% and improved security with passkeys,decover,1,decover,0
+https://developers.login.gov/user-experience/faq-content,Login.gov Developers: FAQ content (MFA options incl. face or touch unlock),claude,1,claude,0
+https://developers.yubico.com/CTAP,Client To Authenticator Protocol (CTAP) FIDO2 Developer Guide,claude,1,claude,0
+https://developers.yubico.com/CTAP/CTAP2.3.html,CTAP 2.3: Protocol Refinements and PIN Complexity Improvements,decover,1,decover,0
+https://developers.yubico.com/Passkeys/Passkey_relying_party_implementation_guidance,"[^274]: Passkey relying party implementation guidance, https://developers.yubico.com/Passkeys/Passkey_relying_party_implementation_guidance",decover,1,decover,0
+https://developers.yubico.com/Passkeys/Passkey_relying_party_implementation_guidance[^274,Passkey relying party implementation guidance,decover,1,decover,0
+https://dfs.ny.gov/industry_guidance/cybersecurity-faqs,Cybersecurity FAQs (MFA under §500.12),decover,1,decover,0
+https://dfs.ny.gov/system/files/documents/2026/10/NYCRR-part-500-Cybersecurity-Regulation.pdf,"Cybersecurity Regulation, 23 NYCRR Part 500 (§500.12 MFA)",decover,1,decover,0
+https://dhs.gov/sites/default/files/2026-10/26_0831_cisa_zero-trust-architecture_fy-2025.pdf,Zero Trust Architecture Implementation FY2025,decover,1,decover,0
+https://dirkjanm.io/borrowing-windows-hello-keys,"[^396]: Borrowing Windows Hello keys for authentication and persistence - dirkjanm.io, https://dirkjanm.io/borrowing-windows-hello-keys/",decover,1,decover,0
+https://dirkjanm.io/borrowing-windows-hello-keys/[^396,Borrowing Windows Hello keys for authentication and persistence,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3372297.3417292,"[^332]: Asynchronous Remote Key Generation, https://dl.acm.org/doi/10.1145/3372297.3417292",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3372297.3417292[^332,Asynchronous Remote Key Generation,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3576915.3623063[^345,Evaluating the Security Posture of Real-World FIDO2 Deployments,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3600160.3600174,"[^344]: Rogue key and impersonation attacks on FIDO2: From theory to practice, https://dl.acm.org/doi/10.1145/3600160.3600174",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3600160.3600174[^344,Rogue key and impersonation attacks on FIDO2: From theory to practice,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3634737.3661138[^348,Quantum-Safe Account Recovery for WebAuthn,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3658644.3690286,"[^352]: Breaching Security Keys without Root: FIDO2 Deception Attacks via Overlays exploiting Limited Display Authenticators, https://dl.acm.org/doi/10.1145/3658644.3690286",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3658644.3690286[^352,Breaching Security Keys without Root: FIDO2 Deception Attacks via Overlays exploiting Limited Display Authenticators (FIDOLA),decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3719027.3765195,"[^360]: Passwords and FIDO2 Are Meant To Be Secret: A Practical Secure Authentication Channel for Web Browsers, https://dl.acm.org/doi/10.1145/3719027.3765195",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3719027.3765195[^360,Passwords and FIDO2 Are Meant To Be Secret: A Practical Secure Authentication Channel for Web Browsers,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3800506.3803497,"[^367]: Formal Verification of Peer-Assisted FIDO2 Passkey Recovery Protocol with Tamarin, https://dl.acm.org/doi/10.1145/3800506.3803497",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3800506.3803497[^367,Formal Verification of Peer-Assisted FIDO2 Passkey Recovery Protocol with Tamarin,decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3830454.3846566,Understanding Website Passkey Policies and User Communication — ACM CCS 2026,perplexity,1,perplexity,0
+https://dl.acm.org/doi/10.1145/3830454.3846647,"[^371]: Exploring the Complexities of Passkey Revocation, https://dl.acm.org/doi/10.1145/3830454.3846647",decover,1,decover,0
+https://dl.acm.org/doi/10.1145/3830454.3846647[^371,Exploring the Complexities of Passkey Revocation,decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3544548.3580993,"[^341]: FIDO2 the Rescue? Platform vs. Roaming Authentication on Smartphones, https://dl.acm.org/doi/full/10.1145/3544548.3580993",decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3544548.3580993[^341,FIDO2 the Rescue? Platform vs. Roaming Authentication on Smartphones,decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3654661,"[^347]: How many FIDO protocols are needed? Analysing the technology, security and compliance, https://dl.acm.org/doi/full/10.1145/3654661",decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3654661[^347,"How many FIDO protocols are needed? Analysing the technology, security and compliance",decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3772318.3791425,"[^364]: Moving Beyond Passwords: Investigating the Effect of Digital Nudges on Passkey Adoption, https://dl.acm.org/doi/full/10.1145/3772318.3791425",decover,1,decover,0
+https://dl.acm.org/doi/full/10.1145/3772318.3791425[^364,Moving Beyond Passwords: Investigating the Effect of Digital Nudges on Passkey Adoption,decover,1,decover,0
+https://docs.keeper.io/en/user-guides/passkeys,Passkeys,decover,1,decover,0
+https://docs.pingidentity.com/pingone/strong_authentication_mfa/p1_strong_auth_configuring_fido.html,"[^273]: Configuring FIDO2 authentication (Passkeys), https://docs.pingidentity.com/pingone/strong_authentication_mfa/p1_strong_auth_configuring_fido.html",decover,1,decover,0
+https://docs.pingidentity.com/pingone/strong_authentication_mfa/p1_strong_auth_configuring_fido.html[^273,Configuring FIDO2 authentication (Passkeys),decover,1,decover,0
+https://doi.org/10.1109/access.2025.3570377,HiPass: Hijacking CTAP in Passkey Authentication,decover,1,decover,0
+https://doi.org/10.6028/NIST.SP.800-63-4,NIST SP 800-63-4: Digital Identity Guidelines,chatgpt,1,chatgpt,0
+https://doi.org/10.6028/NIST.SP.800-63Bsup1,"Incorporating Syncable Authenticators into NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management, Supplement 1 [withdrawn and superseded by SP 800-63B-4]",chatgpt,1,chatgpt,0
+https://dowcio.war.gov/Portals/0/Documents/Library/MFA-U-S-DoDNetworks.pdf,Multi-Factor Authentication (MFA) for Unclassified & Secret DoD Networks (memo),decover,1,decover,0
+https://duo.com/blog/research-insights-4-trends-reshaping-identity-security-in-2025,"[^325]: Trends Reshaping Identity Security in 2025, https://duo.com/blog/research-insights-4-trends-reshaping-identity-security-in-2025",decover,1,decover,0
+https://duo.com/blog/research-insights-4-trends-reshaping-identity-security-in-2025[^325,Trends Reshaping Identity Security in 2025,decover,1,decover,0
+https://duo.com/resources/ebooks/2024-duo-trusted-access-report,2024 Duo Trusted Access Report,decover,1,decover,0
+https://eba.europa.eu/eba-response/289,EBA responses to discussion paper on RTS on SCA (Klarna response),claude,1,claude,0
+https://eba.europa.eu/eba-response/346,EBA responses to discussion paper on RTS on SCA and secure communication (stakeholder responses),claude,1,claude,0
+https://eba.europa.eu/publications-and-media/press-releases/eba-publishes-opinion-elements-strong-customer-authentication,Opinion on the elements of strong customer authentication under PSD2,decover,1,decover,0
+https://eba.europa.eu/single-rule-book-qa/qna/view/publicId/2018_4315,EBA Single Rulebook Q&A 2018_4315: possession via apps/browsers/keys requires device binding (citing EBA-Op-2019-06 para 26),claude,1,claude,0
+https://eba.europa.eu/single-rule-book-qa/qna/view/publicId/2019_4532,Single Rulebook Q&A 2019_4532: Strong Customer Authentication possession element requirement for cryptographic validation,perplexity,1,perplexity,0
+https://eba.europa.eu/single-rule-book-qa/qna/view/publicId/2019_4560,Single Rulebook Q&A 2019_4560: SCA profiles and multiple-use of devices,perplexity,1,perplexity,0
+https://eba.europa.eu/single-rule-book-qa/qna/view/publicId/2020_5619,Single Rulebook Q&A 2020_5619: Independence of the elements for SCA,perplexity,1,perplexity,0
+https://eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7286,"Directive (EU) 2015/2366 (PSD2) and Commission Delegated Regulation (EU) 2018/389 (RTS on SCA): Q&A 2024_7286 ""Knowledge element of SCA""",claude,1,claude,0
+https://ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314/section-314.4,"[^52]: eCFR, https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314/section-314.4",decover,1,decover,0
+https://ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314/section-314.4[^52,"16 CFR 314.4(c)(5), MFA for any individual accessing any information system",decover,1,decover,0
+https://ecfr.gov/current/title-16/part-314,"[^51]: 16 CFR PART 314—STANDARDS FOR SAFEGUARDING CUSTOMER INFORMATION, https://www.ecfr.gov/current/title-16/part-314",decover,1,decover,0
+https://ecfr.gov/current/title-16/part-314[^51,"16 CFR Part 314, Standards for Safeguarding Customer Information (FTC Safeguards Rule)",decover,1,decover,0
+https://eng.uber.com/use-passkeys-wherever-you-sign-in-to-uber,"[^316]: Use Passkeys Wherever You Sign in to Uber, https://eng.uber.com/use-passkeys-wherever-you-sign-in-to-uber/",decover,1,decover,0
+https://eng.uber.com/use-passkeys-wherever-you-sign-in-to-uber/[^316,Use Passkeys Wherever You Sign in to Uber,decover,1,decover,0
+https://enisa.europa.eu/publications/nis2-technical-implementation-guidance,NIS2 Technical Implementation Guidance,perplexity,1,perplexity,0
+https://enisa.europa.eu/sites/default/files/2024-11/Implementation%20guidance%20on%20security%20measures_FOR%20PUBLIC%20CONSULTATION.pdf,"Implementation Guidance on Security Measures — draft for public consultation, predecessor to final guidance",perplexity,1,perplexity,0
+https://enisa.europa.eu/sites/default/files/publications/Digital_Identity_Standards.pdf,"[^78]: Digital Identity Standards - ENISA, https://www.enisa.europa.eu/sites/default/files/publications/Digital_Identity_Standards.pdf",decover,1,decover,0
+https://enisa.europa.eu/sites/default/files/publications/Digital_Identity_Standards.pdf[^78,Digital Identity Standards,decover,1,decover,0
+https://eprint.iacr.org/2020/756,Provable Security Analysis of FIDO2 — author manuscript and version history,perplexity,1,perplexity,0
+https://eprint.iacr.org/2020/756.pdf,"[^337]: Provable Security Analysis of FIDO2 - Cryptology ePrint Archive, https://eprint.iacr.org/2020/756.pdf",decover,1,decover,0
+https://eprint.iacr.org/2020/756.pdf[^337,Provable Security Analysis of FIDO2 (full version),decover,1,decover,0
+https://eprint.iacr.org/2022/1029,"FIDO2, CTAP 2.1, and WebAuthn 2: Provable Security and Post-Quantum Instantiation — author manuscript and version history",perplexity,1,perplexity,0
+https://eprint.iacr.org/2023/1275,Post-quantum ARKG,decover,1,decover,0
+https://eprint.iacr.org/2023/1398,"[^372]: To attest or not to attest, this is the question – Provable attestation in FIDO2, https://eprint.iacr.org/2023/1398",decover,1,decover,0
+https://eprint.iacr.org/2023/1398[^372,"To attest or not to attest, this is the question – Provable attestation in FIDO2",decover,1,decover,0
+https://eprint.iacr.org/2024/1380,"[^351]: EUCLEAK - eprint.iacr.org, https://eprint.iacr.org/2024/1380",decover,1,decover,0
+https://eprint.iacr.org/2024/1380[^351,EUCLEAK (full paper),decover,1,decover,0
+https://eu-digital-identity-wallet.github.io/eudi-doc-architecture-and-reference-framework/2.7.3/architecture-and-reference-framework-main,EUDI Wallet Architecture and Reference Framework v2.7.3,decover,1,decover,0
+https://eudi.dev/latest/main/04-high-level-architecture,"EUDI Wallet Architecture and Reference Framework, latest: 4 High-level architecture",decover,1,decover,0
+https://eur-lex.europa.eu/eli/C/2026/6166/oj/eng,"Position of the Council at first reading on PSD3 and PSR, (EU) 14/2026",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg/2024/1183/oj[^70,Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 (European Digital Identity Framework),decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg/2024/2979/oj/eng,"[^71]: Implementing regulation - EU - 2024/2979 - EN - EUR-Lex, https://eur-lex.europa.eu/eli/reg/2024/2979/oj/eng",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg/2024/2979/oj/eng[^71,Commission Implementing Regulation (EU) 2024/2979: integrity and core functionalities of EUDI Wallets,decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg/2024/2981/oj/eng,"[^74]: Implementing regulation - EU - 2024/2981 - EN - EUR-Lex, https://eur-lex.europa.eu/eli/reg/2024/2981/oj/eng",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg/2024/2981/oj/eng[^74,Commission Implementing Regulation (EU) 2024/2981: certification of EUDI Wallets,decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2690,Commission Implementing Regulation (EU) 2024/2690: technical and methodological requirements of cybersecurity risk-management measures,perplexity,1,perplexity,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2977/oj/eng,"[^73]: Implementing regulation - EU - 2024/2977 - EN - EUR-Lex, https://eur-lex.europa.eu/eli/reg_impl/2024/2977/oj/eng",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2977/oj/eng[^73,Commission Implementing Regulation (EU) 2024/2977: person identification data and electronic attestations of attributes,decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2979/2026-08-11,"Implementing Regulation (EU) 2024/2979, consolidated text 02024R2979-20260811",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2982/2026-08-11,"[^75]: EUR-Lex - 02024R2982-20260811 - EN - EUR-Lex, https://eur-lex.europa.eu/eli/reg_impl/2024/2982/2026-08-11",decover,1,decover,0
+https://eur-lex.europa.eu/eli/reg_impl/2024/2982/2026-08-11[^75,"Implementing Regulation (EU) 2024/2982: protocols and interfaces, consolidated text 02024R2982-20260811",decover,1,decover,0
+https://eurecom.fr/en/publication/8332,CTRAPS: CTAP Impersonation and API Confusion Attacks on FIDO2 [DEF CON 33 documented attack presentation],chatgpt,1,chatgpt,0
+https://europarl.europa.eu/RegData/commissions/econ/inag/2026/05-05/ECON_AG(2026,Provisional agreement resulting from interinstitutional negotiations (PSR; Art. 85 strong customer authentication),decover,1,decover,0
+https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141020,EUVD-2026-141020,decover,1,decover,0
+https://expel.com/blog/poisonseed-bypassing-fido-keys-to-fetch-user-accounts,An important update (and apology) on our PoisonSeed blog,decover,1,decover,0
+https://expel.com/blog/poisonseed-downgrading-fido-key-authentications-to-fetch-user-accounts,PoisonSeed downgrading FIDO key authentications to 'fetch' user accounts,decover,1,decover,0
+https://federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity?adhoc_referrer=41603003010,"[^42]: Federal Register, https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity?adhoc_referrer=41603003010",decover,1,decover,0
+https://federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity[^42,"EO 14028, Improving the Nation's Cybersecurity",decover,1,decover,0
+https://federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information,"HIPAA Security Rule to Strengthen the Cybersecurity of ePHI (NPRM, 90 FR 898)",decover,1,decover,0
+https://federalregister.gov/documents/2025/01/17/2025-01470/strengthening-and-promoting-innovation-in-the-nations-cybersecurity,"EO 14144, Strengthening and Promoting Innovation in the Nation's Cybersecurity",decover,1,decover,0
+https://federalregister.gov/executive-order/14306,"[^45]: Federal Register, https://www.federalregister.gov/executive-order/14306",decover,1,decover,0
+https://federalregister.gov/executive-order/14306[^45,EO 14306 (90 FR 24723),decover,1,decover,0
+https://federalreserve.gov/supervisionreg/srletters/sr2114.htm,SR 21-14 (transmits the FFIEC guidance),decover,1,decover,0
+https://fedramp.gov/2026/providers/20x/key-security-indicators/identity-and-access-management,"KSI Identity and Access Management (KSI-IAM-APM, Adopting Passwordless Methods)",decover,1,decover,0
+https://ffiec.gov/press/PDF/Authentication-and-Access-to-Financial-Institution-Services-and-Systems.pdf,"[^50]: Authentication and Access to Financial Institution Services and Systems, https://www.ffiec.gov/press/PDF/Authentication-and-Access-to-Financial-Institution-Services-and-Systems.pdf",decover,1,decover,0
+https://ffiec.gov/press/PDF/Authentication-and-Access-to-Financial-Institution-Services-and-Systems.pdf[^50,Authentication and Access to Financial Institution Services and Systems,decover,1,decover,0
+https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication/[^277,7 Billion Passkeys and Counting: The Next Chapter of Passwordless Authentication,decover,1,decover,0
+https://fidoalliance.org/amazon-is-making-it-easier-and-safer-for-you-to-access-your-account-with-passwordless-sign-in-2,Amazon is making it easier and safer… (FIDO copy),decover,1,decover,0
+https://fidoalliance.org/an-inflection-point-in-the-journey-to-passwordless,"[^301]: An Inflection Point in the Journey to Passwordless, https://fidoalliance.org/an-inflection-point-in-the-journey-to-passwordless",decover,1,decover,0
+https://fidoalliance.org/an-inflection-point-in-the-journey-to-passwordless[^301,An Inflection Point in the Journey to Passwordless,decover,1,decover,0
+https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins,"[^147]: Apple, Google and Microsoft Commit to Expanded Support for FIDO Standard to Accelerate Availability of Passwordless Sign-Ins, https://fidoalliance.org/apple-google-and-microsoft-commit-to-expa",decover,1,decover,0
+https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins[^147,"Apple, Google and Microsoft Commit to Expanded Support for FIDO Standard",decover,1,decover,0
+https://fidoalliance.org/authenticate-2025-day-1-recap,"[^283]: Authenticate 2025: Day 1 Recap, https://fidoalliance.org/authenticate-2025-day-1-recap/",decover,1,decover,0
+https://fidoalliance.org/authenticate-2025-day-1-recap/[^283,Authenticate 2025: Day 1 Recap,decover,1,decover,0
+https://fidoalliance.org/authentication-issues-cost-frontline-organizations-thousands-of-working-hours-each-year-according-to-research-from-imprivata-and-fido-alliance,Authentication Issues Cost Frontline Organizations Thousands of Working Hours Each Year,decover,1,decover,0
+https://fidoalliance.org/barometer-2022,Barometer 2022,decover,1,decover,0
+https://fidoalliance.org/barometer-2023,Barometer 2023,decover,1,decover,0
+https://fidoalliance.org/case-study-microsoft,"[^290]: Case Study: Microsoft, https://fidoalliance.org/case-study-microsoft",decover,1,decover,0
+https://fidoalliance.org/case-study-microsoft[^290,Case Study: Microsoft,decover,1,decover,0
+https://fidoalliance.org/celebrating-world-passkey-day-2025-showcase-of-real-world-passkey-deployments,"[^289]: Celebrating World Passkey Day 2025: Showcase of Real-World Passkey Deployments, https://fidoalliance.org/celebrating-world-passkey-day-2025-showcase-of-real-world-passkey-deployments",decover,1,decover,0
+https://fidoalliance.org/celebrating-world-passkey-day-2025-showcase-of-real-world-passkey-deployments[^289,Celebrating World Passkey Day 2025: Showcase of Real-World Passkey Deployments,decover,1,decover,0
+https://fidoalliance.org/certification/authenticator-certification-levels,FIDO Authenticator Certification Levels,decover,1,decover,0
+https://fidoalliance.org/charting-an-accelerated-path-forward-for-passwordless-authentication-adoption,"[^148]: Charting an Accelerated Path Forward for Passwordless Authentication Adoption, https://fidoalliance.org/charting-an-accelerated-path-forward-for-passwordless-authentication-adoption/",decover,1,decover,0
+https://fidoalliance.org/charting-an-accelerated-path-forward-for-passwordless-authentication-adoption/[^148,Charting an Accelerated Path Forward for Passwordless Authentication Adoption,decover,1,decover,0
+https://fidoalliance.org/cisa-secure-by-demand-guide-phishing-resistant-authentication-passkeys-by-default,CISA Secure by Demand Guide: phishing-resistant authentication and passkeys by default (FIDO summary),claude,1,claude,0
+https://fidoalliance.org/fido-alliance-champions-widespread-passkey-adoption-and-a-passwordless-future-on-world-passkey-day-2025[^292,FIDO Alliance Champions Widespread Passkey Adoption and a Passwordless Future on World Passkey Day 2025,decover,1,decover,0
+https://fidoalliance.org/fido-alliance-launches-comprehensive-web-resource-to-accelerate-passkey-adoption,FIDO Alliance Launches Comprehensive Web Resource to Accelerate Passkey Adoption (Passkey Central launch),decover,1,decover,0
+https://fidoalliance.org/fido-alliance-launches-passkey-index-revealing-significant-passkey-uptake-and-business-benefits[^282,"FIDO Alliance Launches Passkey Index, Revealing Significant Passkey Uptake and Business Benefits",decover,1,decover,0
+https://fidoalliance.org/fido-alliance-launches-the-passkey-pledge-to-further-accelerate-global-movement-away-from-passwords?query-cdbd12d0-page=6,"[^281]: FIDO Alliance Launches the Passkey Pledge to Further Accelerate Global Movement Away from Passwords, https://fidoalliance.org/fido-alliance-launches-the-passkey-pledge-to-further-accelerate-gl",decover,1,decover,0
+https://fidoalliance.org/fido-alliance-launches-the-passkey-pledge-to-further-accelerate-global-movement-away-from-passwords[^281,FIDO Alliance Launches the Passkey Pledge to Further Accelerate Global Movement Away from Passwords,decover,1,decover,0
+https://fidoalliance.org/fido-alliance-publishes-guidance-for-deploying-passkeys-in-the-enterprise,FIDO Alliance Publishes Guidance for Deploying Passkeys in the Enterprise — introduction and links to deployment papers,perplexity,1,perplexity,0
+https://fidoalliance.org/fido-alliance-publishes-new-specifications-to-promote-user-choice-and-enhanced-ux-for-passkeys,FIDO Alliance Publishes New Specifications to Promote User Choice and Enhanced UX for Passkeys,decover,1,decover,0
+https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026,"[^278]: Five Billion Passkeys: FIDO Alliance Reports Mainstream Global Usage on World Passkey Day 2026, https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-pas",decover,1,decover,0
+https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026[^278,Five Billion Passkeys: FIDO Alliance Reports Mainstream Global Usage on World Passkey Day 2026,decover,1,decover,0
+https://fidoalliance.org/fido-attestation-enhancing-trust-privacy-and-interoperability-in-passwordless-authentication,"FIDO Attestation: Enhancing Trust, Privacy, and Interoperability in Passwordless Authentication",decover,1,decover,0
+https://fidoalliance.org/five-billion-passkeys-a-milestone-not-a-finish-line[^279,"Five Billion Passkeys: A Milestone, Not a Finish Line",decover,1,decover,0
+https://fidoalliance.org/forging-the-path-to-enterprise-passkeys-a-collaborative-discussion-by-fido-board-members,Forging the Path to Enterprise Passkeys: A Collaborative Discussion by FIDO Board Members,perplexity,1,perplexity,0
+https://fidoalliance.org/frontline-friction-the-state-of-authentication-for-frontline-workers,"[^303]: Frontline Friction: The State of Authentication for Frontline Workers, https://fidoalliance.org/frontline-friction-the-state-of-authentication-for-frontline-workers",decover,1,decover,0
+https://fidoalliance.org/frontline-friction-the-state-of-authentication-for-frontline-workers[^303,Frontline Friction: The State of Authentication for Frontline Workers,decover,1,decover,0
+https://fidoalliance.org/mds-changelog,"FIDO Metadata Service Changelog, version 3.1.1",chatgpt,1,chatgpt,0
+https://fidoalliance.org/mercaris-passkey-authentication-speeds-up-sign-in-3-9-times,Mercari’s Passkey Authentication Speeds Up Sign-in 3.9 Times,perplexity,1,perplexity,0
+https://fidoalliance.org/momentum-for-fido-in-japan-grows-as-major-companies-commit-to-passwordless-sign-ins-with-passkeys,"[^302]: Momentum for FIDO in Japan Grows as Major Companies Commit to Passwordless Sign-ins with Passkeys, https://fidoalliance.org/momentum-for-fido-in-japan-grows-as-major-companies-commit-to-passwo",decover,1,decover,0
+https://fidoalliance.org/momentum-for-fido-in-japan-grows-as-major-companies-commit-to-passwordless-sign-ins-with-passkeys[^302,Momentum for FIDO in Japan Grows as Major Companies Commit to Passwordless Sign-ins with Passkeys,decover,1,decover,0
+https://fidoalliance.org/new-design-guidelines-optimizing-user-sign-in-experience-with-passkeys,New Design Guidelines: Optimizing User Sign-in Experience with Passkeys,chatgpt,1,chatgpt,0
+https://fidoalliance.org/new-fido-alliance-and-hid-study-reveals-major-gap-between-identity-security-confidence-and-reality,"[^304]: New FIDO Alliance and HID Study Reveals Major Gap Between Identity Security Confidence and Reality, https://fidoalliance.org/new-fido-alliance-and-hid-study-reveals-major-gap-between-identity-",decover,1,decover,0
+https://fidoalliance.org/new-fido-alliance-and-hid-study-reveals-major-gap-between-identity-security-confidence-and-reality[^304,New FIDO Alliance and HID Study Reveals Major Gap Between Identity Security Confidence and Reality,decover,1,decover,0
+https://fidoalliance.org/new-fido-alliance-research-shows-87-percent-us-uk-workforces-are-deploying-passkeys-for-employee-sign-ins,"[^296]: New FIDO Alliance Research Shows 87% of U.S. and UK Workforces are Deploying Passkeys for Employee Sign-ins, https://fidoalliance.org/new-fido-alliance-research-shows-87-percent-us-uk-workforc",decover,1,decover,0
+https://fidoalliance.org/new-fido-alliance-research-shows-87-percent-us-uk-workforces-are-deploying-passkeys-for-employee-sign-ins[^296,New FIDO Alliance Research Shows 87% of U.S. and UK Workforces are Deploying Passkeys for Employee Sign-ins,decover,1,decover,0
+https://fidoalliance.org/passkey-adoption-doubles-in-2024-more-than-15-billion-online-accounts-can-leverage-passkeys[^287,Passkey Adoption Doubles in 2024: More than 15 Billion Online Accounts Can Leverage Passkeys,decover,1,decover,0
+https://fidoalliance.org/passkey-index-2025,Passkey Index 2025,decover,1,decover,0
+https://fidoalliance.org/passkey-index-2026[^275,Passkey Index 2026,decover,1,decover,0
+https://fidoalliance.org/passkeypledge,"[^280]: The Passkey Pledge, https://fidoalliance.org/passkeypledge/",decover,1,decover,0
+https://fidoalliance.org/passkeypledge/[^280,The Passkey Pledge,decover,1,decover,0
+https://fidoalliance.org/passkeys,Passkeys — official terminology and overview,perplexity,1,perplexity,0
+https://fidoalliance.org/passkeys-2,Passkeys,chatgpt,1,chatgpt,0
+https://fidoalliance.org/passkeys-are-not-broken-the-conversation-about-them-often-is,"[^387]: Passkeys Are Not Broken. The Conversation About Them Often Is, https://fidoalliance.org/passkeys-are-not-broken-the-conversation-about-them-often-is",decover,1,decover,0
+https://fidoalliance.org/passkeys-are-not-broken-the-conversation-about-them-often-is[^387,Passkeys Are Not Broken. The Conversation About Them Often Is,decover,1,decover,0
+https://fidoalliance.org/passkeys-directory,FIDO Directory of Passkey Implementations,decover,1,decover,0
+https://fidoalliance.org/passkeys-week-2025-the-resources-talks-and-success-stories,"[^285]: Passkeys Week 2025: The Resources, Talks, and Success Stories, https://fidoalliance.org/passkeys-week-2025-the-resources-talks-and-success-stories",decover,1,decover,0
+https://fidoalliance.org/passkeys-week-2025-the-resources-talks-and-success-stories[^285,"Passkeys Week 2025: The Resources, Talks, and Success Stories",decover,1,decover,0
+https://fidoalliance.org/recap-fido-tokyo-seminar-2025-toward-a-passwordless-world-deepening-japans-leadership-and-deployment[^286,Recap: FIDO Tokyo Seminar 2025 – Toward a Passwordless World,decover,1,decover,0
+https://fidoalliance.org/research-state-of-passkey-deployment-in-the-enterprise-a-snapshot-of-deployments-employee-sign-ins-us-uk,"[^295]: The State of Passkey Deployment in the Enterprise: A Snapshot of Passkey Deployments for Employee Sign-ins in the U.S. and UK, https://fidoalliance.org/research-state-of-passkey-deployment-in-",decover,1,decover,0
+https://fidoalliance.org/research-state-of-passkey-deployment-in-the-enterprise-a-snapshot-of-deployments-employee-sign-ins-us-uk[^295,The State of Passkey Deployment in the Enterprise: A Snapshot of Passkey Deployments for Employee Sign-ins in the U.S. and UK,decover,1,decover,0
+https://fidoalliance.org/specifications-credential-exchange-specifications,"[^144]: FIDO Credential Exchange Specifications, https://fidoalliance.org/specifications-credential-exchange-specifications",decover,1,decover,0
+https://fidoalliance.org/specifications-credential-exchange-specifications[^144,FIDO Credential Exchange Specifications (overview),decover,1,decover,0
+https://fidoalliance.org/specifications-overview,User Authentication Specifications overview (CXF/CXP status),claude,1,claude,0
+https://fidoalliance.org/specs/common-specs/fido-appid-and-facets-v2.1-ps-20220523.html[^137,FIDO AppID and Facet Specification v2.1,decover,1,decover,0
+https://fidoalliance.org/specs/common-specs/fido-glossary-v2.1-ps-20220523.html[^137,FIDO Technical Glossary v2.1,decover,1,decover,0
+https://fidoalliance.org/specs/common-specs/fido-registry-v2.2-ps-20220523.html,FIDO Registry of Predefined Values v2.2,decover,1,decover,0
+https://fidoalliance.org/specs/common-specs/fido-registry-v2.3-ps-20260105.html,FIDO Registry of Predefined Values v2.3,decover,1,decover,0
+https://fidoalliance.org/specs/common-specs/fido-security-ref-v2.1-ps-20220523.html[^137,FIDO Security Reference v2.1,decover,1,decover,0
+https://fidoalliance.org/specs/cx,"[^142]: Index of /specs/cx/, https://fidoalliance.org/specs/cx/",decover,1,decover,0
+https://fidoalliance.org/specs/cx/[^142,Index of /specs/cx/,decover,1,decover,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-errata-20260309.html[^142,CXF 1.0 Errata,decover,1,decover,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-ps-20250814.html[^141,"Credential Exchange Format 1.0, Proposed Standard",decover,1,decover,0
+https://fidoalliance.org/specs/cx/cxf-v1.0-rd-20250313.pdf,Credential Exchange Format (CXF) Review Draft [superseded],claude,1,claude,0
+https://fidoalliance.org/specs/fido-security-requirements/fido-authenticator-allowed-cryptography-list-v1.7-rd-20260506.html,FIDO Authenticator Allowed Cryptography List v1.7 Review Draft,chatgpt,1,chatgpt,0
+https://fidoalliance.org/specs/fido-security-requirements/fido-authenticator-security-requirements-v1.5.1-fd-20251016.html,Authenticator Security Requirements v1.5.1,decover,1,decover,0
+https://fidoalliance.org/specs/fido-v2.0-id-20180227/FIDO-COMPLETE-v2.0-id-20180227.pdf,CTAP 2.0 Implementation Draft (complete) [superseded],claude,1,claude,0
+https://fidoalliance.org/specs/fido-v2.0-ps-20190130,CTAP 2.0,decover,1,decover,0
+https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-errata-20220621.html,CTAP 2.1 Errata,decover,1,decover,0
+https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html,CTAP 2.1 Proposed Standard,decover,1,decover,0
+https://fidoalliance.org/specs/fido-v2.2-rd-20230321/fido-client-to-authenticator-protocol-v2.2-rd-20230321.html,"Client to Authenticator Protocol — CTAP 2.2, Review Draft, predecessor",perplexity,1,perplexity,0
+https://fidoalliance.org/specs/fido-v2.2-rd-20241003/fido-client-to-authenticator-protocol-v2.2-rd-20241003.html,Client to Authenticator Protocol (CTAP) 2.2 Review Draft [superseded draft],chatgpt,1,chatgpt,0
+https://fidoalliance.org/specs/fido-v2.3-ps-20260226/fido-client-to-authenticator-protocol-v2.3-ps-20260226.pdf,FIDO Client to Authenticator Protocol (CTAP) 2.3 Proposed Standard,claude,1,claude,0
+https://fidoalliance.org/specs/fidoserver/fido-server-v2.3-rd-20251023.pdf,FIDO Server Requirements (WebAuthn Level 3 and CTAP 2.3) Review Draft [draft],claude,1,claude,0
+https://fidoalliance.org/specs/hybrid,"[^138]: Index of /specs/hybrid/, https://fidoalliance.org/specs/hybrid/",decover,1,decover,0
+https://fidoalliance.org/specs/hybrid/[^138,Index of /specs/hybrid/,decover,1,decover,0
+https://fidoalliance.org/specs/mds,"[^139]: Index of /specs/mds/, https://fidoalliance.org/specs/mds/",decover,1,decover,0
+https://fidoalliance.org/specs/mds/[^139,Index of /specs/mds/,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-convenience-metadata-service-v1.0-ps-20250521.html[^137,FIDO Convenience Metadata Service 1.0,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-service-v3.0-ps-20210518.html,FIDO Metadata Service 3.0,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-service-v3.1-ps-20250521.html,FIDO Metadata Service 3.1,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-service-v3.1.1-ps-20260105.html,"FIDO Metadata Service 3.1.1, Proposed Standard",decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-service-v3.1.1-rd-20251016.html,"FIDO Metadata Service 3.1.1, Review Draft",decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.0-ps-20210518.html,FIDO Metadata Statement 3.0,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.1-ps-20250521.html,FIDO Metadata Statement 3.1,decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.1.1-ps-20260105.html,"FIDO Metadata Statement 3.1.1, Proposed Standard",decover,1,decover,0
+https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.1.1-rd02-20260105.html,"FIDO Metadata Statement 3.1.1, Review Draft 02",decover,1,decover,0
+https://fidoalliance.org/the-state-of-passkeys-2026-global-consumer-and-workforce-report[^291,The State of Passkeys 2026: Global Consumer and Workforce Report,decover,1,decover,0
+https://fidoalliance.org/webauthn-level-3-is-now-a-w3c-recommendation[^146,WebAuthn Level 3 Is Now a W3C Recommendation,decover,1,decover,0
+https://fidoalliance.org/white-paper-dbsc-dpop-as-complementary-technologies-to-fido-authentication,"[^154]: White Paper: DBSC/DPOP as Complementary Technologies to FIDO Authentication, https://fidoalliance.org/white-paper-dbsc-dpop-as-complementary-technologies-to-fido-authentication",decover,1,decover,0
+https://fidoalliance.org/white-paper-dbsc-dpop-as-complementary-technologies-to-fido-authentication[^154,White Paper: DBSC/DPoP as Complementary Technologies to FIDO Authentication,decover,1,decover,0
+https://fidoalliance.org/white-paper-displace-password-otp-authentication-with-passkeys,Displace Password + OTP Authentication with Passkeys,chatgpt,1,chatgpt,0
+https://fidoalliance.org/white-paper-high-assurance-enterprise-fido-authentication,White Paper: High Assurance Enterprise FIDO Authentication,decover,1,decover,0
+https://fidoalliance.org/white-paper-multi-device-fido-credentials,"[^149]: White Paper: Multi-Device FIDO Credentials, https://fidoalliance.org/white-paper-multi-device-fido-credentials",decover,1,decover,0
+https://fidoalliance.org/white-paper-multi-device-fido-credentials[^149,White Paper: Multi-Device FIDO Credentials,decover,1,decover,0
+https://fidoalliance.org/white-paper-passkeys-the-journey-to-prevent-phishing-attacks,White Paper: Passkeys: The Journey to Prevent Phishing Attacks,decover,1,decover,0
+https://fidoalliance.org/white-paper-synced-passkey-deployment-emerging-practices-for-consumer-use-cases,Synced Passkey Deployment: Emerging Practices for Consumer Use Cases,chatgpt,1,chatgpt,0
+https://fidoalliance.org/wp-content/uploads/2023/05/FIDO-Alliance-UX-Guidelines-for-Passkey-Creation-and-Sign-ins.pdf,FIDO Alliance UX Guidelines for Passkey Creation and Sign-ins,chatgpt,1,chatgpt,0
+https://fidoalliance.org/wp-content/uploads/2023/12/Authenticate-2023-Barometer-Report.pdf,"[^299]: 2023 Online Authentication Barometer - FIDO Alliance, https://fidoalliance.org/wp-content/uploads/2023/12/Authenticate-2023-Barometer-Report.pdf",decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2023/12/Authenticate-2023-Barometer-Report.pdf[^299,2023 Online Authentication Barometer,decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/05/Synced-Passkey-Deployment_-Emerging-Practices-for-Consumer-Use-Cases_2024-May-31.pdf,"[^150]: Synced Passkey Deployment: Emerging Practices for Consumer Use Cases, https://fidoalliance.org/wp-content/uploads/2024/05/Synced-Passkey-Deployment_-Emerging-Practices-for-Consumer-Use-Cases_2",decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/05/Synced-Passkey-Deployment_-Emerging-Practices-for-Consumer-Use-Cases_2024-May-31.pdf[^150,Synced Passkey Deployment: Emerging Practices for Consumer Use Cases,decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/05/World-Password-Day-2024-Report-FIDO-Alliance.pdf,World Password Day 2024 Report,decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/10/Authenticate-2022-Barometer-Report.pdf,"[^300]: Consumer Habits, Trends and Adoption of Authentication Tech, https://fidoalliance.org/wp-content/uploads/2024/10/Authenticate-2022-Barometer-Report.pdf",decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/10/Authenticate-2022-Barometer-Report.pdf[^300,"Consumer Habits, Trends and Adoption of Authentication Tech (2022 Barometer)",decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/10/Barometer-Report-2024-Oct-29.pdf,"[^298]: 2024 Online Authentication Barometer, https://fidoalliance.org/wp-content/uploads/2024/10/Barometer-Report-2024-Oct-29.pdf",decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2024/10/Barometer-Report-2024-Oct-29.pdf[^298,2024 Online Authentication Barometer,decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2025/02/The-State-of-Passkey-Deployment-in-the-Enterprise-in-the-US-and-UK-FIDO-Alliance.pdf,The State of Passkey Deployment in the Enterprise (PDF),decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2025/02/The-State-of-Passkey-Deployment-in-the-Enterprise.pdf,The State of Passkey Deployment in the Enterprise (deck),decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2025/04/World-Password-Day-2025-Final.pdf[^294,Consumer Password & Passkey Trends (PDF),decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2026/10/Frontline-Friction-The-State-of-Physical-and-Digital-Identity-in-the-Enterprise.pdf,Frontline Friction (PDF),decover,1,decover,0
+https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf[^276,Passkey Index October 2026 (PDF),decover,1,decover,0
+https://fidoalliance.org/wpd-report-2025-consumer-password-passkey-trends[^293,Consumer Password and Passkey Trends: World Passkey Day 2025,decover,1,decover,0
+https://files.usenix.org/s3fs-public/cdn/soups2020-farke.pdf,"[^331]: “You still use the password after all” – Exploring FIDO2 Security Keys in a Small Company, https://files.usenix.org/s3fs-public/cdn/soups2020-farke.pdf",decover,1,decover,0
+https://files.usenix.org/s3fs-public/cdn/soups2020-farke.pdf[^331,"""You still use the password after all"" – Exploring FIDO2 Security Keys in a Small Company",decover,1,decover,0
+https://finsights.cooley.com/part-2-nydfs-sharpens-its-focus-on-multifactor-authentication,Part 2: NYDFS Sharpens Its Focus on Multifactor Authentication,decover,1,decover,0
+https://francozappa.github.io/publication/2025/ctraps/paper.pdf,CTRAPS: CTAP Client Impersonation and API Confusion on FIDO2 [author-hosted paper],chatgpt,1,chatgpt,0
+https://fsa.go.jp/common/law/cybersecurity_guideline_en.pdf,"[^109]: Guidelines on Cybersecurity for the Financial Sector October 4, 2024 Financial Services Agency, https://www.fsa.go.jp/common/law/cybersecurity_guideline_en.pdf",decover,1,decover,0
+https://fsa.go.jp/common/law/cybersecurity_guideline_en.pdf[^109,Guidelines on Cybersecurity for the Financial Sector,decover,1,decover,0
+https://fsa.go.jp/en/press_releases/issues/202506/02.pdf,Main Topics Raised by the FSA at a Dialogue Meeting with the Industry Association,decover,1,decover,0
+https://fsa.go.jp/news/r7/shouken/20251015/01.pdf,Public comments and FSA responses (Annex 1),decover,1,decover,0
+https://fsa.go.jp/news/r7/shouken/20251015/02.pdf,Comprehensive Guidelines for Supervision of Financial Instruments Business Operators: amendment comparison table,decover,1,decover,0
+https://fsa.go.jp/news/r7/shouken/20251015/20251015.html,Publication of public comment results on the supervisory guideline amendments,decover,1,decover,0
+https://ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know,"[^53]: FTC Safeguards Rule: What Your Business Needs to Know, https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",decover,1,decover,0
+https://ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know[^53,FTC Safeguards Rule: What Your Business Needs to Know,decover,1,decover,0
+https://gca.net/compliance/nist-800-63-4,"NIST 800-63-4: IAL, AAL and FAL Requirements Matrix",decover,1,decover,0
+https://gds.blog.gov.uk/2026/09/16/how-we-made-it-easier-for-millions-of-users-to-sign-into-government-services,How we made it easier for millions of users to sign into government services,decover,1,decover,0
+https://github.blog/security/supply-chain-security/securing-millions-of-developers-through-2fa,"[^318]: Securing millions of developers through 2FA - The GitHub Blog, https://github.blog/security/supply-chain-security/securing-millions-of-developers-through-2fa",decover,1,decover,0
+https://github.blog/security/supply-chain-security/securing-millions-of-developers-through-2fa[^318,Securing millions of developers through 2FA,decover,1,decover,0
+https://github.com/18F/identity-idp/pull/13875,"Login.gov identity-idp PR #13875 ""Add the NDS passkey recommended page"" (renames ""face or touch unlock"" to ""passkey"") [in development]",claude,1,claude,0
+https://github.com/SpecterOps/pass-the-passkey,"[^394]: GitHub - SpecterOps/pass-the-passkey: Pass-the-Passkey Family of Attacks · GitHub, https://github.com/SpecterOps/pass-the-passkey",decover,1,decover,0
+https://github.com/SpecterOps/pass-the-passkey[^394,"SpecterOps/pass-the-passkey (tooling: Passkey Injector, SharpPasskeys)",decover,1,decover,0
+https://github.com/aliasvault/aliasvault/security/advisories/GHSA-f99p-jfhr-6ffc,Missing Origin and RP Validation in Browser Extension Passkey Provider (GHSA-f99p-jfhr-6ffc),decover,1,decover,0
+https://github.com/better-auth/better-auth/security/advisories/GHSA-gv75-j3v8-3crm,@better-auth/passkey: Passkey verification does not enforce origin or user verification (GHSA-gv75-j3v8-3crm),decover,1,decover,0
+https://github.com/bitwarden/credential-exchange,bitwarden/credential-exchange,decover,1,decover,0
+https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/365,EUDI Wallet standards tracker: CTAP 2.3 PS (issue #365),claude,1,claude,0
+https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/issues/448,EUDI Wallet standards tracker: CXF 1.0 PS (issue #448),claude,1,claude,0
+https://github.com/islamazhar/CASPER,CASPER — research implementation accompanying Detecting Compromise of Passkey Storage on the Cloud,perplexity,1,perplexity,0
+https://github.com/keepassxreboot/keepassxc/issues/10406,"[Passkeys] When UV is required, KeePassXC must request user verification or not handle the request · Issue #10406",decover,1,decover,0
+https://github.com/keepassxreboot/keepassxc/issues/10407,[Passkeys] should never be exported in clear text · Issue #10407,decover,1,decover,0
+https://github.com/w3c/transitions/issues/811,"[^116]: REC Decision for Web Authentication L3 - webauthn-3 · Issue #811 · w3c/transitions · GitHub, https://github.com/w3c/transitions/issues/811",decover,1,decover,0
+https://github.com/w3c/transitions/issues/811[^116,REC Decision for Web Authentication L3 (w3c/transitions issue #811),decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/alg-policy.md,PQC Algorithm Policy explainer,decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/conditional-create.md,"Conditional Create (""Passkey Upgrades"") explainer",decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/credential-manager-trust-group-key.md,Explainer: Credential Manager Trust Group (CMTG) Key,decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/hints-for-webauthn-clients.md,Hints for WebAuthn Clients explainer,decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/immediate-mediation.md,Immediate Mediation explainer,decover,1,decover,0
+https://github.com/w3c/webauthn/blob/main/explainers/signal-api.md,Signal API explainer,decover,1,decover,0
+https://github.com/w3c/webauthn/issues/1688,w3c/webauthn issue #1688 (attestation),decover,1,decover,0
+https://github.com/w3c/webauthn/issues/2338,Add Credential Manager Trust Group Key (CMTG) extension (w3c/webauthn issue #2338),decover,1,decover,0
+https://github.com/w3c/webauthn/wiki,"[^122]: Home · w3c/webauthn Wiki · GitHub, https://github.com/w3c/webauthn/wiki",decover,1,decover,0
+https://github.com/w3c/webauthn/wiki[^122,WebAuthn Specification Wiki (explainer index with status),decover,1,decover,0
+https://github.com/web-auth/webauthn-framework/security/advisories,Security Advisories · web-auth/webauthn-framework,decover,1,decover,0
+https://globalcyberalliance.org/wp-content/uploads/2025/10/2025-Consumer-Cyber-Readiness-Report.pdf,"[^329]: CONSUMER CYBER READINESS REPORT, https://globalcyberalliance.org/wp-content/uploads/2025/10/2025-Consumer-Cyber-Readiness-Report.pdf",decover,1,decover,0
+https://globalcyberalliance.org/wp-content/uploads/2025/10/2025-Consumer-Cyber-Readiness-Report.pdf[^329,2025 Consumer Cyber Readiness Report,decover,1,decover,0
+https://gov.uk/government/news/millions-of-people-to-benefit-from-simpler-more-secure-way-to-sign-in-to-government-services,"Millions of people to benefit from simpler, more secure way to sign in to government services",decover,1,decover,0
+https://gov.uk/government/news/millions-of-people-to-benefit-from-simpler-more-secure-way-to-sign-in-to-government-services[^67,"Millions of people to benefit from simpler, more secure way to sign in to government services",decover,1,decover,0
+https://govinfo.gov/link/cpd/executiveorder/14306,Executive Order 14306 (Compilation of Presidential Documents),claude,1,claude,0
+https://groups.google.com/a/fidoalliance.org/g/fido-dev/c/9WFUBbSbHDA,Resolving the question of attestation for end-user Passkeys,decover,1,decover,0
+https://groups.google.com/a/fidoalliance.org/g/fido-dev/c/swhoyE1mtG0,Steps to get fido certify my software-based passkey authenticator,decover,1,decover,0
+https://gtlaw.com/en/insights/2025/11/nydfs-final-cybersecurity-rules-mfa-asset-inventory-and-third-party-risk,"NYDFS Final Cybersecurity Rules – MFA, Asset Inventory, and Third-Party Risk",decover,1,decover,0
+https://guptadeepak.com/ciam-compass/changelog/fido-passkey-index-2026,FIDO Passkey Index 2026: 36% of sign-ins use a passkey,claude,1,claude,0
+https://heise.de/en/news/Password-managers-on-Android-Switch-without-manual-export-11450892.html,Password managers on Android: Switch without manual export,decover,1,decover,0
+https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf,Apple Platform Security (PDF),decover,1,decover,0
+https://help.enpass.io/personal/latest/desktop/creating-storing-passkeys,"[^266]: Creating & storing passkeys, https://help.enpass.io/personal/latest/desktop/creating-storing-passkeys",decover,1,decover,0
+https://help.enpass.io/personal/latest/desktop/creating-storing-passkeys[^266,Creating & storing passkeys,decover,1,decover,0
+https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-passkeys.htm,"[^270]: Configure the Passkey (FIDO2 WebAuthn) authenticator, https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-passkeys.htm",decover,1,decover,0
+https://help.okta.com/oie/en-us/content/topics/identity-engine/authenticators/configure-passkeys.htm[^270,Configure the Passkey (FIDO2 WebAuthn) authenticator,decover,1,decover,0
+https://help.shopify.com/en/manual/your-account/logging-in/passkeys,Passkeys for Shopify accounts,chatgpt,1,chatgpt,0
+https://helpnetsecurity.com/2026/01/26/microsoft-auto-enable-entra-id-passkeys,"Microsoft Entra ID will auto-enable passkey profiles, synced passkeys",claude,1,claude,0
+https://helpnetsecurity.com/2026/04/24/ncsc-passkey-adoption-cybersecurity,Users advised to drop passwords and make room for passkeys,claude,1,claude,0
+https://helpnetsecurity.com/2026/09/10/google-android-password-manager-transfer,Your passkeys can now move between password managers on Android,decover,1,decover,0
+https://hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/factsheet,HIPAA Security Rule NPRM fact sheet,decover,1,decover,0
+https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-Slides.pdf,"[^392]: Pass-the-Passkey Family of Attacks, https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-Slides.pdf",decover,1,decover,0
+https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-Slides.pdf[^392,Pass-the-Passkey Family of Attacks (slides),decover,1,decover,0
+https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-WP.pdf,"[^391]: Pass-the-Passkey Family of Attacks, https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-WP.pdf",decover,1,decover,0
+https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Grafnetter-Pass-the-Passkey-WP.pdf[^391,Pass-the-Passkey Family of Attacks (white paper),decover,1,decover,0
+https://iana.org/assignments/webauthn[^156,IANA WebAuthn registries,decover,1,decover,0
+https://idmanagement.gov/implement/gsa-guide,FIDO2.1 Implementation Using Unifyia Platform — Initial Release,chatgpt,1,chatgpt,0
+https://idmanagement.gov/implement/whfb,Configure Windows Hello for Business in Microsoft Entra ID,chatgpt,1,chatgpt,0
+https://idmanagement.gov/implement/yubikey-guide,Okta YubiKey Implementation Guide,chatgpt,1,chatgpt,0
+https://idmanagement.gov/playbooks/cloud,Cloud Identity Playbook,chatgpt,1,chatgpt,0
+https://idmanagement.gov/playbooks/dw,Digital Worker Identity Playbook,chatgpt,1,chatgpt,0
+https://idmanagement.gov/playbooks/pam,Privileged Identity Playbook,chatgpt,1,chatgpt,0
+https://idmanagement.gov/playbooks/sso,Enterprise Single Sign-On Playbook,chatgpt,1,chatgpt,0
+https://idtechwire.com/def-con-33-clickjacking-puts-passkey-flows-on-notice,DEF CON 33: Clickjacking Puts Passkey Flows On Notice (Marek Tóth extension clickjacking),claude,1,claude,0
+https://idtechwire.com/enterprise-passkey-adoption-surges-in-us-and-uk-fido-report-shows,"[^297]: Enterprise Passkey Adoption Surges in US and UK, FIDO Report Shows - ID Tech, https://idtechwire.com/enterprise-passkey-adoption-surges-in-us-and-uk-fido-report-shows/",decover,1,decover,0
+https://ieeexplore.ieee.org/abstract/document/10179454,[^343]: https://ieeexplore.ieee.org/abstract/document/10179454/,decover,1,decover,0
+https://ieeexplore.ieee.org/abstract/document/10179454/[^343,"FIDO2, CTAP 2.1, and WebAuthn 2: Provable Security and Post-Quantum",decover,1,decover,0
+https://ieeexplore.ieee.org/abstract/document/11136134,Enterprise peer-assisted recovery,decover,1,decover,0
+https://ieeexplore.ieee.org/document/11354829,Passkeys in Practice: An Empirical Evaluation of FIDO2/WebAuthn Compliance and Interoperability,chatgpt,1,chatgpt,0
+https://ieeexplore.ieee.org/document/11573563,"No Password, No Problem? A Large-Scale Field Study of Passkey Adoption and Usage",chatgpt,1,chatgpt,0
+https://ieeexplore.ieee.org/document/11645330,Evaluating FIDO2: Security and Cross-Platform Adoption on Various Mobile Devices,chatgpt,1,chatgpt,0
+https://ieeexplore.ieee.org/document/9152694,"[^330]: ieeexplore.ieee.org, https://ieeexplore.ieee.org/document/9152694",decover,1,decover,0
+https://ieeexplore.ieee.org/document/9152694[^330,Is FIDO2 the Kingslayer of User Authentication? A Comparative Usability Study of FIDO2 Passwordless Authentication,decover,1,decover,0
+https://ieeexplore.ieee.org/document/9930658,"[^340]: FIDO Gets Verified: A Formal Analysis of the Universal ..., https://ieeexplore.ieee.org/document/9930658",decover,1,decover,0
+https://ieeexplore.ieee.org/document/9930658[^340,FIDO Gets Verified: A Formal Analysis of the Universal Authentication Framework,decover,1,decover,0
+https://ietf.org/archive/id/draft-lundberg-cose-two-party-signing-algs-01.html,draft-lundberg-cose-two-party-signing-algs-01,decover,1,decover,0
+https://ietf.org/rfc/rfc9449.html,RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP),decover,1,decover,0
+https://infineon.com/product-information/tpm-update,TPM Update,decover,1,decover,0
+https://inovex.de/de/blog/phishing-for-passkeys-an-analysis-of-webauthn-and-ctap,"[^389]: Phishing for Passkeys – An Analysis of WebAuthn and CTAP - inovex GmbH, https://www.inovex.de/de/blog/phishing-for-passkeys-an-analysis-of-webauthn-and-ctap",decover,1,decover,0
+https://inovex.de/de/blog/phishing-for-passkeys-an-analysis-of-webauthn-and-ctap[^389,Phishing for Passkeys – An Analysis of WebAuthn and CTAP,decover,1,decover,0
+https://insights.bostonidentity.com/research/fido-2026-05-07-state-of-passkeys-2026-global-consumer-workforce,"State of Passkeys 2026 digest (11,000 consumers; 1,400 workforce decision-makers)",claude,1,claude,0
+https://insinuator.net/2025/07/windows-hello-for-business-the-face-swap,Windows Hello for Business – The Face Swap,decover,1,decover,0
+https://internetgovernance.org/2026/11/23/how-passkeys-narrow-the-field-of-who-holds-our-keys,How Passkeys Narrow the Field of Who Holds Our Keys,decover,1,decover,0
+https://issues.chromium.org/issues/370482421,Chromium issue 370482421 (fido:/ links hijacking FIDO2 accounts),decover,1,decover,0
+https://issues.chromium.org/issues/494341321,Extension access to passkeys (webauthn) bypasses runtime_blocked_hosts enterprise policy (issue 494341321),decover,1,decover,0
+https://issues.chromium.org/issues/495897416,Potential iOS Passkey implementation allows WebAuthn requests from non-secure (HTTP) origins (issue 495897416),decover,1,decover,0
+https://issues.chromium.org/issues/500588580,Potential Cross-Origin Passkey Enumeration via Timing Side-Channel in iOS (issue 500588580),decover,1,decover,0
+https://issues.chromium.org/issues/536584251,Use-after-free in WebAuthn HideDialogAndDispatchToPlatformAuthenticator (issue 536584251),decover,1,decover,0
+https://it.chosun.com/news/articleView.html?idxno=3000000002319,"아이폰·갤럭시 간 비밀번호 이전, 어떻게 가능해졌나 (How password transfer between iPhone and Galaxy became possible)",decover,1,decover,0
+https://itu.int/epublications/publication/itu-t-x-1278-2-2023-04-client-to-authenticator-protocol,ITU-T X.1278.2 Client to authenticator protocol (CTAP 2.1 as ITU Recommendation),claude,1,claude,0
+https://jsda.or.jp/houdou/kaiken/files/251015shiryou3.pdf,"Japan Securities Dealers Association: Revision of ""Guidelines for Preventing Unauthorized Access in Internet Trading"" (phishing-resistant MFA, e.g., passkeys/PKI, mandatory by default)",claude,1,claude,0
+https://keepersecurity.com/features/passkey-management,Passkey Management,chatgpt,1,chatgpt,0
+https://khaitanco.com/thought-leadership/RBI-Authentication-Mechanisms-for-Digital-Payments-Transactions-Directions,RBI Authentication Mechanisms for Digital Payments Transactions Directions,decover,1,decover,0
+https://knowledge.workspace.google.com/admin/security/advanced-protection-program-faq,Advanced Protection Program FAQ,decover,1,decover,0
+https://knowledge.workspace.google.com/admin/security/manage-a-users-security-settings,Manage a user's security settings,decover,1,decover,0
+https://knowledge.workspace.google.com/admin/users/allow-users-to-skip-passwords-at-sign-in,Allow users to skip passwords at sign-in,decover,1,decover,0
+https://kuppingercole.com/blog/teixeron/103-passkey-deployments,103 Passkey Deployments: Not One Passed,decover,1,decover,0
+https://kuppingercole.com/watch/scaling-passkeys-at-ebay-eic26,"[^317]: Scaling Passkeys at eBay: Building Toward a Passwordless Future, https://www.kuppingercole.com/watch/scaling-passkeys-at-ebay-eic26",decover,1,decover,0
+https://kuppingercole.com/watch/scaling-passkeys-at-ebay-eic26[^317,Scaling Passkeys at eBay: Building Toward a Passwordless Future (EIC 2026),decover,1,decover,0
+https://labhub.hopto.org/blog/2026-07-16-passkey-credential-exchange-half-shipped?lang=en,"Passkey Portability Only Half Arrived — CXF Became a Standard, CXP Is Still a 2024 Working Draft",decover,1,decover,0
+https://labs.sqrx.com/recap-of-our-passkeys-pwned-talk-at-def-con-2a56356e3835[^388,Recap of our Passkeys Pwned talk at DEF CON,decover,1,decover,0
+https://learn.microsoft.com/en-in/entra/identity/authentication/concept-authentication-passkeys-fido2,Authentication methods in Microsoft Entra ID — passkeys (FIDO2),perplexity,1,perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passkeys-fido2,Passkeys (FIDO2) authentication method in Microsoft Entra ID,decover,1,decover,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience,What happens when Microsoft-provided SMS and voice retire,perplexity,1,perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-faq,FAQ for Microsoft-provided SMS and voice retirement,decover,1,decover,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement?WT.mc_id=AZ-MVP-4032167,Passkeys by default and retirement of Microsoft-provided SMS and voice authentication,decover,1,decover,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-entra-passkeys-on-windows,Enable Microsoft Entra passkey on Windows,claude,1,claude,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-sign-in-passkey,Sign in with a synced passkey (FIDO2),perplexity,1,perplexity,0
+https://learn.microsoft.com/en-us/entra/identity/authentication/passkey-faq,Passkey FAQs — Microsoft Entra ID,perplexity,1,perplexity,0
+https://learn.microsoft.com/en-us/windows/apps/develop/security/implement,Implement passkeys — Windows apps,perplexity,1,perplexity,0
+https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business,Windows Hello for Business overview,decover,1,decover,0
+https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/webauthn-apis,WebAuthn APIs,decover,1,decover,0
+https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement-faq,FAQ for Microsoft-provided SMS and voice retirement,decover,1,decover,0
+https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-entra-passkeys-on-windows,Enable Microsoft Entra passkey on Windows,chatgpt,1,chatgpt,0
+https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-synced-passkeys,How to enable passkeys (FIDO2) in Microsoft Entra ID,chatgpt,1,chatgpt,0
+https://learn.microsoft.com/entra/identity/authentication/how-to-support-authenticator-passkey,Enable passkeys in Microsoft Authenticator,chatgpt,1,chatgpt,0
+https://lexology.com/library/detail.aspx?g=dd287ad2-f7e7-4c2d-8fb6-d7198522c083,EO 14306 analysis for federal contractors,claude,1,claude,0
+https://link.springer.com/chapter/10.1007/978-3-030-84252-9_5[^336,Provable Security Analysis of FIDO2,decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-031-17143-7_1,"[^339]: A Formal Analysis of the FIDO2 Protocols, https://link.springer.com/chapter/10.1007/978-3-031-17143-7_1",decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-031-17143-7_1[^339,A Formal Analysis of the FIDO2 Protocols,decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-031-65175-5_21,"[^349]: Session Replication Attack Through QR Code Sniffing in Passkey CTAP Registration, https://link.springer.com/chapter/10.1007/978-3-031-65175-5_21",decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-031-65175-5_21[^349,Session Replication Attack Through QR Code Sniffing in Passkey CTAP Registration,decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-032-18268-5_15,"[^363]: State of Passkey Authentication in the Wild: A Census of the Top 100K Sites, https://link.springer.com/chapter/10.1007/978-3-032-18268-5_15",decover,1,decover,0
+https://link.springer.com/chapter/10.1007/978-3-032-18268-5_15[^363,State of Passkey Authentication in the Wild: A Census of the Top 100K Sites,decover,1,decover,0
+https://lists.w3.org/Archives/Public/public-transition-announce/2026Jun/0003.html,[transition] REC Decision for Web Authentication L3,decover,1,decover,0
+https://lists.w3.org/Archives/Public/public-webauthn/2026Aug/0027.html,WebAuthn WG charter vote (public-webauthn),decover,1,decover,0
+https://lists.w3.org/Archives/Public/public-webauthn/2026Nov/0018.html,"Re: [webauthn] Add ""Credential Manager Trust Group (CMTG) Key"" extension (#2377)",decover,1,decover,0
+https://login.gov/help/create-account/authentication-methods,Login.gov Help: Authentication methods,claude,1,claude,0
+https://login.gov/help/trouble-signing-in/authentication/face-or-touch-unlock,Login.gov Help: Issues with face or touch unlock (synced passkeys across devices),claude,1,claude,0
+https://marektoth.com/blog/dom-based-extension-clickjacking,"[^384]: DOM-based Extension Clickjacking: Your Password Manager Data at Risk, https://marektoth.com/blog/dom-based-extension-clickjacking",decover,1,decover,0
+https://marektoth.com/blog/dom-based-extension-clickjacking[^384,DOM-based Extension Clickjacking: Your Password Manager Data at Risk,decover,1,decover,0
+https://mas.gov.sg/news/media-releases/2024/banks-in-singapore-to-strengthen-resilience-against-phishing-scams,Banks in Singapore to Strengthen Resilience Against Phishing Scams,decover,1,decover,0
+https://mas.gov.sg/news/parliamentary-replies/2023/written-reply-to-parliamentary-question-on-sms-otp-diversions-and-unauthorised-transactions,Written reply to Parliamentary Question on SMS OTP diversions and unauthorised transactions,decover,1,decover,0
+https://mas.gov.sg/regulation/faqs/faqs-on-two-factor-authentication-for-online-financial-services-platforms,FAQs on two-factor authentication for online financial services platforms,decover,1,decover,0
+https://mastersplinter.work/research/passkey,"[^381]: CVE-2024-9956 - PassKey Account Takeover in All Mobile Browsers, https://mastersplinter.work/research/passkey",decover,1,decover,0
+https://mastersplinter.work/research/passkey[^381,CVE-2024-9956 – PassKey Account Takeover in All Mobile Browsers,decover,1,decover,0
+https://mayerbrown.com/en/insights/publications/2026/02/nydfs-releases-and-revises-comprehensive-multi-factor-authentication-faqs,NYDFS Releases and Revises Comprehensive Multi-Factor Authentication FAQs,decover,1,decover,0
+https://mc.merill.net/message/MC1221452,MC1221452 Microsoft Entra ID: General Availability of passkey profiles and synced passkeys (Message Center mirror),claude,1,claude,0
+https://mc.merill.net/message/MC1282568,MC1282568 General Availability: Microsoft Entra passkeys on Windows (Message Center mirror),claude,1,claude,0
+https://mdpi.com/2076-3417/14/23/11371,FIDO2 kleptographic threats,decover,1,decover,0
+https://mdpi.com/2076-3417/15/8/4414,Passkey adoption literature review,decover,1,decover,0
+https://me.micahrl.com/blog/concerns-about-passkeys,Concerns about passkeys,decover,1,decover,0
+https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20presentations/Marek%20T%C3%B3th%20-%20Browser%20Extension%20Clickjacking%20One%20Click%20and%20Your%20Credit%20Card%20Is%20Stolen.pdf,"[^385]: DEFCON MarekToth (Media Server), https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20presentations/Marek%20T%C3%B3th%20-%20Browser%20Extension%20Clickjacking%20One%20Click%20and%20Your%20",decover,1,decover,0
+https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20presentations/Marek%20T%C3%B3th%20-%20Browser%20Extension%20Clickjacking%20One%20Click%20and%20Your%20Credit%20Card%20Is%20Stolen.pdf[^385,Browser Extension Clickjacking: One Click and Your Credit Card Is Stolen (DEF CON 33 slides),decover,1,decover,0
+https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20presentations/Shourya%20Pratap%20Singh%20Jonny%20Lin%20Daniel%20Seetoh%20-%20Passkeys%20Pwned%20Turning%20WebAuthn%20Against%20Itself.pdf[^386,Passkeys Pwned: Turning WebAuthn Against Itself (DEF CON 33 slides),decover,1,decover,0
+https://media.defense.gov/2023/Mar/14/2003178390/-1/-1/0/CSI_Zero_Trust_User_Pillar_v1.1.PDF,Zero Trust User Pillar CSI,decover,1,decover,0
+https://media.defense.gov/2026/Jan/30/2003868308/-1/-1/0/CTR_ZIG_PHASE_ONE.PDF,"[^39]: Zero Trust Implementation Guideline Phase One - Department of War, https://media.defense.gov/2026/Jan/30/2003868308/-1/-1/0/CTR_ZIG_PHASE_ONE.PDF",decover,1,decover,0
+https://media.defense.gov/2026/Jan/30/2003868308/-1/-1/0/CTR_ZIG_PHASE_ONE.PDF[^39,Zero Trust Implementation Guideline Phase One,decover,1,decover,0
+https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe,"[^88]: Recommandations relatives à l’authentification multifacteur et aux mots de passe, https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-d",decover,1,decover,0
+https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe[^88,Recommandations relatives à l'authentification multifacteur et aux mots de passe,decover,1,decover,0
+https://microsoft.com/en-us/security/blog/2024/12/12/convincing-a-billion-users-to-love-passkeys-ux-design-insights-from-microsoft-to-boost-adoption-and-security[^236,Convincing a billion users to love passkeys,decover,1,decover,0
+https://microsoft.com/en-us/security/blog/2025/04/17/microsofts-secure-by-design-journey-one-year-of-success,Microsoft’s Secure by Design journey: One year of success — including GitHub passkey figures,perplexity,1,perplexity,0
+https://microsoft.com/en-us/security/blog/2025/05/01/pushing-passkeys-forward-microsofts-latest-updates-for-simpler-safer-sign-ins[^235,"Pushing passkeys forward: Microsoft's latest updates for simpler, safer sign-ins",decover,1,decover,0
+https://microsoft.com/en-us/security/blog/2026/05/07/world-passkey-day-advancing-passwordless-authentication,World Passkey Day: Advancing passwordless authentication,perplexity,1,perplexity,0
+https://microsoft.com/en-us/security/blog/2026/09/09/passkey-themed-social-engineering-leads-identity-cloud-compromise,"[^398]: Passkey-themed social engineering leads to identity and cloud compromise, https://www.microsoft.com/en-us/security/blog/2026/09/09/passkey-themed-social-engineering-leads-identity-cloud-compro",decover,1,decover,0
+https://microsoft.com/en-us/security/blog/2026/09/09/passkey-themed-social-engineering-leads-identity-cloud-compromise[^398,Passkey-themed social engineering leads to identity and cloud compromise,decover,1,decover,0
+https://microsoft.com/security/blog/2026/05/07/world-passkey-day-advancing-passwordless-authentication,"[^306]: World Passkey Day: Advancing passwordless authentication, https://www.microsoft.com/security/blog/2026/05/07/world-passkey-day-advancing-passwordless-authentication",decover,1,decover,0
+https://microsoft.com/security/blog/2026/05/07/world-passkey-day-advancing-passwordless-authentication[^306,World Passkey Day: Advancing passwordless authentication,decover,1,decover,0
+https://mojoauth.com/blog/fido-passkey-index-october-2026-what-it-means,FIDO Passkey Index October 2026: What the Numbers Mean,claude,1,claude,0
+https://mojoauth.com/news/exploring-passkeys-security-insights-from-def-con-2025,Exploring Passkeys Security: Insights from DEF CON 2025 (critiques of Passkeys Pwned),claude,1,claude,0
+https://mozilla.org/en-US/security/advisories/mfsa2025-14,Security Vulnerabilities fixed in Firefox 136 (MFSA 2025-14),decover,1,decover,0
+https://ncsc.admin.ch/dam/ncsc/en/dokumente/dokumentation/technologiebetrachtungen/technologiebetrachtung_passkey-en.pdf.download.pdf/technologiebetrachtung_passkey-en.pdf,"[^91]: Technology brief Passkeys, https://www.ncsc.admin.ch/dam/ncsc/en/dokumente/dokumentation/technologiebetrachtungen/technologiebetrachtung_passkey-en.pdf.download.pdf/technologiebetrachtung_passk",decover,1,decover,0
+https://ncsc.admin.ch/dam/ncsc/en/dokumente/dokumentation/technologiebetrachtungen/technologiebetrachtung_passkey-en.pdf.download.pdf/technologiebetrachtung_passkey-en.pdf[^91,Technology brief Passkeys,decover,1,decover,0
+https://ncsc.gov.uk/blog-post/passkeys-promise-simpler-alternative-passwords,Passkeys: the promise of a simpler alternative to passwords,decover,1,decover,0
+https://ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts,SIM swap fraud: how criminals use phone numbers to access your online accounts,perplexity,1,perplexity,0
+https://ncsc.gov.uk/collection/mfa-for-your-corporate-online-services,Multi-factor authentication for your corporate online services,decover,1,decover,0
+https://ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa,Multi-factor authentication for your corporate online services — Recommended types of MFA,chatgpt,1,chatgpt,0
+https://ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/secure-your-email,Small organisations guide to cyber security: Secure your email,perplexity,1,perplexity,0
+https://ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-accounts,Top tips for staying secure online: Protect your accounts,perplexity,1,perplexity,0
+https://ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf,Cyber Essentials: Requirements for IT Infrastructure v3.3,decover,1,decover,0
+https://ncsc.gov.uk/guidance/authentication-methods-choosing-the-right-type,Authentication methods: choosing the right type,decover,1,decover,0
+https://ncsc.gov.uk/news/government-adopt-passkey-technology-digital-services,UK pioneering global move away from passwords,decover,1,decover,0
+https://ncsc.gov.uk/paper/traditional-user-and-fido2-credentials-personal-use[^58,Comparing the security properties of traditional user credentials and FIDO2 credentials for personal use,decover,1,decover,0
+https://ncsc.gov.uk/passkeys[^60,Passkeys: what you need to know,decover,1,decover,0
+https://ncsc.gov.uk/sites/default/files/2026-05/Passkeys-what-you-need-to-know.pdf[^61,Passkeys: what you need to know (PDF),decover,1,decover,0
+https://ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf,NCSC Annual Review 2026 (PDF),decover,1,decover,0
+https://ncsc.govt.nz/protect-your-organisation/multi-factor-authentication-and-verification,Multi-factor authentication and verification,decover,1,decover,0
+https://ncsc.nl/multifactor-authenticatie/aan-de-slag-met-passkeys,Aan de slag met passkeys,decover,1,decover,0
+https://ncsc.nl/multifactor-authenticatie/de-adoptie-van-passkeys-en-digital-identity-wallets,"[^93]: De toekomst van authenticatie: een analyse van de adoptie van passkeys en digital identity wallets, https://www.ncsc.nl/multifactor-authenticatie/de-adoptie-van-passkeys-en-digital-identity-wal",decover,1,decover,0
+https://ncsc.nl/multifactor-authenticatie/de-adoptie-van-passkeys-en-digital-identity-wallets[^93,De toekomst van authenticatie: een analyse van de adoptie van passkeys en digital identity wallets (TNO for NCSC-NL),decover,1,decover,0
+https://ncsc.nl/multifactor-authenticatie/kies-je-authenticatiemiddel-op-basis-van-het-risico,Kies je authenticatiemiddel op basis van het risico,decover,1,decover,0
+https://ndss-symposium.org/ndss-paper/a-security-and-usability-analysis-of-local-attacks-against-fido2[^346,A Security and Usability Analysis of Local Attacks Against FIDO2,decover,1,decover,0
+https://ndss-symposium.org/wp-content/uploads/2026-f656-paper.pdf[^362,"Anchors of Trust: A Usability Study on User Awareness, Consent, and Control in Cross-Device Authentication",decover,1,decover,0
+https://netcraft.com/blog/phishing-after-passkeys-what-attacks-to-expect,Phishing After Passkeys: What Attacks to Expect,decover,1,decover,0
+https://news.ycombinator.com/item?id=46305566,Passkeys relying parties can block providers (comment),decover,1,decover,0
+https://nicybersecuritycentre.gov.uk/articles/passkeys-future-secure-authentication,Passkeys: The Future of Secure Authentication,perplexity,1,perplexity,0
+https://ninjalab.io/EUCLEAK,"[^378]: EUCLEAK - NinjaLab, https://ninjalab.io/EUCLEAK",decover,1,decover,0
+https://ninjalab.io/EUCLEAK[^378,EUCLEAK,decover,1,decover,0
+https://ninjalab.io/eucleak,EUCLEAK (summary page and impacted products),claude,1,claude,0
+https://ninjalab.io/wp-content/uploads/2024/10/20241022_eucleak.pdf[^379,"EUCLEAK (full report, PDF)",decover,1,decover,0
+https://nist.gov/blogs/cybersecurity-insights/giving-nist-digital-identity-guidelines-boost-supplement-incorporating,"[^23]: Giving NIST Digital Identity Guidelines a Boost: Supplement for Incorporating Syncable Authenticators, https://www.nist.gov/blogs/cybersecurity-insights/giving-nist-digital-identity-guidelines-",decover,1,decover,0
+https://nist.gov/blogs/cybersecurity-insights/giving-nist-digital-identity-guidelines-boost-supplement-incorporating[^23,Giving NIST Digital Identity Guidelines a Boost: Supplement for Incorporating Syncable Authenticators,decover,1,decover,0
+https://nist.gov/blogs/cybersecurity-insights/lets-get-digital-updated-digital-identity-guidelines-are-here,"[^11]: Let’s get Digital! Updated Digital Identity Guidelines are Here!, https://www.nist.gov/blogs/cybersecurity-insights/lets-get-digital-updated-digital-identity-guidelines-are-here",decover,1,decover,0
+https://nist.gov/blogs/cybersecurity-insights/lets-get-digital-updated-digital-identity-guidelines-are-here[^11,Let's get Digital! Updated Digital Identity Guidelines are Here!,decover,1,decover,0
+https://nist.gov/document/digital-identity-guidelines-rev-4-slides,"[^13]: Digital Identity Guidelines Rev 4 Overview of the Final ..., https://www.nist.gov/document/digital-identity-guidelines-rev-4-slides",decover,1,decover,0
+https://nist.gov/document/digital-identity-guidelines-rev-4-slides[^13,Digital Identity Guidelines Rev 4 Overview of the Final Version (document page),decover,1,decover,0
+https://nist.gov/identity-access-management/nist-special-publication-800-63-digital-identity-guidelines[^1,SP 800-63-4 project homepage,decover,1,decover,0
+https://nist.gov/publications/incorporating-syncable-authenticators-nist-sp-800-63b,Incorporating Syncable Authenticators Into NIST SP 800-63B (SP 800-63Bsup1),decover,1,decover,0
+https://nist.gov/system/files/documents/2025/09/29/FINAL_PRESO_DIG_V4_For%20DISTRO.pdf,Digital Identity Guidelines Rev 4 – Overview of the Final Version (slides),decover,1,decover,0
+https://nvd.nist.gov/vuln/detail/CVE-2025-24180,NVD: CVE-2025-24180,decover,1,decover,0
+https://nvd.nist.gov/vuln/detail/cve-2024-45678,CVE-2024-45678,decover,1,decover,0
+https://nvd.nist.gov/vuln/detail/cve-2024-9956,NVD: CVE-2024-9956,decover,1,decover,0
+https://nvd.nist.gov/vuln/detail/cve-2026-34348,CVE-2026-34348 — National Vulnerability Database record,perplexity,1,perplexity,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf,"[^18]: Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations, https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf",decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf[^18,Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations (SP 800-171r3 PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.2pd.pdf,SP 800-63-4 second public draft (PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf,Digital Identity Guidelines (SP 800-63-4 PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A-4.pdf,"[^4]: Digital Identity Guidelines: Identity Proofing and Enrollment, https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A-4.pdf",decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A-4.pdf[^4,Digital Identity Guidelines: Identity Proofing and Enrollment (SP 800-63A-4 PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63Bsup1.pdf,NIST SP 800-63Bsup1 Incorporating Syncable Authenticators Into NIST SP 800-63B [withdrawn; superseded by 800-63B-4],claude,1,claude,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63Bsup1.pdf?content_language=English,"[^22]: Incorporating Syncable Authenticators Into NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management, https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.",decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63Bsup1.pdf?content_language=English%5B%5E22,Incorporating Syncable Authenticators Into NIST SP 800-63B (PDF with withdrawal notice),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf,SP 800-63B-4 PDF,decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63c-4.pdf,"[^8]: Digital Identity Guidelines: Federation and Assertions, https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63c-4.pdf",decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63c-4.pdf[^8,Digital Identity Guidelines: Federation and Assertions (SP 800-63C-4 PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-53r5.pdf,"[^16]: Security and Privacy Controls for Information Systems and Organizations, https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-53r5.pdf",decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-53r5.pdf[^16,Security and Privacy Controls for Information Systems and Organizations (SP 800-53r5 PDF),decover,1,decover,0
+https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-63b.pdf,SP 800-63B (Rev 3) PDF,decover,1,decover,0
+https://okta.com/blog/threat-intelligence/signing-in-without-actually-signing-in,Signing in without actually signing in,decover,1,decover,0
+https://okta.com/blog/threat-intelligence/vishing-actors-target-microsoft-entra-passkey-enrollment-/[^397,Vishing actors target Entra passkey enrollment,decover,1,decover,0
+https://okta.com/newsroom/articles/secure-sign-in-trends-report-2025,"[^323]: The Secure Sign-in Trends Report 2025, https://www.okta.com/newsroom/articles/secure-sign-in-trends-report-2025",decover,1,decover,0
+https://okta.com/newsroom/articles/secure-sign-in-trends-report-2025[^323,The Secure Sign-in Trends Report 2025,decover,1,decover,0
+https://okta.com/sites/default/files/2024-10/Secure%20Sign-in%20Trends%20Report%202024.pdf,"[^324]: The Secure Sign-in Trends Report, https://www.okta.com/sites/default/files/2024-10/Secure%20Sign-in%20Trends%20Report%202024.pdf",decover,1,decover,0
+https://okta.com/sites/default/files/2024-10/Secure%20Sign-in%20Trends%20Report%202024.pdf[^324,The Secure Sign-in Trends Report 2024 (PDF),decover,1,decover,0
+https://onlinelibrary.wiley.com/doi/10.1155/2020/8819790,FIDO UAF authenticator rebinding,decover,1,decover,0
+https://openid.net/specs/openid-connect-eap-acr-values-1_0-02.html,OpenID Connect Extended Authentication Profile ACR Values 1.0 — draft 02,perplexity,1,perplexity,0
+https://pages.nist.gov/800-63-3,NIST SP 800-63-3 Digital Identity Guidelines suite [superseded],claude,1,claude,0
+https://pages.nist.gov/800-63-3/sp800-63b.html,NIST Special Publication 800-63B (800-63-3 web edition),decover,1,decover,0
+https://pages.nist.gov/800-63-4-Implementation-Resources/authenticator/index.html,Authenticator Examples (passkeys with/without UV),decover,1,decover,0
+https://pages.nist.gov/800-63-4-Implementation-Resources/conformance/criteria.html,Conformance Criteria v0.1,decover,1,decover,0
+https://pages.nist.gov/800-63-4/sp800-63/changelog,NIST SP 800-63-4 Change Log,chatgpt,1,chatgpt,0
+https://pages.nist.gov/800-63-4/sp800-63b.html,"SP 800-63B-4: Authentication and Authenticator Management — HTML text, including Appendix B on syncable authenticators",perplexity,1,perplexity,0
+https://pages.nist.gov/800-63-4/sp800-63b/aal,63B-4 Authentication Assurance Levels (web),decover,1,decover,0
+https://pages.nist.gov/800-63-4/sp800-63b/changelog,NIST SP 800-63B-4 Change Log,chatgpt,1,chatgpt,0
+https://pages.nist.gov/800-63-4/sp800-63b/reviewers,"NIST SP 800-63B-4 2pd ""Note to Reviewers"" (syncable authenticator questions) [draft; superseded]",claude,1,claude,0
+https://passkeycentral.org/design-guidelines,Passkey Central Design Guidelines,decover,1,decover,0
+https://passkeycentral.org/design-guidelines?lang=ko,"[^155]: Design Guidelines, https://www.passkeycentral.org/design-guidelines?lang=ko",decover,1,decover,0
+https://passkeys.dev/device-support,Device Support,decover,1,decover,0
+https://passkeys.directory/,passkeys.directory,decover,1,decover,0
+https://patchandproof.com/desk/nist-sp-800-63-4-digital-identity-2025,NIST's 2025 identity guidance drew a line around syncable passkeys,decover,1,decover,0
+https://petronellatech.com/blog/passkeys-are-a-trap-do-not-use-them,Passkeys Are Not a Trap: What NIST Says About Passkeys and MFA,decover,1,decover,0
+https://petsymposium.org/popets/2022/popets-2022-0129.pdf,"[^338]: How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy, https://petsymposium.org/popets/2022/popets-2022-0129.pdf",decover,1,decover,0
+https://petsymposium.org/popets/2022/popets-2022-0129.pdf[^338,How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy,decover,1,decover,0
+https://petsymposium.org/popets/2025/popets-2025-0100.pdf,"[^356]: Privacy and Security of FIDO2 Revisited, https://petsymposium.org/popets/2025/popets-2025-0100.pdf",decover,1,decover,0
+https://petsymposium.org/popets/2025/popets-2025-0100.pdf[^356,Privacy and Security of FIDO2 Revisited,decover,1,decover,0
+https://petsymposium.org/popets/2025/popets-2025-0113.pdf,"[^357]: SoK: Web Authentication and Recovery in the Age ofEnd-to-End Encryption, https://petsymposium.org/popets/2025/popets-2025-0113.pdf",decover,1,decover,0
+https://petsymposium.org/popets/2025/popets-2025-0113.pdf[^357,SoK: Web Authentication and Recovery in the Age of End-to-End Encryption,decover,1,decover,0
+https://proofpoint.com/us/blog/threat-insight/dont-phish-let-me-down-fido-authentication-downgrade[^382,Don't Phish-let Me Down: FIDO Authentication Downgrade,decover,1,decover,0
+https://proton.me/blog/2026-autumn-winter-roadmaps,Proton product roadmaps for autumn and winter 2026,decover,1,decover,0
+https://proton.me/support/pass-use-passkeys[^263,How to use Proton Pass passkeys,decover,1,decover,0
+https://public-inspection.federalregister.gov/2025-10804.pdf,Executive Order 14306 (Federal Register public inspection PDF),claude,1,claude,0
+https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61282,Press release on the final authentication Directions,decover,1,decover,0
+https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12898,"Reserve Bank of India (Authentication Mechanisms for Digital Payment Transactions) Directions, 2025",decover,1,decover,0
+https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13642,"[^105]: Master Directions - Reserve Bank of India, https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13642",decover,1,decover,0
+https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13642%5B%5E105,"Master Directions (Authentication Framework, paras 41–43)",decover,1,decover,0
+https://releases.1password.com/mac/stable,1Password for Mac — release history,perplexity,1,perplexity,0
+https://resources.research.gov/common/attachment/Desktop/FAQs_Signing_Into_Rgov.pdf,NSF Research.gov FAQ: phishing-resistant MFA via Login.gov face or touch unlock / security keys,claude,1,claude,0
+https://rfc-editor.org/info/rfc10027,RFC 10027: Best Current Practice for Security of Cross-Device Flows,perplexity,1,perplexity,0
+https://rfc-editor.org/rfc/rfc10027.html,RFC 10027: Cross-Device Flows BCP,decover,1,decover,0
+https://rfc-editor.org/rfc/rfc8809,RFC 8809: Registries for Web Authentication (WebAuthn),decover,1,decover,0
+https://rfc-editor.org/rfc/rfc8812.html,RFC 8812,decover,1,decover,0
+https://rfc-editor.org/rfc/rfc9864.html,RFC 9864: Fully-Specified Algorithms,decover,1,decover,0
+https://rfc-editor.org/rfc/rfc9964.html,RFC 9964: ML-DSA for COSE,decover,1,decover,0
+https://rmondello.com/2026/09/07/switching-password-managers-2026,Switching Password Managers in 2026,decover,1,decover,0
+https://rulebook.centralbank.ae/en/rulebook/42-authentication-and-identity-lifecycle-management-risks,Rulebook 4.2: Authentication and Identity Lifecycle Management Risks,decover,1,decover,0
+https://rulebook.centralbank.ae/en/rulebook/ongoing-authentication-and-identity-lifecycle-management,Rulebook: Ongoing authentication and identity lifecycle management (3.75–3.77),decover,1,decover,0
+https://safety.google/safety/authentication/passkey,"[^213]: Passkey: Simple and Secure Passwordless Sign-In - Safety Center, https://safety.google/safety/authentication/passkey",decover,1,decover,0
+https://safety.google/safety/authentication/passkey[^213,Passkey: Simple and Secure Passwordless Sign-In,decover,1,decover,0
+https://sakimura.org/en/2025/07/7271,"FSA to Revise Supervisory Guidelines, Moving to Mandate Phishing-Resistant Authentication (public comments to 18 Aug 2025)",claude,1,claude,0
+https://samsung.com/africa_en/support/apps-services/how-to-create-and-use-a-passkey-in-samsung-pass,How to create and use a passkey in Samsung Pass,decover,1,decover,0
+https://scitepress.org/publishedPapers/2025/146054/pdf/index.html,WebAuthn Intent-Bound (WIB): A Framework for High-Assurance Authenticated Key Exchange on the Web,chatgpt,1,chatgpt,0
+https://sec.gov/Archives/edgar/data/1660134/000166013425000049/okta-20250131.htm,Okta Form 10-K FY2025,decover,1,decover,0
+https://security.googleblog.com/2023/05/io-2023-android-security-and-privacy.html,I/O 2023: What's new in Android security and privacy (Credential Manager),claude,1,claude,0
+https://security.googleblog.com/2023/05/so-long-passwords-thanks-for-all-phish.html?m=1,"[^219]: Google Online Security Blog: So long passwords, thanks for all the phish, https://security.googleblog.com/2023/05/so-long-passwords-thanks-for-all-phish.html?m=1",decover,1,decover,0
+https://security.googleblog.com/2024/05/passkeys-on-your-phone-computer-and-security-keys.html?hl=en_GB&via=google,"[^212]: Google Online Security Blog: Your Google Account allows you to create passkeys on your phone, computer and security keys, https://security.googleblog.com/2024/05/passkeys-on-your-phone-compute",decover,1,decover,0
+https://security.googleblog.com/2024/05/passkeys-on-your-phone-computer-and-security-keys.html?hl=en_GB&via=google%5B%5E212,"Your Google Account allows you to create passkeys on your phone, computer and security keys",decover,1,decover,0
+https://self-issued.info/?cat=33,"[^136]: W3C – Mike Jones: self-issued, https://self-issued.info/?cat=33",decover,1,decover,0
+https://self-issued.info/?p=2631,Third Version of FIDO2 Client to Authenticator Protocol (CTAP 2.2) Now a Standard,decover,1,decover,0
+https://self-issued.info/?p=2829,CTAP 2.3 post,decover,1,decover,0
+https://self-issued.info/?p=2882,Third Version of W3C WebAuthn is Now a Standard,claude,1,claude,0
+https://socket.dev/blog/password-manager-clickjacking,Researcher Exposes Zero-Day Clickjacking Vulnerabilities in Major Password Managers,decover,1,decover,0
+https://specterops.io/resources/pass-the-passkey[^393,Pass-the-Passkey Family of Attacks,decover,1,decover,0
+https://specterops.io/wp-content/uploads/sites/3/2026/08/Pass-the-Passkey_A4_v2.pdf,Pass-the-Passkey Family of Attacks — research report,perplexity,1,perplexity,0
+https://spring.io/security/cve-2026-47841,WebAuthn User Verification Bypass via Session Serialization (CVE-2026-47841),decover,1,decover,0
+https://sqrx.com/passkeys-pwned,Passkeys Pwned (vendor page),claude,1,claude,0
+https://startwithidentity.com/blog/2026-08-31-webauthn-level-3-becomes-a-w3c-recommendation,WebAuthn Level 3 is a W3C Recommendation,claude,1,claude,0
+https://startwithidentity.com/blog/2026-10-15-fido-passkey-index-2026-passkeys-reach-36-percent-of-sign-ins,FIDO Passkey Index 2026: passkeys now carry 36% of sign-ins,claude,1,claude,0
+https://startwithidentity.com/statistics/passkeys,Passkey statistics 2026,decover,1,decover,0
+https://state-of-passkeys.io/,"[^327]: State of Passkeys: Passkey Adoption Statistics & Readiness, https://state-of-passkeys.io/",decover,1,decover,0
+https://state-of-passkeys.io/[^327,State of Passkeys: Passkey Adoption Statistics & Readiness,decover,1,decover,0
+https://store.computer.org/csdl/proceedings-article/eurousec/2025/592300a040/2cQfpm3mBc4,Older adults' passkey perceptions,decover,1,decover,0
+https://support.1password.com/1password-security,About the 1Password security model,perplexity,1,perplexity,0
+https://support.1password.com/cs/passkey-security,About the security of unlocking 1Password with a passkey,perplexity,1,perplexity,0
+https://support.1password.com/import,Move your data from other applications to 1Password,chatgpt,1,chatgpt,0
+https://support.1password.com/save-use-passkeys[^247,Save and sign in with passkeys in your browser,decover,1,decover,0
+https://support.apple.com/en-gb/guide/security/sec1c89c6f3b/web,iCloud Keychain security overview,chatgpt,1,chatgpt,0
+https://support.apple.com/en-in/109016,Set up iCloud Keychain,chatgpt,1,chatgpt,0
+https://support.apple.com/en-in/120758,Use passwords and passkeys across your Apple devices,chatgpt,1,chatgpt,0
+https://support.apple.com/en-us/105115,"[^178]: Find saved passwords and passkeys on your Mac - Apple Support, https://support.apple.com/en-us/105115",decover,1,decover,0
+https://support.apple.com/en-us/105115[^178,Find saved passwords and passkeys on your Mac,decover,1,decover,0
+https://support.apple.com/en-us/109016,Set up iCloud Keychain,decover,1,decover,0
+https://support.apple.com/en-us/120758,"Use the Passwords app to create, manage, and share passwords and passkeys across Apple devices",decover,1,decover,0
+https://support.apple.com/en-us/122379,About the security content of Safari 18.4,decover,1,decover,0
+https://support.apple.com/en-us/124963,What's new for enterprise in macOS Tahoe 26,decover,1,decover,0
+https://support.apple.com/en-us/HT204085,Set up iCloud Keychain,decover,1,decover,0
+https://support.apple.com/guide/deployment/icloud-for-managed-apple-accounts-depbf9a02986/web,iCloud for Managed Apple Accounts,decover,1,decover,0
+https://support.apple.com/guide/deployment/passkey-attestation-declarative-configuration-depd218e61b5/web,Passkey Attestation declarative configuration for Apple devices,decover,1,decover,0
+https://support.apple.com/guide/iphone/export-passwords-iphf28f2e93e/ios,Export passwords to another password manager on iPhone,decover,1,decover,0
+https://support.apple.com/guide/platform-support/use-passkeys-in-iphone-and-ipad-sup742154734/web,Use passkeys in iPhone and iPad (Platform Deployment),claude,1,claude,0
+https://support.apple.com/guide/security/icloud-encryption-sec3cac31735/web,iCloud encryption,perplexity,1,perplexity,0
+https://support.apple.com/guide/security/icloud-keychain-security-overview-sec1c89c6f3b/web,"[^171]: iCloud Keychain security overview - Apple Support, https://support.apple.com/guide/security/icloud-keychain-security-overview-sec1c89c6f3b/web",decover,1,decover,0
+https://support.apple.com/guide/security/icloud-keychain-security-overview-sec1c89c6f3b/web[^171,iCloud Keychain security overview,decover,1,decover,0
+https://support.apple.com/guide/security/secb82d6b274/1/web/1,Apple Platform Security — document revision history,perplexity,1,perplexity,0
+https://support.apple.com/guide/security/secure-icloud-keychain-recovery-secdeb202947/web,Secure iCloud Keychain recovery,perplexity,1,perplexity,0
+https://support.apple.com/guide/security/secure-keychain-syncing-sec0a319b35f/web,Secure keychain syncing,perplexity,1,perplexity,0
+https://support.dashlane.com/hc/en-us/articles/21781136724114-Learn-about-passkeys,"[^258]: Learn about passkeys - Dashlane Support, https://support.dashlane.com/hc/en-us/articles/21781136724114-Learn-about-passkeys",decover,1,decover,0
+https://support.dashlane.com/hc/en-us/articles/21781136724114-Learn-about-passkeys[^258,Learn about passkeys,decover,1,decover,0
+https://support.dashlane.com/hc/en-us/articles/32830330815762-Create-and-save-a-passkey-using-Dashlane,Create and save a passkey using Dashlane,perplexity,1,perplexity,0
+https://support.dashlane.com/hc/en-us/articles/32831790815506-Can-I-share-import-export-or-back-up-passkeys-with-Dashlane,"Can I share, import, export, or back up passkeys with Dashlane?",chatgpt,1,chatgpt,0
+https://support.dashlane.com/hc/en-us/articles/32907864739474-Export-your-Dashlane-data-with-the-Credential-Exchange-Protocol-CXP,"[^260]: Export your Dashlane data with the Credential Exchange Protocol (CXP) – Dashlane, https://support.dashlane.com/hc/en-us/articles/32907864739474-Export-your-Dashlane-data-with-the-Credential-Ex",decover,1,decover,0
+https://support.dashlane.com/hc/en-us/articles/32907864739474-Export-your-Dashlane-data-with-the-Credential-Exchange-Protocol-CXP[^260,Export your Dashlane data with the Credential Exchange Protocol (CXP),decover,1,decover,0
+https://support.dashlane.com/hc/en-us/articles/7888558064274-Passkeys-in-Dashlane,Passkeys in Dashlane,perplexity,1,perplexity,0
+https://support.google.com/accounts/answer/13548313?hl=en,Sign in with a passkey instead of a password,perplexity,1,perplexity,0
+https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Fabout_passkeys.html,"[^262]: What are passkeys in LastPass?, https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Fabout_passkeys.html",decover,1,decover,0
+https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Fabout_passkeys.html%5B%5E262,What are passkeys in LastPass?,decover,1,decover,0
+https://support.microsoft.com/en-US/authenticator/changes-to-microsoft-authenticator-autofill,Changes to Microsoft Authenticator autofill,decover,1,decover,0
+https://support.microsoft.com/en-us/accounts-billing/security/manage-your-saved-passkeys,Manage your saved passkeys,perplexity,1,perplexity,0
+https://support.microsoft.com/en-us/accounts-billing/security/what-are-passkeys-why-they-matter,What are passkeys and why they matter,chatgpt,1,chatgpt,0
+https://support.nordpass.com/hc/en-us/articles/12984678202641-Passkeys-FAQs,Passkeys FAQs,decover,1,decover,0
+https://support.okta.com/help/s/article/enhancing-phishing-resistant-authentication-capabilities-in-okta?language=en_US,Enhancing Phishing-Resistant Authentication Capabilities in Okta,decover,1,decover,0
+https://swissbit.com/en/support/security-advisories/sb-2024-01,Security Advisory SB-2024-01: Infineon ECDSA Private Key Recovery,decover,1,decover,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456,Microsoft Entra news announcements from Microsoft Ignite November 2026,decover,1,decover,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456[^232,Microsoft Entra news announcements from Microsoft Ignite November 2026,decover,1,decover,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/passkeys-aren%E2%80%99t-the-finish-line-eliminating-fallbacks-and-fixing-recovery/3627345[^234,Passkeys aren't the finish line: Eliminating fallbacks and fixing recovery,decover,1,decover,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/sign-in-to-microsoft-apps-with-passkeys-from-external-identity-providers/4556448,Sign in to Microsoft apps with passkeys from external identity providers,decover,1,decover,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/synced-passkeys-and-high-assurance-account-recovery/3627343,Synced passkeys and high assurance account recovery,claude,1,claude,0
+https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%E2%80%99s-new-in-microsoft-entra-november-2026/4556457,What's new in Microsoft Entra: November 2026,decover,1,decover,0
+https://techtarget.com/cybersecurity/news/366613642/FIDO-unveils-new-specifications-to-transfer-passkeys,FIDO unveils new specifications to transfer passkeys,claude,1,claude,0
+https://techzei.com/move-passkeys-between-password-managers,How to Move Passkeys Between Password Managers Safely,decover,1,decover,0
+https://thehackernews.com/2026/08/new-passkey-attacks-can-recover-synced.html,New Passkey Attacks Can Recover Synced Private Keys or Bypass Phishing-Resistant MFA,decover,1,decover,0
+https://theregister.com/2026/04/23/ncsc_passkey_tech_now_reliable,NCSC: Passkeys now good enough to be the default standard,claude,1,claude,0
+https://theregister.com/security/2025/12/06/death-to-one-time-text-codes-passkeys-are-the-new-hotness/2644773,Death to one-time text codes: Passkeys are the new hotness,decover,1,decover,0
+https://ttlab.hopto.org/blog/2026-07-16-passkey-credential-exchange-half-shipped?lang=en,"Passkey Portability Only Half Arrived: CXF Became a Standard, CXP Is Still a 2024 Working Draft",claude,1,claude,0
+https://unit42.paloaltonetworks.com/passwordless-authentication,Google Cloud Authenticator: The Hidden Mechanisms of Passwordless Authentication,perplexity,1,perplexity,0
+https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks[^395,"Pass the Passkey: A Novel Attack Surface in Passwordless Authentication (""Pass-ta-key"")",decover,1,decover,0
+https://us-cert.cisa.gov/resources-tools/resources/mobile-communications-best-practice-guidance,Mobile Communications Best Practice Guidance (resource page),decover,1,decover,0
+https://usenix.org/conference/soups2025/presentation/lassak,From TOTPs to Security Keys: Studying the Reality of Passwordless FIDO2 Authentication With PIN and Biometrics in a Corporate Environment — SOUPS 2025,perplexity,1,perplexity,0
+https://usenix.org/conference/soups2025/presentation/ramat-poster,A Systematic Analysis of the Passkey User Experience — SOUPS 2025 poster and extended abstract,perplexity,1,perplexity,0
+https://usenix.org/conference/soups2026/presentation/ramat,Passkeys in the Wild: A Systematic Study of FIDO2 User Experience Consistency Across Websites,chatgpt,1,chatgpt,0
+https://usenix.org/conference/usenixsecurity21/presentation/lassak,"“It’s Stored, Hopefully, on an Encrypted Server”: Mitigating Users’ Misconceptions About FIDO2 Biometric WebAuthn — USENIX Security 2021",perplexity,1,perplexity,0
+https://usenix.org/conference/usenixsecurity21/presentation/ulqinaku,Is Real-time Phishing Eliminated with FIDO? Social Engineering Downgrade Attacks against FIDO Protocols — USENIX Security 2021,perplexity,1,perplexity,0
+https://usenix.org/conference/usenixsecurity24/presentation/lassak,Why Aren’t We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication — USENIX Security 2024,perplexity,1,perplexity,0
+https://usenix.org/conference/usenixsecurity26/cycle1-accepted-papers,PASSKEYS-RADAR / The State of Passkeys: USENIX Security ’26 accepted-paper record and dataset description,chatgpt,1,chatgpt,0
+https://usenix.org/conference/usenixsecurity26/presentation/daffalla[^369,"""Maybe there's only one passkey?"": Challenges Investigating and Remediating Adversarial Passkeys",decover,1,decover,0
+https://usenix.org/conference/usenixsecurity26/presentation/jannett[^368,The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web,decover,1,decover,0
+https://usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-215-islam.pdf,Detecting Compromise of Passkey Storage on the Cloud (CASPER),claude,1,claude,0
+https://usenix.org/system/files/sec21-lassak.pdf,"[^334]: It's Stored, Hopefully, on an Encrypted Server: Mitigating Users' Misconceptions About FIDO2 Biometric WebAuthn, https://www.usenix.org/system/files/sec21-lassak.pdf",decover,1,decover,0
+https://usenix.org/system/files/sec21-lassak.pdf[^334,"It's Stored, Hopefully, on an Encrypted Server: Mitigating Users' Misconceptions About FIDO2 Biometric WebAuthn",decover,1,decover,0
+https://usenix.org/system/files/sec21-roche.pdf,"[^333]: A Side Journey To Titan, https://www.usenix.org/system/files/sec21-roche.pdf",decover,1,decover,0
+https://usenix.org/system/files/sec21-roche.pdf[^333,A Side Journey To Titan,decover,1,decover,0
+https://usenix.org/system/files/soups2021-owens.pdf,"[^335]: User Perceptions of the Usability and Security of Smartphones as FIDO2 Roaming Authenticators, https://www.usenix.org/system/files/soups2021-owens.pdf",decover,1,decover,0
+https://usenix.org/system/files/soups2021-owens.pdf[^335,User Perceptions of the Usability and Security of Smartphones as FIDO2 Roaming Authenticators,decover,1,decover,0
+https://usenix.org/system/files/soups2025-lassak.pdf[^359,From TOTPs to Security Keys: Studying the Reality of Passwordless FIDO2 Authentication With PIN and Biometrics in a Corporate Environment,decover,1,decover,0
+https://usenix.org/system/files/soups2026-ramat.pdf,"[^370]: Passkeys in the Wild: A Systematic Study of FIDO2 User Experience Consistency Across Websites, https://www.usenix.org/system/files/soups2026-ramat.pdf",decover,1,decover,0
+https://usenix.org/system/files/soups2026-ramat.pdf[^370,Passkeys in the Wild: A Systematic Study of FIDO2 User Experience Consistency Across Websites,decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity24-lassak.pdf,"[^350]: Why Aren't We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication, https://www.usenix.org/system/files/usenixsecurity24-lassak.pdf",decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity24-lassak.pdf[^350,Why Aren't We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication,decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity25-daffalla.pdf[^354,A Framework for Abusability Analysis: The Case of Passkeys in Interpersonal Threat Models,decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity25-islam.pdf,"[^353]: Detecting Compromise of Passkey Storage on the Cloud, https://www.usenix.org/system/files/usenixsecurity25-islam.pdf",decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity25-islam.pdf[^353,Detecting Compromise of Passkey Storage on the Cloud (CASPER),decover,1,decover,0
+https://usenix.org/system/files/usenixsecurity26-artifact-jannett.pdf,The State of Passkeys — artifact appendix and dataset/tool descriptions,perplexity,1,perplexity,0
+https://usenix.org/system/files/usenixsecurity26-daffalla.pdf,"""Maybe there's only one passkey?"": Challenges Investigating and Remediating Adversarial Passkeys",claude,1,claude,0
+https://usenix.org/system/files/usenixsecurity26-jannett.pdf[^326,The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web,decover,1,decover,0
+https://w3.org/2026/06/wpt-webauthn-2026-06-26.html,Web Authentication Level 3 implementation report,perplexity,1,perplexity,0
+https://w3.org/2026/06/wpt-webauthn-2026-06-26.html[^113,WebAuthn Level 3 Implementation Report,decover,1,decover,0
+https://w3.org/2026/09/wg-webauthn-charter.html,Web Authentication Working Group Charter,decover,1,decover,0
+https://w3.org/TR/2021/WD-webauthn-3-20210427,Web Authentication Level 3 First Public Working Draft,decover,1,decover,0
+https://w3.org/TR/2023/WD-webauthn-3-20230927,Web Authentication Level 3 Working Draft,decover,1,decover,0
+https://w3.org/TR/2025/WD-dbsc-1-20250821,Device Bound Session Credentials (First Public Working Draft),decover,1,decover,0
+https://w3.org/TR/2025/WD-webauthn-3-20250127,Web Authentication Level 3 Working Draft,decover,1,decover,0
+https://w3.org/TR/2026/CRD-secure-payment-confirmation-20261130,Secure Payment Confirmation (Candidate Recommendation Draft),decover,1,decover,0
+https://w3.org/TR/2026/WD-digital-credentials-20261204,Digital Credentials (Working Draft),decover,1,decover,0
+https://w3.org/TR/dbsc,"[^130]: Device Bound Session Credentials, https://www.w3.org/TR/dbsc",decover,1,decover,0
+https://w3.org/TR/webauthn,Web Authentication (unversioned latest),decover,1,decover,0
+https://w3.org/TR/webauthn-3,Web Authentication Level 3 (Recommendation text),claude,1,claude,0
+https://w3.org/groups/wg/webauthn/charters,Web Authentication Working Group – Charters (history),decover,1,decover,0
+https://w3.org/news/2025/first-public-working-draft-device-bound-session-credentials,"[^131]: First Public Working Draft: Device Bound Session Credentials, https://www.w3.org/news/2025/first-public-working-draft-device-bound-session-credentials",decover,1,decover,0
+https://w3.org/news/2025/first-public-working-draft-device-bound-session-credentials[^131,First Public Working Draft: Device Bound Session Credentials,decover,1,decover,0
+https://w3.org/news/2026/first-public-working-draft-web-authentication-an-api-for-accessing-public-key-credentials-level-4,"[^119]: First Public Working Draft: Web Authentication: An API for accessing Public Key Credentials Level 4, https://www.w3.org/news/2026/first-public-working-draft-web-authentication-an-api-for-acces",decover,1,decover,0
+https://w3.org/news/2026/first-public-working-draft-web-authentication-an-api-for-accessing-public-key-credentials-level-4/[^119,First Public Working Draft: Web Authentication … Level 4,decover,1,decover,0
+https://w3.org/news/2026/updated-candidate-recommendation-web-authentication-an-api-for-accessing-public-key-credentials-level-3,Updated Candidate Recommendation: Web Authentication Level 3 [superseded snapshot; CR Snapshot 26 May 2026],claude,1,claude,0
+https://w3.org/news/2026/web-authentication-an-api-for-accessing-public-key-credentials-level-3-is-now-a-w3c-recommendation[^114,Web Authentication … Level 3 is now a W3C Recommendation,decover,1,decover,0
+https://w3.org/standards/history/secure-payment-confirmation,Secure Payment Confirmation publication history,decover,1,decover,0
+https://w3.org/standards/history/webauthn-3[^115,Web Authentication – Level 3 publication history,decover,1,decover,0
+https://w3.org/standards/history/webauthn-4,[^120]: Web Authentication: An API for accessing Public Key Credentials - Level 4 publication history,decover,1,decover,0
+https://w3.org/standards/history/webauthn-4[^120,Web Authentication – Level 4 publication history,decover,1,decover,0
+https://w3c.github.io/webappsec-dbsc,Device Bound Session Credentials (Editor's Draft),decover,1,decover,0
+https://w3c.github.io/webauthn/[^113,Web Authentication Editor's Draft,decover,1,decover,0
+https://waed.uscourts.gov/fisma-upload/user-guide/authentication/passkey-setup,U.S. District Court E.D. Wash. FISMA upload user guide: Passkey setup,claude,1,claude,0
+https://web.dev/case-studies/yahoo-japan-passkeys,"[^313]: How Yahoo! JAPAN increased passkeys adoption to 11% and reduced SMS OTP costs, https://web.dev/case-studies/yahoo-japan-passkeys",decover,1,decover,0
+https://web.dev/case-studies/yahoo-japan-passkeys[^313,How Yahoo! JAPAN increased passkeys adoption to 11% and reduced SMS OTP costs,decover,1,decover,0
+https://whitehouse.gov/presidential-actions/2025/06/sustaining-select-efforts-to-strengthen-the-nations-cybersecurity-and-amending-executive-order-13694-and-executive-order-14144,"[^44]: Sustaining Select Efforts to Strengthen the Nation's Cybersecurity and Amending Executive Order 13694 and Executive Order 14144 – The White House, https://www.whitehouse.gov/presidential-action",decover,1,decover,0
+https://whitehouse.gov/presidential-actions/2025/06/sustaining-select-efforts-to-strengthen-the-nations-cybersecurity-and-amending-executive-order-13694-and-executive-order-14144[^44,"EO 14306, Sustaining Select Efforts to Strengthen the Nation's Cybersecurity and Amending EO 13694 and EO 14144",decover,1,decover,0
+https://whitehouse.gov/wp-content/uploads/2025/06/eo-14306.pdf,Executive Order 14306 Sustaining Select Efforts To Strengthen the Nation's Cybersecurity and Amending EO 13694 and EO 14144 (removes EO 14144 WebAuthn/phishing-resistant identity pilots provisions),claude,1,claude,0
+https://wired.com/story/passkey-portability-fido-alliance,The War on Passwords Is One Step Closer to Being Over,decover,1,decover,0
+https://workspace.google.com/blog/identity-and-security/defending-against-account-takeovers-top-threats-passkeys-and-dbsc?e=48754805,"[^309]: Defending against account takeovers from today’s top threats with passkeys and DBSC, https://workspace.google.com/blog/identity-and-security/defending-against-account-takeovers-top-threats-pas",decover,1,decover,0
+https://workspace.google.com/blog/identity-and-security/defending-against-account-takeovers-top-threats-passkeys-and-dbsc?e=48754805&hl=en,Defending against account takeovers from today's top threats with passkeys and DBSC,decover,1,decover,0
+https://workspace.google.com/blog/identity-and-security/defending-against-account-takeovers-top-threats-passkeys-and-dbsc[^309,Defending against account takeovers from today's top threats with passkeys and DBSC,decover,1,decover,0
+https://yubico.com/blog/survey-says-your-dogs-name-isnt-a-password,Survey says your dog's name isn't a password,decover,1,decover,0
+https://yubico.com/press-releases/high-awareness-low-adoption-new-survey-reveals-nearly-half-of-security-professionals-still-rely-on-passwords,"High Awareness, Low Adoption: New Survey Reveals Nearly Half of Security Professionals Still Rely on Passwords",decover,1,decover,0
+https://yubico.com/support/security-advisories,Security advisories — current and historical advisory index,perplexity,1,perplexity,0
+https://yubico.com/support/security-advisories/ysa-2024-03[^400,Security Advisory YSA-2024-03: Infineon ECDSA Private Key Recovery,decover,1,decover,0
+https://zdnet.com/article/your-passkeys-could-be-vulnerable-to-attack-and-everyone-including-you-must-act,"Your passkeys could be vulnerable to attack, and everyone - including you - must act",decover,1,decover,0
+https://zendesk.login.gov/hc/en-us/articles/51087393091092-Authentication-Overview,Authentication Overview,decover,1,decover,0
+https://zendesk.login.gov/hc/en-us/articles/51087473406356-Customizing-MFA-Configuration,Customizing MFA Configuration,decover,1,decover,0

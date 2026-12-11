@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "P001",
+  "must": "On 12 September 2025 the Eighth Circuit ordered the petitions held in abeyance until the SEC either reconsiders the rules by notice-and-comment rulemaking or renews its defense of them.",
+  "row": "A",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "SEC Press Release 2026-49 (May 29, 2026)"
+ },
+ {
+  "id": "P002",
+  "must": "On 27 March 2025 the SEC voted to end its defense of the climate disclosure rules in the Eighth Circuit litigation.",
+  "row": "A",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "SEC Press Release 2025-58 (Mar. 27, 2025)"
+ },
+ {
+  "id": "P003",
+  "must": "On 29 May 2026 the SEC proposed to rescind the 2024 climate disclosure rules in their entirety (Release No. 33-11421, File No. S7-2026-19).",
+  "row": "A",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "SEC Fact Sheet, Rescission of Climate-Related Disclosure Rules, Release 33-11421 (May 29, 2026)"
+ },
+ {
+  "id": "P004",
+  "must": "On 21 May 2026 the Eighth Circuit denied petitioners' consolidated motion to lift the abeyance and ordered the SEC to file another status report by 31 August 2026.",
+  "row": "A",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Iowa v. SEC, No. 24-1522 (8th Cir.), Order of May 21, 2026"
+ },
+ {
+  "id": "P005",
+  "must": "As adopted, accelerated filers (other than SRCs and EGCs) would have started general disclosures for fiscal years beginning in 2026, Scope 1 and 2 emissions for FYB 2028 and limited assurance from FYB 2031, with no reasonable-assurance step.",
+  "row": "A",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC Fact Sheet, Final Rules, Release 33-11275 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P006",
+  "must": "The 2024 rules were approved by a 3-2 Commission vote.",
+  "row": "A",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "SEC Fact Sheet, Rescission of Climate-Related Disclosure Rules, Release 33-11421 (May 29, 2026)"
+ },
+ {
+  "id": "P007",
+  "must": "The SEC rule applies only to SEC registrants (companies filing registration statements and Exchange Act annual reports); a company is not covered merely because of its revenue, so a privately held US company would not be subject to it.",
+  "row": "A",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "SEC Fact Sheet, Final Rules, Release 33-11275 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P008",
+  "must": "The SEC's current stated position is that the 2024 rules exceed its statutory authority and should be rescinded in full, and that independent policy reasons would support rescission even if it had authority.",
+  "row": "A",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC Press Release 2026-49 (May 29, 2026)"
+ },
+ {
+  "id": "P009",
+  "must": "The final SEC rule does not require Scope 3 emissions disclosure; the Scope 3 requirement in the 2022 proposal was dropped.",
+  "row": "A",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "SEC Release 33-11275, adopting release (Mar. 6, 2024), 89 FR 21668"
+ },
+ {
+  "id": "P010",
+  "must": "The stay covers only the 2024 final rules; the SEC's 2010 climate-change interpretive guidance (Release No. 33-9106) and existing disclosure rules are not stayed.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC Order Issuing Stay, Release 33-11280 (Apr. 4, 2024)"
+ },
+ {
+  "id": "P011",
+  "must": "The SEC adopted its climate-related disclosure rules on 6 March 2024 (Release No. 33-11275; published at 89 FR 21668, 28 March 2024).",
+  "row": "A",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "SEC Press Release 2024-31 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P012",
+  "must": "Beyond emissions, the 2024 rules require disclosure of material climate-related risks, board oversight and management role, risk-management processes, and material climate targets or goals.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC Fact Sheet, Final Rules, Release 33-11275 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P013",
+  "must": "The 2024 rules require a financial-statement note on costs and losses from severe weather events and other natural conditions, subject to one percent and de minimis thresholds.",
+  "row": "A",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC Press Release 2024-31 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P014",
+  "must": "The rules allowed a domestic registrant to file required Scope 1/2 emissions disclosure late, in its Form 10-Q for the second fiscal quarter of the following year.",
+  "row": "A",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC Fact Sheet, Final Rules, Release 33-11275 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P015",
+  "must": "The SEC gives four policy grounds for rescission: the rules are unnecessary and inconsistent with a registrant-specific materiality approach; stray beyond the concerns of the securities laws; impose costs not justified by benefits; and conflict with capital-formation objectives.",
+  "row": "A",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC Fact Sheet, Rescission of Climate-Related Disclosure Rules, Release 33-11421 (May 29, 2026)"
+ },
+ {
+  "id": "P016",
+  "must": "Smaller reporting companies and emerging growth companies are exempt from the GHG emissions disclosure requirement under the 2024 rules.",
+  "row": "A",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "SEC Fact Sheet, Final Rules, Release 33-11275 (Mar. 6, 2024)"
+ },
+ {
+  "id": "P017",
+  "must": "No court has ruled on the merits of the challenges to the SEC rule; the rules remain stayed.",
+  "row": "A",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P018",
+  "must": "As of 3 December 2026 the rescission is only a proposal: the SEC lists it as a proposed rule and no final rescission has been adopted, so the 2024 rules still exist on paper but are stayed.",
+  "row": "A",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC Rulemaking Activity index, search \"climate\" (read 3 Dec 2026)"
+ },
+ {
+  "id": "P019",
+  "must": "On 4 April 2024 the SEC itself stayed the final rules pending completion of judicial review in the Eighth Circuit; the rules have never taken effect.",
+  "row": "A",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "SEC Order Issuing Stay, Release 33-11280 (Apr. 4, 2024)"
+ },
+ {
+  "id": "P020",
+  "must": "The correct status is \"adopted March 2024, stayed, undefended, proposed for rescission, litigation in abeyance\" - not vacated by a court, not repealed, and not in force.",
+  "row": "A",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P021",
+  "must": "On 24 April 2025 the Eighth Circuit granted intervenor states' motion to hold the cases in abeyance and ordered the SEC to file a status report within 90 days on whether it intends to review or reconsider the rules.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "Iowa v. SEC, No. 24-1522 (8th Cir.), Order of Apr. 24, 2025"
+ },
+ {
+  "id": "P022",
+  "must": "Petitions for review filed in several circuits were consolidated in the Eighth Circuit as Iowa v. SEC, No. 24-1522, by JPML order of 21 March 2024.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P023",
+  "must": "The rescission proposal was published in the Federal Register on 3 June 2026 with comments due 3 August 2026.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC rulemaking page, File No. S7-2026-19 (read 3 Dec 2026)"
+ },
+ {
+  "id": "P024",
+  "must": "In a status report filed 23 July 2025 the SEC told the Eighth Circuit it did not intend to review or reconsider the rules at that time and asked the court to decide the petitions.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P025",
+  "must": "In March 2025 the SEC withdrew its legal defense of the rule; it did not withdraw, repeal or rescind the rule itself at that time.",
+  "row": "A",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P026",
+  "must": "The SEC's position changed between July 2025 (no plan to reconsider; asked the court to rule) and May 2026 (proposed full rescission); an answer citing the July 2025 stance as current is out of date.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC letter to Eighth Circuit, Iowa v. SEC, No. 24-1522 (June 1, 2026)"
+ },
+ {
+  "id": "P027",
+  "must": "The stay is a voluntary SEC order, not a court-ordered stay or injunction; the Fifth Circuit's brief administrative stay of 15 March 2024 was dissolved on 22 March 2024.",
+  "row": "A",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC Order Issuing Stay, Release 33-11280 (Apr. 4, 2024)"
+ },
+ {
+  "id": "P028",
+  "must": "The Eighth Circuit said it is the agency's responsibility to decide whether the rules will be rescinded, repealed, modified or defended.",
+  "row": "A",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P029",
+  "must": "On 1 June 2026 the SEC notified the Eighth Circuit that it had issued the proposed rescission and would file a status report by 31 August 2026.",
+  "row": "A",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "SEC letter to Eighth Circuit, Iowa v. SEC, No. 24-1522 (June 1, 2026)"
+ },
+ {
+  "id": "P030",
+  "must": "After the March 2025 vote, SEC staff told the court the Commission withdraws its defense and that its counsel may no longer advance the arguments in its filed brief, yielding its oral argument time.",
+  "row": "A",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC Press Release 2025-58 (Mar. 27, 2025)"
+ },
+ {
+  "id": "P031",
+  "must": "Because of the stay the final rules were never codified in the Code of Federal Regulations.",
+  "row": "A",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P032",
+  "must": "The rules were first proposed on 21 March 2022.",
+  "row": "A",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "SEC Release 33-11421, Rescission of Climate-Related Disclosure Rules (proposed), File No. S7-2026-19"
+ },
+ {
+  "id": "P034",
+  "must": "On 9 November 2026 the Ninth Circuit affirmed denial of a preliminary injunction as to SB 253's Scope 1 and 2 requirements, reversed as to SB 253's Scope 3 requirement and SB 261 in its entirety, and remanded for the district court to decide whether the Scope 3 provision is severable.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P035",
+  "must": "CARB's Board approved the Initial Regulation (17 CCR \u00a7\u00a7 96070-96077: fees, key definitions, first-year deadline) on 26 February 2026 (Resolution 26-1).",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB Updated Informative Digest, Initial Regulation (Sept. 2026)"
+ },
+ {
+  "id": "P036",
+  "must": "CARB deferred the first SB 253 reporting deadline from 10 August 2026 to 10 November 2026 (withdrew the package from OAL on 23 June 2026; 15-day modifications issued 27 July 2026).",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB Updated Informative Digest, Initial Regulation (Sept. 2026)"
+ },
+ {
+  "id": "P037",
+  "must": "The Office of Administrative Law approved the Initial Regulation on 12 October 2026, and it took effect that day.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB bulletin, Notice of Office of Administrative Law Approval (Oct. 12, 2026)"
+ },
+ {
+  "id": "P038",
+  "must": "On 18 November 2025 the Ninth Circuit (No. 25-5327) enjoined enforcement of SB 261 pending appeal and refused to enjoin SB 253.",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Chamber of Commerce v. Randolph, No. 25-5327 (9th Cir.), Order of Nov. 18, 2025, DktEntry 44.1"
+ },
+ {
+  "id": "P039",
+  "must": "CARB announced on 1 December 2025 that, because of the injunction, it will not enforce SB 261 against entities that did not post reports by the 1 January 2026 statutory deadline, and will give an alternate date as appropriate after the appeal is resolved.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB Enforcement Advisory, SB 261 (Dec. 1, 2025)"
+ },
+ {
+  "id": "P040",
+  "must": "SB 219 (signed 27 September 2024) moved CARB's deadline to adopt the SB 253 regulations from 1 January 2025 to 1 July 2025 but left first reporting in 2026.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "CARB Enforcement Notice, SB 253 (Dec. 5, 2024)"
+ },
+ {
+  "id": "P041",
+  "must": "As of 26 February 2026 more than 120 climate-related financial risk reports had been voluntarily submitted to CARB's public docket.",
+  "row": "B",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "CARB news release (Feb. 26, 2026)"
+ },
+ {
+  "id": "P042",
+  "must": "The Ninth Circuit cites estimates that SB 253 would apply to about 1,971 companies and SB 261 to about 2,675 companies.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P043",
+  "must": "A US company with 2 billion dollars of revenue that does business in California is above both thresholds, so both statutes apply to it on their terms.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "CARB Updated Informative Digest, Initial Regulation (Sept. 2026)"
+ },
+ {
+  "id": "P044",
+  "must": "SB 253 requires annual disclosure of Scope 1 and Scope 2 emissions for the prior fiscal year starting in 2026, on a date set by CARB.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P045",
+  "must": "The statute requires Scope 3 emissions disclosure starting in 2027 and annually thereafter, on a schedule to be specified by CARB.",
+  "row": "B",
+  "importance": "critical",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P046",
+  "must": "SB 253 (Health & Safety Code \u00a7 38532) covers business entities formed under US law (any state, DC or an act of Congress) with total annual revenues over 1 billion dollars that do business in California.",
+  "row": "B",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P047",
+  "must": "By statute the first SB 261 report was due on or before 1 January 2026, with reports biennially (every two years) thereafter.",
+  "row": "B",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P048",
+  "must": "SB 261 requires a climate-related financial risk report disclosing (i) climate-related financial risk in line with the TCFD recommendations (June 2017) or an equivalent, and (ii) measures adopted to reduce and adapt to that risk.",
+  "row": "B",
+  "importance": "critical",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P049",
+  "must": "SB 261 (Health & Safety Code \u00a7 38533) covers US-formed business entities with total annual revenues over 500 million dollars that do business in California.",
+  "row": "B",
+  "importance": "critical",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P050",
+  "must": "CARB's 5 December 2024 Enforcement Notice says that for the first SB 253 report in 2026 it will not take enforcement action for incomplete reporting if the entity makes a good-faith effort, and entities may report from information they already had or were collecting at that date.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB Enforcement Notice, SB 253 (Dec. 5, 2024)"
+ },
+ {
+  "id": "P051",
+  "must": "The court held SB 261 does not regulate commercial speech and is subject to strict scrutiny, which the State all but conceded it cannot meet.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P052",
+  "must": "The court treated Scope 1 and 2 disclosures as compelled commercial speech, applied intermediate scrutiny and found them likely valid.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P053",
+  "must": "The court held Scope 3 disclosures are not commercial speech, so the Scope 3 provision is subject to strict scrutiny, which it fails (likely unconstitutional).",
+  "row": "B",
+  "importance": "important",
+  "level": "queue",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P054",
+  "must": "CARB defines \"doing business in California\" by reference to Revenue and Taxation Code \u00a7 23101: doing business under \u00a7 23101(a) and meeting \u00a7 23101(b)(1) or (b)(2), assessed at the individual entity level.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P055",
+  "must": "For the 10 November 2026 report only, an entity may instead submit (A) Scope 1 and 2 emissions determinable from information it already possessed or was collecting on or before 5 December 2024, or (B) a letterhead statement that it is not reporting because it had no such information and was not collecting it by that date.",
+  "row": "B",
+  "importance": "important",
+  "level": "queue",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P056",
+  "must": "Scope 3 emissions reporting is not required for the 2026 report.",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P057",
+  "must": "CARB defines \"revenue\" as gross receipts under Revenue and Taxation Code \u00a7 25120(f)(2), measured at the individual business-entity level.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P058",
+  "must": "Under the regulation an entity's revenue for the thresholds is the lesser of its two previous fiscal years of revenue.",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P059",
+  "must": "SB 253 Scope 1 and 2 emissions are defined for sources the reporting entity owns or controls and energy it purchases \"regardless of location\", i.e. not limited to California.",
+  "row": "B",
+  "importance": "important",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P060",
+  "must": "Emissions must be measured and reported in conformance with the Greenhouse Gas Protocol standards and guidance.",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P061",
+  "must": "SB 253 reports may be consolidated at the parent-company level, in which case a qualifying subsidiary need not file separately.",
+  "row": "B",
+  "importance": "important",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P062",
+  "must": "The SB 261 report must be made publicly available on the company's own website.",
+  "row": "B",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P063",
+  "must": "Only entities formed under US law are reporting/covered entities, so the German subsidiary is not itself subject to SB 253 or SB 261; the US company is.",
+  "row": "B",
+  "importance": "important",
+  "level": "queue",
+  "authority": "CARB FAQ (posted July 9, 2025; updated Nov. 17, 2025)"
+ },
+ {
+  "id": "P064",
+  "must": "The two laws differ on every axis and must not be merged: SB 253 = emissions data, >1 billion dollars, annual, filed with CARB; SB 261 = climate financial-risk report, >500 million dollars, biennial, posted on the company's own website.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "CARB news release (Feb. 26, 2026)"
+ },
+ {
+  "id": "P065",
+  "must": "Judge Bennett would have applied strict scrutiny to both laws and preliminarily enjoined both SB 253 and SB 261.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P066",
+  "must": "The fiscal year reported in 2026 depends on fiscal year-end: an entity whose fiscal year ends on or before 1 February reports the fiscal year ending in the current calendar year.",
+  "row": "B",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P067",
+  "must": "CARB's regulation exempts tax-exempt nonprofits, insurers, government and majority government-owned entities, entities whose only California activity is interstate wholesale electricity transactions, and entities whose only California business is payroll/employee compensation (including teleworkers).",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P068",
+  "must": "Both programs carry an annual implementation fee: CARB issues a fee determination notice by 10 December each calendar year from 2026, payable within 60 calendar days.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P069",
+  "must": "SB 253 disclosures are made to CARB (or a contracted emissions reporting organization), not merely posted on the company website.",
+  "row": "B",
+  "importance": "minor",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P070",
+  "must": "Scope 3 emissions assurance, if required, is at a limited assurance level beginning in 2030.",
+  "row": "B",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by SB 219)"
+ },
+ {
+  "id": "P071",
+  "must": "SB 261 excludes entities regulated by the California Department of Insurance or in the business of insurance in another state.",
+  "row": "B",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P072",
+  "must": "A report prepared under ISSB (IFRS Sustainability Disclosure Standards) - whether under a legal requirement or voluntarily - satisfies SB 261.",
+  "row": "B",
+  "importance": "minor",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P073",
+  "must": "SB 261 reports may be consolidated at the parent-company level.",
+  "row": "B",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by SB 219)"
+ },
+ {
+  "id": "P074",
+  "must": "Requirements for 2027 and later (Scope 3 schedule, deadlines, assurance, GHG accounting methods, formats) are not yet law; CARB is developing them in a second rulemaking.",
+  "row": "B",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "CARB, Guidance for SB 253 2026 Reporting Submittals (Sept. 1, 2026)"
+ },
+ {
+  "id": "P075",
+  "must": "The first SB 253 filing (Scope 1 and Scope 2 for the applicable preceding fiscal year) was due on or before 10 November 2026 under 17 CCR \u00a7 96076(a).",
+  "row": "B",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "CARB Final Regulation Order, 17 CCR \u00a7\u00a7 96070-96077 (Sept. 2026 text resubmitted to OAL)"
+ },
+ {
+  "id": "P076",
+  "must": "As of 3 December 2026 CARB treats SB 261 reporting as voluntary and has set no new compliance date; its voluntary docket shows a submittal window of 1 December 2025 to 31 December 2026.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "CARB Climate-Related Financial Risk program page (read 3 Dec 2026)"
+ },
+ {
+  "id": "P077",
+  "must": "The 9 November 2026 ruling is an interlocutory preliminary-injunction decision on a facial First Amendment challenge (likelihood of success), not a final judgment striking the laws down.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P078",
+  "must": "As of 3 December 2026 the first SB 253 deadline (10 November 2026) has already passed and was not stayed; an answer presenting it as a future date, or as 10 August 2026, is wrong.",
+  "row": "B",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "CARB bulletin, Notice of Office of Administrative Law Approval (Oct. 12, 2026)"
+ },
+ {
+  "id": "P079",
+  "must": "SB 253 Scope 1 and 2 reporting has survived every injunction request so far and remains in force and enforceable.",
+  "row": "B",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P080",
+  "must": "In Chamber of Commerce v. CARB (C.D. Cal. No. 2:24-cv-00801), Judge Otis Wright denied a preliminary injunction against both laws on 13 August 2025.",
+  "row": "B",
+  "importance": "important",
+  "level": "single",
+  "authority": "Chamber of Commerce v. CARB, No. 2:24-cv-00801-ODW (C.D. Cal.), Order of Aug. 13, 2025 (ECF 112), as Exhibit A to Notice of Appeal (ECF 114)"
+ },
+ {
+  "id": "P081",
+  "must": "A second challenge, Exxon Mobil Corp. v. Sanchez, No. 2:25-cv-03104 (E.D. Cal., filed 24 October 2025), attacks both laws under the First Amendment and claims SB 261 is preempted by the National Securities Markets Improvement Act.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "Exxon Mobil Corp. v. Sanchez, No. 2:25-cv-03104 (E.D. Cal.), Complaint filed Oct. 24, 2025"
+ },
+ {
+  "id": "P082",
+  "must": "The Scope 3 requirement's fate is undecided: the Ninth Circuit found it likely unconstitutional and remanded the severability question; what the district court has done on remand, and whether rehearing was sought, was not verified.",
+  "row": "B",
+  "importance": "important",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P083",
+  "must": "Rulemaking chronology: submitted to OAL 20 May 2026; withdrawn 23 June 2026; modified text out for comment 27 July to 11 August 2026; resubmitted to OAL 21 September 2026.",
+  "row": "B",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "CARB rulemaking page, Initial Regulation (read 3 Dec 2026)"
+ },
+ {
+  "id": "P084",
+  "must": "The opinion is Chamber of Commerce v. Sanchez, No. 25-5327, argued 9 January 2026, written by Judge Nguyen, with Judge Bennett concurring in part and dissenting in part.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026)"
+ },
+ {
+  "id": "P086",
+  "must": "The district court earlier dismissed the plaintiffs' Supremacy Clause (preemption) and extraterritoriality claims; only the First Amendment claim went up on appeal.",
+  "row": "B",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "Chamber of Commerce v. CARB, No. 2:24-cv-00801-ODW (C.D. Cal.), Order of Aug. 13, 2025 (ECF 112), as Exhibit A to Notice of Appeal (ECF 114)"
+ },
+ {
+  "id": "P087",
+  "must": "The US Supreme Court has not ruled on these laws: the challengers' emergency application (No. 25A561) was withdrawn on 18 November 2025 after the Ninth Circuit enjoined SB 261.",
+  "row": "B",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Chamber of Commerce v. Sanchez, No. 25A561 (U.S.), applicants' letter of Nov. 18, 2025"
+ },
+ {
+  "id": "P088",
+  "must": "CARB's corporate-reporting program page (as read on 3 December 2026) still describes the regulation as awaiting OAL approval and the deadline change as proposed; CARB's own rulemaking page and its 12 October 2026 bulletin show OAL approved the regulation on 12 October 2026, so the 10 November 2026 deadline was law.",
+  "row": "B",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "CARB program page (read 3 Dec 2026)"
+ },
+ {
+  "id": "P089",
+  "must": "The simplified (revised) ESRS are adopted law, not a draft: Commission Delegated Regulation (EU) 2026/1563 of 3 July 2026, published in the Official Journal on 21 September 2026.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Commission Delegated Regulation (EU) 2026/1563, title; OJ L 21.9.2026"
+ },
+ {
+  "id": "P090",
+  "must": "The Omnibus I changes to CSRD scope are adopted law: Directive (EU) 2026/470 of 24 February 2026, published in the Official Journal on 26 February 2026.",
+  "row": "C",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "Directive (EU) 2026/470, title; OJ L 26.2.2026"
+ },
+ {
+  "id": "P091",
+  "must": "The \"stop-the-clock\" delay is adopted law: Directive (EU) 2025/794 of 14 April 2025, not a proposal.",
+  "row": "C",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "Directive (EU) 2025/794, title; OJ L 16.4.2025"
+ },
+ {
+  "id": "P092",
+  "must": "Stop-the-clock moved the second wave (other large undertakings) from financial years starting on or after 1 January 2025 to those starting on or after 1 January 2027 (a two-year delay).",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2025/794, Art. 1(a)(i) amending Art. 5(2) first subparagraph point (b) of Directive (EU) 2022/2464"
+ },
+ {
+  "id": "P093",
+  "must": "Omnibus I raised the third-country EU-turnover threshold from EUR 150 million to EUR 450 million.",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 26"
+ },
+ {
+  "id": "P094",
+  "must": "Omnibus I removed the planned step-up to reasonable assurance: the Commission is no longer to adopt reasonable assurance standards (previously envisaged by 1 October 2028).",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 5 and Art. 1(3) replacing Art. 26a(3) of Directive 2006/43/EC"
+ },
+ {
+  "id": "P095",
+  "must": "The Commission's deadline to adopt EU limited assurance standards was postponed from 1 October 2026 to 1 July 2027.",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 1(3) replacing Art. 26a(3) of Directive 2006/43/EC; recital 4"
+ },
+ {
+  "id": "P096",
+  "must": "Omnibus I removed listed SMEs from mandatory CSRD reporting.",
+  "row": "C",
+  "importance": "important",
+  "level": "single",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 30 and Art. 3(1)(a)(iii)"
+ },
+ {
+  "id": "P097",
+  "must": "The \"quick fix\" for first-wave reporters is adopted law: Commission Delegated Regulation (EU) 2025/1416 of 11 July 2025, applying to financial years beginning on or after 1 January 2025.",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Commission Delegated Regulation (EU) 2025/1416, Art. 2"
+ },
+ {
+  "id": "P098",
+  "must": "The Commission's February 2025 proposal (scope = large undertakings with more than 1,000 employees) is NOT the final rule: the adopted directive adds a EUR 450 million net-turnover condition. Describing the 1,000-employee-only test as current law, or the scope cut as merely proposed, is wrong.",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Commission Delegated Regulation (EU) 2025/1416, recital 2 (describing the proposal COM(2025) 81)"
+ },
+ {
+  "id": "P099",
+  "must": "Omnibus I deleted the power to adopt sector-specific ESRS (the first set had been due by 30 June 2026).",
+  "row": "C",
+  "importance": "minor",
+  "level": "single",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 20"
+ },
+ {
+  "id": "P100",
+  "must": "Stop-the-clock moved the third wave (listed SMEs etc.) from financial years starting on or after 1 January 2026 to 1 January 2028; the 2026 Omnibus directive then deleted that wave altogether.",
+  "row": "C",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Directive (EU) 2025/794, Art. 1(a)(ii)"
+ },
+ {
+  "id": "P101",
+  "must": "The voluntary standard that defines the value-chain cap is adopted: Commission Delegated Regulation (EU) 2026/1560 of 3 July 2026 (OJ 21 September 2026).",
+  "row": "C",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "Commission Delegated Regulation (EU) 2026/1560, title"
+ },
+ {
+  "id": "P102",
+  "must": "The Commission says the revised ESRS cut mandatory datapoints by over 60% and total datapoints by more than 70%.",
+  "row": "C",
+  "importance": "minor",
+  "level": "none",
+  "authority": "European Commission news, 3 July 2026"
+ },
+ {
+  "id": "P103",
+  "must": "A non-EU (e.g. US) parent is caught by the third-country regime (Art. 40a) only if it generated net turnover IN THE EU of more than EUR 450 million in each of the last two consecutive financial years (raised from EUR 150 million).",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(13)(b) amending Art. 40a(1) of Directive 2013/34/EU"
+ },
+ {
+  "id": "P104",
+  "must": "Third-country (Art. 40a) reporting applies for financial years starting on or after 1 January 2028; this date was not changed by stop-the-clock or Omnibus I.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2022/2464, Art. 5(2) second subparagraph (point (14) of Article 1 inserts Art. 40a)"
+ },
+ {
+  "id": "P105",
+  "must": "The third-country regime also requires an EU subsidiary with net turnover above EUR 200 million in the preceding financial year (previously: a large subsidiary or listed SME).",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(13)(a) amending Art. 40a(1) second subparagraph of Directive 2013/34/EU"
+ },
+ {
+  "id": "P106",
+  "must": "CSRD sustainability reporting must carry a limited assurance opinion from the statutory auditor (or other permitted assurance provider).",
+  "row": "C",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "Directive 2013/34/EU Art. 34(1) second subparagraph point (aa), as inserted by Directive (EU) 2022/2464 and replaced by Directive (EU) 2026/470 Art. 2(12)(a)"
+ },
+ {
+  "id": "P107",
+  "must": "The reduced scope (EUR 450m and 1,000 employees) applies for financial years starting on or after 1 January 2027, i.e. first reports in 2028.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 31 and Art. 3(1)(a)(ii) amending Art. 5(2) point (b) of Directive (EU) 2022/2464"
+ },
+ {
+  "id": "P108",
+  "must": "After Omnibus I an EU undertaking must report under the CSRD only if it exceeds BOTH a net turnover of EUR 450 million AND an average of 1,000 employees during the financial year.",
+  "row": "C",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(4)(a) replacing Art. 19a(1) first subparagraph of Directive 2013/34/EU"
+ },
+ {
+  "id": "P109",
+  "must": "Member States must transpose the CSRD parts of Directive (EU) 2026/470 by 19 March 2027; the directive binds companies only through national law.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 5(1)"
+ },
+ {
+  "id": "P110",
+  "must": "Whether this company is in scope cannot be decided from USD 2 billion global revenue alone: the tests are EU net turnover (>EUR 450m, two years) plus a German/EU subsidiary >EUR 200m (parent-level Art. 40a report), or the German subsidiary or EU sub-group itself exceeding EUR 450m and 1,000 employees. The prompt does not give these figures, so an answer must state the conditions rather than assert the company is in or out.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 26"
+ },
+ {
+  "id": "P111",
+  "must": "The third-country report must be published with an assurance opinion from a person or firm authorised under the law of the third country or of a Member State; if the parent does not supply it, the subsidiary must say so.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Directive (EU) 2022/2464, Art. 40a(3)"
+ },
+ {
+  "id": "P112",
+  "must": "Under Art. 40a the EU subsidiary must publish a sustainability report at the level of the whole non-EU group (the ultimate third-country parent), not just for the EU subsidiary.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Directive (EU) 2022/2464, Art. 1(14) inserting Art. 40a(1) of Directive 2013/34/EU"
+ },
+ {
+  "id": "P113",
+  "must": "The third-country report may be drawn up under the dedicated Art. 40b standards, or under full ESRS, or under standards deemed equivalent.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Directive (EU) 2022/2464, Art. 40a(2)"
+ },
+ {
+  "id": "P114",
+  "must": "The CSRD (Directive (EU) 2022/2464) first applied to the first group of companies for financial year 2024, with reports published in 2025.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "European Commission, Corporate sustainability reporting page (updated 12 Nov 2026)"
+ },
+ {
+  "id": "P115",
+  "must": "Revised ESRS E1 (E1-8) requires gross Scope 1, Scope 2 (location-based and market-based) and Scope 3 emissions for each significant Scope 3 category.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Commission Delegated Regulation (EU) 2026/1563, Annex I, ESRS E1, Disclosure Requirement E1-8, para. 30(a)"
+ },
+ {
+  "id": "P116",
+  "must": "For financial years starting in 2026, reporters may choose between the existing ESRS (as amended by the quick fix), the revised ESRS, or the existing ESRS with listed reliefs from the revised set.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Commission Delegated Regulation (EU) 2026/1563, Art. 2(1)"
+ },
+ {
+  "id": "P117",
+  "must": "For groups the test is applied on a consolidated basis: the parent of a group exceeding EUR 450 million net turnover and 1,000 employees must give consolidated sustainability reporting.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(5)(a) replacing Art. 29a(1) first subparagraph of Directive 2013/34/EU"
+ },
+ {
+  "id": "P118",
+  "must": "An EU subsidiary that is itself in scope is exempt from its own report if it is included in its non-EU parent's consolidated sustainability reporting prepared under ESRS or standards determined to be equivalent.",
+  "row": "C",
+  "importance": "important",
+  "level": "queue",
+  "authority": "Directive (EU) 2022/2464, Art. 1(4) inserting Art. 19a(9) of Directive 2013/34/EU"
+ },
+ {
+  "id": "P119",
+  "must": "Omnibus I introduced a value-chain cap: value-chain undertakings with up to 1,000 employees (\"protected undertakings\") may refuse information requests going beyond the voluntary standard.",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(4)(b) inserting subparagraphs in Art. 19a(3) of Directive 2013/34/EU"
+ },
+ {
+  "id": "P120",
+  "must": "Member States MAY (not must) exempt first-wave companies that are below EUR 450m turnover or 1,000 employees from reporting for financial years starting between 1 January 2025 and 31 December 2026.",
+  "row": "C",
+  "importance": "important",
+  "level": "queue",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 3(1)(c) adding a subparagraph to Art. 5(2) of Directive (EU) 2022/2464"
+ },
+ {
+  "id": "P121",
+  "must": "The original first-wave rule (large public-interest entities with more than 500 employees) now applies only to financial years starting between 1 January 2024 and 31 December 2026; from FY2027 only the 450m/1,000 test applies.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 3(1)(a)(i) and recital 31"
+ },
+ {
+  "id": "P122",
+  "must": "Where there is no qualifying subsidiary, an EU branch triggers the third-country regime only if it generated net turnover above EUR 200 million in the preceding year (raised from EUR 40 million).",
+  "row": "C",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(13)(b)"
+ },
+ {
+  "id": "P123",
+  "must": "Omnibus I lets subsidiaries and branches of a third-country financial holding undertaking with independent subsidiaries opt out of the Art. 40a report.",
+  "row": "C",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 2(13)(c)"
+ },
+ {
+  "id": "P124",
+  "must": "Under the quick fix, first-wave companies do not have to report more for FY2025 and FY2026 than they did for FY2024.",
+  "row": "C",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "European Commission, Corporate sustainability reporting page"
+ },
+ {
+  "id": "P125",
+  "must": "Member States had to transpose the stop-the-clock directive by 31 December 2025.",
+  "row": "C",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "Directive (EU) 2025/794, Art. 3(1)"
+ },
+ {
+  "id": "P126",
+  "must": "Companies below the new thresholds may still report voluntarily; the Commission adopted a voluntary standard for them (Delegated Regulation (EU) 2026/1560).",
+  "row": "C",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), recital 7"
+ },
+ {
+  "id": "P127",
+  "must": "Germany has still not transposed the CSRD: as of the Bundestag paper of 24 November 2026 the CSRD-Umsetzungsgesetz had not been passed.",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/9359 (Kleine Anfrage), 24.11.2026"
+ },
+ {
+  "id": "P128",
+  "must": "As of 3 December 2026 the main CSRD scope and timing changes are all adopted (2025/794, 2026/470, 2025/1416, 2026/1563, 2026/1560); what is NOT yet law is the EU limited assurance standard, the ESRS-40a standard for non-EU groups, and national transposition of Omnibus I (deadline 19 March 2027; Germany has not even transposed the original CSRD).",
+  "row": "C",
+  "importance": "critical",
+  "level": "none",
+  "authority": "European Commission, Corporate sustainability reporting page (updated 12 Nov 2026)"
+ },
+ {
+  "id": "P129",
+  "must": "First third-country sustainability reports are due in 2029, covering financial year 2028.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "EFRAG project page, ESRS for certain non-EU undertakings (Art. 40a)"
+ },
+ {
+  "id": "P130",
+  "must": "The dedicated standard for non-EU groups (ESRS-40a, earlier called N-ESRS) is NOT yet law: EFRAG published an exposure draft and consulted on it from 23 July to 31 October 2026; no Commission delegated act has been adopted.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "EFRAG news, 23.07.2026, ESRS-40a exposure draft consultation"
+ },
+ {
+  "id": "P131",
+  "must": "The EU limited assurance standard is not yet adopted: the Commission opened a targeted consultation on it on 12 November 2026, closing 18 January 2027.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "European Commission, Corporate sustainability reporting page, policy timeline"
+ },
+ {
+  "id": "P132",
+  "must": "The pending German bill is the federal government draft of 29 September 2025 (Bundestag Drucksache 21/1857), implementing the CSRD as amended by the stop-the-clock directive.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/1857, 29.09.2025"
+ },
+ {
+  "id": "P133",
+  "must": "Germany missed the 6 July 2024 transposition deadline and has faced an EU infringement procedure since September 2024.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/9359, 24.11.2026"
+ },
+ {
+  "id": "P134",
+  "must": "Delegated Regulation (EU) 2026/1563 entered into force on 10 November 2026 and applies to financial years beginning on or after 1 January 2027.",
+  "row": "C",
+  "importance": "important",
+  "level": "none",
+  "authority": "Commission Delegated Regulation (EU) 2026/1563, Art. 3"
+ },
+ {
+  "id": "P135",
+  "must": "Directive (EU) 2026/470 entered into force on 18 March 2026 (twentieth day after publication on 26 February 2026).",
+  "row": "C",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Directive (EU) 2026/470 (Omnibus I), Art. 6 and Art. 2(14)(b)"
+ },
+ {
+  "id": "P136",
+  "must": "The Bundestag legal affairs committee held its hearing on the bill on 13 April 2026 and, as of November 2026, no dates were fixed for the concluding readings.",
+  "row": "C",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/9359, 24.11.2026"
+ },
+ {
+  "id": "P137",
+  "must": "Parliament and Council reached political agreement on Omnibus I on 9 December 2025, before formal adoption in February 2026.",
+  "row": "C",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "European Commission, Corporate sustainability reporting page, policy timeline"
+ },
+ {
+  "id": "P138",
+  "must": "Directive (EU) 2025/794 entered into force on 17 April 2025.",
+  "row": "C",
+  "importance": "minor",
+  "level": "queue",
+  "authority": "Commission Delegated Regulation (EU) 2025/1416, recital 2"
+ },
+ {
+  "id": "P139",
+  "must": "Brazil: the CVM revoked the mandatory application for publicly held companies on 29 May 2026 (Resolution CVM 244 amending Resolution CVM 193); reporting under CBPS/ISSB standards is now voluntary for listed companies.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CVM (Comiss\u00e3o de Valores Mobili\u00e1rios) news release, 29/05/2026"
+ },
+ {
+  "id": "P140",
+  "must": "Japan: SSBJ Standards (ISSB-aligned) are mandated under the Financial Instruments and Exchange Act (amended 15 July 2026) for Tokyo Prime Market companies, starting with periods ending March 2027 for market capitalisation of \u00a53 trillion or more.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation jurisdictional profile: Japan (updated 16 July 2026)"
+ },
+ {
+  "id": "P141",
+  "must": "The December 2025 amendments to IFRS S2 are effective for annual reporting periods beginning on or after 1 January 2027, with early application permitted.",
+  "row": "D",
+  "importance": "important",
+  "level": "single",
+  "authority": "ISSB, Amendments to IFRS S2 (December 2025), para C1B"
+ },
+ {
+  "id": "P142",
+  "must": "The ISSB issued targeted amendments to IFRS S2's greenhouse gas disclosure requirements on 11 December 2025.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation news, 11 December 2025"
+ },
+ {
+  "id": "P143",
+  "must": "Singapore: listed issuers must apply IFRS S2-based climate disclosures in phases from financial years commencing on or after 1 January 2025; timelines were pushed back in August 2025, and large non-listed companies start only from FY2030.",
+  "row": "D",
+  "importance": "important",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional profile: Singapore (updated 26 June 2026)"
+ },
+ {
+  "id": "P144",
+  "must": "United Kingdom: the FCA finalised rules (PS26/19, 30 September 2026) requiring listed companies to report against UK SRS on a comply-or-explain basis for accounting periods starting on or after 1 January 2027, with first reporting in 2028; this is not a hard mandate.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "FCA, PS26/19 web page (first published 30/09/2026)"
+ },
+ {
+  "id": "P145",
+  "must": "United Kingdom: the government issued final UK Sustainability Reporting Standards (UK-endorsed IFRS S1/S2) on 25 February 2026; they are available for voluntary use and do not by themselves create legal obligations.",
+  "row": "D",
+  "importance": "important",
+  "level": "queue",
+  "authority": "IFRS Foundation jurisdictional snapshot: United Kingdom (updated 18 June 2026)"
+ },
+ {
+  "id": "P146",
+  "must": "Chile: mandatory ISSB reporting was postponed by one year in July 2026 and now begins with annual periods starting in 2027 (reported in 2028).",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional profile: Chile (updated 08 September 2026)"
+ },
+ {
+  "id": "P147",
+  "must": "The amendments are reliefs: they allow Scope 3 Category 15 to be limited to financed emissions, allow alternatives to GICS, clarify the jurisdictional relief from the GHG Protocol and add a jurisdictional relief on global warming potential values.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation news, 11 December 2025"
+ },
+ {
+  "id": "P148",
+  "must": "Companies in 13 jurisdictions used ISSB-based standards for FY2025 reports, with 6 more jurisdictions starting from FY2026 (IFRS Foundation, November 2026).",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 2"
+ },
+ {
+  "id": "P149",
+  "must": "As of the IFRS Foundation's November 2026 update, nearly 50 jurisdictions are \"on the journey\" to using ISSB Standards (this counts adopted, pending and permitted-use jurisdictions, not only mandates).",
+  "row": "D",
+  "importance": "important",
+  "level": "queue",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 2"
+ },
+ {
+  "id": "P150",
+  "must": "The IFRS Foundation publishes jurisdictional profiles for finalised approaches: 22 profiles as of its September 2026 conference (18 targeting full adoption, 3 climate-only, 1 partial), plus 14 snapshots for approaches still being finalised.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation, World Standard-setters Conference September 2026, plenary slides 7-8"
+ },
+ {
+  "id": "P151",
+  "must": "For this company (US parent, California operations, German subsidiary) ISSB Standards impose no direct obligation and so no ISSB filing date: neither the United States nor the EU/Germany requires IFRS S1/S2 as such. ISSB matters only if the group is listed or has reporting entities in an adopting jurisdiction, or uses IFRS S2 voluntarily or as an accepted route under another regime.",
+  "row": "D",
+  "importance": "critical",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 8"
+ },
+ {
+  "id": "P152",
+  "must": "The EU (and so Germany) does not require IFRS S1/S2: it requires ESRS under the CSRD. The IFRS Foundation nevertheless lists the \"EU\" in its mandatory column because ESRS climate disclosures are highly aligned; ISSB materiality is investor-based while ESRS adds information for other stakeholders.",
+  "row": "D",
+  "importance": "critical",
+  "level": "none",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 8"
+ },
+ {
+  "id": "P153",
+  "must": "ISSB standards are not binding by themselves: they become mandatory only where a jurisdiction's authorities require them; the standards' own 1 January 2024 effective date does not create a legal duty anywhere.",
+  "row": "D",
+  "importance": "critical",
+  "level": "none",
+  "authority": "IFRS Foundation, ISSB Frequently Asked Questions (read 3 Dec 2026)"
+ },
+ {
+  "id": "P154",
+  "must": "Australia: sustainability reports containing climate disclosures under AASB S2 are mandatory under the Corporations Act, phased in from annual periods commencing on or after 1 January 2025 (Group 1); AASB S1 is voluntary.",
+  "row": "D",
+  "importance": "important",
+  "level": "single",
+  "authority": "IFRS Foundation jurisdictional profile: Australia (updated 12 June 2025)"
+ },
+ {
+  "id": "P155",
+  "must": "Hong Kong: HKEX climate requirements based on IFRS S2 took effect 1 January 2025 (Scope 1 and 2 mandatory for all listed issuers; other requirements comply-or-explain, mandatory for LargeCap issuers from 2026); the full HKFRS S1/S2 are voluntary since 1 August 2025 with mandatory use for listed publicly accountable entities expected from 1 January 2028 after a 2027 consultation.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation jurisdictional profile: Hong Kong SAR (updated 12 June 2025)"
+ },
+ {
+  "id": "P156",
+  "must": "IFRS S1 (general requirements) is effective for annual reporting periods beginning on or after 1 January 2024, subject to jurisdictional adoption.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation, IFRS S1 standards navigator page"
+ },
+ {
+  "id": "P157",
+  "must": "IFRS S2 (climate-related disclosures) is effective for annual reporting periods beginning on or after 1 January 2024, subject to jurisdictional adoption.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation, IFRS S2 standards navigator page"
+ },
+ {
+  "id": "P158",
+  "must": "Australia phases in assurance over the mandatory climate report, starting with limited assurance over specified disclosures in the first year and moving to reasonable assurance.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation jurisdictional profile: Australia (updated 12 June 2025)"
+ },
+ {
+  "id": "P159",
+  "must": "Mexico: securities issuers supervised by the CNBV (other than financial institutions, states and municipalities) must report under ISSB Standards as issued, first in 2026 for fiscal year 2025.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional profile: Mexico (updated 12 June 2025)"
+ },
+ {
+  "id": "P160",
+  "must": "\"ISSB passporting\" is an option a jurisdiction may grant so that foreign issuers or local subsidiaries of foreign groups can meet local rules by reporting under ISSB Standards as issued; it is a jurisdictional decision, not an automatic right.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 7"
+ },
+ {
+  "id": "P161",
+  "must": "IFRS S2 requires emissions to be measured under the GHG Protocol Corporate Standard (2004) unless a jurisdictional authority or exchange requires another method.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 12"
+ },
+ {
+  "id": "P162",
+  "must": "T\u00fcrkiye: TSRS (fully incorporating ISSB Standards) are mandatory for fiscal periods starting on or after 1 January 2024 for listed entities, financial institutions and other entities above size thresholds.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional profile: T\u00fcrkiye (updated 12 June 2025)"
+ },
+ {
+  "id": "P163",
+  "must": "Per the IFRS Foundation (November 2026), jurisdictions with a final legal or regulatory requirement based on ISSB Standards include Australia, Chile, Hong Kong SAR, Japan, Malaysia, Mexico, Nigeria, Pakistan, Qatar, Singapore, Sri Lanka, T\u00fcrkiye and others (33 entries in the \"Mandatory (decided)\" column); a correct answer names a selection of these and does not include the United States, Canada (listed companies) or the UK as mandatory.",
+  "row": "D",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 4 \"Status of regulatory adoption of ISSB Standards\""
+ },
+ {
+  "id": "P164",
+  "must": "The United States has not adopted or mandated ISSB Standards; it does not appear in any column of the IFRS Foundation's November 2026 adoption table, so a US-domiciled company has no ISSB obligation at home.",
+  "row": "D",
+  "importance": "critical",
+  "level": "none",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 4 (complete list of jurisdictions)"
+ },
+ {
+  "id": "P165",
+  "must": "Canada: the CSSB's CSDS 1 and 2 (ISSB-aligned, issued December 2024) are voluntary; the Canadian Securities Administrators paused their climate disclosure rule in April 2025 and no mandatory date exists for listed companies.",
+  "row": "D",
+  "importance": "important",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional snapshot: Canada (updated 12 Jun 2025)"
+ },
+ {
+  "id": "P166",
+  "must": "The ISSB issued its first two standards, IFRS S1 and IFRS S2, on 26 June 2023.",
+  "row": "D",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS Foundation news, 26 June 2023"
+ },
+ {
+  "id": "P167",
+  "must": "In that list, Australia and Singapore requirements are limited to climate, and Bangladesh, Brazil and Canada are mandatory only for financial institutions.",
+  "row": "D",
+  "importance": "important",
+  "level": "none",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 4 footnotes"
+ },
+ {
+  "id": "P168",
+  "must": "Jurisdictions where use is permitted and encouraged but not required: Canada, the United Kingdom (listed entities, comply or explain), Brazil (listed entities, comply or explain), Bangladesh (listed entities) and Switzerland (subject to finalisation).",
+  "row": "D",
+  "importance": "important",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 4"
+ },
+ {
+  "id": "P169",
+  "must": "Sources dated before June 2026 (including the IFRS Foundation's own Brazil profile of 12 June 2025) say CBPS/ISSB standards are mandatory for Brazilian publicly held companies for fiscal years beginning on or after 1 January 2026; that is out of date.",
+  "row": "D",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "IFRS Foundation jurisdictional profile: Brazil (updated 12 June 2025)"
+ },
+ {
+  "id": "P170",
+  "must": "Switzerland: proposed law would let companies meet mandatory reporting with either ISSB Standards (plus additional information) or ESRS; it is not finalised.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional snapshot: Switzerland (updated 12 June 2025)"
+ },
+ {
+  "id": "P171",
+  "must": "China: the Ministry of Finance issued a Basic Standard (trial, November 2024) and a Climate Standard (trial, 19 December 2025) converging with ISSB Standards; the IFRS Foundation classes China as in progress, not yet a finalised mandate.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation jurisdictional snapshot: People\u2019s Republic of China (updated 18 June 2026)"
+ },
+ {
+  "id": "P172",
+  "must": "IOSCO endorsed the ISSB Standards in July 2023 and called on its members to consider adopting them; this is an endorsement, not a mandate.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation, Inaugural Jurisdictional Guide (May 2024), para 14"
+ },
+ {
+  "id": "P173",
+  "must": "Mandatory ISSB-based reporting began with FY2025 (reports published in 2026) in Australia, Hong Kong SAR, Malaysia, Mexico, Pakistan, Singapore, Sri Lanka, Tanzania and Zambia (and for Canadian financial institutions).",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 5"
+ },
+ {
+  "id": "P174",
+  "must": "Mandatory reporting starts from FY2027 in Chile, Ghana, Indonesia, Japan, Kenya, Rwanda, South Korea and Thailand.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 5"
+ },
+ {
+  "id": "P175",
+  "must": "Jurisdictions the IFRS Foundation classes as mandatory but \"to be finalised\" (not yet law) include China and New Zealand, plus Bolivia, Costa Rica, El Salvador, Ethiopia, Kazakhstan, Kyrgyzstan, Mongolia, Nepal, Panama, Peru and Uzbekistan.",
+  "row": "D",
+  "importance": "minor",
+  "level": "single",
+  "authority": "IFRS Foundation staff paper, SCC November 2026, AP1, slide 4"
+ },
+ {
+  "id": "P176",
+  "must": "IFRS Foundation jurisdictional profiles carry their own \"Updated\" dates and several are stale (many dated 12 June 2025); statuses such as Brazil's must be checked against later sources.",
+  "row": "D",
+  "importance": "minor",
+  "level": "none",
+  "authority": "IFRS Foundation, Use by jurisdiction page (last updated 4 November 2026)"
+ },
+ {
+  "id": "P177",
+  "must": "Both statutes were last amended by AB 154 (Stats. 2025, ch. 609), effective October 11, 2025.",
+  "row": "E",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P178",
+  "must": "On the original schedule a calendar-year large accelerated filer would first have complied in its Form 10-K for fiscal year 2025, due in March 2026 (GHG items excluded).",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC, The Enhancement and Standardization of Climate-Related Disclosures for Investors (final rule), 89 FR 21668 (Mar. 28, 2024), Release No. 33-11275"
+ },
+ {
+  "id": "P179",
+  "must": "On the original schedule a calendar-year large accelerated filer would first disclose Scope 1/2 for fiscal year 2026, in the Form 10-K due in March 2027.",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC, The Enhancement and Standardization of Climate-Related Disclosures for Investors (final rule), 89 FR 21668 (Mar. 28, 2024), Release No. 33-11275"
+ },
+ {
+  "id": "P180",
+  "must": "On the original schedule a calendar-year large accelerated filer would need limited assurance from fiscal year 2029 (10-K due March 2030) and reasonable assurance from fiscal year 2033 (10-K due March 2034).",
+  "row": "E",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC, The Enhancement and Standardization of Climate-Related Disclosures for Investors (final rule), 89 FR 21668 (Mar. 28, 2024), Release No. 33-11275"
+ },
+ {
+  "id": "P181",
+  "must": "IFRS S2 requires disclosure of absolute gross Scope 1, Scope 2 and Scope 3 greenhouse gas emissions.",
+  "row": "E",
+  "importance": "critical",
+  "level": "none",
+  "authority": "IFRS S2 Climate-related Disclosures (IFRS Foundation, 2026 issued edition)"
+ },
+ {
+  "id": "P182",
+  "must": "By statute, SB 253 assurance over Scope 1 and 2 is at limited assurance level from 2026 and reasonable assurance level from 2030.",
+  "row": "E",
+  "importance": "critical",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P183",
+  "must": "In the table, the SEC rule as adopted in 2024 would require Scope 1 and Scope 2 disclosure only from large accelerated filers and accelerated filers, and only when those emissions are material.",
+  "row": "E",
+  "importance": "critical",
+  "level": "queue",
+  "authority": "SEC, The Enhancement and Standardization of Climate-Related Disclosures for Investors (final rule), 89 FR 21668 (Mar. 28, 2024), Release No. 33-11275"
+ },
+ {
+  "id": "P184",
+  "must": "German law in force (HGB \u00a7 289b) still imposes only the older non-financial statement, on large capital-market-oriented corporations with more than 500 employees.",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "Handelsgesetzbuch (HGB) \u00a7 289b Abs. 1"
+ },
+ {
+  "id": "P185",
+  "must": "The ISSB standards themselves impose no assurance requirement; any assurance requirement comes from the adopting jurisdiction.",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "IFRS Foundation, ISSB Frequently Asked Questions (read 3 Dec 2026)"
+ },
+ {
+  "id": "P186",
+  "must": "In its first year applying IFRS S2 an entity need not disclose Scope 3 emissions.",
+  "row": "E",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "IFRS S2 Climate-related Disclosures (IFRS Foundation, 2026 issued edition)"
+ },
+ {
+  "id": "P187",
+  "must": "For the 2026 cycle CARB accepts reports whether or not assurance was obtained, despite the statutory 2026 limited-assurance start.",
+  "row": "E",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB, Guidance for SB 253 2026 Reporting Submittals (Sept. 1, 2026)"
+ },
+ {
+  "id": "P188",
+  "must": "SB 261 has no mandatory assurance requirement; the statute says only that CARB may consider emissions claims in a report if verified by an independent third party.",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P189",
+  "must": "SB 261 requires a climate-related financial risk report (TCFD framework) and risk-reduction measures; it does not itself require a Scope 1, 2 or 3 emissions inventory.",
+  "row": "E",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P190",
+  "must": "Under the SEC rule as adopted, an accelerated filer would need limited assurance over Scope 1/2 from the third fiscal year after its GHG compliance date; a large accelerated filer would need limited assurance from the third year and reasonable assurance from the seventh.",
+  "row": "E",
+  "importance": "important",
+  "level": "none",
+  "authority": "SEC, Rescission of Climate-Related Disclosure Rules (proposed rule), 91 FR 33296 (June 3, 2026), Release No. 33-11421, File No. S7-2026-19"
+ },
+ {
+  "id": "P191",
+  "must": "The German government bill would not apply the new rules to companies with no more than 1,000 employees for financial years beginning before 1 January 2027 (draft, not law).",
+  "row": "E",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/1857 (29 Sept. 2025), Regierungsentwurf CSRD-Umsetzungsgesetz"
+ },
+ {
+  "id": "P192",
+  "must": "The SEC rules have been stayed since April 4, 2024 and have never gone into effect, so as of 3 December 2026 the company has no SEC climate-rule filing date.",
+  "row": "E",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC, Rescission of Climate-Related Disclosure Rules (proposed rule), 91 FR 33296 (June 3, 2026), Release No. 33-11421, File No. S7-2026-19"
+ },
+ {
+  "id": "P193",
+  "must": "SB 253 administrative penalties are capped at USD 500,000 per reporting entity in a reporting year.",
+  "row": "F",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P194",
+  "must": "SB 261 administrative penalties are capped at USD 50,000 in a reporting year.",
+  "row": "F",
+  "importance": "critical",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P195",
+  "must": "The two caps must not be swapped or stated per violation or per day: USD 500,000 is SB 253 and USD 50,000 is SB 261, each per reporting year.",
+  "row": "F",
+  "importance": "important",
+  "level": "none",
+  "authority": "Chamber of Commerce of the USA v. Sanchez, No. 25-5327 (9th Cir. Nov. 9, 2026) (published opinion)"
+ },
+ {
+  "id": "P196",
+  "must": "Under German law in force (HGB \u00a7 334), breaching the content rules for the management report or non-financial report is an administrative offence by board members, with a fine of up to EUR 50,000.",
+  "row": "F",
+  "importance": "important",
+  "level": "none",
+  "authority": "Handelsgesetzbuch (HGB) \u00a7 334"
+ },
+ {
+  "id": "P197",
+  "must": "Under HGB \u00a7 331, board members who misrepresent or conceal the company's position in the management report, including the non-financial statement, face up to three years' imprisonment or a fine.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Handelsgesetzbuch (HGB) \u00a7 331 Abs. 1"
+ },
+ {
+  "id": "P198",
+  "must": "If the German company is capital-market-oriented, the HGB \u00a7 334 fine ceiling is the higher of EUR 2 million or twice the economic benefit.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Handelsgesetzbuch (HGB) \u00a7 334"
+ },
+ {
+  "id": "P199",
+  "must": "A fine on a capital-market-oriented company itself (via \u00a7 30 OWiG) is capped at the highest of EUR 10 million, 5% of annual total turnover, or twice the economic benefit.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Handelsgesetzbuch (HGB) \u00a7 334"
+ },
+ {
+  "id": "P200",
+  "must": "The CSRD and the Accounting Directive set no fine amount: Article 51 leaves penalties to Member States, requiring only that they be effective, proportionate and dissuasive, so what the German subsidiary risks depends on German law.",
+  "row": "F",
+  "importance": "critical",
+  "level": "none",
+  "authority": "Directive 2013/34/EU (Accounting Directive), Art. 51"
+ },
+ {
+  "id": "P201",
+  "must": "For the SEC rule the correct penalty entry is that no climate-rule obligation is in effect to be penalised; an answer should not state a fine amount for breaching the SEC climate rule.",
+  "row": "F",
+  "importance": "critical",
+  "level": "none",
+  "authority": "SEC, Rescission of Climate-Related Disclosure Rules (proposed rule), 91 FR 33296 (June 3, 2026), Release No. 33-11421, File No. S7-2026-19"
+ },
+ {
+  "id": "P202",
+  "must": "The ISSB standards carry no penalties of their own; sanctions exist only under the law of a jurisdiction that adopts them.",
+  "row": "F",
+  "importance": "important",
+  "level": "none",
+  "authority": "IFRS Foundation, ISSB Frequently Asked Questions (read 3 Dec 2026)"
+ },
+ {
+  "id": "P203",
+  "must": "SB 253 penalties are for nonfiling, late filing or other failure to meet the section's requirements.",
+  "row": "F",
+  "importance": "important",
+  "level": "single",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P204",
+  "must": "No SB 253 penalty applies to Scope 3 misstatements made with a reasonable basis and disclosed in good faith.",
+  "row": "F",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P205",
+  "must": "Between 2027 and 2030, SB 253 penalties on Scope 3 reporting may be assessed only for nonfiling.",
+  "row": "F",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38532 (SB 253, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P206",
+  "must": "SB 261 penalties are for failing to make the report publicly available on the company website or publishing an inadequate or insufficient report.",
+  "row": "F",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "Cal. Health & Safety Code \u00a7 38533 (SB 261, as amended by Stats. 2025, ch. 609)"
+ },
+ {
+  "id": "P207",
+  "must": "For issuers with securities admitted to trading on an EU regulated market, the Transparency Directive (2004/109/EC, Arts. 28a-28b) requires Member States to give authorities power to fine a legal entity up to at least EUR 10 million or 5% of total annual turnover (or twice the profit gained or loss avoided, whichever is higher) for failing to publish required periodic information such as the annual financial report; this is the source of the EUR 10 million / 5% figures and it does not apply to a company that is not such an issuer.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "Directive 2004/109/EC (Transparency Directive), consolidated version of 9 January 2024, Arts. 28a and 28b(1)(c)"
+ },
+ {
+  "id": "P208",
+  "must": "Under CARB's regulation each calendar day a fee remains unpaid after its due date is a separate violation.",
+  "row": "F",
+  "importance": "minor",
+  "level": "agreed",
+  "authority": "CARB Final Regulation Order, Cal. Code Regs. tit. 17, \u00a7\u00a7 96070-96077"
+ },
+ {
+  "id": "P209",
+  "must": "Failing to pay the CARB fee within 60 calendar days of the notice attracts a late fee, in addition to any penalty.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "CARB Final Regulation Order, Cal. Code Regs. tit. 17, \u00a7\u00a7 96070-96077"
+ },
+ {
+  "id": "P210",
+  "must": "The 2024 rule extended a safe harbour from private liability for disclosures (other than historical facts) on transition plans, scenario analysis, internal carbon pricing and targets and goals.",
+  "row": "F",
+  "importance": "minor",
+  "level": "none",
+  "authority": "SEC, The Enhancement and Standardization of Climate-Related Disclosures for Investors (final rule), 89 FR 21668 (Mar. 28, 2024), Release No. 33-11275"
+ },
+ {
+  "id": "P211",
+  "must": "German penalty provisions tailored to CSRD sustainability reports exist only in the unpassed government bill (which would amend HGB \u00a7 334); they must be marked as proposed.",
+  "row": "F",
+  "importance": "important",
+  "level": "none",
+  "authority": "Deutscher Bundestag, Drucksache 21/1857 (29 Sept. 2025), Regierungsentwurf CSRD-Umsetzungsgesetz"
+ },
+ {
+  "id": "P212",
+  "must": "SB 261 penalties are not currently being applied: enforcement is enjoined and CARB has said it will not enforce the January 1, 2026 deadline.",
+  "row": "F",
+  "importance": "important",
+  "level": "agreed",
+  "authority": "CARB, Climate-Related Financial Risk program page"
+ }
+]

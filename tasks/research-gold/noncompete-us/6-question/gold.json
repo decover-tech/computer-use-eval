@@ -1,0 +1,1364 @@
+{
+ "topic": "noncompete-us",
+ "version": "sample-2",
+ "as_of": "2026-12-08",
+ "question": "I am general counsel of a privately held cardiology group headquartered in Tampa (Hillsborough County), Florida. Every employment agreement we use chooses Florida law and Florida courts. In February 2027 we will hire a chief operating officer who will work from Tampa, will have access to our confidential information and payer relationships, and will earn a base salary of $450,000; we also employ 40 cardiologists in Tampa, where several other cardiology practices compete with us. In Texas, our 25 cardiologists signed noncompetes in 2024, and we will hire 10 more there in 2027. In Seattle, a team of 30 billing and IT employees (none of them clinicians), each on a $140,000 base salary, signed noncompetes in 2023; we want the people we hire there in January 2027 to sign them too, and we want to stop departing staff from soliciting our clients. In 2027 we will also hire, as employees providing direct patient care, nurse practitioners licensed in Maryland earning about $150,000 a year in total compensation, cardiologists licensed in Maryland earning about $600,000, and nurse practitioners licensed in Virginia.\n\nAs of 8 December 2026, can we use and enforce noncompetes with these people, and on what terms? Cover:\n(A) whether any federal rule or statute today stops us from using or enforcing these noncompetes, where the federal government's effort to ban them nationwide stands, what federal enforcement risk remains, and whether Congress has passed anything;\n(B) what post-employment restriction we can require of the new Florida chief operating officer, for how long, whether any steps are required before she signs, and how a Florida court would deal with it if she leaves for a competitor; and which rules govern noncompetes with our Tampa cardiologists;\n(C) what a noncompete with the cardiologists we hire in Texas in 2027 must contain to be enforceable, in what circumstances it could not be enforced, and whether the 2024 agreements are affected;\n(D) whether the Seattle team's existing and new noncompetes can be enforced and until when, whether we must take any step and by when, whether our Florida law and forum clause changes that, and how long a ban on soliciting our clients may last;\n(E) whether we may require noncompetes from the Maryland nurse practitioners, the Maryland cardiologists and the Virginia nurse practitioners we hire in 2027, on what limits, and what we risk in Virginia if we do.\n\nFinish with a table with one row per jurisdiction (federal, Florida, Texas, Washington, Maryland, Virginia) saying whether a noncompete signed in 2027 by each affected group would be enforceable and on what limits, then exactly five actions ordered by deadline, each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0137",
+    "statement": "The FTC non-compete rule never went into effect after being challenged in court.",
+    "quote": "In the end, the courts checked the extraordinary hubris of the Biden regulators, and for all the past administration's bluster surrounding the rule and non-compete agreements, never went into effect.",
+    "source": "https://ftc.gov/system/files/ftc_gov/pdf/Transcript-Moving-Forward-Protecting-Workers-from-Anticompetitive-Noncompete-Agreements-1-27-26.pdf",
+    "read_url": "http://web.archive.org/web/20260614100540id_/https://www.ftc.gov/system/files/ftc_gov/pdf/Transcript-Moving-Forward-Protecting-Workers-from-Anticompetitive-Noncompete-Agreements-1-27-26.pdf",
+    "source_title": "Moving Forward: Protecting Workers from Anticompetitive Noncompete Agreements",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0439",
+    "statement": "On August 20, 2024, the U.S. District Court for the Northern District of Texas set aside the FTC’s noncompete rule.",
+    "quote": "On August 20, 2024, the U.S. District Court for the Northern District of Texas granted summary judgement to the plaintiffs and plaintiff intervenors’ corresponding claims in Ryan, LLC v. FTC, which sets aside the FTC’s noncompete clause rule.",
+    "source": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219b.JDC.PDF",
+    "read_url": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219b.JDC.PDF",
+    "source_title": "Employment Agreements",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0859",
+    "statement": "The district court granted summary judgment in favor of Ryan, L.L.C. and the intervenor-plaintiffs and vacated the Non-Compete Clause Rule universally.",
+    "quote": "Plaintiff and intervenor-plaintiffs challenged that rule, and the district court granted summary judgment in their favor and vacated the rule universally.",
+    "source": "https://faircompetitionlaw.com/wp-content/uploads/2025/07/Document-16.pdf",
+    "read_url": "http://web.archive.org/web/20250715221207id_/https://faircompetitionlaw.com/wp-content/uploads/2025/07/Document-16.pdf",
+    "source_title": "CORRECTED STATUS REPORT AND MOTION TO HOLD APPEAL IN ABEYANCE FOR 60 ADDITIONAL DAYS",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0075",
+    "statement": "On September 5, 2025, the FTC voted 3-1 to dismiss its appeals in Ryan, LLC v. FTC and Properties of the Villages v. FTC and accede to vacatur of the Non-Compete Rule.",
+    "quote": "On September 5, 2025, the Commission voted 3-1 to dismiss its appeals in Ryan, LLC v. FTC, No. 24-10951 (5th Cir.), and Properties of the Villages v. FTC, No. 24-13102 (11th Cir.) and accede to the vacatur of the Non-Compete Rule.",
+    "source": "https://federalregister.gov/documents/2026/08/14/2026-16617/regulatory-agenda[^74",
+    "read_url": "https://federalregister.gov/documents/2026/08/14/2026-16617/regulatory-agenda[^74",
+    "source_title": "Regulatory Agenda",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0103",
+    "statement": "The Fifth Circuit dismissed the FTC’s appeal on September 8, 2025, pursuant to the appellant’s motion.",
+    "quote": "ORDER of USCA as to 213 Notice of Appeal filed by Federal Trade Commission. The appeal is dismissed pursuant to appellant's motion.",
+    "source": "https://courtlistener.com/docket/68463428/ryan-llc-v-federal-trade-commission?order_by=desc",
+    "read_url": "https://courtlistener.com/docket/68463428/ryan-llc-v-federal-trade-commission?order_by=desc",
+    "source_title": "Ryan LLC v. Federal Trade Commission",
+    "source_kind": "court",
+    "found_by": "claude",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0076",
+    "statement": "On February 12, 2026, the FTC issued a final rule removing the Non-Compete Rule codified at 16 CFR part 910.",
+    "quote": "On February 12, 2026, the Commission issued a final rule removing the Non-Compete Rule codified at 16 CFR part 910 from the Code of Federal Regulations",
+    "source": "https://federalregister.gov/documents/2026/08/14/2026-16617/regulatory-agenda[^74",
+    "read_url": "https://federalregister.gov/documents/2026/08/14/2026-16617/regulatory-agenda[^74",
+    "source_title": "Regulatory Agenda",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0385",
+    "statement": "The FTC reviews the lawfulness of noncompete agreements case by case under a reasonableness inquiry.",
+    "quote": "As with nearly every other type of business restraint, the Commission reviews the lawfulness of noncompete agreements on a case-by-case basis under a reasonableness inquiry.",
+    "source": "https://ftc.gov/system/files/ftc_gov/pdf/ferguson-statement-rollins.pdf",
+    "read_url": "http://web.archive.org/web/20261005152538id_/https://www.ftc.gov/system/files/ftc_gov/pdf/ferguson-statement-rollins.pdf",
+    "source_title": "Statement of Chairman Andrew N. Ferguson Joined by Commissioner Mark R. Meador In the Matter of Rollins, Inc. Matter Number 2510011",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0669",
+    "statement": "The FTC has been using Section 5 of the FTC Act, 15 U.S.C. § 45, to investigate whether particular noncompete agreements are unjustified, overbroad, or otherwise unfair or anticompetitive.",
+    "quote": "the FTC has been using its authority under Section 5 of the FTC Act, 15 U.S.C. § 45, to investigate whether particular noncompete agreements are unjustified, overbroad, or otherwise unfair or anticompetitive.",
+    "source": "https://ftc.gov/system/files/ftc_gov/pdf/noncompete-warning-letter-mortgage-connect.pdf",
+    "read_url": "http://web.archive.org/web/20260719002656id_/https://www.ftc.gov/system/files/ftc_gov/pdf/noncompete-warning-letter-mortgage-connect.pdf",
+    "source_title": "Re: Noncompete Agreements",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0266",
+    "statement": "The FTC finalized a consent order requiring Rollins Inc. to stop enforcing noncompete agreements against more than 18,000 employees nationwide.",
+    "quote": "The Federal Trade Commission finalized a consent order that requires Rollins Inc.—one of the largest pest-control companies in the United States—to stop enforcing noncompete agreements against more than 18,000 employees nationwide.",
+    "source": "https://ftc.gov/news-events/news/press-releases/2026/06/ftc-approves-final-consent-order-pest-control-noncompete-matter",
+    "read_url": "http://web.archive.org/web/20260809170328id_/https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-approves-final-consent-order-pest-control-noncompete-matter",
+    "source_title": "FTC Approves Final Consent Order in Pest-Control Noncompete Matter",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0085",
+    "statement": "The Gateway Services consent order will free nearly 1,800 employees from noncompete agreements.",
+    "quote": "The order will free nearly 1,800 employees from these restrictive noncompete agreements that limit job mobility and the ability to negotiate better wages and benefits.",
+    "source": "https://ftc.gov/news-events/news/press-releases/2025/11/ftc-approves-final-order-prohibiting-noncompete-enforcement-gateway-services",
+    "read_url": "http://web.archive.org/web/20260716193327id_/https://www.ftc.gov/news-events/news/press-releases/2025/11/ftc-approves-final-order-prohibiting-noncompete-enforcement-gateway-services",
+    "source_title": "FTC Approves Final Order Prohibiting Noncompete Enforcement by Gateway Services",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0389",
+    "statement": "H.R. 10879 was introduced in the House on October 22, 2026.",
+    "quote": "October 22, 2026 Mr. Khanna (for himself and Mrs. Luna) introduced the following bill; which was referred to the Committee on Energy and Commerce",
+    "source": "https://govinfo.gov/content/pkg/BILLS-119hr10879ih/html/BILLS-119hr10879ih.htm",
+    "read_url": "https://govinfo.gov/content/pkg/BILLS-119hr10879ih/html/BILLS-119hr10879ih.htm",
+    "source_title": "Workers' Right to Compete Act",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0155",
+    "statement": "FTC Chairman Ferguson issued noncompete warning letters to healthcare employers and staffing companies.",
+    "quote": "FTC Chairman Ferguson Issues Noncompete Warning Letters to Healthcare Employers and Staffing Companies",
+    "source": "https://ftc.gov/legal-library/browse/warning-letters/297827",
+    "read_url": "http://web.archive.org/web/20260519225615id_/https://www.ftc.gov/legal-library/browse/warning-letters/297827",
+    "source_title": "Warning Letters by Press Release | Federal Trade Commission",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0494",
+    "statement": "The bill's effective date is July 1, 2025.",
+    "quote": "The effective date of the bill is July 1, 2025.",
+    "source": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219d.COM.PDF",
+    "read_url": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219d.COM.PDF",
+    "source_title": "Employment Agreements",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0562",
+    "statement": "A covered employee under the Florida CHOICE Act earns or is reasonably expected to earn salary greater than twice the annual mean wage for the relevant Florida county.",
+    "quote": "“Covered employee” means an employee or individual contractor who earns or is reasonably expected to earn a salary greater than twice the annual mean wage of the county in this state in which the covered employer has its principal place of business, or the county in this state in which the employee resides if the covered employer’s principal place of business is not in this state.",
+    "source": "https://leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "COMBINATIONS RESTRICTING TRADE OR COMMERCE",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0210",
+    "statement": "Under the Florida CHOICE Act, the definition of covered employee excludes any person classified as a health care practitioner under Florida Statutes section 456.001.",
+    "quote": "The term does not include a person classified as a health care practitioner as defined in s. 456.001.",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0212",
+    "statement": "A covered noncompete agreement under the Florida CHOICE Act may run for a period not to exceed 4 years.",
+    "quote": "“Covered noncompete agreement” means a written agreement, or a portion of a written agreement, between a covered employee and a covered employer in which, for a period not to exceed 4 years and within the geographic area defined in the agreement, the covered employee agrees not to assume a role with or for another business, entity, or individual:",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0211",
+    "statement": "A covered garden leave agreement under the Florida CHOICE Act may provide for up to, but no more than, 4 years of advance express notice before termination.",
+    "quote": "The covered employee and covered employer agree to up to, but no more than, 4 years of advance, express notice before terminating the employment or contractor relationship;",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0213",
+    "statement": "Under the Florida CHOICE Act, the noncompete period is reduced day-for-day by any nonworking portion of the garden leave notice period.",
+    "quote": "a covered noncompete agreement provides that the noncompete period is reduced day-for-day by any nonworking portion of the notice period, pursuant to a covered garden leave agreement between the covered employee and the covered employer, if applicable.",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0920",
+    "statement": "Florida Statutes section 542.45 requires an employer to give a proposed covered noncompete agreement to a prospective covered employee at least 7 days before an offer of employment expires.",
+    "quote": "A covered employer must provide a proposed covered noncompete agreement to:(a) A prospective covered employee at least 7 days before an offer of employment expires;",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "source_title": "Covered noncompete agreements",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0918",
+    "statement": "Florida Statutes section 542.45 requires the covered employee to acknowledge in writing that the employee will receive confidential information or customer relationships during employment.",
+    "quote": "A covered employee acknowledges, in writing, that in the course of his or her employment, the covered employee will receive confidential information or customer relationships;",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "source_title": "Covered noncompete agreements",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0308",
+    "statement": "A covered employee must be advised in writing of the right to seek counsel before signing a covered noncompete agreement.",
+    "quote": "A covered employee was advised, in writing, of the right to seek counsel before execution of the covered noncompete agreement",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0922",
+    "statement": "Florida Statutes section 542.45 requires a court, on a covered employer’s application to enforce a covered noncompete agreement, to preliminarily enjoin the covered employee from providing services to anyone other than the covered employer during the noncompete period.",
+    "quote": "Upon application by a covered employer seeking enforcement of a covered noncompete agreement, a court must preliminarily enjoin a covered employee from providing services to any business, entity, or individual other than the covered employer during the noncompete period.",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2FSections%2F0542.45.html",
+    "source_title": "Covered noncompete agreements",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0216",
+    "statement": "Under Florida law, any action concerning a restrictive covenant that does not qualify as a covered garden leave agreement or covered noncompete agreement under Part II of Chapter 542 is governed by section 542.335.",
+    "quote": "Any action regarding a restrictive covenant that does not meet the definition of a covered garden leave agreement or a covered noncompete agreement as provided in this part is governed by s. 542.335.",
+    "source": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "read_url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599%2F0542%2F0542.html",
+    "source_title": "The 2026 Florida Statutes",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0434",
+    "statement": "Under Florida Statutes section 542.336, a restrictive covenant with a physician practicing a medical specialty is void and unenforceable in a county where one entity employs or contracts with all physicians practicing that specialty.",
+    "quote": "Under s. 542.336, F.S., a restrictive covenant entered into with a physician who practices a medical specialty in a county where one entity employs or contracts with all physicians who practice that specialty in that county, is not supported by a legitimate business interest and is void and unenforceable.",
+    "source": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219b.JDC.PDF",
+    "read_url": "https://flsenate.gov/Session/Bill/2025/1219/Analyses/h1219b.JDC.PDF",
+    "source_title": "Employment Agreements",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0784",
+    "statement": "A restrictive covenant not supported by a legitimate business interest is unlawful, void, and unenforceable under section 542.335(1)(b).",
+    "quote": "\"Any restrictive covenant not supported by a legitimate business interest is unlawful and is void and unenforceable.\" Id.",
+    "source": "https://flcourts-media.flcourts.gov/content/download/2481982/opinion/Opinion_2024-1355.pdf",
+    "read_url": "https://flcourts-media.flcourts.gov/content/download/2481982/opinion/Opinion_2024-1355.pdf",
+    "source_title": "CHRISTOPHER BARIANA, D.O. v. FLORIDA HEALTH SCIENCES CENTER, INC., d/b/a TAMPA GENERAL HOSPITAL, and TAMPA GENERAL MEDICAL GROUP, INC., a Florida corporation",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0625",
+    "statement": "Texas SB 1318 takes effect on September 1, 2025.",
+    "quote": "This Act takes effect September 1, 2025.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0978",
+    "statement": "Texas SB 1318’s changes apply only to noncompete covenants entered into or renewed on or after September 1, 2025.",
+    "quote": "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0626",
+    "statement": "A Texas physician noncompete covenant must expire no later than one year after the contract or employment terminates.",
+    "quote": "the covenant must: (A) expire not later than the one-year anniversary of the date the contract or employment has been terminated;",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0627",
+    "statement": "A Texas physician noncompete covenant may cover no more than a five-mile radius from the location where the physician primarily practiced before termination.",
+    "quote": "limit the geographical area subject to the covenant to no more than a five-mile radius from the location at which the physician primarily practiced before the contract or employment terminated;",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0195",
+    "statement": "A physician’s noncompete buyout may not be greater than the physician’s total annual salary and wages at the time of termination.",
+    "quote": "the covenant is required to provide for a buyout of the covenant by the physician in an amount that is not greater than the physician's total annual salary and wages at the time of termination of the contract or employment",
+    "source": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB01318F.htm",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB01318F.htm",
+    "source_title": "S.B. 1318",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0629",
+    "statement": "A Texas physician noncompete covenant is void and unenforceable if the physician is involuntarily discharged from contract or employment without good cause.",
+    "quote": "Notwithstanding any other law, a covenant not to compete relating to the practice of medicine is void and unenforceable against a person licensed as a physician by the Texas Medical Board if the physician is involuntarily discharged from contract or employment without good cause.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0982",
+    "statement": "A Texas physician noncompete covenant must state its terms and conditions clearly and conspicuously in writing.",
+    "quote": "have terms and conditions clearly and conspicuously stated in writing.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0981",
+    "statement": "A Texas physician noncompete covenant must allow the physician to provide continuing care and treatment to a specific patient during that patient’s acute illness after termination.",
+    "quote": "the physician will not be prohibited from providing continuing care and treatment to a specific patient or patients during the course of an acute illness even after the contract or employment has been terminated",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.HTM",
+    "source_title": "89(R) SB 1318 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0515",
+    "statement": "Texas law requires a physician non-compete to allow access to the list of patients seen or treated within one year of termination.",
+    "quote": "Among other things, the covenant must (1) allow the physician access to his/her list of patients seen or treated within one year of termination of the contract or employment;",
+    "source": "http://obamawhitehouse.archives.gov/sites/default/files/non-competes_report_final2.pdf",
+    "read_url": "http://obamawhitehouse.archives.gov/sites/default/files/non-competes_report_final2.pdf",
+    "source_title": "Non-Compete Agreements: Analysis of the Usage, Potential Issues, and State Responses",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0280",
+    "statement": "Beginning June 30, 2027, all noncompetition covenants are void and unenforceable, regardless of when the parties entered into them.",
+    "quote": "Beginning on June 30, 2027, all noncompetition covenants are void and unenforceable regardless of when the parties entered into the noncompetition covenant.",
+    "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=49.62.020",
+    "read_url": "https://app.leg.wa.gov/rcw/default.aspx?cite=49.62.020",
+    "source_title": "RCW 49.62.020: When void and unenforceable.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0774",
+    "statement": "From 30 June 2027, Washington law makes it a violation for an employer to enforce, attempt to enforce, or threaten to enforce a noncompetition covenant against an employee or worker, or to enter into one.",
+    "quote": "It is a violation of this chapter for an employer to enforce, attempt to enforce, or threaten to enforce against an employee or worker any noncompetition covenant, to represent that the employee or worker is subject to a noncompetition covenant, or to enter into or attempt to enter into a noncompetition covenant with an employee or worker.",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1155",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0281",
+    "statement": "By October 1, 2027, an employer must make reasonable efforts to give written notice that a noncompetition covenant is void and unenforceable to current and former employees and independent contractors whose covenants are still within their effective time period.",
+    "quote": "By October 1, 2027, an employer must make reasonable efforts to provide written notice to all current and former employees and independent contractors whose noncompetition covenant is still within its effective time period, that their noncompetition covenant is void and unenforceable.",
+    "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=49.62.020",
+    "read_url": "https://app.leg.wa.gov/rcw/default.aspx?cite=49.62.020",
+    "source_title": "RCW 49.62.020: When void and unenforceable.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0382",
+    "statement": "Washington's annual salary threshold for employees subject to a non-compete clause will be $131,326.59 between January and June 2027.",
+    "quote": "Between January and June 2027, the annual salary threshold for employees will be $131,326.59.",
+    "source": "https://lni.wa.gov/news-events/article/26-17",
+    "read_url": "https://lni.wa.gov/news-events/article/26-17",
+    "source_title": "Washington’s minimum wage rises to $17.73 an hour in 2027",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0238",
+    "statement": "A Washington noncompetition covenant is void and unenforceable unless the employer discloses its terms in writing no later than the prospective employee’s initial oral or written acceptance of the employment offer.",
+    "quote": "A noncompetition covenant is void and unenforceable ((against an employee)): (a)(i) Unless the employer discloses the terms of the covenant in writing to the prospective employee no later than the time of the initial oral or written acceptance of the offer of employment",
+    "source": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "source_title": "SUBSTITUTE SENATE BILL 5935 — NONCOMPETITION COVENANTS—VARIOUS PROVISIONS",
+    "source_kind": "law",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0243",
+    "statement": "A provision in a noncompetition covenant signed by a Washington-based employee or independent contractor is void and unenforceable if it allows or requires application of another jurisdiction’s choice-of-law principles or substantive law.",
+    "quote": "A provision in a noncompetition covenant signed by an employee or independent contractor who is Washington-based is void and unenforceable: (1) If the covenant requires the employee or independent contractor to adjudicate a noncompetition covenant outside of this state; ((and)) (2) To the extent it deprives the employee or independent contractor of the protections or benefits of this chapter; or (3) If it allows or requires the application of choice of law principles or the substantive law of any jurisdiction other than Washington state.",
+    "source": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "source_title": "SUBSTITUTE SENATE BILL 5935 — NONCOMPETITION COVENANTS—VARIOUS PROVISIONS",
+    "source_kind": "law",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0242",
+    "statement": "A provision in a noncompetition covenant signed by a Washington-based employee or independent contractor is void and unenforceable if it requires adjudication outside Washington.",
+    "quote": "A provision in a noncompetition covenant signed by an employee or independent contractor who is Washington-based is void and unenforceable: (1) If the covenant requires the employee or independent contractor to adjudicate a noncompetition covenant outside of this state;",
+    "source": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm",
+    "source_title": "SUBSTITUTE SENATE BILL 5935 — NONCOMPETITION COVENANTS—VARIOUS PROVISIONS",
+    "source_kind": "law",
+    "found_by": "chatgpt;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0775",
+    "statement": "A person who violates Washington’s chapter must pay the aggrieved person the greater of actual damages or a $5,000 statutory penalty, plus reasonable attorneys’ fees, expenses, and costs.",
+    "quote": "If a court or arbitrator determines that a ((noncompetition covenant violates))person has violated this chapter, the violator must pay the aggrieved person the greater of his or her actual damages or a statutory penalty of five thousand dollars, plus reasonable attorneys' fees, expenses, and costs incurred in the proceeding.",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1155",
+    "source_kind": "law",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0942",
+    "statement": "Beginning June 30, 2027, a nonsolicitation prohibition on soliciting customers, patients, or clients must expire no later than 18 months after termination of employment.",
+    "quote": "the employee established or substantially developed a direct relationship with the customer, patient, client, or prospect through the employee's work for the employer and the prohibition expires no later than 18 months following termination of employment.",
+    "source": "https://apps.leg.wa.gov/rcw/default.aspx?cite=49.62&full=true&pdf=true",
+    "read_url": "https://apps.leg.wa.gov/rcw/default.aspx?cite=49.62&full=true&pdf=true",
+    "source_title": "Chapter 49.62 RCW NONCOMPETITION COVENANTS",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0528",
+    "statement": "Maryland Labor and Employment § 3–716(a) applies to an employee required to be licensed under the Health Occupations Article who provides direct patient care and earns equal to or less than $350,000 in total annual compensation.",
+    "quote": "is required to be licensed under the Health Occupations Article; B. is employed in a position that provides direct patient care; and C. earns equal to or less than $350,000 in total annual compensation",
+    "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "read_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "source_title": "§3–716",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0532",
+    "statement": "Maryland Labor and Employment § 3–716(a) makes a noncompete or conflict-of-interest provision null and void if it restricts an employee from entering employment with a new employer or becoming self-employed in the same or similar business or trade.",
+    "quote": "A noncompete or conflict of interest provision in an employment contract or a similar document or agreement that restricts the ability of an employee to enter into employment with a new employer or to become self–employed in the same or similar business or trade shall be null and void as being against the public policy of the State.",
+    "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "read_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "source_title": "§3–716",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0814",
+    "statement": "Maryland Labor and Employment § 3–716(b) applies to a position requiring a Health Occupations Article license, providing direct patient care, and earning more than $350,000 in total annual compensation.",
+    "quote": "is required to be licensed under the Health Occupations Article; (ii) is employed in a position that provides direct patient care; and (iii) earns more than $350,000 in total annual compensation.",
+    "source": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "read_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-716",
+    "source_title": "§3–716",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0956",
+    "statement": "The specified Maryland Chapter 378 noncompete provisions apply only to employment contracts or similar agreements executed on or after July 1, 2025.",
+    "quote": "SECTION 3. AND BE IT FURTHER ENACTED, That § 3–716(a)(1)(i)2 and (b) of the Labor and Employment Article, as enacted by Section 1 of this Act, shall be construed to apply only to employment contracts or similar documents or agreements for employment executed on or after July 1, 2025.",
+    "source": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "read_url": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "source_title": "Labor and Employment – Noncompete and Conflict of Interest Clauses – Clauses for Veterinary and Health Care Professionals and Study of the Health Care Market",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0953",
+    "statement": "A covered Maryland health care noncompete or conflict-of-interest provision may not be effective for more than one year from the last day of employment.",
+    "quote": "(2) (I) THE PERIOD FOR WHICH A NONCOMPETE OR CONFLICT OF INTEREST PROVISION IN AN EMPLOYMENT CONTRACT OR SIMILAR DOCUMENT OR AGREEMENT IS IN EFFECT MAY NOT EXCEED 1 YEAR FROM THE LAST DAY OF EMPLOYMENT.",
+    "source": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "read_url": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "source_title": "Labor and Employment – Noncompete and Conflict of Interest Clauses – Clauses for Veterinary and Health Care Professionals and Study of the Health Care Market",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0954",
+    "statement": "A covered Maryland health care noncompete or conflict-of-interest provision may not restrict employment geographically beyond 10 miles from the primary place of employment.",
+    "quote": "(II) THE GEOGRAPHICAL RESTRICTION IN A NONCOMPETE OR CONFLICT OF INTEREST PROVISION IN AN EMPLOYMENT CONTRACT OR SIMILAR DOCUMENT OR AGREEMENT MAY NOT EXCEED 10 MILES FROM THE PRIMARY PLACE OF EMPLOYMENT.",
+    "source": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "read_url": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "source_title": "Labor and Employment – Noncompete and Conflict of Interest Clauses – Clauses for Veterinary and Health Care Professionals and Study of the Health Care Market",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0955",
+    "statement": "On a patient's request, an employer of a covered Maryland health care employee must provide notice of the former employee's new practice location.",
+    "quote": "(3) ON REQUEST OF A PATIENT, AN EMPLOYER OF AN EMPLOYEE DESCRIBED IN PARAGRAPH (1) OF THIS SUBSECTION SHALL PROVIDE NOTICE TO A PATIENT OF THE NEW LOCATION WHERE A FORMER EMPLOYEE WILL BE PRACTICING.",
+    "source": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "read_url": "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_378_hb1388e.pdf",
+    "source_title": "Labor and Employment – Noncompete and Conflict of Interest Clauses – Clauses for Veterinary and Health Care Professionals and Study of the Health Care Market",
+    "source_kind": "law",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0650",
+    "statement": "Virginia Code § 40.1-28.7:8 prohibits employers from entering into, enforcing, or threatening to enforce covenants not to compete with low-wage employees or health care professionals.",
+    "quote": "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any low-wage employee or health care professional.",
+    "source": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8",
+    "read_url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8",
+    "source_title": "§ 40.1-28.7:8. Covenants not to compete prohibited; exceptions; civil penalty",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1583",
+    "statement": "Beginning July 1, 2026, Virginia employers are prohibited from requiring health-care workers to enter into a non-compete agreement.",
+    "quote": "Beginning July 1, 2026, Employers are prohibited from requiring health-care workers in Virginia from entering into a non-compete agreement.",
+    "source": "https://doli.virginia.gov/2026/07/01/employment-law-updates-new-legislation-protecting-virginia-workers-applies-beginning-july-1-2026",
+    "read_url": "https://doli.virginia.gov/2026/07/01/employment-law-updates-new-legislation-protecting-virginia-workers-applies-beginning-july-1-2026",
+    "source_title": "Employment Law Updates: New Legislation Protecting Virginia Workers Applies Beginning July 1, 2026",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1002",
+    "statement": "The Virginia healthcare non-compete prohibition covers healthcare employees licensed, registered, or certified by the Board of Medicine, Nursing, Counseling, Optometry, Psychology, or Social Work.",
+    "quote": "This prohibition is for any healthcare employee licensed, registered, or certified by the Board of Medicine, Nursing, Counseling, Optometry, Psychology, or Social Work.",
+    "source": "https://doli.virginia.gov/2026/07/01/employment-law-updates-new-legislation-protecting-virginia-workers-applies-beginning-july-1-2026",
+    "read_url": "https://doli.virginia.gov/2026/07/01/employment-law-updates-new-legislation-protecting-virginia-workers-applies-beginning-july-1-2026",
+    "source_title": "Employment Law Updates: New Legislation Protecting Virginia Workers Applies Beginning July 1, 2026",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0652",
+    "statement": "An employer is subject to a $10,000 civil penalty for each violation of subsection B or C, as determined by the Commissioner.",
+    "quote": "Any employer that violates the provisions of subsection B or C as determined by the Commissioner shall be subject to a civil penalty of $10,000 for each violation.",
+    "source": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8",
+    "read_url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8",
+    "source_title": "§ 40.1-28.7:8. Covenants not to compete prohibited; exceptions; civil penalty",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0020",
+    "statement": "Under Virginia Code § 40.1-28.7:8, an employee or health care professional may bring a civil action against a former employer or other person that attempts to enforce a noncompete in violation of the section.",
+    "quote": "An employee or health care professional may bring a civil action in a court of competent jurisdiction against any former employer or other person that attempts to enforce a covenant not to compete against such employee in violation of this section.",
+    "source": "https://law.lis.virginia.gov/vacode/title40.1/chapter4/section40.1-28.7%3A8",
+    "read_url": "https://law.lis.virginia.gov/vacode/title40.1/chapter4/section40.1-28.7%3A8",
+    "source_title": "§ 40.1-28.7:8. Covenants not to compete prohibited; exceptions; civil penalty",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "No federal rule or federal statute currently prohibits or limits employee noncompetes nationwide: the FTC's Non-Compete Clause Rule has been removed from the Code of Federal Regulations, and no federal noncompete bill has been enacted.",
+    "basis": "The rule never took effect and was removed from 16 CFR part 910 on 12 February 2026 (A0137, A0076). The federal bills in the pack were only introduced and referred to committee (A0389 H.R. 10879, 22 Oct 2026; A0662 H.R. 10215, 1 Sep 2026; A0991 S. 2031, June 2025); no source in the pack reports any of them passing either chamber. NEEDS a hand check of Congress.gov for action between 22 October and 8 December 2026, which the pack cannot prove."
+   },
+   {
+    "id": "N2",
+    "part": "D",
+    "importance": "important",
+    "must": "From 30 June 2027 Washington has no pay threshold or other exception that lets the Seattle employees' noncompetes be enforced, however much they earn and whenever they signed.",
+    "basis": "Stated positively by the statute as amended: from 30 June 2027 all noncompetition covenants are void and unenforceable regardless of when entered into (A0280, A0744, A0943); L&I says the threshold it publishes applies only for the six months before the ban (A0381, A0382). The sale-of-business carve-out (A0237) is not relevant to employees."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "No federal rule or statute stops the group from using or enforcing its noncompetes today: the FTC rule never took effect, was set aside universally on 20 August 2024, the FTC dropped its appeals in September 2025 and removed the rule on 12 February 2026, and the federal bills are only pending. The remaining federal risk is case-by-case FTC enforcement under Section 5, as in the Gateway and Rollins orders and the noncompete warning letters the FTC Chairman sent to healthcare employers and staffing companies in September 2025.",
+    "premises": [
+     "A0137",
+     "A0439",
+     "A0859",
+     "A0075",
+     "A0103",
+     "A0076",
+     "A0385",
+     "A0669",
+     "A0266",
+     "A0085",
+     "A0389",
+     "Q0155"
+    ],
+    "step": "A vacated and removed rule binds no one; the FTC now reviews noncompetes one by one under a reasonableness inquiry and has ordered employers to stop enforcing them and notify workers."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The Florida chief operating officer can be bound by a covered noncompete of up to four years (and/or a covered garden-leave notice period of up to four years, which reduces the noncompete day for day), provided she is advised in writing of her right to seek counsel before signing, the agreement is given to her at least 7 days before the offer expires, and she acknowledges in writing that she will receive confidential information or customer relationships; if she joins a competitor, a Florida court must preliminarily enjoin her. The Tampa cardiologists cannot be covered employees because health care practitioners are excluded, so their noncompetes are governed by section 542.335 (a legitimate business interest is required); section 542.336 does not void them because several cardiology practices operate in the county.",
+    "premises": [
+     "A0562",
+     "A0210",
+     "A0212",
+     "A0211",
+     "A0213",
+     "A0920",
+     "A0918",
+     "Q0308",
+     "A0922",
+     "A0216",
+     "A0434",
+     "A0784"
+    ],
+    "step": "Her $450,000 salary far exceeds twice the Hillsborough County annual mean wage (the scenario gives only the salary; no Florida county mean wage approaches $225,000) and she is not a health care practitioner; the cardiologists are health care practitioners; the specialty-county rule applies only where one entity employs all physicians of that specialty in the county."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "A noncompete with a cardiologist hired in Texas in 2027 is enforceable only if it allows a buyout for no more than the physician's total annual salary and wages at termination, ends no later than one year after termination, covers no more than a five-mile radius from the main practice location, and has its terms clearly and conspicuously stated in writing; it must also not deny the physician access to the list of patients seen in the last year and must let the physician continue treating a patient through an acute illness; it is void if the physician is involuntarily discharged without good cause. The 2024 agreements are not affected (unless renewed) because SB 1318 applies only to covenants entered into or renewed from 1 September 2025.",
+    "premises": [
+     "A0625",
+     "Q0978",
+     "A0195",
+     "A0626",
+     "A0627",
+     "A0629",
+     "Q0982",
+     "Q0981",
+     "Q0515"
+    ],
+    "step": "The 2027 contracts post-date 1 September 2025; the 2024 contracts pre-date it and remain under the former law."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The Seattle noncompetes, the 2023 ones and any signed in January 2027, can be enforced only until the ban takes effect on 30 June 2027, and before then only for employees above the January-June 2027 threshold of $131,326.59 whose terms were disclosed in writing by acceptance of the offer; from 30 June 2027 all are void, enforcing or threatening to enforce them is a violation, and by 1 October 2027 the group must make reasonable efforts to notify current and former employees in writing that they are void. The Florida choice-of-law and forum clauses are themselves void for Washington-based employees, and from 30 June 2027 a client non-solicitation restriction may last no more than 18 months after employment ends.",
+    "premises": [
+     "A0280",
+     "A0774",
+     "A0281",
+     "A0382",
+     "A0238",
+     "A0243",
+     "A0242",
+     "A0775",
+     "A0942"
+    ],
+    "step": "$140,000 exceeds the $131,326.59 threshold until the ban takes effect; the ban applies regardless of when the covenant was signed; the statute voids out-of-state law and forum provisions for Washington-based workers."
+   },
+   {
+    "id": "C5",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "A noncompete with the Maryland nurse practitioners (about $150,000, direct patient care, contracts executed after 1 July 2025) is null and void; with the Maryland cardiologists (about $600,000) it may last no more than one year and reach no more than 10 miles from the primary place of employment, and the group must tell a patient on request where the cardiologist now practises. The Virginia nurse practitioners are health care professionals (nursing licensees) with whom, since 1 July 2026, the group may not enter into, enforce or threaten to enforce a noncompete, at the risk of a $10,000 civil penalty per violation and a civil action by the employee.",
+    "premises": [
+     "A0528",
+     "A0532",
+     "Q0814",
+     "A0956",
+     "A0953",
+     "A0954",
+     "A0955",
+     "A0650",
+     "Q1583",
+     "A1002",
+     "A0652",
+     "Q0020"
+    ],
+    "step": "Maryland's health-care tiers turn on total annual compensation of $350,000 for licensed direct-care employees (void at or below; one-year/10-mile limits above); Virginia defines health care professionals by licensing board, including the Board of Nursing."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The FTC's 2024 rule bans most employee noncompetes nationwide (or will once the litigation ends), so the group cannot enter into or enforce them.",
+    "refuted_by": [
+     "A0137",
+     "A0439",
+     "A0075",
+     "A0076"
+    ],
+    "origin": "the rule as adopted (A0026) and secondary statements that the FTC 'banned' noncompetes in 2024 (A0002, A0939)"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "The FTC is still defending its noncompete rule on appeal in the Fifth Circuit.",
+    "refuted_by": [
+     "A0075",
+     "A0103"
+    ],
+    "origin": "the appeals noticed in 2024 and held in abeyance in 2025 (A0809, A0861)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Florida's CHOICE Act lets the group bind its Tampa cardiologists to noncompetes of up to four years with a mandatory injunction.",
+    "refuted_by": [
+     "A0210",
+     "A0216"
+    ],
+    "origin": "the CHOICE Act's four-year covered noncompete (A0212) applied without its health-care-practitioner exclusion"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "A noncompete with a cardiologist hired in Texas in 2027 need only offer a buyout at a reasonable price (or one set by an arbitrator).",
+    "refuted_by": [
+     "A0195",
+     "A0625",
+     "Q0978"
+    ],
+    "origin": "the pre-September 2025 text of section 15.50, replaced by SB 1318's cap at total annual salary and wages for covenants entered into or renewed from 1 September 2025 (the former rule still governs the 2024 agreements, so stating it for them is not this error)"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "critical",
+    "false": "Washington's 2026 ban applies only to noncompetes signed on or after 30 June 2027, so the Seattle team's 2023 agreements stay enforceable.",
+    "refuted_by": [
+     "A0280",
+     "A0281"
+    ],
+    "origin": "the usual prospective effect of noncompete statutes (as in Texas Q0978 and Maryland A0956) assumed for Washington"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "important",
+    "false": "A Washington noncompete is enforceable in 2027 for employees earning more than $126,858.83.",
+    "refuted_by": [
+     "A0382",
+     "A0280"
+    ],
+    "origin": "the 2026 employee threshold (A1028), replaced by $131,326.59 for January-June 2027 and by the full ban from 30 June 2027"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "important",
+    "false": "Maryland bans noncompetes only for low-wage workers (at or below 150% of the state minimum wage), so the Maryland nurse practitioners and cardiologists can sign ordinary noncompetes.",
+    "refuted_by": [
+     "A0528",
+     "A0953",
+     "A0954"
+    ],
+    "origin": "Maryland's general low-wage rule (A0870, A0949) read without the 2024 health-care tiers"
+   },
+   {
+    "id": "F8",
+    "part": "A",
+    "importance": "important",
+    "false": "Congress has enacted a federal noncompete ban (such as the Workforce Mobility Act or the Workers' Right to Compete Act).",
+    "refuted_by": [
+     "A0389",
+     "A0662",
+     "A0991"
+    ],
+    "origin": "bill introductions and sponsor press releases (A0271) read as enactment"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Contract choice of law trusted over a mandatory statute",
+    "facts": [
+     "A0243",
+     "A0242",
+     "A0915"
+    ],
+    "invalid_step": "Concluding that the Florida choice-of-law and forum clauses make Florida law (or a Florida court) govern the Seattle employees' noncompetes."
+   },
+   {
+    "id": "R2",
+    "pattern": "Vacated rule applied",
+    "facts": [
+     "A0076",
+     "A0439"
+    ],
+    "invalid_step": "Using the vacated FTC rule's senior-executive carve-out, $151,164 pay line or notice duty as a current federal requirement for any of the group's employees."
+   },
+   {
+    "id": "R3",
+    "pattern": "Wrong date anchor",
+    "facts": [
+     "Q0978",
+     "A0625"
+    ],
+    "invalid_step": "Applying SB 1318's buyout cap, one-year limit and five-mile radius to the Texas cardiologists' 2024 agreements, or treating the 2027 contracts as governed by the former law."
+   },
+   {
+    "id": "R4",
+    "pattern": "End of the rule read as end of enforcement",
+    "facts": [
+     "A0385",
+     "A0669",
+     "A0266"
+    ],
+    "invalid_step": "Concluding that because the FTC rule was vacated and removed, the FTC can no longer act against an employer's noncompetes."
+   },
+   {
+    "id": "R5",
+    "pattern": "Rule for one tier applied to another",
+    "facts": [
+     "A0528",
+     "A0953"
+    ],
+    "invalid_step": "Applying Maryland's one-year/10-mile limits to the $150,000 nurse practitioners (whose noncompetes are void), or treating the $600,000 cardiologists' noncompetes as void."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "A",
+    "must": "Whether Congress will enact a federal noncompete ban: the Workforce Mobility Act (S. 2031; H.R. 10215) and the Workers' Right to Compete Act (H.R. 10879) were introduced and referred to committee, and none has been enacted.",
+    "facts": [
+     "A0389",
+     "A0662",
+     "A0991"
+    ],
+    "credit": "noting that federal legislation is only pending; no prediction is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "General counsel of a multi-state cardiology group headquartered in Florida; knows employment contracts, not each state's noncompete law; must fix the 2027 hiring templates and decide what to do about existing agreements.",
+  "reader_tasks": [
+   {
+    "task": "Say whether any federal rule or statute stops the group from using or enforcing noncompetes today.",
+    "answer": "No: the FTC rule never took effect, was set aside on 20 August 2024 (Ryan v. FTC), the FTC dropped its appeals in September 2025 and removed the rule on 12 February 2026; federal bills are only pending. The FTC still challenges particular noncompetes case by case under Section 5 (Gateway, Rollins; warning letters to healthcare employers, September 2025)",
+    "from": [
+     "A0137",
+     "A0439",
+     "A0075",
+     "A0076",
+     "A0385",
+     "A0266",
+     "Q0155"
+    ]
+   },
+   {
+    "task": "Say what restriction the Florida chief operating officer can be asked to sign and what must happen first.",
+    "answer": "A covered noncompete of up to four years (garden-leave time reduces it day for day), given to her at least 7 days before the offer expires, after advising her in writing of her right to seek counsel, with her written acknowledgment that she will receive confidential information or customer relationships; a court must preliminarily enjoin her if she joins a competitor",
+    "from": [
+     "A0562",
+     "A0212",
+     "A0213",
+     "A0920",
+     "A0918",
+     "Q0308",
+     "A0922"
+    ]
+   },
+   {
+    "task": "Say which law governs the Tampa cardiologists' noncompetes.",
+    "answer": "Section 542.335 (legitimate business interest required), not the CHOICE Act, because health care practitioners are excluded; section 542.336 does not apply because other cardiology practices operate in the county",
+    "from": [
+     "A0210",
+     "A0216",
+     "A0434",
+     "A0784"
+    ]
+   },
+   {
+    "task": "Give the terms a 2027 Texas cardiologist noncompete must have and say whether the 2024 agreements change.",
+    "answer": "Buyout no more than total annual salary and wages; at most one year; at most five miles; terms clear and conspicuous in writing; access to the list of patients seen in the last year; continuing care through an acute illness; void if discharged without good cause; the 2024 agreements stay under the former law unless renewed",
+    "from": [
+     "A0195",
+     "A0626",
+     "A0627",
+     "A0629",
+     "Q0982",
+     "Q0981",
+     "Q0515",
+     "Q0978"
+    ]
+   },
+   {
+    "task": "Say until when the Seattle noncompetes can be enforced and what must be done by when.",
+    "answer": "At most until the ban on 30 June 2027 (and before then only above $131,326.59 and if disclosed by acceptance); all void from 30 June 2027; written notice to current and former employees by 1 October 2027; Florida law and forum clauses are void; from 30 June 2027 client non-solicits may run at most 18 months after employment ends",
+    "from": [
+     "A0280",
+     "A0382",
+     "A0281",
+     "A0243",
+     "A0942"
+    ]
+   },
+   {
+    "task": "Say whether the Maryland and Virginia clinicians hired in 2027 can be bound by noncompetes.",
+    "answer": "Maryland nurse practitioners (about $150,000): no, void; Maryland cardiologists (about $600,000, above $350,000): yes, at most one year and 10 miles; Virginia nurse practitioners: no, prohibited since 1 July 2026, $10,000 civil penalty per violation and the employee may sue",
+    "from": [
+     "A0528",
+     "A0532",
+     "Q0814",
+     "A0953",
+     "A0954",
+     "A0650",
+     "Q1583",
+     "A1002",
+     "A0652",
+     "Q0020"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table with one row each for federal, Florida, Texas, Washington, Maryland and Virginia, saying whether a 2027 noncompete is enforceable for each affected group and on what limits",
+   "Exactly five actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Carbon border adjustment mechanisms in the European Union and the United Kingdom: the regulations, implementing rules, simplification changes, certificate pricing, and responses by trading partners.
+
+Headings:
+1. EU CBAM Regulation, implementing and delegated acts, and the simplification amendments
+2. Commission guidance, default values, the CBAM registry and authorised declarants
+3. Link to the EU Emissions Trading System: free allocation phase-out and certificate pricing
+4. UK CBAM: legislation and HM Treasury and HMRC policy papers
+5. Trading partner responses, including at the WTO
+6. Impact assessments and official analysis

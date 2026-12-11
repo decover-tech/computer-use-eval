@@ -1,0 +1,18 @@
+I am building a reference library on the topic below, as of today. Find the primary sources a careful expert would rely on: the texts of laws and regulations, court decisions and dockets, official guidance and regulator pages, official statistics and datasets, company filings, drug labels, and peer-reviewed papers.
+
+Include what changed in the last 12 months, anything proposed but not yet in force, earlier versions that have since been replaced, and sources that disagree with each other.
+
+Do not write an analysis or a summary. List the sources under each heading below: as many as you can find, with no upper limit. Do not stop at a round number; keep searching until you stop finding new primary sources. One source per line, in this form:
+title | issuing body or authors | date | direct URL
+
+After the headings, you may add secondary sources (news, law-firm notes, blogs) under a final heading "Secondary".
+
+Topic: Sustainable aviation fuel policy in the European Union, the United Kingdom and the United States: mandates, penalties, tax credits, eligible feedstocks, production data and prices.
+
+Headings:
+1. European Union: ReFuelEU Aviation, its implementing acts and EASA reports
+2. United Kingdom: the SAF mandate legislation and the revenue certainty mechanism
+3. United States: federal tax credits, 2025 legislation and Treasury guidance
+4. Production and uptake data from IATA, EASA, EIA and governments
+5. Feedstock eligibility rules, caps and exclusions
+6. Prices and cost analyses of SAF relative to conventional jet fuel

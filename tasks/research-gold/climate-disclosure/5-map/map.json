@@ -1,0 +1,92 @@
+[
+ {
+  "type": "replaces",
+  "from": "A463",
+  "to": "A238",
+  "note": "Final regulation (filed 12 Oct 2026) moved the first SB 253 deadline from 10 Aug 2026 to 10 Nov 2026 (deferral announced in A507; same old date in A319, A158)"
+ },
+ {
+  "type": "replaces",
+  "from": "A463",
+  "to": "A288",
+  "note": "Regulation fixed the date that a Sept 2025 court filing described as June 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A441",
+  "to": "A445",
+  "note": "Adopted Directive (EU) 2026/470 thresholds (>1,000 employees and >EUR 450m) replaced the Commission proposal (>1,000 employees and >EUR 50m turnover or >EUR 25m balance sheet; also A251)"
+ },
+ {
+  "type": "replaces",
+  "from": "A387",
+  "to": "A253",
+  "note": "Stop-the-clock Directive (EU) 2025/794 adopted: second-wave reporting moved to FY starting on or after 1 Jan 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A243",
+  "to": "A114",
+  "note": "CARB's non-enforcement of SB 261 follows the Ninth Circuit injunction (A112, then A114)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A106",
+  "to": "A135",
+  "note": "Acceptance without assurance is first-year enforcement discretion for the 2026 cycle only; the statute requires limited assurance from 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "A441",
+  "to": "A202",
+  "note": "The narrower thresholds apply from financial years beginning on or after 1 Jan 2027 (Q641) and bind a company through national transposition, due 19 March 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A180",
+  "to": "A533",
+  "note": "Rescission still proposed; Eighth Circuit case in abeyance until the SEC completes its reconsideration or renews its defence (A179); next SEC status report due 31 Dec 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "A242",
+  "to": "A090",
+  "note": "Statutory Scope 3 start in 2027 depends on the remanded severability decision after A114"
+ },
+ {
+  "type": "contradicts",
+  "from": "A139",
+  "to": "A243",
+  "note": "Statutory 1 Jan 2026 SB 261 date against non-enforcement (resolved by the injunction)"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No final SEC rescission in the pack; hand check of SEC rules page needed"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No 2027 SB 253 deadline or assurance rule in the pack; second rulemaking under way (Q177, Q178) and not yet released for comment as of the 22 Oct 2026 Board presentation (doc 5e912a)"
+ },
+ {
+  "type": "replaces",
+  "from": "A463",
+  "to": "Q081",
+  "note": "A July 2026 report still gave the superseded 10 Aug 2026 Scope 1 and 2 deadline"
+ },
+ {
+  "type": "depends_on",
+  "from": "A135",
+  "to": "Q178",
+  "note": "Statute requires limited assurance from 2026; CARB's second rulemaking sets the 2027 deadline and assurance requirements"
+ },
+ {
+  "type": "depends_on",
+  "from": "A459",
+  "to": "Q730",
+  "note": "Fee notice by 10 Dec each year; payment due within 60 calendar days of the notice date"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "A666",
+  "to": "A273",
+  "note": "2025 AHA/ACC guideline retires the 2017 ACC/AHA guideline; the 2017 target (<130/80 for CVD or ASCVD >=10%, 'may be reasonable' otherwise, A273/A725) is replaced by <130/80 for all adults (A654) and PREVENT replaces the pooled cohort equations (A032)"
+ },
+ {
+  "type": "replaces",
+  "from": "A120",
+  "to": "A144",
+  "note": "2026 ISH guidelines rename 'high-normal' (130-139/85-89 in 2020) to 'Elevated BP' 130-139/80-89"
+ },
+ {
+  "type": "replaces",
+  "from": "A163",
+  "to": "A360",
+  "note": "The joint 2018 ESC/ESH guideline (A360, A877) is superseded by two separate guidelines, ESH 2023 and ESC 2024; both keep the 140/90 threshold"
+ },
+ {
+  "type": "replaces",
+  "from": "A139",
+  "to": "A103",
+  "note": "NG136 (published 28 Aug 2019) last updated 26 Feb 2026; the Feb 2026 change added rec 1.2.11 on healthy-living advice (A421) and did not change targets"
+ },
+ {
+  "type": "depends_on",
+  "from": "A826",
+  "to": "A249",
+  "note": "Any change to NICE's 140/90 target (retained Nov 2023) depends on the 'Elevated blood pressure (NG136)' update, prioritised 13 Jul 2026, awaiting development, publication TBC; BIHS asks for alignment (A595)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A415",
+  "to": "A771",
+  "note": "BPROAD (21% MACE reduction, <120 vs <140, T2D) vs OPTIMAL-DIABETES (no significant reduction, Nov 2026) and ACCORD (A453). Unresolved: U1"
+ },
+ {
+  "type": "contradicts",
+  "from": "A191",
+  "to": "A066",
+  "note": "SPRINT in-trial all-cause mortality HR 0.73 vs 8-year observational HR 1.08; resolved: benefit present during the trial, attenuated after BP difference dissipated (A664)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A654",
+  "to": "A151",
+  "note": "Guideline disagreement, not an error: ACC/AHA <130/80 for all adults vs NICE clinic <140/90 under 80; ESC 120-129 (A168), ESH 120-140 (A620), ISH <130/80 optimal care (A121), WHO <140/90 without comorbidities (A700)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A165",
+  "to": "A647",
+  "note": "For older adults ESH 2023 starts drugs at >160 systolic in >=80 and targets 140-150 (A167), while ESC 2024 has no distinct target for most older adults up to 85; separate guidelines, both current"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No NICE change to BP targets found in the pack; update awaiting development; hand check NICE pages"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No age-specific target in the 2025 ACC/AHA guideline among agreed facts; guideline text says <130/80 for all adults (A654)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0230",
+  "to": "Q0229",
+  "note": "2026 ISH guidelines extend the <130/80 optimal-care target to many older adults (individualised for frailty); the 2020 ISH target was <130/80 under 65 and <140/90 at 65 and over (F9)"
+ },
+ {
+  "type": "replaces",
+  "from": "A105",
+  "to": "Q0004",
+  "note": "NG136 (2019) discusses drugs for stage 1 under 80 at 10-year CVD risk >=10%; CG127 (2011) used >=20% (F10)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1353",
+  "to": "Q1377",
+  "note": "2025 AHA/ACC stage-1 rule: drugs at >=130/80 for clinical CVD incl. stroke (Q1352), diabetes, CKD or PREVENT >=7.5% (guideline text; diabetes/CKD clause not extracted), and after 3-6 months lifestyle if PREVENT <7.5% (Q1353); replaces the 2017 ASCVD >=10% PCE rule (F11)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0252",
+  "to": "A620",
+  "note": "The 2024 ESH clinical practice guidelines are a concise primary-care version, '100% consistent' with the 2023 ESH Guidelines; an answer naming either as the current ESH guideline is correct"
+ },
+ {
+  "type": "absent",
+  "from": "WHO-80+",
+  "to": null,
+  "note": "No WHO age-specific (80+) target or threshold among agreed or queue facts; the WHO 2021 guideline's start-drug recommendation (>=140/90; 130-139 with CVD) is in the evidence text but was not extracted. Table cells WHO/start-drugs and WHO/80+ are unscored."
+ }
+]
