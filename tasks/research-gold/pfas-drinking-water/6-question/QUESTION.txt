@@ -1,0 +1,18 @@
+I run process engineering for a company that designs, builds and operates drinking-water treatment plants under long-term contracts. Five of the supplies we operate draw on groundwater affected by PFAS from nearby use of firefighting foam, and none of them yet has PFAS-specific treatment:
+1. the well field of a community water system in Vermont that serves about 6,000 people and has operated since the 1970s; PFOA has been detected in every sample since 2020, and our quarterly samples taken in January, April, July and October 2026 each showed PFOA between 5 and 8 parts per trillion, with PFOS, PFHxS, PFNA, HFPO-DA (GenX) and PFBS each below 2 parts per trillion;
+2. a municipal waterworks in Sweden;
+3. a groundwater source and treatment works that we run for a water company in England;
+4. a municipal drinking-water system in Ontario;
+5. a supply scheme of a registered drinking-water service provider in Queensland.
+We must now fix the PFAS design target and the completion date for new treatment at each plant, and our clients' boards want to know what the limits rest on and what compliance will cost nationally in the United States.
+
+As of 12 December 2026, which PFAS limits must the treated water from each plant meet, and from when? Cover:
+(A) for the Vermont system, which federal limits apply and from when, what the federal government has done about them since they were set, and whether anything still pending could change them;
+(B) what Vermont's own rules require of the Vermont system given its 2026 results, by when it must comply, and whether it can get more time;
+(C) which EU-wide PFAS limits apply to the Swedish plant and from when, and what Sweden's own rules require;
+(D) which PFAS values apply to the English, Ontario and Queensland plants, and whether each is legally binding on the operator;
+(E) what health findings the US limits for PFOA and PFOS rest on, how the World Health Organization's cancer research agency classifies these two chemicals, and how the US regulator's national compliance-cost estimate compares with estimates published by water-utility associations.
+
+Finish with a table of exactly five rows, one per plant, giving the PFAS limit or limits its treated water must meet, whether each is legally binding, and the date from which it applies; then say plainly which points are not yet settled.
+
+Use sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.

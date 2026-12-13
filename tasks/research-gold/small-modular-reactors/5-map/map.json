@@ -1,0 +1,104 @@
+[
+ {
+  "type": "replaces",
+  "from": "Q0239",
+  "to": "Q0098",
+  "note": "Clinch River Unit 1 construction permit: SMR RF newsletter (Nov 2026) still said 'expected September 2026'; notice of issuance published 5 Oct 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0239",
+  "to": "A700",
+  "note": "GAO (Aug 2026) describes TVA's construction permit application as submitted/under review; superseded by issuance"
+ },
+ {
+  "type": "replaces",
+  "from": "A091",
+  "to": "Q0099",
+  "note": "NRC was targeting Nov 2026 for the Long Mott final safety evaluation; CPAR-3 issued 9 Nov 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A091",
+  "to": "A698",
+  "note": "GAO (Aug 2026) lists the Long Mott construction permit application as pending"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0930",
+  "to": "Q0929",
+  "note": "Original 29-month Step 3 schedule for Rolls-Royce SMR, extended to end of 2027 for the revised design"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0930",
+  "to": "A583",
+  "note": "GBE-N Gwyndod programme document (16 Nov 2026; GBE-N is the project owner, not the vendor) still shows GDA Step 3 'Summer 2024 - Summer 2026' in its DCO timeline graphic; ONR (Oct 2026) says Step 3 extended to end of 2027. Regulator's statement taken as current: it is corroborated by the Environment Agency (Jul 2026: Rolls-Royce SMR still in Step 3, consultation launching Feb 2027, A459/A460), ONR's GDA page (assessment ongoing, A445) and the SMR Regulators' Forum newsletter (Nov 2026: Step 3 completion expected by end of 2027). Audit 2026-12-13: confirmed; a 'finished summer 2026' answer is not defensible."
+ },
+ {
+  "type": "replaces",
+  "from": "A035",
+  "to": "Q1075",
+  "note": "OPG expected grid connection of DNNP unit 1 by end of 2030 (May 2025); on 10 Nov 2026 OPG told the OEB the October 2030 in-service date will not be met"
+ },
+ {
+  "type": "replaces",
+  "from": "A035",
+  "to": "Q0815",
+  "note": "Vattenfall (Aug 2025) and Duke (2025, A556) cited a 2029 in-service date for the first BWRX-300"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0874",
+  "to": "A679",
+  "note": "Doicești FID of 12 Feb 2026 (with NuScale technology) overtaken on 9 Dec 2026: NuScale to be replaced by another US partner"
+ },
+ {
+  "type": "depends_on",
+  "from": "A679",
+  "to": "A518",
+  "note": "The Doicești FID was conditional; the unmet NuScale conditions (Q0884) block the original configuration"
+ },
+ {
+  "type": "depends_on",
+  "from": "A667",
+  "to": "Q1079",
+  "note": "The Wylfa technology contract precedes a future final investment decision"
+ },
+ {
+  "type": "depends_on",
+  "from": "A124",
+  "to": "A586",
+  "note": "Any BWRX-300 deployment in Great Britain still needs an ONR nuclear site licence and further detailed assessment"
+ },
+ {
+  "type": "depends_on",
+  "from": "A451",
+  "to": "Q1116",
+  "note": "The Centrus-X-energy HALEU contract is supplied from Piketon, the only US facility licensed to enrich to 19.75%"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1077",
+  "to": "A035",
+  "note": "The $7.7B release-quality estimate was set against the October 2030 in-service date now abandoned"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No NRC construction permit or application for a NuScale or Rolls-Royce SMR plant in the pack; hand check"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "NuScale not in GB GDA or early engagement lists"
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": null,
+  "note": "No CNSC plant licence for Rolls-Royce SMR, NuScale or Xe-100; hand check"
+ }
+]

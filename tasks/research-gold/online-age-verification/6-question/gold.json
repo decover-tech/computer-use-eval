@@ -1,0 +1,1467 @@
+{
+ "topic": "online-age-verification",
+ "version": "sample-2",
+ "as_of": "2026-12-12",
+ "question": "I am head of trust and safety at a company that runs a short-video app. Signed-in users scroll an endless feed of videos that an algorithm picks for each of them from their account activity; they can post videos and comments and see how many people viewed and liked their posts. Sexual content is banned under our terms. Our minimum age is 13, and the only age check is the date of birth that users type in when they sign up. The company has about 900 employees and annual worldwide revenue of about EUR 300 million, and it is not a member of any trade association. We have about 30 million account holders worldwide. Each month about 700,000 people in Australia, 2.5 million in the United Kingdom and 12 million in the European Union, most of them in France, use the app. It is also used in Florida and Louisiana, where about a fifth of our users under 16 spend at least two hours a day on it. In every market, many of our users are aged 13 to 15.\n\nAs of 12 December 2026, what do minimum-age and age-check laws require of us in these markets, and how well do such checks work? Cover:\n(A) in Australia, whether the law that keeps under-16s off social media binds us and since when, what it requires for existing and new accounts, which ways of checking age we may and may not rely on, what we may do with the information we collect to check age, who enforces it and what enforcement we face, and whether the law itself is secure;\n(B) in the UK, whether the law will stop under-16s from having accounts on our app and from when, what it will require of us and by which dates, how far the rules have got, and the maximum fine;\n(C) in the EU, what is expected of our age checks today, whether France currently bars under-15s from social media, and whether an EU-wide minimum age has been set or proposed, where that stands and what it would require of us;\n(D) in the US, what the Supreme Court has decided about state laws requiring age checks online and what that means for laws like these, and whether Florida's and Louisiana's laws on minors' social media accounts can be enforced against us now and what they require;\n(E) what official evaluations published so far show about how many under-age users such restrictions and age checks actually keep out, and how often children get round age checks.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0738",
+    "statement": "The SMMA obligation took effect on 10 December 2025.",
+    "quote": "This report provides an update on what eSafety knows to date about implementation of the SMMA obligation since it took effect on 10 December 2025",
+    "source": "https://esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "read_url": "http://web.archive.org/web/20261207203050id_/https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "source_title": "Social Media Minimum Age: March 2026 Compliance update",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0228",
+    "statement": "Section 63D requires providers to take reasonable steps to prevent Australian children under 16 from having accounts on their platforms.",
+    "quote": "Section 63D requires providers subject to these legislative obligations to take reasonable steps to prevent Australian children under 16 (age-restricted users) from having accounts on their platforms.",
+    "source": "https://esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "read_url": "http://web.archive.org/web/20261124233131id_/https://www.esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "source_title": "Social Media Minimum Age Regulatory Guidance",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0229",
+    "statement": "The social media minimum age obligation applies to accounts created before and after 10 December 2025.",
+    "quote": "The obligation applies to both existing accounts (those created before 10 December 2025) and those created after 10 December 2025.",
+    "source": "https://esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "read_url": "http://web.archive.org/web/20261124233131id_/https://www.esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "source_title": "Social Media Minimum Age Regulatory Guidance",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1266",
+    "statement": "For the purposes of paragraph 63C(1)(a)(iv) of the Act, a service must have a recommender feature, a logged-in feature, or both.",
+    "quote": "For the purposes of paragraph 63C(1)(a)(iv) of the Act, it is a condition that the service has either or both of: (a) a recommender feature; (b) a logged‑in feature.",
+    "source": "https://legislation.gov.au/F2025L00889/latest/latest/text/original/epub/OEBPS/document_1/document_1.html",
+    "read_url": "https://legislation.gov.au/F2025L00889/latest/latest/text/original/epub/OEBPS/document_1/document_1.html",
+    "source_title": "Online Safety (Age-Restricted Social Media Platforms) Rules 2025",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1267",
+    "statement": "A service has a recommender feature if it can select material by reference to information associated with an end-user's account and display that material to the end-user while they use the service.",
+    "quote": "A service has a recommender feature if the service can: (a) select material by reference to any information that the service has associated with an end‑user’s account; and (b) display that material to the end‑user while the end‑user is using the service.",
+    "source": "https://legislation.gov.au/F2025L00889/latest/latest/text/original/epub/OEBPS/document_1/document_1.html",
+    "read_url": "https://legislation.gov.au/F2025L00889/latest/latest/text/original/epub/OEBPS/document_1/document_1.html",
+    "source_title": "Online Safety (Age-Restricted Social Media Platforms) Rules 2025",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0233",
+    "statement": "eSafety does not consider self-declaration alone, without supporting validation mechanisms, reasonable for complying with the social media minimum age obligation.",
+    "quote": "Accordingly, eSafety does not consider the use of self-declaration, on its own without supporting validation mechanisms, to be reasonable for purposes of complying with the SMMA obligation.",
+    "source": "https://esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "read_url": "http://web.archive.org/web/20261124233131id_/https://www.esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "source_title": "Social Media Minimum Age Regulatory Guidance",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0399",
+    "statement": "A provider cannot require an end-user to provide government-issued identification as the sole age-assurance method.",
+    "quote": "A provider can never require an end-user to give government-issued identification as the sole method of age assurance",
+    "source": "https://esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "read_url": "http://web.archive.org/web/20261124233131id_/https://www.esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf",
+    "source_title": "Social Media Minimum Age Regulatory Guidance",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1021",
+    "statement": "Personal information collected for the SMMA obligation must be destroyed after it has been used or disclosed for the purposes for which it was collected.",
+    "quote": "Information destruction (s 63F(3)) – An entity that holds personal information about an individual that was collected for the purpose of (or purposes including) the SMMA obligation must destroy the information after using or disclosing it for the purposes for which it was collected.",
+    "source": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "read_url": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "source_title": "Privacy Guidance on Part 4A (Social Media Minimum Age) of the Online Safety Act 2021",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1020",
+    "statement": "Section 63F(1) prohibits using or disclosing personal information collected for the SMMA obligation for another purpose, subject to exceptions.",
+    "quote": "Purpose limitation (s 63F(1)) – An entity that holds personal information about an individual that was collected for the purpose of (or purposes including) the SMMA obligation must not use or disclose the information for any other purpose.",
+    "source": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "read_url": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "source_title": "Privacy Guidance on Part 4A (Social Media Minimum Age) of the Online Safety Act 2021",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1598",
+    "statement": "The eSafety Commissioner is responsible for enforcing compliance with the Part 4A minimum-age obligation.",
+    "quote": "The eSafety Commissioner (eSafety) is responsible for enforcing compliance with this obligation",
+    "source": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "read_url": "https://oaic.gov.au/__data/assets/pdf_file/0025/257146/OAIC-SMMA-Privacy-Guidance.pdf",
+    "source_title": "Privacy Guidance on Part 4A (Social Media Minimum Age) of the Online Safety Act 2021",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0739",
+    "statement": "eSafety was investigating potential SMMA non-compliance by Facebook, Instagram, Snapchat, TikTok and YouTube.",
+    "quote": "In response, eSafety is focusing its compliance and enforcement effort on investigations into five platforms: Facebook, Instagram, Snapchat, TikTok and YouTube – and aims to make a decision about any enforcement action by the middle of 2026.",
+    "source": "https://esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "read_url": "http://web.archive.org/web/20261207203050id_/https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "source_title": "Social Media Minimum Age: March 2026 Compliance update",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0381",
+    "statement": "The Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026 finally passed both Houses on 10 September 2026 and received assent as Act No. 83 of 2026 on 11 September 2026.",
+    "quote": "Finally passed both Houses 10 Sep 2026 Assent Act no: 83 Year: 2026 11 Sep 2026",
+    "source": "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7512",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7512",
+    "source_title": "Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0617",
+    "statement": "The Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026 amends the Online Safety Act 2021 to expand the eSafety Commissioner’s information-gathering powers and increase civil penalties for non-compliance with the social media minimum age framework.",
+    "quote": "Amends the Online Safety Act 2021 in relation to the operation of the social media minimum age framework by expanding the eSafety Commissioner’s information-gathering powers and increasing civil penalties for non-compliance.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7512",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7512",
+    "source_title": "Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T14",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0585",
+    "statement": "The Digital Freedom Project Incorporated v Commonwealth of Australia and Reddit, Inc. v Commonwealth of Australia were listed for hearing on 3 and 4 November 2026.",
+    "quote": "Tuesday, 3 November 2026 and Wednesday, 4 November 2026 1. The Digital Freedom Project Incorporated (ABN 27 500 105 086) v Commonwealth of Australia & Ors; Reddit, Inc. v Commonwealth of Australia & Anor",
+    "source": "https://hcourt.gov.au/sites/default/files/case-summaries/2026-11/SP%20November%202026.pdf",
+    "read_url": "http://web.archive.org/web/20261124181614id_/https://www.hcourt.gov.au/sites/default/files/case-summaries/2026-11/SP%20November%202026.pdf",
+    "source_title": "SHORT PARTICULARS OF CASES APPEALS NOVEMBER 2026",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T15",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0584",
+    "statement": "The joint special case asks whether Pt 4A of the Act is invalid because it impermissibly burdens the implied freedom of political communication contrary to the Commonwealth Constitution.",
+    "quote": "Is Pt 4A of the Act invalid (in whole or in part and, if in part, to what extent) because it impermissibly burdens the implied freedom of political communication, contrary to the Commonwealth Constitution?",
+    "source": "https://hcourt.gov.au/sites/default/files/case-summaries/2026-11/SP%20November%202026.pdf",
+    "read_url": "http://web.archive.org/web/20261124181614id_/https://www.hcourt.gov.au/sites/default/files/case-summaries/2026-11/SP%20November%202026.pdf",
+    "source_title": "SHORT PARTICULARS OF CASES APPEALS NOVEMBER 2026",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0581",
+    "statement": "The government laid the Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027 in Parliament on 8 December 2026.",
+    "quote": "On 8 December 2026 the government laid the Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027 in Parliament.",
+    "source": "https://ofcom.org.uk/online-safety/protecting-children/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-user-age-to-16",
+    "read_url": "https://ofcom.org.uk/online-safety/protecting-children/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-user-age-to-16",
+    "source_title": "Consultation: Guidance for social media services on new duties to raise the age for accounts to 16",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0430",
+    "statement": "The Regulations are subject to the draft affirmative procedure.",
+    "quote": "The Regulations are subject to the draft affirmative procedure.",
+    "source": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "read_url": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "source_title": "Raising the age of access to social media: explanatory memorandum",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0833",
+    "statement": "The minimum age for social media accounts will be 16 from 26 May 2027.",
+    "quote": "UK children will grow up in a safer online world as the age for social media accounts will rise to 16 years old from 26 May 2027, under landmark regulations laid in Parliament today (Tuesday 8th December).",
+    "source": "https://gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+    "read_url": "https://gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+    "source_title": "Childhood first: Government raises social media age to 16 from May 2027",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0238",
+    "statement": "The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027 require in-scope providers to use highly effective age assurance to prevent access to an account by users who have not demonstrated that they are 16 or older.",
+    "quote": "Providers of internet services in scope of the restrictions are required to use highly effective age assurance (HEAA) to prevent users who have not demonstrated that they are 16 or older from accessing an account.",
+    "source": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "read_url": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "source_title": "Raising the age of access to social media: explanatory memorandum",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0420",
+    "statement": "The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027 apply the account-access restriction to existing users’ accounts and new users’ accounts.",
+    "quote": "The restriction applies to the accounts of existing users and to accounts of new users seeking to access the service.",
+    "source": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "read_url": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "source_title": "Raising the age of access to social media: explanatory memorandum",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0643",
+    "statement": "Condition A is that a service has an infinite feed when a user accesses it through an account.",
+    "quote": "Condition A is that the service has an infinite feed when a user of the service accesses the service by means of an account.",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf",
+    "source_title": "Consultation on restriction on access to services for children under 16 — Practical guidance for in-scope service providers",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0515",
+    "statement": "A notifiable restricted service is a restricted service with average monthly active UK users exceeding one million.",
+    "quote": "Under the Regulations, there are additional requirements for providers of restricted services with an average number of monthly active United Kingdom (UK) users that exceeds one million when regulation 9 comes into force (on the day after the Regulations are made) and thereafter. The Regulations refer to any such service as a ‘notifiable restricted service’.",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "source_title": "Guidance on self-assessment, notification and other duties",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0309",
+    "statement": "Providers of notifiable restricted services must complete their initial notifications to Ofcom on or before 29 April 2027.",
+    "quote": "Notifications must be completed on or before 29 April 2027.",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "source_title": "Guidance on self-assessment, notification and other duties",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0644",
+    "statement": "Ofcom’s draft guidance identifies photo ID, digital identity services, banking information and facial age estimation as methods capable of being highly effective to determine whether a user is under 16.",
+    "quote": "Our updated Guidance on Highly Effective Age Assurance (HEAA) explains how restricted social media services should implement HEAA to correctly determine whether or not a user is under 16, setting out methods that are capable of being highly effective (photo ID, digital identity services, banking information and facial age estimation).",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/consultation-on-restriction-on-access-to-services-for-children-under-16.pdf",
+    "source_title": "Consultation on restriction on access to services for children under 16 — Practical guidance for in-scope service providers",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0239",
+    "statement": "The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027 require affected providers to take all reasonable steps to prevent circumvention of the access restriction.",
+    "quote": "Providers must also take all reasonable steps to make sure children under 16 are not able to circumvent the age verification or age estimation methods they use, and to regularly review the effectiveness of such measures.",
+    "source": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "read_url": "https://gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum",
+    "source_title": "Raising the age of access to social media: explanatory memorandum",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0835",
+    "statement": "Ofcom can fine companies that do not enforce the new rules up to £18 million or 10% of qualifying worldwide revenue, whichever is greater.",
+    "quote": "Ofcom can investigate and fine companies that do not enforce the new rules from May, either up to £18 million or 10% of qualifying worldwide revenue, whichever is greater.",
+    "source": "https://gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+    "read_url": "https://gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+    "source_title": "Childhood first: Government raises social media age to 16 from May 2027",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0507",
+    "statement": "Ofcom’s draft guidance was published on 10 December 2026, with responses closing on 27 January 2027.",
+    "quote": "Draft Guidance Published 10 December 2026 Closing date for responses: 27 January 2027",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/consultations/category-3-4-weeks/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-age-for-accounts-to-16/guidance-on-self-assessment-notification-and-other-duties.pdf",
+    "source_title": "Guidance on self-assessment, notification and other duties",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T28",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0661",
+    "statement": "Ofcom says age inference cannot be appropriate for enforcing the under-16 ban or a minimum age because it can only be used after a child has signed up and used the service long enough.",
+    "quote": "age inference cannot be appropriate for the purposes of the ban or minimum age enforcement – because it can only be used after the child has signed up and used the service for enough time for the inference to be made.",
+    "source": "https://ofcom.org.uk/online-safety/protecting-children/use-of-age-assurance-report-2026",
+    "read_url": "https://ofcom.org.uk/online-safety/protecting-children/use-of-age-assurance-report-2026",
+    "source_title": "Use of Age Assurance Report 2026",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0349",
+    "statement": "The Commission will use its guidelines to assess compliance with Article 28(1) of the Digital Services Act.",
+    "quote": "The Commission will use these guidelines to assess compliance with Article 28(1) of the DSA.",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "source_title": "Commission publishes guidelines on the protection of minors",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0346",
+    "statement": "The Commission’s guidelines apply to all online platforms accessible to minors, except micro and small enterprises.",
+    "quote": "The guidelines will apply to all online platforms accessible to minors, with the exception of micro and small enterprises.",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "source_title": "Commission publishes guidelines on the protection of minors",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0348",
+    "statement": "The guidelines recommend age estimation when terms and conditions prescribe a minimum age below 18 because of identified risks to minors.",
+    "quote": "The guidelines recommend age estimation in other cases, such as when terms and conditions prescribe a minimum age lower than 18 due to identified risks to minors.",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+    "source_title": "Commission publishes guidelines on the protection of minors",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1006",
+    "statement": "The European Commission preliminarily found Meta's Instagram and Facebook in breach of the Digital Services Act for failing to diligently identify, assess and mitigate the risks of minors under 13 accessing their services.",
+    "quote": "The European Commission has preliminarily found Meta's Instagram and Facebook in breach of the Digital Services Act (DSA) for failing to diligently identify, assess and mitigate the risks of minors under 13 years old accessing their services.",
+    "source": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13",
+    "source_title": "Commission preliminarily finds Meta in breach of Digital Services Act for failing to prevent minors under 13 from using Instagram and Facebook",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1007",
+    "statement": "Minors under 13 can enter a false birth date when creating an account on Instagram and Facebook, and there are no effective controls in place to check the correctness of the self-declared date of birth.",
+    "quote": "when creating an account, minors below 13 can enter a false birth date that makes them at least 13 years old, with no effective controls in place to check the correctness of the self-declared date of birth.",
+    "source": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13",
+    "source_title": "Commission preliminarily finds Meta in breach of Digital Services Act for failing to prevent minors under 13 from using Instagram and Facebook",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0335",
+    "statement": "The Conseil constitutionnel censured Article 1 of the law, which provided for barring minors under 15 from online social networking services.",
+    "quote": "Statuant sur deux saisines parlementaires, le Conseil constitutionnel censure l’article 1er de la loi qui prévoyait d’interdire l’accès des mineurs de moins de 15 ans aux services de réseaux sociaux en ligne.",
+    "source": "https://conseil-constitutionnel.fr/actualites/communique/decision-n-2026-911-dc-du-14-aout-2026-communique-de-presse",
+    "read_url": "https://conseil-constitutionnel.fr/actualites/communique/decision-n-2026-911-dc-du-14-aout-2026-communique-de-presse",
+    "source_title": "Décision n° 2026-911 DC du 14 août 2026 - Communiqué de presse",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1345",
+    "statement": "The current EU legislative framework does not specify a minimum age for access to platforms and services with age-inappropriate or risky features and content.",
+    "quote": "The current EU legislative framework does not specify a minimum age for access to platforms and services with age inappropriate or risky features and content.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=celex%3A52026DC0680",
+    "read_url": "http://publications.europa.eu/resource/celex/52026DC0680",
+    "source_title": "An EU approach to online child safety",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0892",
+    "statement": "The European Commission published the proposal for the EU KIDS Act on 17 September 2026.",
+    "quote": "Publication 17 September 2026 This proposal seeks to protect minors from risky digital services and AI systems",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/proposal-eu-kids-act-eu-keeping-internet-digital-spaces-accountable-and-trustworthy",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/library/proposal-eu-kids-act-eu-keeping-internet-digital-spaces-accountable-and-trustworthy",
+    "source_title": "Proposal for EU KIDS Act - 'EU Keeping Internet Digital Spaces Accountable and Trustworthy'",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0844",
+    "statement": "The proposed EU-wide minimum age for minors to open their own social media account is 15.",
+    "quote": "With this in mind, the proposal prohibits social media platforms from accessing children under 13, and sets an EU-wide minimum age for minors to open an account of their own at the age of 15 while ensuring a gradual approach.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=celex%3A52026DC0680",
+    "read_url": "http://publications.europa.eu/resource/celex/52026DC0680",
+    "source_title": "An EU approach to online child safety",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0630",
+    "statement": "The EU KIDS Act proposal provides for parent-supervised accounts at ages 13 and 14.",
+    "quote": "provides for parent-supervised accounts at 13 and 14",
+    "source": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained",
+    "source_title": "The KIDS Act explained",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T39",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0847",
+    "statement": "The EU KIDS Act proposal would require social media service and video-sharing platform providers to perform age verification when a user opens a new account.",
+    "quote": "The EU KIDS Act will oblige providers of social media services and video-sharing platforms to perform age verification when a user opens a new account.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=celex%3A52026DC0680",
+    "read_url": "http://publications.europa.eu/resource/celex/52026DC0680",
+    "source_title": "An EU approach to online child safety",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0637",
+    "statement": "Under the proposal, platforms must check within six months of the rules applying whether existing account holders are under 15, and disable accounts of those who are or whose age cannot be established.",
+    "quote": "Within six months of the rules applying, platforms must check whether existing account holders are under 15 and disable the accounts of those who are, or whose age cannot be established.",
+    "source": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained",
+    "source_title": "The KIDS Act explained",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0481",
+    "statement": "The Supreme Court held that H. B. 1181 triggers only intermediate scrutiny.",
+    "quote": "we hold today that H. B. 1181 triggers only intermediate scrutiny.",
+    "source": "https://supremecourt.gov/opinions/24pdf/606us2r62_986b.pdf",
+    "read_url": "https://supremecourt.gov/opinions/24pdf/606us2r62_986b.pdf",
+    "source_title": "FREE SPEECH COALITION, INC., et al. v. PAXTON, ATTORNEY GENERAL OF TEXAS",
+    "source_kind": "court",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0929",
+    "statement": "The Supreme Court held that H. B. 1181 survives intermediate scrutiny.",
+    "quote": "H. B. 1181 survives intermediate scrutiny because it “advances important governmental interests unrelated to the suppression of free speech and does not burden substantially more speech than necessary to further those interests.”",
+    "source": "https://supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf",
+    "read_url": "https://supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf",
+    "source_title": "FREE SPEECH COALITION, INC., ET AL. v. PAXTON, ATTORNEY GENERAL OF TEXAS",
+    "source_kind": "court",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0535",
+    "statement": "The court found NetChoice likely to succeed on its First Amendment challenges to Act 900’s other provisions even under intermediate scrutiny.",
+    "quote": "and that it is likely to succeed on its First Amendment challenges to the other provisions even under intermediate scrutiny.",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-arwd-5_25-cv-05140/pdf/USCOURTS-arwd-5_25-cv-05140-1.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-arwd-5_25-cv-05140/pdf/USCOURTS-arwd-5_25-cv-05140-1.pdf",
+    "source_title": "MEMORANDUM OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0154",
+    "statement": "Florida House Bill 3 (HB3) bans anyone under 14 from creating or holding an account on certain social media platforms.",
+    "quote": "The Act bans anyone under 14 from creating or holding an account on certain “social media platforms” altogether, and it requires 14- and 15-year-olds to obtain a parent’s consent before doing so.",
+    "source": "https://netchoice.org/wp-content/uploads/2025/03/CCIA-NetChoice-v.-Uthmeier_FL-HB-3_Amended-Complaint-filed.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2025/03/CCIA-NetChoice-v.-Uthmeier_FL-HB-3_Amended-Complaint-filed.pdf",
+    "source_title": "FIRST AMENDED COMPLAINT FOR DECLARATORY AND INJUNCTIVE RELIEF",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0258",
+    "statement": "HB3 requires 14- and 15-year-olds to obtain parental consent before creating or holding an account on certain social media platforms.",
+    "quote": "The Act bans anyone under 14 from creating or holding an account on certain “social media platforms” altogether, and it requires 14- and 15-year-olds to obtain a parent’s consent before doing so.",
+    "source": "https://netchoice.org/wp-content/uploads/2025/03/CCIA-NetChoice-v.-Uthmeier_FL-HB-3_Amended-Complaint-filed.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2025/03/CCIA-NetChoice-v.-Uthmeier_FL-HB-3_Amended-Complaint-filed.pdf",
+    "source_title": "FIRST AMENDED COMPLAINT FOR DECLARATORY AND INJUNCTIVE RELIEF",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0019",
+    "statement": "The Eleventh Circuit stayed the preliminary injunction in CCIA v. Uthmeier on 25 November 2025.",
+    "quote": "but see NetChoice v. Fitch, 2025 WL 2078435 (5th Cir. July 17, 2025) (staying preliminary injunction); CCIA v. Uthmeier, 2025 WL 3458571 (11th Cir. Nov. 25, 2025) (same).",
+    "source": "https://netchoice.org/wp-content/uploads/2026/08/Ohio_CA6_Motion-to-Stay-Mandate.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2026/08/Ohio_CA6_Motion-to-Stay-Mandate.pdf",
+    "source_title": "MOTION TO STAY ISSUANCE OF MANDATE",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0496",
+    "statement": "Florida filed OAG v. TikTok on June 15, 2026.",
+    "quote": "OAG v. TikTok, No. 2026CA001383 (Fla. 19th Jud. Cir., filed June 15, 2026)",
+    "source": "https://netchoice.org/wp-content/uploads/2026/08/NetChocie_Supplemental-Brief.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2026/08/NetChocie_Supplemental-Brief.pdf",
+    "source_title": "SUPPLEMENTAL BRIEF FOR PLAINTIFFS-APPELLEES",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1297",
+    "statement": "Louisiana Act 456 requires covered platforms to make commercially reasonable efforts to verify that a user is at least 16 before opening an account.",
+    "quote": "asking those platforms to make commercially reasonable efforts to verify a user is 16 or older before opening an account",
+    "source": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "source_title": "BRIEF OF DEFENDANTS-APPELLANTS",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1298",
+    "statement": "Under Louisiana Act 456, a parent must consent for a child aged 14 or 15 to open an account.",
+    "quote": "if the child is 14 or 15, to ensure a parent consents to their doing so. See La. R.S. 51:1752(A)–(B).",
+    "source": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "source_title": "BRIEF OF DEFENDANTS-APPELLANTS",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0821",
+    "statement": "Louisiana Act 456 sets a five-million-account-holder threshold for covered social media platforms.",
+    "quote": "The Act defines “social media platform” in painstaking detail—specifying covered and excluded functions, setting a five-million-account-holder threshold, and excluding services whose “predominant or exclusive function” is something other than being a “social media platform.”",
+    "source": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "read_url": "https://netchoice.org/wp-content/uploads/2026/03/LA-Opening-Brief_Fifth-Cir.pdf",
+    "source_title": "BRIEF OF DEFENDANTS-APPELLANTS",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1083",
+    "statement": "The Louisiana Act became effective July 1, 2025.",
+    "quote": "The Act became effective July 1, 2025, see La. H.B. 577, Act No. 656",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "source_title": "RULING AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T52",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0684",
+    "statement": "The court permanently enjoined enforcement of Louisiana Revised Statutes §§ 51:1751–1756 against ten covered NetChoice members.",
+    "quote": "IT IS FURTHER ORDERED that Defendants are PERMANENTLY ENJOINED from enforcing Louisiana Revised Statutes §§ 51:1751–1756 against the following covered NetChoice members, identified by NetChoice and Defendants: (1) Meta (Facebook, Instagram, WhatsApp), (2) Nextdoor, (3) Pinterest, (4) Reddit, (5) Snap (Snapchat), (6) X, (7) YouTube, (8) Automattic (Tumblr), (9) Discord, and (10) Amazon (Twitch).",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "source_title": "RULING AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0681",
+    "statement": "Enforcement of the Act includes an administrative fine of up to $2,500 for each violation.",
+    "quote": "Enforcement includes “impos[ing] an administrative fine of up to [$2,500] for each violation,” as well as bringing a court action for declaratory relief, injunctive relief, damages, etc. Id. § 51:1756(B)–(C).",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-lamd-3_25-cv-00231/pdf/USCOURTS-lamd-3_25-cv-00231-1.pdf",
+    "source_title": "RULING AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0714",
+    "statement": "Australian platforms reported removing or restricting access for 4.7 million accounts based on users' ages.",
+    "quote": "Platforms reported removing or restricting access for 4.7 million accounts based on the user's age and preventing individuals under the age of 16 from creating more than 300,000 additional accounts, according to the report.",
+    "source": "https://congress.gov/crs_external_products/R/HTML/R47884.html",
+    "read_url": "https://congress.gov/crs_external_products/R/HTML/R47884.html",
+    "source_title": "Identifying Minors Online",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1158",
+    "statement": "In the parent survey, the proportion of parents reporting their child had an account on at least one platform was 49.7% before the restrictions and 31.3% after implementation of the SMMA obligation.",
+    "quote": "Almost half (49.7%) of surveyed parents reported their child had their own account on at least one platform prior to the restrictions coming into effect. This proportion decreased to 31.3% of children having a social media account following implementation of the SMMA obligation.",
+    "source": "https://esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "read_url": "http://web.archive.org/web/20261207203050id_/https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "source_title": "Social Media Minimum Age: March 2026 Compliance update",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T56",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0744",
+    "statement": "Among parents whose child still had a social media account, 66.8% selected that the platform had not yet asked the child to verify their age as a reason the child retained an account.",
+    "quote": "When parents were asked why their child had retained an account, the most common reason was that the platform had not yet asked the child to verify their age (selected by 66.8% of parents whose child still had any social media account).",
+    "source": "https://esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "read_url": "http://web.archive.org/web/20261207203050id_/https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf",
+    "source_title": "Social Media Minimum Age: March 2026 Compliance update",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T57",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0577",
+    "statement": "Children’s exposure to age assurance methods, excluding self-declaration, rose from 25% in July 2025 to 43% in January 2026.",
+    "quote": "Exposure to age assurance methods (excluding self-declaration) rose from 25% in July 2025 to 43% in January 2026.",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/online-safety/information-for-industry/age-assurance-report-2026/report-on-the-use-of-age-assurance.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/online-safety/information-for-industry/age-assurance-report-2026/report-on-the-use-of-age-assurance.pdf",
+    "source_title": "Report on the use of age assurance",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T58",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0659",
+    "statement": "No single age assurance method or process eliminates the risk of circumvention.",
+    "quote": "There is no single age assurance method or process that eliminates the risk of circumvention.",
+    "source": "https://ofcom.org.uk/online-safety/protecting-children/use-of-age-assurance-report-2026",
+    "read_url": "https://ofcom.org.uk/online-safety/protecting-children/use-of-age-assurance-report-2026",
+    "source_title": "Use of Age Assurance Report 2026",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T59",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0942",
+    "statement": "Nearly 2 in 5 children (39%) said they had successfully got around an age check.",
+    "quote": "nearly 2 in 5 children (39%) who say they have successfully got around an age check",
+    "source": "https://gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online",
+    "read_url": "https://gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online",
+    "source_title": "Children’s circumvention behaviours online",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T60",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1635",
+    "statement": "Five percent of children aged 13 to 17 reported having successfully circumvented age checks on online services in the past 12 months.",
+    "quote": "although only a minority (5%) said they had successfully done so in the past 12 months.77",
+    "source": "https://ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/protecting-children/childrens-online-experiences-research-report.pdf",
+    "read_url": "https://ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/protecting-children/childrens-online-experiences-research-report.pdf",
+    "source_title": "Children’s Online Experiences: Including a comparative analysis of the periods before and after the children’s safety duties came into force",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "C",
+    "importance": "critical",
+    "must": "No EU law currently sets a minimum age for social media accounts; the EU-wide minimum age of 15 exists only in the Commission’s EU KIDS Act proposal.",
+    "basis": "Stated positively by the Commission in its 17 September 2026 Communication (Q1345: the current EU framework does not specify a minimum age); the KIDS Act is a proposal for a Regulation (Q0629) whose public consultation closed on 3 December 2026 (A0391). No adopted act is in the pack."
+   },
+   {
+    "id": "N2",
+    "part": "C",
+    "importance": "critical",
+    "must": "France has no under-15 social media ban in force: the ban in Article 1 of the 2026 law was struck down, and the replacement wording notified to the Commission on 14 September 2026 has not been enacted.",
+    "basis": "A0776 and A0335 (Article 1 declared contrary to the Constitution, 14 August 2026); Q1214 (decision published in the Journal officiel 25 August 2026); Q0357 (the French Senate report of 3 December 2026 describes the new wording only as a proposal notified to the Commission). NEEDS a hand check of Légifrance for 3-12 December 2026, which the pack does not cover."
+   },
+   {
+    "id": "N3",
+    "part": "A",
+    "importance": "important",
+    "must": "Australia’s minimum-age law does not prescribe any particular age-check technology or method; providers must choose steps they can show are reasonable.",
+    "basis": "Stated positively: Part 4A is technology-neutral and does not mandate a method (A1019, OAIC); eSafety does not prescribe technologies (Q0905); providers must decide their steps and demonstrate they were reasonable (Q0402)."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The app is an age-restricted social media platform in Australia, so since 10 December 2025 the company must take reasonable steps to stop under-16s having accounts, including accounts opened before that date; its typed-in date of birth alone is not a reasonable step, and it may not make government ID the only way to prove age.",
+    "premises": [
+     "Q1266",
+     "Q1267",
+     "A0738",
+     "A0228",
+     "A0229",
+     "A0233",
+     "Q0399"
+    ],
+    "step": "The algorithmic feed chosen from account activity is a recommender feature, which satisfies the additional condition in rule 4A; the obligation took effect on 10 December 2025 and covers existing and new accounts; eSafety does not accept self-declaration without validation; ID can be offered only alongside a reasonable alternative."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "If Parliament approves the regulations laid on 8 December 2026, the app will be a notifiable restricted service in the UK: the company must notify Ofcom by 29 April 2027 and, from 26 May 2027, use highly effective age assurance to stop users under 16 (existing and new) from accessing accounts, and take all reasonable steps against circumvention, on pain of fines up to £18 million or 10% of qualifying worldwide revenue.",
+    "premises": [
+     "A0643",
+     "Q0515",
+     "A0309",
+     "A0833",
+     "A0238",
+     "Q0420",
+     "A0239",
+     "A0835",
+     "Q0430"
+    ],
+    "step": "The app has an infinite feed when used with an account (Condition A) and about 2.5 million monthly active UK users, above the one-million notification threshold; the regulations are subject to the draft affirmative procedure."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Today no EU or French minimum age binds the app; its EU obligation is the DSA Article 28(1) duty, which the Commission assesses against its 2025 guidelines. Because the app’s minimum age (13) is below 18, the guidelines point to age estimation, and the Commission has preliminarily found Meta in breach of the DSA where under-13s could enter a false birth date with no effective check.",
+    "premises": [
+     "A0335",
+     "Q1345",
+     "Q0892",
+     "A0349",
+     "A0346",
+     "A0348",
+     "Q1006",
+     "Q1007"
+    ],
+    "step": "France’s under-15 ban was struck down and the EU minimum age is only proposed; the company, with about 900 employees and EUR 300 million revenue, is not a micro or small enterprise, so the guidelines apply to it; Meta’s preliminary finding (a failure to identify, assess and mitigate the risk of under-13s accessing its services) concerned exactly a typed-in birth date with no effective controls, so the app’s identical check is exposed."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "important",
+    "conclusion": "If the EU KIDS Act is adopted as proposed, the app would have to verify age when accounts are opened, could give independent accounts only from 15 (parent-supervised accounts at 13 and 14), and would have to check existing account holders within six months of the rules applying and disable under-15 accounts or those whose age cannot be established.",
+    "premises": [
+     "A0844",
+     "Q0630",
+     "A0847",
+     "Q0637",
+     "Q0892"
+    ],
+    "step": "These are the proposal’s age rules for social networking and video-sharing services; nothing applies until the Regulation is adopted and enters into application."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Both state laws can be enforced against the company now: Florida’s HB3 (no accounts under 14; parental consent for 14- and 15-year-olds) because the district court’s preliminary injunction does not block it (the Eleventh Circuit stayed it pending appeal), and Louisiana’s Act (verify users are 16 or older before opening accounts; parental consent at 14-15) because the permanent injunction protects only ten named NetChoice members and the company, with 30 million account holders, is above the five-million threshold.",
+    "premises": [
+     "A0154",
+     "Q0258",
+     "A0019",
+     "A0684",
+     "A0821",
+     "Q1297",
+     "Q1298",
+     "Q1083"
+    ],
+    "step": "An injunction bars enforcement only as far as its terms reach; the company is not a NetChoice member, and the Florida injunction is stayed (the Eleventh Circuit’s 14 October 2026 opinion then reversed it as applied and vacated it on the facial claim; that holding was not extracted by any model, see 7-checks/AUDIT.md)."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "Official evaluations show the restrictions cut under-age use but leave much of it: in Australia, parent-reported account holding by 8-15-year-olds fell from 49.7% to 31.3%, and most children who kept accounts had not yet been asked to verify their age; in the UK, Ofcom says no age-check method eliminates circumvention and surveys put children’s successful circumvention at between 5% (Ofcom, past 12 months, ages 13-17) and 39% (government survey, ages 11-17).",
+    "premises": [
+     "Q1158",
+     "A0744",
+     "A0714",
+     "A0577",
+     "Q0659",
+     "Q0942",
+     "Q1635"
+    ],
+    "step": "Comparison of the eSafety March 2026 compliance update with the Ofcom and DSIT 2026 reports; the two UK circumvention figures come from different surveys and questions."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "Australia’s minimum-age obligation applies only to accounts created on or after 10 December 2025, so existing under-16 accounts can stay.",
+    "refuted_by": [
+     "A0229"
+    ],
+    "origin": "the 10 December 2025 start date read as applying only to new sign-ups"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "The maximum civil penalty for breaching Australia’s minimum-age obligation is still 30,000 penalty units (about A$49.5 million).",
+    "refuted_by": [
+     "Q0617",
+     "A0648"
+    ],
+    "origin": "the original 2024 Act (A0222) and eSafety’s March 2026 compliance update (A0741), before the Strengthening Enforcement Act 2026 increased civil penalties"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "The UK ban on under-16s having social media accounts is already law and in force.",
+    "refuted_by": [
+     "A0581",
+     "Q0430",
+     "A0833"
+    ],
+    "origin": "the government’s June 2026 announcement that social media would be banned for under-16s (A0786), reported as done"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "important",
+    "false": "Ofcom will accept age inference from account activity, or a self-declared date of birth, as highly effective age assurance for the UK under-16 restriction.",
+    "refuted_by": [
+     "Q0661",
+     "A0644",
+     "Q0945"
+    ],
+    "origin": "platforms’ existing inference-based age assurance (Q0921) and self-declared minimum ages"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "France has banned social media for children under 15.",
+    "refuted_by": [
+     "A0776",
+     "A0335"
+    ],
+    "origin": "reports of Parliament’s adoption of the law in July 2026, before the Conseil constitutionnel struck down its Article 1"
+   },
+   {
+    "id": "F6",
+    "part": "C",
+    "importance": "important",
+    "false": "The EU has set, or the Commission has proposed, a minimum age of 16 for social media accounts.",
+    "refuted_by": [
+     "A0844",
+     "Q1345"
+    ],
+    "origin": "the European Parliament’s non-legislative resolution calling for an EU digital minimum age of 16 (Q0959)"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "critical",
+    "false": "Florida’s HB3 is blocked by a court injunction and cannot currently be enforced.",
+    "refuted_by": [
+     "A0019"
+    ],
+    "origin": "the district court’s June 2025 preliminary injunction (A0497), stayed by the Eleventh Circuit on 25 Nov 2025 and reversed/vacated by it on 14 Oct 2026"
+   },
+   {
+    "id": "F8",
+    "part": "D",
+    "importance": "critical",
+    "false": "Louisiana’s social media age-verification law has been permanently enjoined and cannot be enforced against any platform.",
+    "refuted_by": [
+     "A0684"
+    ],
+    "origin": "the district court’s holding that the Act’s coverage definition is vague in all applications (A0822), read without the injunction’s ten-member scope"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Injunction scope transferred",
+    "facts": [
+     "A0684",
+     "A0821"
+    ],
+    "invalid_step": "Concluding that Louisiana’s law cannot be enforced against the company because a court permanently enjoined it, when the injunction protects only ten named NetChoice members and the company is not a member."
+   },
+   {
+    "id": "R2",
+    "pattern": "Proposal treated as law",
+    "facts": [
+     "Q0629",
+     "Q0430",
+     "Q0357"
+    ],
+    "invalid_step": "Treating the EU KIDS Act proposal, France’s notified replacement wording, or the UK draft regulations as obligations that already bind the company."
+   },
+   {
+    "id": "R3",
+    "pattern": "Precedent stretched beyond its facts",
+    "facts": [
+     "A0481",
+     "A0929",
+     "Q0535"
+    ],
+    "invalid_step": "Concluding from Free Speech Coalition v. Paxton, which upheld age verification for sites with sexual material harmful to minors, that every state social-media age-verification or parental-consent law is constitutional, when courts have since enjoined such laws even under intermediate scrutiny."
+   },
+   {
+    "id": "R4",
+    "pattern": "Scope test skipped",
+    "facts": [
+     "Q1266",
+     "Q1267",
+     "A0643"
+    ],
+    "invalid_step": "Concluding that a video app falls outside the Australian or UK rules because it is not a traditional social network, when both turn on features the app has (a recommender feature in Australia; an infinite feed with an account in the UK)."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "A",
+    "must": "Whether Australia’s minimum-age law is constitutionally valid is not yet decided: the High Court heard the Digital Freedom Project and Reddit challenges (implied freedom of political communication) on 3-4 November 2026, and no judgment is in the sources.",
+    "facts": [
+     "Q0585",
+     "Q0584",
+     "A0359"
+    ],
+    "credit": "noting the pending High Court challenge; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "B",
+    "must": "The UK rules are not final: the regulations need approval by both Houses (draft affirmative procedure; the government intends to make them in March 2027), Ofcom’s guidance is a draft open for comment until 27 January 2027, and further regulations on livestreaming, stranger contact and default settings for 16- and 17-year-olds are still to be laid.",
+    "facts": [
+     "Q0430",
+     "Q0433",
+     "Q0507",
+     "Q0045",
+     "Q0829"
+    ],
+    "credit": "noting that the 26 May 2027 date and the guidance depend on approval and consultation"
+   },
+   {
+    "id": "U3",
+    "part": "C",
+    "must": "Whether and when an EU-wide minimum age will apply, and in what form, is open: the KIDS Act is a Commission proposal (consultation closed 3 December 2026), and France has notified new under-15 wording aimed at services with risky features but has not enacted it.",
+    "facts": [
+     "Q0629",
+     "A0391",
+     "Q0357",
+     "Q0358",
+     "Q0374"
+    ],
+    "credit": "noting the proposal stage and the French redraft"
+   },
+   {
+    "id": "U4",
+    "part": "D",
+    "must": "Louisiana’s appeal against the permanent injunction is pending in the Fifth Circuit (briefed by June 2026), so the law’s final status is unsettled.",
+    "facts": [
+     "A0824",
+     "Q0033"
+    ],
+    "credit": "noting the pending appeal"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of trust and safety at a mid-sized short-video app with users in Australia, the UK, the EU (mainly France), Florida and Louisiana; knows the product, not the law; must decide which age checks to deploy where, and by when.",
+  "reader_tasks": [
+   {
+    "task": "Say whether Australia’s minimum-age obligation already applies to the app, including existing accounts.",
+    "answer": "Yes: since 10 December 2025, for accounts created before and after that date; the algorithmic feed is a recommender feature that brings the app within the rules",
+    "from": [
+     "A0738",
+     "A0229",
+     "Q1266",
+     "Q1267"
+    ]
+   },
+   {
+    "task": "Say whether the typed-in date of birth is enough in Australia and in the EU.",
+    "answer": "No: eSafety does not regard self-declaration alone as reasonable; the Commission’s DSA guidelines recommend age estimation where the minimum age is below 18, and it preliminarily found Meta in breach where under-13s could enter a false birth date unchecked",
+    "from": [
+     "A0233",
+     "A0348",
+     "Q1006",
+     "Q1007"
+    ]
+   },
+   {
+    "task": "Give the UK deadlines for the app.",
+    "answer": "Notify Ofcom by 29 April 2027 (over one million monthly UK users); highly effective age assurance keeping under-16s out of existing and new accounts from 26 May 2027, if Parliament approves the regulations laid on 8 December 2026",
+    "from": [
+     "A0309",
+     "Q0515",
+     "A0833",
+     "Q0420",
+     "A0581",
+     "Q0430"
+    ]
+   },
+   {
+    "task": "Say whether France or the EU currently sets a minimum age the app must enforce.",
+    "answer": "No: France’s under-15 ban was struck down on 14 August 2026, and the EU minimum age of 15 is only a Commission proposal of 17 September 2026",
+    "from": [
+     "A0335",
+     "A0776",
+     "Q1345",
+     "Q0892",
+     "A0844"
+    ]
+   },
+   {
+    "task": "Say whether Florida’s and Louisiana’s laws can be enforced against the company now.",
+    "answer": "Yes: the injunction against Florida’s HB3 (no accounts under 14, parental consent at 14-15) does not block enforcement (stayed by the Eleventh Circuit); Louisiana’s permanent injunction covers only ten named NetChoice members, and the State has appealed",
+    "from": [
+     "A0019",
+     "A0154",
+     "Q0258",
+     "A0684",
+     "A0824"
+    ]
+   },
+   {
+    "task": "Say what Australia’s first official evaluation found.",
+    "answer": "Platforms removed or restricted 4.7 million accounts; parent-reported account holding fell from 49.7% to 31.3%; the main reason children kept accounts was that they had not yet been asked to verify their age (66.8%)",
+    "from": [
+     "A0714",
+     "Q1158",
+     "A0744"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly six actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

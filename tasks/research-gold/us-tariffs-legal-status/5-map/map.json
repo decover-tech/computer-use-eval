@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A1463",
+  "to": "A1867",
+  "note": "The IEEPA tariffs stopped on 24 February 2026 and were replaced the same day by the 10% section 122 surcharge (Proclamation 11012)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0525",
+  "to": "A1212",
+  "note": "The section 122 surcharge expired on 24 July 2026; the Section 301 forced-labor duties applied from that day (CBO: A0175)"
+ },
+ {
+  "type": "replaces",
+  "from": "A1128",
+  "to": "Q0141",
+  "note": "Proclamation 11000 (31 Dec 2025) delayed the cabinet/vanity increase from 25% to 50% from 1 Jan 2026 to 1 Jan 2027 (A0081)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0946",
+  "to": "Q1238",
+  "note": "CBP's December 2025 FAQ allowed refund requests by PSC; CAPE rules now prohibit initiating IEEPA refunds by PSC"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0544",
+  "to": "Q0543",
+  "note": "The Government had said refunds on finally liquidated entries would go only to importers that sued; the CIT's V.O.S. order covers all importers (under appeal, A0327)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A1463",
+  "to": "A1047",
+  "note": "NBER (A1047) and Brookings (A1117) describe the section 122 tariff as a uniform 15%; it was 10%, and the announced 15% was never put into effect (A1213). Decisive for F2"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0525",
+  "to": "Q1993",
+  "note": "The states' complaint says the Section 301 tariffs became effective on 29 July 2026; USTR's notice and CBP say 24 July 2026 (A0661). Not decisive for the reader"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1128",
+  "to": "A0011",
+  "note": "Clause 3 of Proclamation 10976 is the kitchen cabinets and vanities rate"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0124",
+  "to": "A0945",
+  "note": "No-lawsuit refunds via CAPE apply to entries unliquidated or up to 80 days past liquidation"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0364",
+  "to": "Q0565",
+  "note": "Tolling follows from the class action and the certification of the Rule 23(b)(2) class"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0916",
+  "to": "A0565",
+  "note": "The proposed India tariff exempts articles subject to section 232, such as the cabinets"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1261",
+  "to": "A0011",
+  "note": "The section 122 surcharge did not apply on top of section 232 tariffs, so the cabinets never paid it"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": "A0564",
+  "note": "No concluded US-India Agreement on Reciprocal Trade or wood-products agreement in the pack; the 6 Feb 2026 joint statement is only a framework for an interim agreement (not extracted by any model); NEEDS a hand check"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": "Q1577",
+  "note": "No CAPE phase for finally liquidated entries of non-plaintiffs as of 1 Dec 2026; NEEDS a hand check"
+ }
+]

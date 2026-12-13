@@ -1,0 +1,110 @@
+[
+ {
+  "type": "replaces",
+  "from": "Q0357",
+  "to": "A0249",
+  "note": "Vermont's 2020 MCL of 20 ppt for the sum of five PFAS (also A0966) replaced by individual MCLs (PFOA/PFOS 4.0 ppt, PFHxS/PFNA/HFPO-DA 10 ppt, HI 1) from 1 Jan 2026 (A0253)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0741",
+  "to": "A0742",
+  "note": "ADWG PFOA 560 ng/L (2018) -> 200 ng/L (25 June 2025)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0743",
+  "to": "A0744",
+  "note": "ADWG sum of PFOS+PFHxS 70 ng/L (2018) -> PFOS 8 ng/L and PFHxS 30 ng/L separately (2025)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0789",
+  "to": "A0744",
+  "note": "NHMRC draft (Oct 2024) proposed PFOS 4 ng/L; final 2025 value is 8 ng/L (only value that departs from the draft)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0085",
+  "to": "A0731",
+  "note": "2018 Canadian MACs (PFOA 0.2 µg/L, PFOS 0.6 µg/L: A0084, A0085) withdrawn 9 Aug 2024 and replaced by the 30 ng/L objective for 25 PFAS"
+ },
+ {
+  "type": "replaces",
+  "from": "A0383",
+  "to": "A0231",
+  "note": "IARC 2014: PFOA Group 2B -> Nov 2023 (Vol. 135): PFOA Group 1, PFOS Group 2B"
+ },
+ {
+  "type": "replaces",
+  "from": "A0990",
+  "to": "A0991",
+  "note": "EPA's annualized cost estimate for the proposed rule ($771.8 million) revised to about $1.5 billion for the final rule"
+ },
+ {
+  "type": "replaces",
+  "from": "A0789",
+  "to": "A0959",
+  "note": "Same change as above, in NHMRC's own table of final values"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0065",
+  "to": "A0865",
+  "note": "Until the extension proposal is finalized, the CFR compliance date of 26 April 2029 stands (N1)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0457",
+  "to": "A0876",
+  "note": "The proposed federal exemption is available only to systems in states without primacy for the PFAS rule; Vermont's primacy status is not in the pack, but Vermont's own MCL applies regardless (C2)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0504",
+  "to": "A0740",
+  "note": "Queensland enforceability runs from ADWG publication, 25 June 2025"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0131",
+  "to": "A0689",
+  "note": "The rescission proposal concerns provisions that are also under challenge in AWWA v. EPA (pending, argued 18 Sep 2026)"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0896",
+  "to": "Q1291",
+  "note": "A case summary says EPA moved for partial vacatur two days after the case left abeyance (1 Dec 2025); the motion itself is dated 11 Sep 2025 (f197b7). Not decisive: the motion was denied on 21 Jan 2026 (A0836)."
+ },
+ {
+  "type": "contradicts",
+  "from": "Q1248",
+  "to": "A0066",
+  "note": "Pennsylvania DEP page (pre-2024) says there is no federal MCL for PFOA and PFOS; stale. Federal MCLs of 4.0 ppt exist since the 2024 rule."
+ },
+ {
+  "type": "contradicts",
+  "from": "A0271",
+  "to": "A0504",
+  "note": "NSW Health says exceedances are not a pass/fail measure; Queensland makes the same ADWG values enforceable. Different states; for the Queensland plant A0504 governs."
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": "",
+  "note": "No final federal rule extending the 2029 date or rescinding the four-PFAS limits (eCFR 7 Dec 2026). Hand check Federal Register 7-12 Dec 2026."
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": "",
+  "note": "No D.C. Circuit ruling in No. 24-1188 after the 18 Sep 2026 argument. Hand check docket."
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": "",
+  "note": "No statutory PFAS standard in England's drinking-water regulations (DWI; PFAS Plan 17 Aug 2026)."
+ }
+]

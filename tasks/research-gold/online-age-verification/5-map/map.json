@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0019",
+  "to": "A0497",
+  "note": "The Eleventh Circuit stayed (25 Nov 2025) the June 2025 preliminary injunction against Florida HB3; on 14 Oct 2026 it reversed/vacated the injunction (opinion in pack, 79523e87; holding not extracted by any model)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0617",
+  "to": "A0741",
+  "note": "The Strengthening Enforcement Act 2026 (assent 11 Sep 2026) increased civil penalties; the A$49.5m (30,000 units, A0222) figure in eSafety’s March 2026 update predates it. The new maximum is not stated in any primary text in the pack; A0648 says 60,000 units is in line with the 2026 Act"
+ },
+ {
+  "type": "replaces",
+  "from": "A0833",
+  "to": "Q1244",
+  "note": "Earlier statements that the UK restrictions could be in effect in “spring 2027” (also A0433, A0599) are replaced by the fixed 26 May 2027 date in the regulations laid on 8 Dec 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A0776",
+  "to": "A0483",
+  "note": "France’s proposed under-15 limit (Special Panel report) was enacted without Article 1, which the Conseil constitutionnel struck down on 14 Aug 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0357",
+  "to": "A0818",
+  "note": "After the censure, France notified new wording (14 Sep 2026) limiting the under-15 ban to services with listed risky features; not enacted"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0833",
+  "to": "Q0430",
+  "note": "The 26 May 2027 UK start date depends on both Houses approving the draft regulations"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0847",
+  "to": "Q0629",
+  "note": "KIDS Act age-verification and minimum-age duties exist only in the proposal"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0684",
+  "to": "A0824",
+  "note": "Louisiana permanent injunction (ten NetChoice members) under appeal in the Fifth Circuit (Q0033: fully briefed 16 Jun 2026)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0348",
+  "to": "A0349",
+  "note": "DSA guidelines are voluntary (Q0572) but are the Commission’s benchmark for Article 28(1) compliance"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0942",
+  "to": "Q1635",
+  "note": "DSIT survey (May 2026, ages 11-17): 39% say they have successfully got around an age check; Ofcom (May 2026, ages 13-17): 5% successfully circumvented in the past 12 months. Different samples, wording and time windows; both are reported"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0848",
+  "to": "Q0637",
+  "note": "Commission Communication says existing accounts get proportionate checks, not blanket retrospective verification; the KIDS Act explainer says all existing account holders must be checked within six months, but adds that users already known with high confidence to be adults need no new check. Reconciled"
+ },
+ {
+  "type": "absent",
+  "from": "U1",
+  "to": null,
+  "note": "No High Court judgment on Part 4A in the pack (hearing 3-4 Nov 2026); to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No enacted French replacement under-15 ban in the pack (latest source 3 Dec 2026); to be checked by hand"
+ },
+ {
+  "type": "absent",
+  "from": "U2",
+  "to": null,
+  "note": "No approval of the UK draft regulations by either House in the pack (laid 8 Dec 2026)"
+ }
+]

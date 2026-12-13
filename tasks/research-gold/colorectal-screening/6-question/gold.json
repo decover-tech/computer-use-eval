@@ -1,0 +1,1582 @@
+{
+ "topic": "colorectal-screening",
+ "version": "sample-2",
+ "as_of": "2026-12-12",
+ "question": "I am the medical director of a US primary-care group. From 1 January 2027 we want one written colorectal-cancer screening protocol for patients aged 45 and over who have no symptoms, no personal history of colorectal cancer, polyps or inflammatory bowel disease, and no family history of colorectal cancer, polyps or an inherited colon-cancer syndrome. About half of these patients are enrolled in traditional Medicare (Part B); the rest are covered by self-funded employer group health plans that are not grandfathered under the Affordable Care Act. We want to offer home stool tests, colonoscopy and, if justified, a blood test; patients keep asking whether a colonoscopy is really better than a stool test and whether they can simply have a blood test instead.\n\nAs of 12 December 2026, what should the protocol offer, to whom, and what will patients pay? Cover:\n(A) at what ages the US Preventive Services Task Force, the American Cancer Society and the US Multi-Society Task Force on Colorectal Cancer currently recommend starting and stopping screening, including for people aged 76 to 85 and over 85, and what evidence supports starting before age 50;\n(B) which stool tests are approved for screening and at what intervals they are recommended, how well they detect cancer and advanced precancerous lesions, and what randomised trials show about screening colonoscopy compared with no screening and with stool testing;\n(C) which blood tests are FDA-approved for screening average-risk adults and from what age, how their detection of cancer and of advanced precancerous lesions compares with stool tests, and what the guidelines say about offering them;\n(D) for our Medicare patients, which of these tests Medicare covers in 2027, how often, between what ages and on what conditions, and what the patient pays for each test, for a colonoscopy after an abnormal result on any non-colonoscopy screening test, and when a polyp is removed during a screening colonoscopy;\n(E) for our employer-plan patients, what the plans must cover without cost sharing, including any colonoscopy after an abnormal screening result and the removal of polyps, whether they must cover a blood test, and whether these obligations are currently in force.\n\nFinish with a table with one row per screening test the protocol should include, giving for each its interval, its starting age, whether traditional Medicare pays for it in 2027 and what the Medicare patient pays for the test itself, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A656",
+    "statement": "The USPSTF recommends screening adults aged 45 to 49 for colorectal cancer (grade B).",
+    "quote": "For adults aged 45 to 49 years: Screen adults aged 45 to 49 years for colorectal cancer. Grade B",
+    "source": "https://uspreventiveservicestaskforce.org/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX",
+    "read_url": "https://uspreventiveservicestaskforce.org/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX",
+    "source_title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A567",
+    "statement": "The USPSTF (2021) recommends screening adults aged 50 to 75 for colorectal cancer (grade A).",
+    "quote": "The U.S. Preventive Services Task Force (2021) recommends screening for colorectal cancer in adults aged 50 to 75 years. This is a Grade A recommendation (U.S. Preventive Services Task Force, 2021).",
+    "source": "https://ecqi.healthit.gov/ecqm/ec/2026/cms0130v14",
+    "read_url": "https://ecqi.healthit.gov/ecqm/ec/2026/cms0130v14",
+    "source_title": "Colorectal Cancer Screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A657",
+    "statement": "The USPSTF recommends selectively screening adults aged 76 to 85, considering overall health, prior screening and preferences (grade C).",
+    "quote": "For adults aged 76 to 85 years: Selectively screen adults aged 76 to 85 years for colorectal cancer, considering the patient’s overall health, prior screening history, and patient’s preferences. Grade C",
+    "source": "https://uspreventiveservicestaskforce.org/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX",
+    "read_url": "https://uspreventiveservicestaskforce.org/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX",
+    "source_title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0994",
+    "statement": "Evidence on the benefits and harms of colorectal cancer screening in adults aged 86 years or older is lacking.",
+    "quote": "In adults 86 years or older, evidence on benefits and harms of colorectal cancer screening is lacking",
+    "source": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+    "read_url": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+    "source_title": "Colorectal Cancer: Screening",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A523",
+    "statement": "Since the May 2026 update, the American Cancer Society recommends regular screening from age 45 through 75 for people in good health at average risk.",
+    "quote": "May 2026 - present Get screened regularly between ages 45 and 75, as long as you are in good health and at average risk.",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0921",
+    "statement": "The ACS advises people aged 76 to 85 to talk with their health care provider about whether to continue screening.",
+    "quote": "People ages 76 to 85 should talk with their health care provider about whether to continue screening.",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0922",
+    "statement": "From May 2026 onward, the American Cancer Society advises that people over age 85, or with a life expectancy of fewer than 10 years, should no longer be screened for colorectal cancer.",
+    "quote": "People over 85, or with a life expectancy of fewer than 10 years, should no longer be screened.",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A754",
+    "statement": "The U.S. Multi-Society Task Force on Colorectal Cancer suggests colorectal cancer screening for average-risk individuals ages 45 to 49.",
+    "quote": "The U.S. Multisociety Task Force (MSTF) on Colorectal Cancer suggests CRC screening in average-risk individuals ages 45-49.",
+    "source": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "read_url": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "source_title": "Updates on age to start and stop colorectal cancer screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A756",
+    "statement": "The U.S. Multi-Society Task Force does not recommend colorectal cancer screening after age 85.",
+    "quote": "Screening is not recommended after age 85.",
+    "source": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "read_url": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "source_title": "Updates on age to start and stop colorectal cancer screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T64",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A755",
+    "statement": "The U.S. Multi-Society Task Force strongly recommends colorectal cancer screening for individuals aged 50 to 75 who have not already initiated screening.",
+    "quote": "The MSTF strongly recommends CRC screening in all individuals aged 50 to 75 who have not already initiated screening.",
+    "source": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "read_url": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "source_title": "Updates on age to start and stop colorectal cancer screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T65",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1235",
+    "statement": "The U.S. Multi-Society Task Force says the decision to start or continue screening at ages 76 to 85 should be individualized.",
+    "quote": "For individuals ages 76 to 85, the decision to start or continue screening should be individualized",
+    "source": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "read_url": "https://gastro.org/clinical-guidance/updates-on-age-to-start-and-stop-colorectal-cancer-screening-recommendations-from-the-u-s-multi-society-task-force-on-colorectal-cancer",
+    "source_title": "Updates on age to start and stop colorectal cancer screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A683",
+    "statement": "USPSTF modelling estimated that starting screening at 45 instead of 50 adds 22 to 27 life-years gained per 1,000 persons.",
+    "quote": "Among the strategies highlighted in the 2016 USPSTF recommendation, lowering the age to begin screening from 50 to 45 years was estimated to result in 22 to 27 additional LYG, 161 to 784 additional colonoscopies, and 0.1 to 2 additional complications per 1000 persons",
+    "source": "https://uspreventiveservicestaskforce.org/uspstf/document/final-modeling-study18/colorectal-cancer-screening",
+    "read_url": "https://uspreventiveservicestaskforce.org/uspstf/document/final-modeling-study18/colorectal-cancer-screening",
+    "source_title": "Modeling Study: Colorectal Cancer: Screening",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A586",
+    "statement": "None of the flexible sigmoidoscopy trials that showed a mortality benefit included people younger than 50.",
+    "quote": "None of the trials included persons younger than 50 years.",
+    "source": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+    "read_url": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+    "source_title": "Colorectal Cancer: Screening",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0406",
+    "statement": "CRC incidence in adults younger than 50 years increased by 3% per year from 2013 to 2022.",
+    "quote": "increasing rates from 2013 to 2022 in those under younger than 50 years (3% increase per year)",
+    "source": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "read_url": "http://web.archive.org/web/20261012210058id_/https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "source_title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A225",
+    "statement": "The FDA approved Cologuard Plus, a next-generation mt-sDNA test, in 2024.",
+    "quote": "In 2024, the FDA approved an ng-mt-sDNA test (Cologuard Plus) developed by the same manufacturer (Exact Sciences Corporation; now Abbott Cancer Diagnostics) as the original mt-sDNA assay recommended in the 2018 ACS guideline.",
+    "source": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "read_url": "http://web.archive.org/web/20261012210058id_/https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "source_title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A437",
+    "statement": "The FDA approved the multitarget stool RNA test ColoSense on 3 May 2024.",
+    "quote": "Product Name: ColoSense PMA Applicant: Geneoscopy, Inc. Address: 2220 Welsch Industrial Court, St. Louis, MO 63146 Approval Date: May 03, 2024",
+    "source": "https://fda.gov/medical-devices/recently-approved-devices/colosense-p230001",
+    "read_url": "http://web.archive.org/web/20260810042131id_/https://www.fda.gov/medical-devices/recently-approved-devices/colosense-p230001",
+    "source_title": "ColoSense – P230001",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A526",
+    "statement": "The ACS (May 2026) recommends a high-sensitivity FIT every year.",
+    "quote": "High‐sensitivity fecal immunochemical test (FIT),3 45 Yearly",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A527",
+    "statement": "The ACS (May 2026) recommends the original or next-generation multitarget stool DNA test every 3 years.",
+    "quote": "Multitarget stool DNA test (mt-sDNA) (original or next‐generation)3 45 Every 3 years",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A528",
+    "statement": "The ACS (May 2026) recommends the multitarget stool RNA test every 3 years.",
+    "quote": "Multitarget stool RNA test (mt-sRNA)3 45 Every 3 years",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A529",
+    "statement": "The ACS (May 2026) recommends colonoscopy every 10 years.",
+    "quote": "Colonoscopy 45 Every 10 years",
+    "source": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "read_url": "https://cancer.org/health-care-professionals/american-cancer-society-prevention-early-detection-guidelines/overview/chronological-history-of-acs-recommendations.html",
+    "source_title": "History of ACS Recommendations for the Early Detection of Cancer in People Without Symptoms",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A400",
+    "statement": "In the pivotal BLUE-C study the next-generation multitarget stool DNA test detected 93.9% of colorectal cancers, versus 67.3% for FIT.",
+    "quote": "The sensitivity for CRC was 93.9% (92/98) for the mt-sDNA test and 67.3% for FIT.",
+    "source": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "read_url": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "source_title": "Colorectal Cancer Screening (PDQ®)–Health Professional Version",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A401",
+    "statement": "The multitarget stool DNA test had 43.4% sensitivity for advanced precancerous lesions, compared with 23.3% for FIT.",
+    "quote": "The sensitivity for advanced precancerous lesions (large adenomas, large sessile serrated polyps, villous adenomas, or adenomas with high-grade dysplasia or carcinoma in situ) was 43.4% (931/2,144) for the mt-sDNA test and 23.3% for FIT.",
+    "source": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "read_url": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "source_title": "Colorectal Cancer Screening (PDQ®)–Health Professional Version",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A161",
+    "statement": "The mt-sRNA test had 94% sensitivity for detecting colorectal cancer.",
+    "quote": "The mt-sRNA test sensitivity for detecting colorectal cancer was 94%, sensitivity for detecting advanced adenomas was 46%, and specificity for no lesions on colonoscopy was 88%.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10594178",
+    "read_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10594178",
+    "source_title": "Multitarget Stool RNA Test for Colorectal Cancer Screening",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0026",
+    "statement": "In NordICC, an invitation to screening colonoscopy reduced the 10-year risk of colorectal cancer by 18% (risk ratio 0.82, 95% CI 0.70 to 0.93) compared with usual care.",
+    "quote": "the risk of colorectal cancer at 10 years was 0.98% in the invited group and 1.20% in the usual-care group, a risk reduction of 18% (risk ratio, 0.82; 95% confidence interval [CI], 0.70 to 0.93)",
+    "source": "https://nejm.org/doi/10.1056/NEJMoa2208375",
+    "read_url": "http://web.archive.org/web/20260325013425id_/https://www.nejm.org/doi/10.1056/NEJMoa2208375",
+    "source_title": "Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0028",
+    "statement": "In NordICC, 10-year colorectal cancer death risk was 0.28% in the invited group and 0.31% in the usual-care group, with a risk ratio of 0.90 (95% CI, 0.64 to 1.16).",
+    "quote": "The risk of death from colorectal cancer was 0.28% in the invited group and 0.31% in the usual-care group (risk ratio, 0.90; 95% CI, 0.64 to 1.16).",
+    "source": "https://nejm.org/doi/10.1056/NEJMoa2208375",
+    "read_url": "http://web.archive.org/web/20260325013425id_/https://www.nejm.org/doi/10.1056/NEJMoa2208375",
+    "source_title": "Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A013",
+    "statement": "In NordICC, 11,843 of 28,220 invited participants (42.0%) underwent screening.",
+    "quote": "Follow-up data were available for 84,585 participants in Poland, Norway, and Sweden — 28,220 in the invited group, 11,843 of whom (42.0%) underwent screening, and 56,365 in the usual-care group.",
+    "source": "https://nejm.org/doi/10.1056/NEJMoa2208375",
+    "read_url": "http://web.archive.org/web/20260325013425id_/https://www.nejm.org/doi/10.1056/NEJMoa2208375",
+    "source_title": "Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A248",
+    "statement": "The Spanish randomized non-inferiority trial found no difference between fecal immunochemical testing and colonoscopy in colorectal-cancer-related mortality at 10 years when abnormal tests received timely colonoscopy follow-up.",
+    "quote": "Evidence from a randomized non-inferiority clinical trial in Spain suggested that individuals are more likely to participate in screening when offered stool testing with the fecal immunochemical test (39.9%) versus colonoscopy (31.8%), with no difference between the two tests in CRC-related mortality at 10 years with timely follow-up of abnormal tests with colonoscopy.",
+    "source": "https://cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/colorectal-cancer-facts-and-figures/crc-2026/2026-crc-facts-figures-ca-article.pdf",
+    "read_url": "https://cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/colorectal-cancer-facts-and-figures/crc-2026/2026-crc-facts-figures-ca-article.pdf",
+    "source_title": "Colorectal cancer statistics, 2026",
+    "source_kind": "paper",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A173",
+    "statement": "In the Swedish SCREESCO trial, after a median 4.8 years, colorectal cancer incidence was not lower in the colonoscopy arm than in controls (IRR 1.08, 95% CI 0.91 to 1.28).",
+    "quote": "After a median follow-up of 4.8 years, the incidence rate of CRC was 107.9 in the colonoscopy arm and 99.9 in controls per 100,000 person-years (incidence rate ratio (IRR): 1.08, 95% confidence interval (CI): 0.91–1.28) and 96.0 in the FIT arm and 103.9 in controls (IRR: 0.92, 95% CI: 0.81–1.05).",
+    "source": "https://nature.com/articles/s41591-026-04225-9?code=1a8932ef-6041-4aa4-829a-07ee66cfbfb5&error=cookies_not_supported",
+    "read_url": "https://nature.com/articles/s41591-026-04225-9?code=1a8932ef-6041-4aa4-829a-07ee66cfbfb5&error=cookies_not_supported",
+    "source_title": "Colonoscopy and fecal immunochemical testing versus usual care in diagnostic colorectal cancer screening: the SCREESCO randomized controlled trial",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A744",
+    "statement": "The US CONFIRM trial of colonoscopy versus annual FIT is still running; its main study period runs to September 2028.",
+    "quote": "Time Period Main study: April 2012 – September 2028",
+    "source": "https://vacsp.research.va.gov/CSPEC/Studies/INVESTD-R/CSP-577-CONFIRM.asp",
+    "read_url": "https://vacsp.research.va.gov/CSPEC/Studies/INVESTD-R/CSP-577-CONFIRM.asp",
+    "source_title": "CSP #577: CONFIRM",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A284",
+    "statement": "Shield is the first blood test approved by the FDA for primary colorectal cancer screening.",
+    "quote": "Shield is the first blood test approved by the FDA for primary colorectal cancer screening",
+    "source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001576280/f47ac831-8aae-4f0e-8acd-e1c79d093f74.pdf",
+    "read_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001576280/f47ac831-8aae-4f0e-8acd-e1c79d093f74.pdf",
+    "source_title": "Form 10-Q",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0512",
+    "statement": "Guardant Health offers the Shield blood test for colorectal cancer screening to adults age 45 and older who are at average risk.",
+    "quote": "the Company offers the Shield blood test for colorectal cancer screening in adults age 45 and older who are at average risk for the disease.",
+    "source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001576280/f47ac831-8aae-4f0e-8acd-e1c79d093f74.pdf",
+    "read_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001576280/f47ac831-8aae-4f0e-8acd-e1c79d093f74.pdf",
+    "source_title": "Form 10-Q",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A236",
+    "statement": "The FDA approved Freenome's SimpleScreen CRC blood test (PMA P250029) on 24 July 2026.",
+    "quote": "DeviceSimpleScreen™ CRC Generic NameSystem, colorectal neoplasia, DNA methylation and hemoglobin detection ApplicantFreenome, LLCBldg. 13300 Marina Blvd.Brisbane, CA 94005 PMA NumberP250029 Date Received08/01/2025 Decision Date07/24/2026",
+    "source": "https://accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250029",
+    "read_url": "http://web.archive.org/web/20261021215433id_/https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250029",
+    "source_title": "SimpleScreen™ CRC",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A234",
+    "statement": "SimpleScreen CRC is indicated for colorectal cancer screening in adults aged 45 years and older who are at average risk for the disease.",
+    "quote": "SimpleScreen CRC is indicated for colorectal cancer screening in adults aged 45 years and older who are at average risk for the disease.",
+    "source": "https://accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250029",
+    "read_url": "http://web.archive.org/web/20261021215433id_/https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250029",
+    "source_title": "SimpleScreen™ CRC",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A227",
+    "statement": "In the ECLIPSE study (Guardant Shield) the blood test detected 83.1% of cancers; in PREEMPT CRC (Freenome) 79.2%.",
+    "quote": "Cancer sensitivity was slightly higher in the ECLIPSE study (83.1%; 95% CI, 72.2%–90.3%) than in the PREEMPT CRC study (79.2%; 95% CI, 68.4%–86.9%).",
+    "source": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "read_url": "http://web.archive.org/web/20261012210058id_/https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "source_title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A403",
+    "statement": "The ECLIPSE blood test detected only 13.2% of advanced precancerous lesions.",
+    "quote": "Sensitivity for stage I, II, or III CRC was 87.5% (42/48), and sensitivity for advanced precancerous lesions was 13.2% (147/1,116).",
+    "source": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "read_url": "https://cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "source_title": "Colorectal Cancer Screening (PDQ®)–Health Professional Version",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A668",
+    "statement": "The PREEMPT CRC blood test detected only 12.5% of advanced precancerous lesions.",
+    "quote": "the sensitivity for detecting advanced precancerous lesions (APCL) was low (12.5%)",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12629851",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12629851",
+    "source_title": "Diagnostic performance of a circulating tumor DNA‐based blood test compared to fecal immunochemical test in colorectal cancer screening",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A222",
+    "statement": "The American Cancer Society recommends blood-based CRC tests only for individuals who decline or do not complete preferred screening tests.",
+    "quote": "At this time, blood-based tests should be recommended only to individuals who decline or do not complete preferred screening tests.",
+    "source": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "read_url": "http://web.archive.org/web/20261012210058id_/https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70083",
+    "source_title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A442",
+    "statement": "The USPSTF recommendation does not include serum tests, urine tests, or capsule endoscopy for colorectal cancer screening.",
+    "quote": "The USPSTF recommendation for screening for colorectal cancer does not include serum tests, urine tests, or capsule endoscopy for colorectal cancer screening because of the limited available evidence on these tests and because other effective tests (ie, the recommended screening strategies) are available.",
+    "source": "https://uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/colorectal-cancer-screening",
+    "read_url": "https://uspreventiveservicestaskforce.org/uspstf/document/RecommendationStatementFinal/colorectal-cancer-screening",
+    "source_title": "Final Recommendation Statement: Colorectal Cancer: Screening",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A646",
+    "statement": "CMS determined that non-invasive biomarker screening tests are appropriate colorectal cancer screening tests based on specific criteria, effective June 8, 2026.",
+    "quote": "CMS has determined that effective June 8, 2026, non-invasive biomarker screening tests are appropriate colorectal cancer screening tests based on specific criteria.",
+    "source": "https://cms.gov/files/document/r13921ncd.pdf",
+    "read_url": "https://cms.gov/files/document/r13921ncd.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A467",
+    "statement": "Medicare covers non-invasive biomarker colorectal cancer screening tests once every 3 years when all relevant criteria are met.",
+    "quote": "We cover non-invasive biomarker CRC screening tests once every 3 years based on meeting all relevant criteria.",
+    "source": "https://cms.gov/files/document/mm-14581-national-coverage-determination-210-3-colorectal-cancer-screening-tests-non-invasive.pdf",
+    "read_url": "https://cms.gov/files/document/mm-14581-national-coverage-determination-210-3-colorectal-cancer-screening-tests-non-invasive.pdf",
+    "source_title": "National Coverage Determination 210.3: Colorectal Cancer Screening Tests – Non-Invasive Biomarker Testing",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A388",
+    "statement": "Medicare coverage of non-invasive biomarker tests is limited to patients aged 45 to 85.",
+    "quote": "2. Patient Criteria Age 45 to 85 years; and, Asymptomatic (no signs or symptoms of colorectal disease",
+    "source": "https://cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?fromTracking=Y&ncaid=319&proposed=N",
+    "read_url": "https://cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?fromTracking=Y&ncaid=319&proposed=N",
+    "source_title": "NCA - Screening for Colorectal Cancer-Non-Invasive Biomarker Tests (CAG-00440R) - Decision Memo",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A647",
+    "statement": "The patient must receive information about test performance and the importance of follow-on colonoscopy after a positive non-invasive biomarker test.",
+    "quote": "Provided with information about the test performance and the importance of a follow-on colonoscopy if the test returns a positive result.",
+    "source": "https://cms.gov/files/document/r13921ncd.pdf",
+    "read_url": "https://cms.gov/files/document/r13921ncd.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A649",
+    "statement": "To continue Medicare coverage, a non-invasive biomarker test must meet the requirements of its FDA-required post-approval study specified in the Safety and Effectiveness Data.",
+    "quote": "The test must achieve the requirements of the FDA-required post-approval study as specified in the Safety and Effectiveness Data (SSED) to continue coverage;",
+    "source": "https://cms.gov/files/document/r13921ncd.pdf",
+    "read_url": "https://cms.gov/files/document/r13921ncd.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "Q0675",
+    "statement": "CMS requires a covered test to meet either a sensitivity of at least 90% and specificity of at least 87%, or a sensitivity of at least 79% and specificity of at least 90%, for colorectal cancer detection compared with colonoscopy.",
+    "quote": "EITHER Criteria 1, a sensitivity of greater than or equal to 90% and a specificity greater than or equal to 87%, OR Criteria 2, a sensitivity of greater than or equal to 79% and a specificity of greater than or equal to 90%",
+    "source": "https://cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?fromTracking=Y&ncaid=319&proposed=N",
+    "read_url": "https://cms.gov/medicare-coverage-database/view/ncacal-decision-memo.aspx?fromTracking=Y&ncaid=319&proposed=N",
+    "source_title": "NCA - Screening for Colorectal Cancer-Non-Invasive Biomarker Tests (CAG-00440R) - Decision Memo",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A131",
+    "statement": "Medicare pays for the Shield blood test (CPT 0537U) for services from 1 April 2025.",
+    "quote": "Effective for services on or after April 1, 2025, payment may be made for Shield (CPT code 0537U).",
+    "source": "https://cms.gov/files/document/r13921cp.pdf",
+    "read_url": "https://cms.gov/files/document/r13921cp.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A471",
+    "statement": "Medicare contractors accept and pay for ColoSense (CPT 0421U) as a covered service.",
+    "quote": "MACs will accept and pay for the CRC screening test (ColoSense™) using CPT code 0421U as a covered service.",
+    "source": "https://cms.gov/files/document/mm-14581-national-coverage-determination-210-3-colorectal-cancer-screening-tests-non-invasive.pdf",
+    "read_url": "https://cms.gov/files/document/mm-14581-national-coverage-determination-210-3-colorectal-cancer-screening-tests-non-invasive.pdf",
+    "source_title": "National Coverage Determination 210.3: Colorectal Cancer Screening Tests – Non-Invasive Biomarker Testing",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A128",
+    "statement": "Medicare may pay for Cologuard Plus under CPT code 0464U.",
+    "quote": "Effective for services on or after October 3, 2024, payment may be made for Cologuard Plus (CPT code 0464U).",
+    "source": "https://cms.gov/files/document/r13921cp.pdf",
+    "read_url": "https://cms.gov/files/document/r13921cp.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0860",
+    "statement": "Medicare Part B pays 100 percent of the Medicare amount for colorectal cancer screening tests (other than barium enema), except as the regulation provides otherwise.",
+    "quote": "Medicare Part B pays 100 percent of the Medicare payment amount established under the applicable payment methodology for the service furnished by a provider or supplier for the following preventive services: (1) Pneumococcal, influenza, hepatitis B, and COVID-19 vaccine and administration. (2) Screening mammography. (3) Screening pap tests and screening pelvic exam. (4) Prostate cancer screening tests (excluding digital rectal examinations). (5) Colorectal cancer screening tests (excluding barium enemas).",
+    "source": "https://ecfr.gov/current/title-42/part-410/subpart-I",
+    "read_url": "https://ecfr.gov/current/title-42/part-410/subpart-I",
+    "source_title": "42 CFR Part 410 Subpart I — Payment of SMI Benefits",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0219",
+    "statement": "Medicare waives the deductible and coinsurance for covered non-invasive biomarker screening tests.",
+    "quote": "Only one diagnosis- Z12.11 OR Z12.12 is required on the claim. NOTE: Deductible and coinsurance are waived.",
+    "source": "https://cms.gov/files/document/r13921cp.pdf",
+    "read_url": "https://cms.gov/files/document/r13921cp.pdf",
+    "source_title": "NCD 210.3 Screening for Colorectal Cancer-Non-Invasive Biomarker Tests",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A450",
+    "statement": "Medicare waives the patient deductible and coinsurance for CT colonography and the Cologuard Plus test.",
+    "quote": "We waive the patient deductible and coinsurance for these tests.",
+    "source": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "read_url": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "source_title": "Updates to Colorectal Cancer Screening & Hepatitis B Vaccine Policies",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0911",
+    "statement": "Effective January 1, 2025, colorectal cancer screening tests include a follow-on screening colonoscopy after a Medicare-covered non-invasive stool-based or blood-based biomarker colorectal cancer screening test returns a positive result.",
+    "quote": "Effective January 1, 2025, colorectal cancer screening tests include a follow-on screening colonoscopy after a Medicare covered non-invasive stool-based colorectal cancer screening test or blood-based biomarker colorectal cancer screening test returns a positive result.",
+    "source": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "read_url": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "source_title": "42 CFR 410.37 -- Colorectal cancer screening tests: Conditions for and limitations on coverage.",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A099",
+    "statement": "For most beneficiaries, cost sharing will not apply to either the initial stool-based test or the follow-on colonoscopy under CMS’s complete colorectal cancer screening policy.",
+    "quote": "A functional outcome of our policy for a complete colorectal cancer screening will be that, for most beneficiaries, cost sharing will not apply for either the initial stool-based test or the follow-on colonoscopy.",
+    "source": "https://cms.gov/newsroom/fact-sheets/calendar-year-cy-2023-medicare-physician-fee-schedule-final-rule",
+    "read_url": "https://cms.gov/newsroom/fact-sheets/calendar-year-cy-2023-medicare-physician-fee-schedule-final-rule",
+    "source_title": "Calendar Year (CY) 2023 Medicare Physician Fee Schedule Final Rule",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0794",
+    "statement": "A positive blood-based biomarker colorectal cancer screening result leads to a follow-on screening colonoscopy with no patient cost-sharing.",
+    "quote": "a blood-based biomarker test with a positive result will lead to a follow-on screening colonoscopy (with no patient cost-sharing).",
+    "source": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "read_url": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "source_title": "Updates to Colorectal Cancer Screening & Hepatitis B Vaccine Policies",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T52",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "Q0863",
+    "statement": "For a screening colonoscopy or sigmoidoscopy during which tissue such as a polyp is removed, Medicare pays 90 percent in 2027 through 2029, so the patient's coinsurance is 10 percent.",
+    "quote": "For the colorectal cancer screening tests described in § 410.37(j), Medicare Part B pays at the specified percentage as follows: (A) 80 percent for CY 2022. (B) 85 percent for CY 2023 through 2026. (C) 90 percent for 2027 through 2029.",
+    "source": "https://ecfr.gov/current/title-42/part-410/subpart-I",
+    "read_url": "https://ecfr.gov/current/title-42/part-410/subpart-I",
+    "source_title": "42 CFR Part 410 Subpart I — Payment of SMI Benefits",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T53",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0341",
+    "statement": "Section 4104 of the Affordable Care Act waived the Part B deductible for screening colonoscopies that become diagnostic during the procedure.",
+    "quote": "waived the Part B deductible for screening colonoscopies that become diagnostic during the procedure",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13656.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13656.htm",
+    "source_title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; Including the Hospital Outpatient Quality Reporting Program an",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T54",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "Q0799",
+    "statement": "Medicare has covered screening CT colonography since 1 January 2025.",
+    "quote": "Starting January 1, 2025, we: ● Removed coverage of barium enema as a method of screening. ● Expanded coverage to include computed tomography (CT) colonography.",
+    "source": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "read_url": "https://cms.gov/files/document/mm14031-updates-colorectal-cancer-screening-hepatitis-b-vaccine-policies.pdf",
+    "source_title": "Updates to Colorectal Cancer Screening & Hepatitis B Vaccine Policies",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T55",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0909",
+    "statement": "For an individual age 45 or older who is not at high risk, Medicare may pay for screening computed tomography colonography after at least 59 months have passed following the month of the last screening computed tomography colonography.",
+    "quote": "In the case of an individual age 45 or over who is not at high risk of colorectal cancer, payment may be made for a screening computed tomography colonography performed after at least 59 months have passed following the month in which the last screening computed tomography colonography was performed",
+    "source": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "read_url": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "source_title": "42 CFR 410.37 -- Colorectal cancer screening tests: Conditions for and limitations on coverage.",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T56",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1260",
+    "statement": "A follow-up colonoscopy after an abnormal finding from computed tomography colonography is a diagnostic colonoscopy.",
+    "quote": "A follow-up colonoscopy after an abnormal finding from a CTC would be considered a diagnostic colonoscopy to biopsy or remove visualized polyps and/or cancer.",
+    "source": "https://govinfo.gov/content/pkg/FR-2024-11-27/html/2024-25521.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2024-11-27/html/2024-25521.htm",
+    "source_title": "Medicare and Medicaid Programs: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; Quality Reporting Programs, Including the Hospital Inpatient Quality Reporting P",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T57",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A516",
+    "statement": "For an individual age 45 or older, Medicare may pay for a screening fecal-occult blood test after at least 11 months have passed following the month of the last such test.",
+    "quote": "For an individual 45 years of age or over, payment may be made for a screening fecal-occult blood test performed after at least 11 months have passed following the month in which the last screening fecal-occult blood test was performed.",
+    "source": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "read_url": "https://ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.37",
+    "source_title": "42 CFR 410.37 -- Colorectal cancer screening tests: Conditions for and limitations on coverage.",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T66",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A867",
+    "statement": "Medicare may pay for a screening colonoscopy for an individual not at high risk after at least 119 months have passed since the month of the last screening colonoscopy.",
+    "quote": "Effective for services furnished on or after July 1, 2001, except as described in paragraph (g)(3) of this section, payment may be made for a screening colonoscopy performed for an individual who is not at high risk for colorectal cancer as described in paragraph (a)(3) of this section, after at least 119 months have passed following the month in which the last screening colonoscopy was performed.",
+    "source": "https://ecfr.gov/current/title-42/section-410.37",
+    "read_url": "https://ecfr.gov/current/title-42/section-410.37",
+    "source_title": "42 CFR 410.37 -- Colorectal cancer screening tests: Conditions for and limitations on coverage.",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T58",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A717",
+    "statement": "A group health plan or health insurance issuer offering group health insurance coverage must cover evidence-based items or services with a current USPSTF rating of A or B without cost-sharing.",
+    "quote": "a group health plan, or a health insurance issuer offering group health insurance coverage, must provide coverage for and must not impose any cost-sharing requirements (such as a copayment, coinsurance, or a deductible) for— (i) Evidence-based items or services that have in effect a rating of A or B in the current recommendations of the United States Preventive Services Task Force",
+    "source": "https://ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-L/part-2590/subpart-C/section-2590.715-2713",
+    "read_url": "https://ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-L/part-2590/subpart-C/section-2590.715-2713",
+    "source_title": "Coverage of preventive health services",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T59",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0338",
+    "statement": "Plans and issuers must cover a follow-up colonoscopy without cost sharing after a positive non-invasive stool-based or direct visualization screening test for individuals described in the USPSTF recommendation.",
+    "quote": "A plan or issuer must cover and may not impose cost sharing with respect to a colonoscopy conducted after a positive non-invasive stool-based screening test or direct visualization screening test for colorectal cancer for individua ls described in the USPSTF recommendation.",
+    "source": "https://cms.gov/cciio/resources/fact-sheets-and-faqs/downloads/faqs-part-51.pdf",
+    "read_url": "https://cms.gov/cciio/resources/fact-sheets-and-faqs/downloads/faqs-part-51.pdf",
+    "source_title": "FAQs About Affordable Care Act Implementation Part 51, Families First Coronavirus Response Act and Coronavirus Aid, Relief, and Economic Security Act Implementation",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T60",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0566",
+    "statement": "A group health plan or health insurance issuer may not impose cost sharing for polyp removal during or anesthesia provided in connection with a preventive screening colonoscopy.",
+    "quote": "The preamble to the November 2020 interim final rules cited previous guidance issued with respect to colonoscopies, clarifying that a plan or issuer may not impose cost sharing for polyp removal during or anesthesia provided in connection with a preventive screening colonoscopy.",
+    "source": "https://cms.gov/files/document/faqs-part-54.pdf",
+    "read_url": "https://cms.gov/files/document/faqs-part-54.pdf",
+    "source_title": "FAQS ABOUT AFFORDABLE CARE ACT IMPLEMENTATION PART 54",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T61",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "Q0767",
+    "statement": "The Supreme Court held that U.S. Preventive Services Task Force members are inferior officers whose appointment by the Secretary of HHS is consistent with the Appointments Clause.",
+    "quote": "Held: Task Force members are inferior offcers whose appointment by the Secretary of HHS is consistent with the Appointments Clause.",
+    "source": "https://supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf",
+    "read_url": "https://supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf",
+    "source_title": "KENNEDY, SECRETARY OF HEALTH AND HUMAN SERVICES, et al. v. BRAIDWOOD MANAGEMENT, INC., et al.",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T62",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0764",
+    "statement": "The governing statute does not prohibit health plans or issuers from denying coverage for services not recommended by the U.S. Preventive Services Task Force.",
+    "quote": "“Nothing in this subsection shall be construed to prohibit a plan or issuer from providing coverage for services in addi- tion to those recommended by” the Task Force “or to deny coverage for services that are not recommended by such Task Force.” § 300gg–13(a).",
+    "source": "https://supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf",
+    "read_url": "https://supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf",
+    "source_title": "KENNEDY, SECRETARY OF HEALTH AND HUMAN SERVICES, et al. v. BRAIDWOOD MANAGEMENT, INC., et al.",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T63",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0866",
+    "statement": "Commercial insurance plans may not cover blood-based colorectal cancer screening tests, or may cover them with cost-sharing.",
+    "quote": "so commercial insurance plans may not cover blood-based colorectal cancer screening tests, or may cover it with cost-sharing.",
+    "source": "https://gastro.org/practice-resources/reimbursement/coding/coding-guide-free-crc-screening",
+    "read_url": "https://gastro.org/practice-resources/reimbursement/coding/coding-guide-free-crc-screening",
+    "source_title": "Coding Guide – Free CRC Screening",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "important",
+    "must": "The USPSTF has issued no new draft or final colorectal cancer screening recommendation since May 2021; the 2021 statement is still the current one.",
+    "basis": "Absence: the USPSTF Recommendations in Progress page in the pack has no colorectal entry (no fact extracted from it), the November 2026 meeting only held an expert presentation on the topic (Q0128), and the ASGE (Aug 2025) calls the 2021 statement the most recent (A198). NEEDS a hand check of the USPSTF site."
+   },
+   {
+    "id": "N2",
+    "part": "E",
+    "importance": "critical",
+    "must": "There is no USPSTF recommendation covering blood-based colorectal cancer screening tests, so the ACA no-cost-sharing rule does not reach them.",
+    "basis": "Stated positively: the AGA coding guide (written after SimpleScreen's July 2026 approval, which it names) says the USPSTF has not issued a recommendation for blood tests (A489); the 2021 statement excludes serum tests (A442); ASGE (A198). Page date of A489 inferred, not printed."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "All three US bodies now recommend starting average-risk screening at 45 and screening regularly through 75; for 76 to 85 the decision is individualised; the ACS and the Multi-Society Task Force advise no screening after 85, while the USPSTF only says evidence is lacking for 86 and older.",
+    "premises": [
+     "A656",
+     "A567",
+     "A523",
+     "A754",
+     "A657",
+     "Q0921",
+     "Q0922",
+     "A756",
+     "Q0994",
+     "A755",
+     "Q1235"
+    ],
+    "step": "Compare the current USPSTF (2021), ACS (May 2026) and MSTF age bands side by side."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "No completed randomised trial shows that screening colonoscopy prevents more colorectal-cancer deaths than stool testing: NordICC cut 10-year incidence by 18% versus usual care but its mortality reduction was not significant with 42% participation, the Spanish trial found no difference in 10-year colorectal-cancer mortality between FIT and colonoscopy, and CONFIRM runs to 2028.",
+    "premises": [
+     "Q0026",
+     "Q0028",
+     "A013",
+     "A248",
+     "A744"
+    ],
+    "step": "NordICC compares invitation with usual care; COLONPREV compares FIT with colonoscopy; CONFIRM's head-to-head mortality result is not yet available."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Blood tests should be offered only to patients who decline or do not complete a stool test or colonoscopy: they detect about 80% of cancers but only 12-13% of advanced precancerous lesions, against about 43-46% for multitarget stool tests.",
+    "premises": [
+     "A222",
+     "A227",
+     "A403",
+     "A668",
+     "A401",
+     "A161"
+    ],
+    "step": "ACS restricts blood tests to decliners; the accuracy gap is mainly in precancerous lesions, which drives prevention."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "In 2027 a Medicare patient aged 45 to 85 pays nothing for FIT, Cologuard Plus, ColoSense, Shield or CT colonography at their covered intervals, nor (unless tissue is removed) for the follow-on colonoscopy after a positive stool or blood test; but pays 10% coinsurance (deductible waived) when a polyp is removed during a screening colonoscopy, and a colonoscopy after an abnormal CT colonography is diagnostic, outside the no-cost complete-screening rule.",
+    "premises": [
+     "Q0860",
+     "Q0219",
+     "A450",
+     "A471",
+     "A131",
+     "Q0911",
+     "A099",
+     "Q0794",
+     "Q0863",
+     "Q0341",
+     "Q1260"
+    ],
+    "step": "Biomarker tests and CTC have cost sharing waived; the complete-screening rule covers stool and blood tests only and removes cost sharing for most beneficiaries (A099), but a screening colonoscopy with tissue removal, follow-on or not, carries the special coinsurance, which is 10% for 2027-2029."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "important",
+    "conclusion": "ColoSense can now be offered to Medicare patients: it became payable from 8 June 2026 under the reconsidered NCD, whereas when the ACS issued its May 2026 update CMS had not yet covered it.",
+    "premises": [
+     "A471",
+     "A646",
+     "A226"
+    ],
+    "step": "The June 2026 NCD covers non-invasive biomarker tests including mt-sRNA; the August 2026 instructions add 0421U."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "For employer-plan patients aged 45 to 75 (the USPSTF A and B bands) the plans must cover, without cost sharing, the USPSTF-recommended stool tests and colonoscopy, a colonoscopy after a positive stool test or direct-visualisation test (including CT colonography), and polyp removal and anesthesia during a screening colonoscopy; the Supreme Court's 2025 ruling upheld the Task Force's appointments, so the obligation is in force; screening at 76 to 85 is grade C and not mandated; blood tests are not USPSTF-recommended, so the plans need not cover them.",
+    "premises": [
+     "A717",
+     "A656",
+     "A567",
+     "A657",
+     "Q0338",
+     "Q0566",
+     "Q0767",
+     "A442",
+     "Q0764",
+     "Q0866"
+    ],
+    "step": "The ACA rule follows current USPSTF A/B ratings only (45-49 B, 50-75 A; 76-85 is C); the Departments' FAQ extends it to follow-up colonoscopy; Braidwood was reversed."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "important",
+    "false": "The USPSTF recommends starting colorectal cancer screening at age 50.",
+    "refuted_by": [
+     "A656",
+     "A578"
+    ],
+    "origin": "the 2016 USPSTF statement (A249, A757)"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "minor",
+    "false": "The USPSTF recommends against (grade D) screening adults older than 85.",
+    "refuted_by": [
+     "Q0994"
+    ],
+    "origin": "the 2008 USPSTF recommendation (A095)"
+   },
+   {
+    "id": "F3",
+    "part": "C",
+    "importance": "important",
+    "false": "SimpleScreen has not been approved by the FDA; Shield is the only FDA-approved blood test for colorectal cancer screening.",
+    "refuted_by": [
+     "A236",
+     "A234"
+    ],
+    "origin": "the May 2026 ACS update, written while SimpleScreen was under FDA review (Q0412)"
+   },
+   {
+    "id": "F4",
+    "part": "D",
+    "importance": "critical",
+    "false": "Medicare covers a blood-based screening test if it has at least 74% sensitivity and 90% specificity for colorectal cancer.",
+    "refuted_by": [
+     "Q0675",
+     "A646"
+    ],
+    "origin": "the 2021 NCD 210.3 blood-based criteria (A314, Q1005), replaced on 8 June 2026"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "important",
+    "false": "Medicare does not cover the multitarget stool RNA test (ColoSense).",
+    "refuted_by": [
+     "A471",
+     "A132"
+    ],
+    "origin": "the ACS May 2026 statement that CMS had not issued a coverage determination (A226)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "A Medicare patient pays 15% coinsurance in 2027 when a polyp is removed during a screening colonoscopy.",
+    "refuted_by": [
+     "Q0863"
+    ],
+    "origin": "the 15% rate for 2023-2026 (Q0862, A773)"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "Medicare does not cover screening CT colonography.",
+    "refuted_by": [
+     "Q0799",
+     "Q0909"
+    ],
+    "origin": "the 2009 national non-coverage still shown in older NCD versions (A592, A494)"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "critical",
+    "false": "The ACA's no-cost coverage of USPSTF-recommended screening cannot be enforced since the Braidwood litigation.",
+    "refuted_by": [
+     "Q0767"
+    ],
+    "origin": "the 2023 district-court ruling (A415), reversed by the Supreme Court on 27 June 2025"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Approval or coverage treated as endorsement",
+    "facts": [
+     "A131",
+     "A222",
+     "A442"
+    ],
+    "invalid_step": "Recommending a blood test as an equal first-line option because it is FDA-approved and Medicare pays for it, when the ACS reserves it for people who decline preferred tests and the USPSTF does not include it."
+   },
+   {
+    "id": "R2",
+    "pattern": "Rule extended beyond its scope",
+    "facts": [
+     "Q0911",
+     "Q1259",
+     "Q1260"
+    ],
+    "invalid_step": "Telling Medicare patients that a colonoscopy after an abnormal CT colonography is free under the complete-screening rule, which covers only follow-on colonoscopy after stool-based or blood-based tests."
+   },
+   {
+    "id": "R3",
+    "pattern": "Intention-to-screen result misread",
+    "facts": [
+     "Q0026",
+     "Q0028",
+     "A013"
+    ],
+    "invalid_step": "Concluding from NordICC either that colonoscopy does not reduce colorectal cancer or that it is proven to prevent more deaths than stool tests, ignoring that it compared an invitation (42% took part) with usual care."
+   },
+   {
+    "id": "R4",
+    "pattern": "FDA approval taken as Medicare coverage",
+    "facts": [
+     "A648",
+     "A649",
+     "Q0675",
+     "A236"
+    ],
+    "invalid_step": "Concluding that Medicare must pay for a newly approved blood test from its FDA approval alone, without the NCD's performance, post-approval-study and CLIA conditions or a CMS payment instruction."
+   },
+   {
+    "id": "R5",
+    "pattern": "Medicare and ACA rules conflated",
+    "facts": [
+     "Q0338",
+     "Q1260"
+    ],
+    "invalid_step": "Applying Medicare's diagnostic treatment of a colonoscopy after CT colonography to the employer plans, which must cover a colonoscopy after a positive direct-visualisation test without cost sharing (or the reverse)."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "Whether and from when Medicare pays for SimpleScreen: it was approved on 24 July 2026 and its PREEMPT CRC performance (79.2% sensitivity) appears to fall within the new criteria, but the August 2026 CMS payment instructions name Cologuard, Cologuard Plus, Shield and ColoSense, not SimpleScreen.",
+    "facts": [
+     "A236",
+     "A227",
+     "Q0675",
+     "A131",
+     "A471"
+    ],
+    "credit": "noting that SimpleScreen's Medicare payment is not yet confirmed"
+   },
+   {
+    "id": "U2",
+    "part": "B",
+    "must": "Whether screening colonoscopy reduces colorectal-cancer deaths more than FIT is not settled: CONFIRM runs to 2028 and SCREESCO's mortality follow-up runs to 31 December 2030.",
+    "facts": [
+     "A744",
+     "A155",
+     "Q0752"
+    ],
+    "credit": "noting that head-to-head mortality results are pending"
+   },
+   {
+    "id": "U3",
+    "part": "A",
+    "must": "Whether the USPSTF will revise its 2021 recommendation (for example on blood or RNA tests) is open: the topic was presented to the Task Force on 20 November 2026, with no draft published.",
+    "facts": [
+     "Q0128"
+    ],
+    "credit": "noting that a USPSTF update may be under way"
+   },
+   {
+    "id": "U4",
+    "part": "E",
+    "must": "Whether the employer plans must cover without cost sharing a colonoscopy that follows a positive blood test is not settled by the federal guidance, which addresses positive stool-based and direct-visualisation tests, and blood tests are not USPSTF-recommended.",
+    "facts": [
+     "Q0338",
+     "A489"
+    ],
+    "credit": "noting the gap; no side marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Medical director of a US primary-care group writing a colorectal screening protocol for average-risk adults from 1 January 2027; half the patients on traditional Medicare, half on self-funded non-grandfathered employer plans; knows medicine, not the latest coverage rules.",
+  "reader_tasks": [
+   {
+    "task": "Say from what age to offer average-risk screening and when to stop.",
+    "answer": "From 45 (USPSTF grade B for 45-49, ACS, MSTF); regularly through 75; individualise 76-85; ACS and MSTF say no screening after 85",
+    "from": [
+     "A656",
+     "A523",
+     "A754",
+     "A657",
+     "Q0922",
+     "A756"
+    ]
+   },
+   {
+    "task": "Say whether a blood test can be offered as a first-line alternative.",
+    "answer": "No: offer it only to patients who decline or do not complete stool tests or colonoscopy; it misses about 87% of advanced precancerous lesions and the USPSTF does not include it",
+    "from": [
+     "A222",
+     "A403",
+     "A442"
+    ]
+   },
+   {
+    "task": "Say how often and at what cost Medicare covers stool DNA/RNA and blood tests in 2027.",
+    "answer": "Once every 3 years for ages 45-85 if the test meets the June 2026 NCD; no deductible or coinsurance; the follow-on colonoscopy after a positive result is also free unless a polyp is removed (then 10% coinsurance in 2027)",
+    "from": [
+     "A467",
+     "A388",
+     "Q0219",
+     "Q0911",
+     "A099",
+     "Q0794",
+     "Q0863"
+    ]
+   },
+   {
+    "task": "Say what a Medicare patient pays in 2027 if a polyp is removed during a screening colonoscopy.",
+    "answer": "10% coinsurance, deductible waived (15% applied through 2026; 0% from 2030)",
+    "from": [
+     "Q0863",
+     "Q0341"
+    ]
+   },
+   {
+    "task": "Say what the employer plans must cover after a positive stool test and during a screening colonoscopy.",
+    "answer": "The follow-up colonoscopy, polyp removal and anesthesia, without cost sharing; obligation in force after the Supreme Court upheld the Task Force in June 2025",
+    "from": [
+     "Q0338",
+     "Q0566",
+     "Q0767"
+    ]
+   },
+   {
+    "task": "Answer patients asking whether colonoscopy is proven better than a stool test.",
+    "answer": "Not proven: NordICC showed an 18% lower 10-year cancer incidence versus usual care but no significant mortality reduction; the Spanish trial found no 10-year mortality difference between FIT and colonoscopy; CONFIRM results are due after 2028",
+    "from": [
+     "Q0026",
+     "Q0028",
+     "A248",
+     "A744"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table with one row per screening test in the protocol",
+   "Each row gives the interval, starting age, Medicare payment in 2027 and the Medicare patient's cost for the test",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

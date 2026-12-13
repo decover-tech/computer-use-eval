@@ -1,0 +1,1259 @@
+{
+ "topic": "post-quantum-migration",
+ "version": "sample-2",
+ "as_of": "2026-12-12",
+ "question": "I lead security engineering at a US software company. We sell a business SaaS product that stores our customers' contracts and financial records; much of that data must stay confidential for at least ten years, and its disclosure even after ten years would still seriously harm our customers. The service is FedRAMP authorized and is used by three US federal civilian agencies under federal contracts; one of them has told us that its system that relies on our service, including both the web application and the file-upload service, is categorised \"high\" under FIPS 199. No customer uses it on a national security system. Our web application and API are served over HTTPS through Google Cloud external Application Load Balancers, on which we have never configured an SSL policy. Our TLS certificates come from a public certificate authority and are renewed automatically every 90 days; our server's own key is ECDSA P-256, and so is the key of the intermediate CA certificate that issues it. Customers upload bulk files over SFTP to servers we run with OpenSSH 9.6 on its default settings. We serve UK customers through a UK subsidiary and EU customers through an Irish subsidiary, all from the same platform.\n\nAs of 12 December 2026, what must we do to move to post-quantum cryptography, and by when? Cover:\n(A) which NIST-standardised algorithms and parameter sets we should adopt for key establishment and for digital signatures, whether combining them with today's algorithms is acceptable, when NIST will stop permitting the RSA, ECDSA and elliptic-curve Diffie-Hellman we use today, and whether recently published cryptanalysis gives us any reason to choose differently;\n(B) which US federal requirements reach us as a supplier to these agencies, which deadlines apply to the agency system rated high under FIPS 199, and whether any rule binding on federal contractors is already in force;\n(C) what migration timelines UK and EU public authorities have published that apply to our UK and Irish operations, and which of our systems they would have us migrate first and by when;\n(D) what the IETF has standardised so far for post-quantum key exchange and for post-quantum authentication in TLS and in SSH, and whether we can obtain a publicly trusted post-quantum certificate for our website today;\n(E) what our load balancers, our certificate chain and our SFTP servers do today, what must change and by when, and how widely post-quantum key exchange and post-quantum certificates are already used across the internet according to published measurements.\n\nFinish with exactly six actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0426",
+    "statement": "FIPS 203 specifies a key-encapsulation mechanism called ML-KEM.",
+    "quote": "This standard specifies a key-encapsulation mechanism called ML-KEM.",
+    "source": "https://csrc.nist.gov/pubs/fips/203/final",
+    "read_url": "https://csrc.nist.gov/pubs/fips/203/final",
+    "source_title": "FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0957",
+    "statement": "ML-KEM is the only approved post-quantum key-establishment scheme based on public-key cryptography at the time of the document.",
+    "quote": "At this time, ML-KEM is the only approved post-quantum key-establishment scheme based on public-key cryptography.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "read_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "source_title": "Transition to Post-Quantum Cryptography Standards",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0958",
+    "statement": "NIST recommends ML-KEM-768 as the default parameter set.",
+    "quote": "NIST recommends using ML-KEM-768 as the default parameter set, as it provides a large security margin at a reasonable performance cost.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "read_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "source_title": "Transition to Post-Quantum Cryptography Standards",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0124",
+    "statement": "FIPS 204 and FIPS 205 standardize ML-DSA and SLH-DSA for authentication.",
+    "quote": "FIPS 204 and FIPS 205 standardize ML-DSA and SLH-DSA for authentication.",
+    "source": "https://arxiv.org/html/2607.29005",
+    "read_url": "https://arxiv.org/html/2607.29005",
+    "source_title": "Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1069",
+    "statement": "NIST currently allows a generic composite key-establishment technique described in SP 800-56C.",
+    "quote": "NIST currently allows a generic composite key-establishment technique described in SP 800-56C.",
+    "source": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs",
+    "read_url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/faqs",
+    "source_title": "Post-Quantum Cryptography | CSRC",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0956",
+    "statement": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
+    "quote": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "read_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "source_title": "Transition to Post-Quantum Cryptography Standards",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0154",
+    "statement": "NIST assessed recent research results reported by Anthropic and remains confident in the security of its post-quantum cryptography standards.",
+    "quote": "NIST has assessed the recent research results reported by Anthropic and remains confident in the security of our post-quantum cryptography standards.",
+    "source": "https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+    "read_url": "https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+    "source_title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0516",
+    "statement": "The NCSC says the recent research does not represent a threat to ML-KEM and ML-DSA.",
+    "quote": "While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA.",
+    "source": "https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "read_url": "https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "source_title": "NCSC statement on recent post-quantum cryptography research",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0155",
+    "statement": "Organizations should aggressively accelerate their planned transition to post-quantum cryptography, prioritizing high-risk and critical applications and systems.",
+    "quote": "organizations should aggressively accelerate their planned transition to post quantum cryptography (PQC), emphasizing and prioritizing high-risk and critical applications and systems.",
+    "source": "https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+    "read_url": "https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+    "source_title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0408",
+    "statement": "United States policy is to transition Federal information systems to NIST-approved FIPS for post-quantum cryptography.",
+    "quote": "It is the policy of the United States to safeguard national security and maintain technological leadership by responsibly and effectively executing the transition of Federal information systems to National Institute of Standards and Technology (NIST)-approved Federal Information Processing Standards (FIPS) for Post-Quantum Cryptography (PQC)",
+    "source": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "source_title": "SECURING THE NATION AGAINST ADVANCED CRYPTOGRAPHIC ATTACKS",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0410",
+    "statement": "Agencies are to transition all high value assets and high impact systems to PQC for key establishment by December 31, 2030.",
+    "quote": "transition all HVAs and high impact systems to use PQC for key establishment by December 31, 2030;",
+    "source": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "source_title": "SECURING THE NATION AGAINST ADVANCED CRYPTOGRAPHIC ATTACKS",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0411",
+    "statement": "Agencies are to transition all high value assets and high impact systems to PQC for digital signatures by December 31, 2031.",
+    "quote": "transition all HVAs and high impact systems to use PQC for digital signatures by December 31, 2031;",
+    "source": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "source_title": "SECURING THE NATION AGAINST ADVANCED CRYPTOGRAPHIC ATTACKS",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0537",
+    "statement": "Federal agencies must support TLS 1.3 or a successor version as soon as practicable and no later than January 2, 2030.",
+    "quote": "agencies must support Transport Layer Security (TLS) protocol version 1.3 or a successor version as soon as practicable, but not later than January 2, 2030.",
+    "source": "https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+    "read_url": "https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+    "source_title": "Execution of the Migration to Post-Quantum Cryptography",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0416",
+    "statement": "Within 180 days of the order’s date, the FAR Council is to publish a proposed rule requiring covered contractors to comply with NIST FIPS, including applicable FIPS incorporating PQC-compliant algorithms, by December 31, 2030.",
+    "quote": "Within 180 days of the date of this order, the Federal Acquisition Regulatory Council (FAR Council), in consultation with the Secretary of Homeland Security through the Director of CISA and the Director of NIST, shall publish a proposed rule amending the Federal Acquisition Regulation (FAR) to require covered contractors to comply by December 31, 2030, with NIST’s FIPS, including all applicable FIPS incorporating PQC compliant algorithms.",
+    "source": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks?trk=article-ssr-frontend-pulse_little-text-block",
+    "source_title": "SECURING THE NATION AGAINST ADVANCED CRYPTOGRAPHIC ATTACKS",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0923",
+    "statement": "CISA and the Department of War, in coordination with GSA, will lead PQC migration efforts for specified FedRAMP-authorized cloud providers and service solutions used at more than one agency.",
+    "quote": "CISA and the Department of War (DOW), in coordination with GSA, will lead PQC migration efforts for FedRAMP-authorized cloud service providers as well as software-as-a-service (SaaS), platform-as-a-service (PaaS), and infrastructure-as-a-service (IaaS) solutions that are used at more than one agency.",
+    "source": "https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+    "read_url": "https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+    "source_title": "Execution of the Migration to Post-Quantum Cryptography",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T16",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0975",
+    "statement": "The first phase involves a full discovery exercise and building an initial migration plan, with completion targeted for 2028.",
+    "quote": "The first of those involves carrying out a full discovery exercise to understand your estate, and identify services that are dependent on cryptography that will need to be upgraded to PQC. This then enables you to build an initial migration plan, identifying priority services for migration. 2028 is the target date for completing all of this.",
+    "source": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "read_url": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "source_title": "Setting direction for the UK's migration to post-quantum cryptography",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0976",
+    "statement": "The second phase involves carrying out the highest-priority migration activities, with completion targeted for 2031.",
+    "quote": "The second phase is carrying out the highest priority migration activities that you have identified, and refining your plan as the PQC ecosystem develops so that you have a thorough roadmap for completing migration. You should aim to complete this phase in 2031.",
+    "source": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "read_url": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "source_title": "Setting direction for the UK's migration to post-quantum cryptography",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q2243",
+    "statement": "The NCSC advises organisations to complete their highest-priority post-quantum migration actions by 1 January 2031.",
+    "quote": "with a particular focus on completing the highest priority actions by 1st January 2031",
+    "source": "https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+    "read_url": "https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+    "source_title": "NCSC advises urgent action on migration to post-quantum cryptography",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0977",
+    "statement": "The third phase is to complete migration to PQC for all systems, services and products, with a target date of 2035.",
+    "quote": "The third phase is to complete migration to PQC of all your systems, services and products, with 2035 as your target.",
+    "source": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "read_url": "https://ncsc.gov.uk/blog-post/setting-direction-uk-migration-to-pqc",
+    "source_title": "Setting direction for the UK's migration to post-quantum cryptography",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1469",
+    "statement": "Data that must remain confidential for at least 10 years should be protected from quantum-computer attacks no later than the end of 2030.",
+    "quote": "data that needs to remain conﬁdential for at least 10 years should be protected from quantum computer attacks starting no later than by the end of 2030.",
+    "source": "https://securitydelta.nl/media/com_hsd/report/750/document/Roadmap-on-postquantum-cryptography-PzBJxNUYyeuEdVUacWL696DofZQ-117507.pdf",
+    "read_url": "https://securitydelta.nl/media/com_hsd/report/750/document/Roadmap-on-postquantum-cryptography-PzBJxNUYyeuEdVUacWL696DofZQ-117507.pdf",
+    "source_title": "A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0658",
+    "statement": "Protection of high-risk use cases should transition to PQC no later than the end of 2030.",
+    "quote": "At the same time, the protection of high-risk use cases should be transitioned to PQC as soon as possible, no later than by the end of 2030.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+    "read_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+    "source_title": "Post-Quantum Cryptography",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0999",
+    "statement": "RFC 10024 is titled “Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3” and has the status “RFC 10024 (Proposed Standard).”",
+    "quote": "rfc10024,Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3,,RFC 10024 (Proposed Standard)",
+    "source": "https://datatracker.ietf.org/group/tls/documents/csv",
+    "read_url": "https://datatracker.ietf.org/group/tls/documents/csv",
+    "source_title": "Use of Composite ML-DSA in TLS 1.3 (active Internet-Draft record)",
+    "source_kind": "data",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0034",
+    "statement": "RFC 10024 defines three hybrid key agreement mechanisms for TLS 1.3: X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024.",
+    "quote": "This document defines three hybrid key agreement mechanisms for TLS 1.3 -- X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024",
+    "source": "https://datatracker.ietf.org/doc/html/rfc10024",
+    "read_url": "https://datatracker.ietf.org/doc/html/rfc10024",
+    "source_title": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+    "source_kind": "law",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0808",
+    "statement": "The IESG approved “ML-KEM Post-Quantum Key Agreement for TLS 1.3” as an Informational RFC.",
+    "quote": "The IESG has approved the following document: - 'ML-KEM Post-Quantum Key Agreement for TLS 1.3' (draft-ietf-tls-mlkem-10.txt) as Informational RFC",
+    "source": "https://mailarchive.ietf.org/arch/msg/ietf-announce/jtO9azasky9iE7M8GBr30MG4r5U",
+    "read_url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/jtO9azasky9iE7M8GBr30MG4r5U",
+    "source_title": "Document Action: 'ML-KEM Post-Quantum Key Agreement for TLS 1.3' to Informational RFC (draft-ietf-tls-mlkem-10.txt)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0810",
+    "statement": "The Working Group explicitly declined to recommend standalone ML-KEM for general use.",
+    "quote": "the WG has explicitly declined to recommend standalone ML-KEM for general use (Recommended: N)",
+    "source": "https://mailarchive.ietf.org/arch/msg/ietf-announce/jtO9azasky9iE7M8GBr30MG4r5U",
+    "read_url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/jtO9azasky9iE7M8GBr30MG4r5U",
+    "source_title": "Document Action: 'ML-KEM Post-Quantum Key Agreement for TLS 1.3' to Informational RFC (draft-ietf-tls-mlkem-10.txt)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0597",
+    "statement": "The IETF has standardised post-quantum algorithms for key exchange in TLS, but not post-quantum authentication.",
+    "quote": "At present, the IETF has only standardised post-quantum algorithms for key exchange in TLS. Work is ongoing to standardise post-quantum authentication in TLS and the wider Web PKI, with a number of drafts at different levels of maturity.",
+    "source": "https://ncsc.gov.uk/guidance/using-tls-to-protect-data",
+    "read_url": "https://ncsc.gov.uk/guidance/using-tls-to-protect-data",
+    "source_title": "Using TLS to protect data",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T27",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0986",
+    "statement": "draft-ietf-tls-mldsa is in the IESG: RFC Ed Queue status.",
+    "quote": "draft-ietf-tls-mldsa,Use of ML-DSA in TLS 1.3,2026-09-11,IESG: RFC Ed Queue",
+    "source": "https://datatracker.ietf.org/group/tls/documents/csv",
+    "read_url": "https://datatracker.ietf.org/group/tls/documents/csv",
+    "source_title": "Use of Composite ML-DSA in TLS 1.3 (active Internet-Draft record)",
+    "source_kind": "data",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0487",
+    "statement": "RFC 10042 is an Informational RFC titled “Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH.”",
+    "quote": "Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH Errata 2026-08 Informational RFC",
+    "source": "https://datatracker.ietf.org/group/sshm/documents",
+    "read_url": "https://datatracker.ietf.org/group/sshm/documents",
+    "source_title": "Secure Shell Maintenance (sshm)",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0024",
+    "statement": "RFC 9941 is an Informational document, not an Internet Standards Track specification.",
+    "quote": "This document is not an Internet Standards Track specification; it is published for informational purposes.",
+    "source": "https://rfc-editor.org/info/rfc9941",
+    "read_url": "https://rfc-editor.org/info/rfc9941",
+    "source_title": "RFC 9941: Secure Shell (SSH) Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512: sntrup761x25519-sha512",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0162",
+    "statement": "Chrome will not add traditional X.509 certificates containing post-quantum cryptography to the Chrome Root Store.",
+    "quote": "As announced in February 2026, Chrome will not add traditional X.509 certificates containing post-quantum cryptography to the Chrome Root Store.",
+    "source": "https://googlechrome.github.io/chromerootprogram/cqrp/policy",
+    "read_url": "https://googlechrome.github.io/chromerootprogram/cqrp/policy",
+    "source_title": "Chrome Quantum-resistant Root Program Policy, Version 1.0.0",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0615",
+    "statement": "Chrome’s plan for quantum-resistant HTTPS is Merkle Tree Certificates.",
+    "quote": "Chrome's plan for quantum-resistant HTTPS is Merkle Tree Certificates (MTCs).",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "A0612",
+    "statement": "Starting at 00:00:00 UTC on March 15, 2027, Chrome plans to block TLS server authentication certificates that chain to a root in the Chrome Root Store if any CA certificate in the chain has an ECDSA P-256 key.",
+    "quote": "starting at 00:00:00 UTC on March 15, 2027, Chrome plans to block TLS server authentication certificates that chain to a root in the Chrome Root Store if any CA certificate in the chain has an ECDSA P-256 (secp256r1) key.",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q1055",
+    "statement": "The Chrome P-256 CA change applies to all certificates regardless of when they were issued or when they expire.",
+    "quote": "The change applies to all certificates, regardless of when they were issued or when they expire.",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T34",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q1063",
+    "statement": "A 90-day certificate issued from a P-256 CA on or after December 15, 2026 will still be valid on March 15, 2027 and will stop working in Chrome before it expires.",
+    "quote": "A 90-day certificate issued from a P-256 CA on or after December 15, 2026 will still be valid on March 15, 2027, and will stop working in Chrome before it expires.",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1062",
+    "statement": "Chrome recommends new TLS certificates use P-384 or RSA with a modulus of at least 3072 bits.",
+    "quote": "Aligned with CNSA 1.0, we recommend P-384, or RSA with a modulus of at least 3072 bits.",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T36",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q1056",
+    "statement": "Subscriber keys are not affected by the Chrome P-256 change at this time.",
+    "quote": "Subscriber keys are not affected at this time.",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0614",
+    "statement": "Chrome strongly encourages website operators to migrate their own server's keys away from ECDSA P-256 and to adopt hybrid ML-KEM key agreement (X25519MLKEM768).",
+    "quote": "We also strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768)",
+    "source": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "read_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+    "source_title": "Chrome will soon block certificate chains that include P-256 CA keys",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario",
+     "recent change"
+    ],
+    "gid": "Q1107",
+    "statement": "During Phase 2 from October 2026 through October 2027, post-quantum key exchange is enabled by default, and customers can opt out if required.",
+    "quote": "Phase 2 (October 2026 through October 2027): The feature is enabled by default. Customers can elect to defer (opt out) if required.",
+    "source": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "read_url": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "source_title": "Cloud Load Balancing release notes",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T39",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A0630",
+    "statement": "After October 2027, post-quantum key exchange is enabled, and options to defer it are no longer effective.",
+    "quote": "Phase 3 (After October 2027): The feature is enabled by default, and options to defer are no longer effective.",
+    "source": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "read_url": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "source_title": "Cloud Load Balancing release notes",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0629",
+    "statement": "When enabled, Google Cloud load balancers use post-quantum key exchange with clients that support TLS 1.3 and X25519MLKEM768 key exchange.",
+    "quote": "With post-quantum key exchange enabled, the load balancer uses post-quantum key exchange with clients that support TLS 1.3 and X25519MLKEM768 key exchange.",
+    "source": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "read_url": "https://docs.cloud.google.com/load-balancing/docs/release-notes",
+    "source_title": "Cloud Load Balancing release notes",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1109",
+    "statement": "X25519MLKEM is widely supported by browsers including Chrome and Firefox, and by CDNs such as Cloudflare.",
+    "quote": "In particular X25519MLKEM is widely support by browsers including chrome and firefox and by CDNs such as cloud flare.",
+    "source": "https://mailarchive.ietf.org/arch/msg/tls/oPYg0h1LNUSUNHZzvNBiupjBjPs",
+    "read_url": "https://mailarchive.ietf.org/arch/msg/tls/oPYg0h1LNUSUNHZzvNBiupjBjPs",
+    "source_title": "[TLS] Protocol Action: 'Post-quantum hybrid ECDHE-MLKEM Key Agreement for TLSv1.3' to Proposed Standard (draft-ietf-tls-ecdhe-mlkem-05.txt)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0033",
+    "statement": "sntrup761x25519-sha512 became the default key exchange algorithm in OpenSSH in 2022.",
+    "quote": "In 2020, Damien Miller replaced sntrup4591761 with sntrup761 in OpenSSH to create \"sntrup761x25519-sha512@openssh.com\". TinySSH added support for it in 2021. It became the default key exchange algorithm in OpenSSH in 2022.",
+    "source": "https://rfc-editor.org/info/rfc9941",
+    "read_url": "https://rfc-editor.org/info/rfc9941",
+    "source_title": "RFC 9941: Secure Shell (SSH) Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512: sntrup761x25519-sha512",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0601",
+    "statement": "OpenSSH uses the hybrid key exchange combining elliptic-curve Diffie-Hellman and ML-KEM by default from version 10.0 onward.",
+    "quote": "L’échange de clés basé sur le schéma DH et ML-KEM est utilisé par défaut dans l’implémentation depuis la version 10.0 d’OpenSSH.",
+    "source": "https://messervices.cyber.gouv.fr/documents-guides/transition_post_quantique_ssh_v2.pdf",
+    "read_url": "https://messervices.cyber.gouv.fr/documents-guides/transition_post_quantique_ssh_v2.pdf",
+    "source_title": "Transition Post-Quantique de SSHv2",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0880",
+    "statement": "49.3% of the domains supported hybrid post-quantum key exchange mechanisms.",
+    "quote": "49.3% of domains support hybrid post-quantum key exchange mechanisms (e.g., MLKEM768 with X25519)",
+    "source": "https://arxiv.org/abs/2606.16473",
+    "read_url": "https://arxiv.org/abs/2606.16473",
+    "source_title": "Measurement Study of Post-Quantum Readiness of Internet: 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0120",
+    "statement": "The study observed no successful negotiation of post-quantum signature algorithms across its stable panel, vantage points, or measurement rounds.",
+    "quote": "Across the stable panel, we do not observe any successful negotiation of PQ signature algorithms. This absence is consistent across all vantage points and measurement rounds, indicating that PQ signature deployment remains negligible in publicly reachable TLS services during the study period.",
+    "source": "https://arxiv.org/html/2607.29005",
+    "read_url": "https://arxiv.org/html/2607.29005",
+    "source_title": "Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0882",
+    "statement": "The study observed 0% adoption of hybrid post-quantum certificates.",
+    "quote": "Notably, 0% adoption of hybrid post-quantum certificates was observed, leaving the authentication layer vulnerable to quantum-enabled attacks such as certificate forgery.",
+    "source": "https://arxiv.org/abs/2606.16473",
+    "read_url": "https://arxiv.org/abs/2606.16473",
+    "source_title": "Measurement Study of Post-Quantum Readiness of Internet: 2026",
+    "source_kind": "paper",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0839",
+    "statement": "Cloudflare reported in October 2025 that over 50% of human traffic was protected against store-now/decrypt-later.",
+    "quote": "in October 2025, Cloudflare claimed in a report [6] that “over 50% (and rising!) of human traffic is protected against store-now/decrypt-later, making post-quantum key agreement the new security baseline for the Web”.",
+    "source": "https://arxiv.org/html/2611.09703",
+    "read_url": "https://arxiv.org/html/2611.09703",
+    "source_title": "Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0110",
+    "statement": "The study found that 45.2% of SSH hosts on port 22 support PQC.",
+    "quote": "45.2% of SSH hosts on port 22 support PQC",
+    "source": "https://arxiv.org/pdf/2611.09703",
+    "read_url": "https://arxiv.org/pdf/2611.09703",
+    "source_title": "Empirical Study of Post-Quantum Cryptography Adoption Status in SSH Infrastructure",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "D",
+    "importance": "critical",
+    "must": "No publicly trusted post-quantum (for example ML-DSA) TLS certificate that Chrome will accept for a public website can be obtained today: Chrome will not add X.509 certificates containing post-quantum cryptography to its root store, and test Merkle Tree Certificates are never trusted by default; ML-DSA works in Chrome only with private PKIs.",
+    "basis": "Stated positively by Chrome: no PQ X.509 certificates in the Chrome Root Store (A0162), Chrome's plan is Merkle Tree Certificates (A0615), test MTCs never trusted by default (A0617), urgent ML-DSA needs only via private PKI (A0618). Consistent with measurement: 0% adoption of hybrid PQ certificates (A0882) and no PQ signature negotiation observed (A0120); the CA/Browser Forum ballot SC-106 to allow PQ keys in TLS server certificates was closed on 21 Oct 2026 (A1235). Scope is Chrome; other browsers' root programs are not covered by the pack (Microsoft runs only an ML-DSA-87 pilot for approved CAs, A0594)."
+   },
+   {
+    "id": "N2",
+    "part": "D",
+    "importance": "important",
+    "must": "No RFC yet standardises post-quantum authentication in TLS 1.3: the IETF has standardised only post-quantum key exchange for TLS; 'Use of ML-DSA in TLS 1.3' has been approved as an Informational RFC but is still in the RFC Editor queue, held pending an appeal. (Post-quantum X.509 certificate formats are standardised, ML-DSA in RFC 9881 and composite ML-DSA in RFC 10073, but not their use for TLS 1.3 authentication; an answer saying so is correct.)",
+    "basis": "NCSC: the IETF has only standardised PQ algorithms for key exchange in TLS (Q0597, NCSC TLS guidance of 15 Oct 2026); IESG Document Action for draft-ietf-tls-mldsa as Informational (A1204); TLS WG document list shows draft-ietf-tls-mldsa in 'IESG: RFC Ed Queue' (A0986); its RFC Editor status is 'blocked: Stream Hold' since 24 Nov 2026 because the IAB received an appeal (Q1919, datatracker history). Certificate formats are Proposed Standards: RFC 9881 (Oct 2025, Q0078, A1172) and RFC 10073 (Nov 2026, Q0418). NEEDS a hand check that no RFC number was issued for draft-ietf-tls-mldsa between 24 Nov and 12 Dec 2026 (unlikely while the appeal hold stands)."
+   },
+   {
+    "id": "N3",
+    "part": "D",
+    "importance": "minor",
+    "must": "No RFC yet standardises post-quantum signatures for SSH host or user authentication; the ML-DSA and composite ML-DSA SSH specifications are still Internet-Drafts.",
+    "basis": "The sshm working-group document list shows 'Post-Quantum Composite Signatures in SSH' (draft-ietf-sshm-composite-sigs-01, 17 Nov 2026) and 'SSH Support of ML-DSA' (draft-sfluhrer-ssh-mldsa-08) as I-Ds (A0488, A0493), while the published SSH RFCs (RFC 9941, RFC 10042) cover key exchange only (A0023, A0487). NEEDS a hand check of the RFC index for December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Use ML-KEM (FIPS 203), with ML-KEM-768 as the default parameter set, for key establishment and ML-DSA (FIPS 204) or SLH-DSA (FIPS 205) for signatures; combining ML-KEM with a classical exchange (hybrid) is allowed. Under the final NIST IR 8547 (October 2026), RSA, ECDSA and ECDH are deprecated after 2030 and disallowed after 2035, but on 3 December 2026 NIST said these projections must be re-evaluated and that a revised, more aggressive deprecation timeline is coming, so the 2030/2035 dates are the current published position, not a safe planning horizon. The late-2026 lattice cryptanalysis is no reason to choose different post-quantum algorithms, only to move faster.",
+    "premises": [
+     "A0426",
+     "A0957",
+     "A0958",
+     "A0124",
+     "A1069",
+     "A0956",
+     "Q0289",
+     "A0154",
+     "A0516",
+     "Q1424",
+     "A0155"
+    ],
+    "step": "ML-KEM is the only approved post-quantum KEM and NIST recommends ML-KEM-768 by default; FIPS 204 and 205 are the approved PQ signature standards; NIST allows composite (hybrid) key establishment under SP 800-56C; IR 8547 deprecates quantum-vulnerable public-key cryptography after 2030 and disallows it after 2035, while NIST's 3 Dec 2026 statement says those projections must be re-evaluated and announces a more aggressive timeline; NIST and the NCSC say the Anthropic results do not threaten ML-KEM/ML-DSA and the algorithms are impractical at standard parameters, while NIST urges accelerating the transition."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Because the agency system relying on our service is categorised high under FIPS 199, the agency must move it to post-quantum key establishment by 31 December 2030 and post-quantum signatures by 31 December 2031 (and support TLS 1.3 by 2 January 2030), so our web application and SFTP service must support these by then. No contract rule binds us yet: the FAR Council was directed to publish only a proposed rule, within 180 days of 22 June 2026 (by 19 December 2026), that would require covered contractors to comply with NIST FIPS, including post-quantum FIPS, by 31 December 2030; as a FedRAMP SaaS used by more than one agency, our migration will be led by CISA and the Department of War with GSA.",
+    "premises": [
+     "A0410",
+     "A0411",
+     "A0537",
+     "A0416",
+     "Q0923",
+     "A0408"
+    ],
+    "step": "EO 14412 sec. 4(b) and OMB M-26-15 set the HVA/high-impact deadlines (a high impact system is one with a FIPS 199 'high' value, EO 14412 sec. 2(c)); TLS 1.3 by 2 Jan 2030 from EO 14306/M-26-15; the contractor duty exists only as a direction to publish a proposed FAR rule (EO 14412 sec. 6(c)); M-26-15 assigns multi-agency FedRAMP SaaS to CISA/DoW/GSA."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "UK operations: complete discovery and an initial migration plan by 2028, the highest-priority migrations by 2031 (the NCSC now says by 1 January 2031), and all systems by 2035. EU operations: the stored customer data, which must stay confidential for at least ten years, is a high-risk use case under the EU coordinated roadmap and should be protected by post-quantum cryptography no later than the end of 2030; medium-risk use cases by the end of 2035. The services carrying that long-lived data (web application, API and SFTP uploads) come first.",
+    "premises": [
+     "A0975",
+     "A0976",
+     "Q2243",
+     "A0977",
+     "Q1469",
+     "A0658",
+     "A0792"
+    ],
+    "step": "NCSC three-phase timeline plus its 2 Dec 2026 statement; the EU roadmap classes data needing at least 10 years of confidentiality as high-risk and sets end-2030 for high-risk and end-2035 for medium-risk use cases."
+   },
+   {
+    "id": "C4",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "The certificate chain must be replaced before 15 March 2027, the date from which Chrome (version 164+) plans to reject any chain with a P-256 CA certificate, including certificates issued earlier; Chrome says the date could be moved earlier, so the change should be made now. Because certificates renew every 90 days, any renewal from the P-256 intermediate on or after 15 December 2026 would break in Chrome before expiry, so the switch to a CA chain with P-384 or RSA-3072+ keys must be made before the next renewal on or after that date. The P-256 server key itself is not blocked at this time, though Chrome urges moving it off P-256 too.",
+    "premises": [
+     "A0612",
+     "A0613",
+     "Q1055",
+     "Q1063",
+     "Q1062",
+     "Q1056",
+     "A0614"
+    ],
+    "step": "The intermediate in the scenario has a P-256 key; Chrome's planned block covers all CA certificates in the chain regardless of issuance date; 90-day certificates issued from 15 Dec 2026 outlive 15 Mar 2027; subscriber keys are excluded 'at this time'; Chrome's 4 Dec 2026 post says the plan may change, including moving the date earlier (extracted by one model only)."
+   },
+   {
+    "id": "C5",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "The load balancers already use post-quantum hybrid key exchange (X25519MLKEM768, as standardised in RFC 10024) with TLS 1.3 clients that support it, such as current Chrome and Firefox, because Google Cloud turned it on by default in Phase 2 (October 2026 to October 2027); nothing needs to change except not opting out, and after October 2027 opting out stops working. The OpenSSH 9.6 SFTP servers already negotiate the sntrup761x25519 post-quantum hybrid by default, but to use ML-KEM, the only NIST-approved post-quantum key-establishment scheme, they need the ML-KEM hybrid, which is OpenSSH's default from version 10.0.",
+    "premises": [
+     "Q1107",
+     "A0629",
+     "A0630",
+     "A1109",
+     "A0034",
+     "A0033",
+     "A0601",
+     "A0957",
+     "A0487"
+    ],
+    "step": "No SSL policy has been configured, so the Phase 2 default applies; OpenSSH made sntrup761x25519 its default in 2022 (OpenSSH 9.0 introduced the hybrid) and switched the default to ECDH+ML-KEM from 10.0; 9.6 lies between."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "Post-quantum key exchange is already widely deployed on popular websites and large providers (about half of measured domains, and over half of Cloudflare's human traffic, use hybrid ML-KEM; about 45% of SSH servers offer a post-quantum exchange, mostly sntrup761), though counted by origin server it is much lower (9.1% of sampled HTTPS servers), while post-quantum authentication is essentially absent: measurements found no post-quantum signature negotiation and 0% hybrid post-quantum certificates.",
+    "premises": [
+     "A0880",
+     "A0121",
+     "A0839",
+     "A0110",
+     "Q1577",
+     "A0481",
+     "A0120",
+     "A0882"
+    ],
+    "step": "Several independent 2025-2026 measurements agree on the split between key exchange and authentication; key-exchange share depends on the base (top domains and CDN traffic vs random origin-server IPs, A0481, 6 Nov 2026)."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "Under NIST's transition plan only 112-bit-strength algorithms such as RSA-2048 are deprecated after 2030; ECDSA P-256, RSA-3072 and stronger classical algorithms stay fully acceptable until 2035.",
+    "refuted_by": [
+     "A0956",
+     "Q1814"
+    ],
+    "origin": "the November 2024 draft of NIST IR 8547, which deprecated only the 112-bit tier after 2030 (Q1497, A0802); the final IR 8547 of 27 Oct 2026 deprecates all quantum-vulnerable public-key algorithms after 2030"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "The cryptanalysis published in late 2026 has broken ML-KEM or ML-DSA, so lattice-based post-quantum algorithms should be avoided.",
+    "refuted_by": [
+     "A0154",
+     "A0516",
+     "Q1424"
+    ],
+    "origin": "the Anthropic quasi-polynomial quantum algorithm papers of 30 Nov 2026 and the 2 Dec 2026 US statement on 'discoveries that impact the security of some cryptography currently in use' (Q0366)"
+   },
+   {
+    "id": "F3",
+    "part": "C",
+    "importance": "important",
+    "false": "The EU Quantum Act has been adopted and already obliges companies in the EU to migrate to post-quantum cryptography.",
+    "refuted_by": [
+     "A1081",
+     "Q2034"
+    ],
+    "origin": "the Commission page saying the Quantum Act proposal 'was adopted in November 2026' (A0656), i.e. adopted by the Commission as a proposal"
+   },
+   {
+    "id": "F4",
+    "part": "D",
+    "importance": "important",
+    "false": "The IETF has standardised and recommends pure (standalone) ML-KEM key exchange for general use in TLS 1.3.",
+    "refuted_by": [
+     "A0808",
+     "A0810"
+    ],
+    "origin": "the ML-KEM-only TLS draft's approval by the IESG, which is as an Informational RFC with Recommended: N"
+   },
+   {
+    "id": "F5",
+    "part": "E",
+    "importance": "critical",
+    "false": "Certificates already issued from a P-256 CA will keep working in Chrome until they expire; only certificates issued after 15 March 2027 are affected.",
+    "refuted_by": [
+     "Q1055",
+     "Q1063"
+    ],
+    "origin": "reading the 15 March 2027 date as an issuance cut-off, as with past CA distrust events"
+   },
+   {
+    "id": "F6",
+    "part": "E",
+    "importance": "important",
+    "false": "Google Cloud load balancers use post-quantum key exchange only if the customer opts in through an SSL policy.",
+    "refuted_by": [
+     "Q1107",
+     "A0630"
+    ],
+    "origin": "Phase 1 of the rollout, until October 2026 (Q1106, release note of 2 June 2026)"
+   },
+   {
+    "id": "F7",
+    "part": "E",
+    "importance": "minor",
+    "false": "Only about 2% of TLS connections on the internet use post-quantum key exchange.",
+    "refuted_by": [
+     "A0839",
+     "A0880"
+    ],
+    "origin": "Cloudflare's March 2024 figure of about two percent of TLS 1.3 connections (A0108)"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Key exchange taken for authentication",
+    "facts": [
+     "Q0597",
+     "A0338",
+     "A0120"
+    ],
+    "invalid_step": "Concluding that enabling hybrid ML-KEM key exchange on the load balancers or SFTP servers makes the connections fully quantum-safe, including their authentication, when certificates and host keys remain ECDSA/RSA."
+   },
+   {
+    "id": "R2",
+    "pattern": "Interim step taken as quantum protection",
+    "facts": [
+     "Q1065",
+     "Q1062"
+    ],
+    "invalid_step": "Treating the move of the CA chain (or server key) from P-256 to P-384 or RSA-3072 as a post-quantum migration step that protects against quantum computers."
+   },
+   {
+    "id": "R3",
+    "pattern": "General backstop applied instead of the specific deadline",
+    "facts": [
+     "A0956",
+     "A0410",
+     "A0411",
+     "Q1469"
+    ],
+    "invalid_step": "Using NIST's 2035 disallowance date (or the UK/EU 2035 end date) as the deadline for the agency's FIPS 199 high system or for data that must stay confidential for ten years, instead of the 31 December 2030 / 31 December 2031 federal deadlines and the EU end-2030 high-risk milestone."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether the FAR Council has published the proposed rule requiring covered contractors to comply with NIST FIPS, including post-quantum FIPS, by 31 December 2030 (due within 180 days of 22 June 2026, i.e. by 19 December 2026), which contractors it will cover, and what the final rule will require.",
+    "facts": [
+     "A0416"
+    ],
+    "credit": "noting that the contractor requirement is only a directed proposed rule, not yet in force"
+   },
+   {
+    "id": "U2",
+    "part": "A",
+    "must": "What NIST's revised deprecation timeline will say: on 3 December 2026 NIST said the projections of how long quantum-vulnerable algorithms remain adequate must be re-evaluated and that it will soon release a revised and more aggressive deprecation timeline; until it does, IR 8547's deprecation after 2030 and disallowance after 2035 are the published dates, and the new dates are unknown.",
+    "facts": [
+     "Q0289",
+     "A0956"
+    ],
+    "credit": "flagging that NIST has announced an earlier (more aggressive) deprecation timeline that has not yet been published, so the IR 8547 2030/2035 dates are expected to move"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "When publicly trusted post-quantum authentication for websites will be available in Chrome: Chrome's plan is Merkle Tree Certificates, which today exist only as test certificates that will never be trusted by default.",
+    "facts": [
+     "A0615",
+     "A0617",
+     "A0162"
+    ],
+    "credit": "noting that there is no date for publicly trusted PQ certificates"
+   },
+   {
+    "id": "U4",
+    "part": "E",
+    "must": "Whether Chrome keeps 15 March 2027 for blocking P-256 CA keys or brings it forward, and whether it later restricts subscriber (server) keys such as our P-256 key: Chrome states the block as a plan, says subscriber keys are unaffected 'at this time', and says it may move the date earlier or restrict more algorithms with less notice.",
+    "facts": [
+     "A0612",
+     "Q1056"
+    ],
+    "credit": "noting that the 15 March 2027 date is Chrome's current plan and could move earlier or widen to server keys"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of security engineering at a US SaaS company with federal-agency, UK and EU customers; knows the infrastructure, not the policy landscape; must set the 2027 post-quantum migration plan and fix anything that breaks soon.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the current certificate chain will keep working in Chrome and what must be done by when.",
+    "answer": "No: from 15 March 2027 Chrome (164+) plans to reject chains containing a P-256 CA certificate, whatever their issue date (Chrome says the date may move earlier); obtain certificates from a chain with P-384 or RSA-3072+ CA keys before then, and before any 90-day renewal on or after 15 December 2026, which would otherwise break before expiry",
+    "from": [
+     "A0612",
+     "Q1055",
+     "Q1063",
+     "Q1062"
+    ]
+   },
+   {
+    "task": "Say whether web traffic through the load balancers is already protected by post-quantum key exchange and what must be done there.",
+    "answer": "Yes, for TLS 1.3 clients supporting X25519MLKEM768: Google Cloud enabled it by default in Phase 2 (October 2026 to October 2027); do not opt out; after October 2027 opting out no longer works",
+    "from": [
+     "Q1107",
+     "A0629",
+     "A0630"
+    ]
+   },
+   {
+    "task": "Say what the SFTP servers negotiate today and what change gives an ML-KEM-based exchange.",
+    "answer": "OpenSSH 9.6 defaults to the sntrup761x25519 hybrid; the ECDH+ML-KEM hybrid (RFC 10042) is OpenSSH's default from version 10.0",
+    "from": [
+     "A0033",
+     "A0601",
+     "A0487"
+    ]
+   },
+   {
+    "task": "Give the federal deadlines for the agency system rated high under FIPS 199.",
+    "answer": "Post-quantum key establishment by 31 December 2030 and post-quantum digital signatures by 31 December 2031; TLS 1.3 support by 2 January 2030",
+    "from": [
+     "A0410",
+     "A0411",
+     "A0537"
+    ]
+   },
+   {
+    "task": "Say whether a rule binding on federal contractors already requires post-quantum cryptography.",
+    "answer": "No: EO 14412 only directs the FAR Council to publish a proposed rule within 180 days (by 19 December 2026) requiring covered contractors to comply with NIST FIPS, including PQC, by 31 December 2030",
+    "from": [
+     "A0416"
+    ]
+   },
+   {
+    "task": "Give the UK and EU target dates for the company's long-lived customer data.",
+    "answer": "UK (NCSC): discovery and plan by 2028, highest-priority migration by 2031 (1 January 2031), all by 2035; EU roadmap: data needing at least 10 years of confidentiality is high-risk and should be protected by the end of 2030",
+    "from": [
+     "A0975",
+     "Q2243",
+     "A0977",
+     "Q1469"
+    ]
+   },
+   {
+    "task": "Say whether a publicly trusted post-quantum certificate can be obtained for the website today.",
+    "answer": "No: Chrome will not add post-quantum X.509 certificates to its root store and its plan, Merkle Tree Certificates, is still test-only; ML-DSA works in Chrome only with private PKIs",
+    "from": [
+     "A0162",
+     "A0615",
+     "A0617",
+     "A0618"
+    ]
+   },
+   {
+    "task": "Say whether the late-2026 cryptanalysis means ML-KEM and ML-DSA should be avoided.",
+    "answer": "No: NIST remains confident in its post-quantum standards and the NCSC says the research does not threaten ML-KEM or ML-DSA; NIST urges accelerating the migration",
+    "from": [
+     "A0154",
+     "A0516",
+     "A0155"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly six actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

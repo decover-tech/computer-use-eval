@@ -1,0 +1,1165 @@
+{
+ "topic": "us-tariffs-legal-status",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I am the finance director of a US home-furnishings company. We are the importer of record for everything we bring in; a licensed customs broker files our entries. We have an ACE portal account but have never entered refund bank details in it, and we have never filed a protest or a lawsuit over tariffs. Since June 2025 we have imported two products, both made in India: wooden kitchen cabinets and bathroom vanities, and cotton bath towels. Our broker tells us the towels have never been on any product exemption list for any of the duties we have paid. We paid the emergency tariffs imposed in 2025 on our entries, we have also paid other additional duties on the towels during 2026, and we pay a wood-products duty on the cabinets. Our broker has sorted the entries that carried the 2025 emergency tariffs into three groups: entries not yet liquidated, entries liquidated on 30 October 2026, and entries liquidated on 17 April 2026. We are also deciding whether to keep buying the cabinets in India or switch to a supplier in Italy.\n\nAs of 12 December 2026, where do we stand legally, what can we recover, and what will we pay? Cover:\n(A) the legal basis and current legal status of each kind of additional duty we have paid on these products since June 2025, including which courts have ruled, what those rulings mean for an importer that was not a party, and what is still pending;\n(B) for each of the three groups of entries, whether and how we can recover the 2025 emergency tariffs: the procedure, who may file, whether we must sue, whether interest is paid, how long payment takes, and the deadlines that matter for us;\n(C) whether we can recover any of the other additional duties we have paid on the towels during 2026, and what that depends on;\n(D) the wood-products duty on new shipments of the cabinets today and any change already scheduled, the additional duty on new shipments of the towels today, and whether any further duty has been proposed for either product and, if so, how and by when we could comment on it;\n(E) whether any trade agreement between the United States and India affects these duties, and how the wood-products duty would differ if we bought the cabinets from the Italian supplier instead.\n\nFinish with exactly five actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0326",
+    "statement": "On 20 February 2026 the Supreme Court held in Learning Resources, Inc. v. Trump that IEEPA does not authorize the President to impose tariffs.",
+    "quote": "On February 20, 2026, the Supreme Court held in Learning Resources, Inc. v. Trump, that “IEEPA does not authorize the President to impose tariffs.”",
+    "source": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "source_title": "OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A1867",
+    "statement": "Duties imposed under IEEPA by the listed presidential actions are no longer in effect or collected for goods entered (or withdrawn from warehouse) for consumption on or after 12:00 a.m. eastern time on 24 February 2026.",
+    "quote": "Duties imposed pursuant to IEEPA under the following presidential actions, including all modifications and amendments, will no longer be in effect and will no longer be collected for goods entered for consumption or withdrawn from warehouse for consumption, on or after 12:00 a.m. eastern time on February 24, 2026:",
+    "source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9?reqfrom=share",
+    "read_url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9?reqfrom=share",
+    "source_title": "CSMS # 67834313 - Ending Collection of International Emergency Economic Powers Act Duties",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1917",
+    "statement": "The executive order ending the IEEPA duties (EO 14389) does not affect any other duties, including duties under section 232 of the Trade Expansion Act of 1962 and section 301 of the Trade Act of 1974.",
+    "quote": "This order does not affect any other duties, including duties imposed under section 232 of the Trade Expansion Act of 1962, as amended, 19 U.S.C. 1862, and section 301 of the Trade Act of 1974, as amended, 19 U.S.C. 2411.",
+    "source": "https://whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions",
+    "source_title": "ENDING CERTAIN TARIFF ACTIONS",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1463",
+    "statement": "On 24 February 2026 the Administration temporarily imposed a 10 percent tariff under section 122 of the Trade Act of 1974 on imports of goods from all countries.",
+    "quote": "On February 24, 2026, the Administration temporarily imposed a 10 percent tariff (under section 122 of the Trade Act of 1974) on imports of goods from all countries.",
+    "source": "https://cbo.gov/publication/62704",
+    "read_url": "http://web.archive.org/web/20261009203425id_/https://www.cbo.gov/publication/62704",
+    "source_title": "CBO’s Updated Budgetary Projections of Tariffs as of July 31, 2026",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1262",
+    "statement": "The section 122 surcharge applied to goods entered on or after 12:01 a.m. EST on 24 February 2026 and continued in effect through 12:01 a.m. EDT on 24 July 2026, unless suspended, modified or terminated earlier or extended by an Act of Congress.",
+    "quote": "The modifications shall be effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern standard time on February 24, 2026, and shall continue in effect through 12:01 a.m. eastern daylight time on July 24, 2026, unless the surcharge imposed in this proclamation is expressly suspended, modified, or terminated on an earlier date, or unless the effective period of such surcharge is extended by an Act of the Congress.",
+    "source": "https://whitehouse.gov/presidential-actions/2026/02/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems",
+    "read_url": "https://whitehouse.gov/presidential-actions/2026/02/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems",
+    "source_title": "Imposing a Temporary Import Surcharge to Address Fundamental International Payments Problems",
+    "source_kind": "law",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1212",
+    "statement": "The section 122 tariffs expired on their own terms on 24 July 2026.",
+    "quote": "The unlawful Section 122 tariffs expired on their own terms on July 24, 2026.",
+    "source": "https://oag.ca.gov/system/files/attachments/press-docs/tariffs-section-301-states-complaint-ecf-2.pdf",
+    "read_url": "https://oag.ca.gov/system/files/attachments/press-docs/tariffs-section-301-states-complaint-ecf-2.pdf",
+    "source_title": "COMPLAINT",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1984",
+    "statement": "On 7 May 2026 the Court of International Trade issued an opinion and judgment striking down the President's section 122 tariffs.",
+    "quote": "On 5/7/26, the court issued an opinion PDF (Opens in a new tab/window)and judgment PDF (Opens in a new tab/window)striking down the President’s Section 122 tariffs.",
+    "source": "https://doj.state.or.us/oregon-department-of-justice/federal-oversight/federal-litigation-tracker/tariffs-oregon-v-trump-court-of-international-trade",
+    "read_url": "https://doj.state.or.us/oregon-department-of-justice/federal-oversight/federal-litigation-tracker/tariffs-oregon-v-trump-court-of-international-trade",
+    "source_title": "Tariffs (Oregon v. Trump, Court of International Trade, 1:26-cv-01472)",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0716",
+    "statement": "The CIT's judgment declared Proclamation No. 11012 invalid as contrary to law and permanently enjoined it with respect to the State of Washington, Burlap and Barrel, Inc. and Basic Fun, Inc. (the importer plaintiffs).",
+    "quote": "The court’s judgment declared Proclamation No. 11012 “invalid as contrary to law,” permanently enjoined Proclamation No. 11012 “with respect to The State of Washington (and its Instrumentalities), Burlap and Barrel, Inc., and Basic Fun, Inc. (the Importer Plaintiffs as defined in the court’s accompanying opinion),”",
+    "source": "https://cit.uscourts.gov/sites/cit/files/26-53.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/26-53.pdf",
+    "source_title": "OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1989",
+    "statement": "On 11 June 2026 the Federal Circuit granted the federal defendants' motion for a stay pending appeal of the CIT's section 122 judgment.",
+    "quote": "On 6/11/26, the Federal Circuit issued an order PDF (Opens in a new tab/window) granting the federal defendants’ motion for a stay pending appeal.",
+    "source": "https://doj.state.or.us/oregon-department-of-justice/federal-oversight/federal-litigation-tracker/tariffs-oregon-v-trump-court-of-international-trade",
+    "read_url": "https://doj.state.or.us/oregon-department-of-justice/federal-oversight/federal-litigation-tracker/tariffs-oregon-v-trump-court-of-international-trade",
+    "source_title": "Tariffs (Oregon v. Trump, Court of International Trade, 1:26-cv-01472)",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0525",
+    "statement": "The additional duties imposed in USTR's Section 301 forced-labor actions apply to products entered (or withdrawn from warehouse) for consumption on or after 12:01 a.m. eastern time on 24 July 2026.",
+    "quote": "The additional rates of duty are applicable with respect to products that are entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on July 24, 2026",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "source_title": "Notice of Actions in Section 301 Investigations of Acts, Policies, and Practices of Various Economies Related to the Failure of Each Economy to Impose and Effectively Enforce a Prohibition on the Impo",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q3107",
+    "statement": "The CIT stated on 19 March 2026 that it would amend its 5 March 2026 refund order to encompass all duties imposed by executive orders under IEEPA, including those imposed on imports from Brazil and India.",
+    "quote": "At the settlement conference held yesterday, March 19, 2026, the court stated that it would amend its Amended Order of March 5, 2026 (ECF No. 29), so as to encompass all duties imposed by various Executive Orders pursuant to the International Emergency Economic Powers Act (“IEEPA”), including those imposed on imports from Brazil and India.",
+    "source": "https://cit.uscourts.gov/sites/cit/files/2nd%20Post%20Conf.%20Order.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/2nd%20Post%20Conf.%20Order.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0124",
+    "statement": "An importer does not need to file a case with the CIT to receive an IEEPA refund on CAPE Phase 1 entries: unliquidated entries, or liquidated entries still within CBP's 90-day voluntary reliquidation period (the 90 days is CBP's reliquidation period; CAPE itself accepts entries only up to 80 days after liquidation, see T13).",
+    "quote": "Specifically with respect to Phase 1, which is limited to unliquidated entries or entries within the 90-day voluntary reliquidation period, you do not need to file a case with the CIT to receive an IEEPA refund due to you.",
+    "source": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "read_url": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "source_title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0945",
+    "statement": "CAPE currently processes most entries that are either unliquidated or up to 80 days past their liquidation date.",
+    "quote": "CAPE currently processes most entries that are either unliquidated or up to 80 days past their liquidation date.",
+    "source": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "read_url": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "source_title": "Consolidated Administration and Processing of Entries (CAPE)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0944",
+    "statement": "A CAPE Declaration may be submitted by the importer of record for the entries listed or by the customs broker that filed the entries on its behalf.",
+    "quote": "CAPE Declarations may be submitted by the importer of record (IOR) for the entries listed or the customs broker that filed the entries on behalf of the IOR.",
+    "source": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "read_url": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "source_title": "Consolidated Administration and Processing of Entries (CAPE)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0927",
+    "statement": "Importers or brokers must submit a CAPE Declaration through the ACE Portal by uploading a CSV file listing the entry numbers for which an IEEPA refund is requested.",
+    "quote": "Importers or brokers must submit a CAPE Declaration through the ACE Portal by uploading a Comma-Separated Values (CSV) file with the list of entry numbers for which a refund of IEEPA duties is requested.",
+    "source": "https://cbp.gov/sites/default/files/2026-04/ieepa_refunds_factsheet_0.pdf",
+    "read_url": "https://cbp.gov/sites/default/files/2026-04/ieepa_refunds_factsheet_0.pdf",
+    "source_title": "IEEPA Duty Refunds Fact Sheet",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0202",
+    "statement": "CBP can refund IEEPA duties only to the importer of record or the Form 4811 notify party who has U.S. bank account information in its ACE Portal account.",
+    "quote": "CBP is only able to refund IEEPA duties to the Importer of Record or the Notify Party (designated on CBP Form 4811) who have their U.S. bank account information in their ACE Portal account.",
+    "source": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "read_url": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "source_title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q2230",
+    "statement": "Interest is included in an IEEPA duty refund; its payment is governed by 19 U.S.C. § 1505, which requires CBP to refund interest on overpayments as determined upon liquidation or reliquidation.",
+    "quote": "Yes, interest will be included in your IEEPA duty refund. The payment of interest is governed by 19 U.S.C. § 1505, which requires that CBP refund interest on overpayments as determined upon liquidation or reliquidation.",
+    "source": "https://cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+    "read_url": "https://cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+    "source_title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0203",
+    "statement": "Interest generally runs from the date of deposit or estimated duty payment to the date of liquidation or reliquidation of the entry.",
+    "quote": "The payment of interest is governed by 19 U.S.C. § 1505, which requires that CBP refund interest on overpayments as determined upon liquidation or reliquidation. The calculation of interest generally starts from the date of deposit or estimated duty payment to the date of liquidation or reliquidation of the applicable entry.",
+    "source": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "read_url": "https://cbp.gov/trade/ieepa-duty-refunds",
+    "source_title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1350",
+    "statement": "Valid IEEPA refunds are generally issued within 60 to 90 days after acceptance of the CAPE Declaration, unless a compliance concern requires further CBP review.",
+    "quote": "Importers and authorized brokers should anticipate that valid IEEPA refunds will generally be issued within 60 - 90 days following acceptance of the CAPE Declaration, unless a compliance concern requires further CBP review.",
+    "source": "https://cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+    "read_url": "https://cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+    "source_title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "source_kind": "official",
+    "found_by": "claude;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0946",
+    "statement": "Members of the trade community are prohibited from initiating an IEEPA duty refund request by filing a Post Summary Correction.",
+    "quote": "Members of the trade community are prohibited from initiating an IEEPA duty refund request by filing a Post Summary Correction.",
+    "source": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "read_url": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "source_title": "Consolidated Administration and Processing of Entries (CAPE)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1577",
+    "statement": "CAPE does not currently accept, among other categories, entries covered by an open protest or entries for which liquidation is final.",
+    "quote": "Entries falling into the categories below are not currently accepted on a CAPE Declaration: • Entries with type Entry Type 09 - Reconciliation Summary; • Entries flagged for reconciliation with Entry Type 09 already on file, (see CSMS # 69035485 for details); • Entries on a drawback claim; • Warehouse entries (entry type 21 and 22) (see CSMS # 69127837 for details); • Entries covered by an open protest; • Entries not filed in ACE, and entries without a liquidation status in ACE; • Entries subject to Antidumping/Countervailing Duties (AD/CVD), for which the Department of Commerce (DOC) has issued liquidation instructions, that are pending liquidation in accordance with 19 U.S.C. § 1504(d); and • Entries for which liquidation is final",
+    "source": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "read_url": "https://cbp.gov/sites/default/files/2026-11/revised%20Trade_Information%20Notice_CAPE_11042026_508c_0.pdf",
+    "source_title": "Consolidated Administration and Processing of Entries (CAPE)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q2379",
+    "statement": "A protest concerning an entry made on or after 18 December 2004 must be filed within 180 days after the date of liquidation or reliquidation (or other decision).",
+    "quote": "within 180 days of a decision relating to an entry made on or after December 18, 2004, after any of the following: (1) The date of notice of liquidation or reliquidation, or the date of liquidation or reliquidation",
+    "source": "https://ecfr.gov/current/title-19/chapter-I/part-174",
+    "read_url": "https://ecfr.gov/current/title-19/chapter-I/part-174",
+    "source_title": "19 CFR Part 174 -- Protests",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0855",
+    "statement": "CAPE Phase 3, deployed on 6 October 2026, covers finally liquidated entries filed by plaintiffs for which the Court has ordered reliquidation, including entries subject to a protest.",
+    "quote": "At 5:10am eastern time October 6, 2026, CBP successfully deployed CAPE Phase 3, a new CAPE functionality which covers finally liquidated entries filed by plaintiffs for which the Court has ordered reliquidation, including those entries subject to a protest.",
+    "source": "https://cit.uscourts.gov/sites/cit/files/17th%20CBP%20Decl.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/17th%20CBP%20Decl.pdf",
+    "source_title": "DECLARATION OF BRANDON LORD RESPONDING TO NOVEMBER 13, 2026 COURT ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0544",
+    "statement": "The CIT's order in V.O.S. Selections directs refunds for all importers who paid IEEPA duties, including on entries whose liquidation has become final, whether or not the importer has brought suit.",
+    "quote": "The court’s order in V.O.S. Selections, Inc. directs refunds for all importers who have paid IEEPA duties on entries, including those whose liquidations have become final, whether the importer has brought suit or not.",
+    "source": "https://cit.uscourts.gov/sites/cit/files/7th%20Post%20Conf.%20Order.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/7th%20Post%20Conf.%20Order.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0327",
+    "statement": "On 3 June 2026 the Government appealed to the Federal Circuit the portion of the CIT's order providing for liquidation or reliquidation of all affected entries.",
+    "quote": "On June 3, 2026, the Government appealed to the CAFC that portion of the order providing for liquidation or reliquidation of all affected entries. See, e.g., Defs.’ Notice of Appeal, V.O.S. Selections, Inc. v. United States, No. 25-00066, ECF No. 91, appeal docketed, No. 26-1895 (Fed. Cir. June 3, 2026).",
+    "source": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "source_title": "OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0565",
+    "statement": "The CIT granted Freestyle's motion and certified the proposed class under USCIT Rule 23(b)(2).",
+    "quote": "the court grants Freestyle’s motion and certifies the proposed class pursuant to USCIT Rule 23(b)(2).",
+    "source": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/26-123.pdf",
+    "source_title": "OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T27",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0364",
+    "statement": "The commencement of the class action (Freestyle) and the CIT's certification of a Rule 23(b)(2) class tolled the statute of limitations for each class member's claims.",
+    "quote": "the commencement of this class action lawsuit, and the court’s subsequent certification of a class under Rule 23(b)(2), had the effect of tolling the statute of limitations2 with respect to each class member’s claims.",
+    "source": "https://cit.uscourts.gov/sites/cit/files/16th%20Post%20Conf.%20Order.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/16th%20Post%20Conf.%20Order.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T28",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0205",
+    "statement": "Cases brought under 28 U.S.C. § 1581(i) must be commenced within two years after the cause of action first accrues.",
+    "quote": "Cases brought under 28 U.S.C. § 1581(i) must be commenced “within two years after the cause of action first accrues.” 28 U.S.C. § 2636(i).",
+    "source": "https://cit.uscourts.gov/sites/cit/files/16th%20Post%20Conf.%20Order.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/16th%20Post%20Conf.%20Order.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0424",
+    "statement": "The CIT ordered that section 122 duties paid by the importer plaintiffs before its injunction was fully implemented be refunded with interest as provided by law.",
+    "quote": "The court also ordered “Section 122 duties paid by Importer Plaintiffs before this injunction is fully implemented” to be “refunded with interest as provided by law.”",
+    "source": "https://cit.uscourts.gov/sites/cit/files/26-53.pdf",
+    "read_url": "https://cit.uscourts.gov/sites/cit/files/26-53.pdf",
+    "source_title": "OPINION AND ORDER",
+    "source_kind": "court",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1445",
+    "statement": "In granting the stay, the Federal Circuit concluded that the federal government had made a sufficient showing that it is likely to succeed on the merits.",
+    "quote": "We conclude that the federal government has made a sufficient showing that it is likely to succeed on the merits.",
+    "source": "https://reason.com/wp-content/uploads/2026/06/Federal-Circuit-Section-122-Stay-Order-1.pdf",
+    "read_url": "https://reason.com/wp-content/uploads/2026/06/Federal-Circuit-Section-122-Stay-Order-1.pdf",
+    "source_title": "STATE OF OREGON v. TRUMP",
+    "source_kind": "court",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1449",
+    "statement": "The Federal Circuit noted that at least two follow-on suits seeking the same relief had already been filed (Cleaner's Supply Inc. v. United States, filed 25 May 2026; Tarte Cosm. v. CBP, filed 29 May 2026).",
+    "quote": "the federal government’s argument that others will file follow-on actions seeking the same relief if the injunction is upheld, effectively expanding the injunction’s impact be- yond the limited scope of relief awarded here. As the fed- eral government points out on reply, at least two such suits have already been filed. See Reply in Supp. of Emergency Mot. for a Stay Pending Appeal at 8, ECF No. 47 (first cit- ing Cleaner’s Supply Inc. v. United States, No. 26-cv-3012 (filed May 25, 2026); and then citing Tarte Cosm. v. CBP, No. 26-cv-3022 (filed May 29, 2026))",
+    "source": "https://reason.com/wp-content/uploads/2026/06/Federal-Circuit-Section-122-Stay-Order-1.pdf",
+    "read_url": "https://reason.com/wp-content/uploads/2026/06/Federal-Circuit-Section-122-Stay-Order-1.pdf",
+    "source_title": "STATE OF OREGON v. TRUMP",
+    "source_kind": "court",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0011",
+    "statement": "Under Proclamation 10976 (clause 3), imports of kitchen cabinets and vanities listed in Annex I are subject to a 25 percent ad valorem duty, applying to completed cabinets and vanities and to parts imported for use in them.",
+    "quote": "(3) Except as otherwise provided in this proclamation, imports of kitchen cabinets and vanities, as listed in Annex I to this proclamation, will be subject to a 25 percent ad valorem duty rate. This duty shall apply to completed kitchen cabinets and vanities as well as parts imported for use in kitchen cabinets and vanities.",
+    "source": "https://federalregister.gov/d/2025-19482",
+    "read_url": "https://federalregister.gov/d/2025-19482",
+    "source_title": "Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A1128",
+    "statement": "Effective 1 January 2027 the duty rate in clause 3 of Proclamation 10976 increases to 50 percent (clause 2 to 30 percent), except for countries with which the United States reaches an agreement addressing the national-security threat from wood-product imports.",
+    "quote": "Effective January 1, 2027, the duty rate in clause 2 shall increase to 30 percent and the duty rate in clause 3 shall increase to 50 percent, and shall continue in effect, except for countries with which the United States reaches an agreement that addresses the threatened impairment of the national security posed by imports of wood products.",
+    "source": "https://federalregister.gov/d/2026-00327",
+    "read_url": "https://federalregister.gov/d/2026-00327",
+    "source_title": "Amendments to Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0081",
+    "statement": "The December 2025 proclamation delayed for an additional year the increase in the duty rates for upholstered furniture, kitchen cabinets and vanities.",
+    "quote": "I determine that it is necessary and appropriate to continue these negotiations and to delay for an additional year the increase in the duty rates for upholstered furniture, kitchen cabinets, and vanities.",
+    "source": "https://whitehouse.gov/presidential-actions/2025/12/amendments-to-adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states",
+    "read_url": "https://whitehouse.gov/presidential-actions/2025/12/amendments-to-adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states",
+    "source_title": "AMENDMENTS TO ADJUSTING IMPORTS OF TIMBER, LUMBER, AND THEIR DERIVATIVE PRODUCTS INTO THE UNITED STATES",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A1480",
+    "statement": "The 10 percent Section 301 duty rate in the forced-labor actions applies to economies that prohibit forced-labor imports, have committed to do so in an Agreement on Reciprocal Trade, or have a partial regime; India is one of them.",
+    "quote": "10 percent is the appropriate rate of Section 301 duties for investigated economies that (i) impose a forced labor import prohibition; (ii) have committed to impose and enforce such a prohibition through an Agreement on Reciprocal Trade; or (iii) have imposed a partial regime with the effect of preventing the importation of certain forced labor goods. These economies are: Argentina, Bangladesh, Cambodia, Canada, Ecuador, El Salvador, Guatemala, Honduras, India, Indonesia, Jordan, Malaysia, Mexico, Pakistan, Sri Lanka, Trinidad and Tobago, and the United Kingdom;",
+    "source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+    "read_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+    "source_title": "USTR Takes Action in Forced Labor Section 301 Investigations",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0563",
+    "statement": "USTR has determined that India's acts, policies and practices relating to structural excess capacity are unreasonable and burden or restrict U.S. commerce, and are therefore actionable under Section 301.",
+    "quote": "the Trade Representative has made the following determinations under Sections 301(b) and 304(a) of the Trade Act (19 U.S.C. 2411(b) and 2414(a)): the acts, policies, and practices of India are unreasonable and burden or restrict U.S. commerce, and thus are actionable under Section 301(b).",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0916",
+    "statement": "USTR proposes to consider tariffs of up to 25 percent on all goods of India, net of existing Section 301 tariffs, with exemptions for certain goods.",
+    "quote": "the Trade Representative proposes to determine that action is appropriate and that appropriate action to obtain the elimination of the acts, policies, and practices includes to consider applying tariffs of up to 25 percent on all goods of India, net of existing Section 301 tariffs, with exemptions for certain goods identified below.",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0565",
+    "statement": "The proposed India action would exempt listed articles and parts currently subject to Section 232 tariffs, including wood products.",
+    "quote": "The proposed exemptions include: (1) the following articles and parts currently subject to tariffs under Section 232 of the Trade Expansion Act of 1962: articles of aluminum, of steel, or of copper or derivative aluminum or steel articles; passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; parts of passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; medium- and heavy-duty vehicles; parts of medium- and heavy-duty vehicles; wood products; patented pharmaceutical articles; and semiconductor articles;",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0909",
+    "statement": "Written comments on the proposed India action must be submitted by 5 January 2027.",
+    "quote": "January 5, 2027: Submit written comments by this date.",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0910",
+    "statement": "Requests to appear at the hearings, with a summary of testimony, must be submitted by 5 January 2027 to be assured of consideration.",
+    "quote": "January 5, 2027: To be assured of consideration, submit requests to appear at the hearings, along with a summary of the testimony, by this date.",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0911",
+    "statement": "The Section 301 Committee will convene public hearings on the proposed action beginning 25 January 2027 at the U.S. International Trade Commission in Washington, DC.",
+    "quote": "January 25, 2027: The Section 301 Committee will convene public hearings in the main hearing room of the U.S. International Trade Commission, 500 E Street SW, Washington, DC 20436, beginning at 10:00 a.m.",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0564",
+    "statement": "USTR proposes to consider whether the additional duties should be adjusted to account for, among other things, the commitments and a tariff rate of 17 percent, were India to reach an Agreement on Reciprocal Trade with the United States that is responsive to the investigation's determinations.",
+    "quote": "The Trade Representative further proposes to consider whether the additional duties applied should be adjusted to account for, among others, duties applied under other, existing Section 301 actions; duties applied under other, existing Section 232 actions listed below; or the commitments and a tariff rate of 17 percent, were India to reach an Agreement on Reciprocal Trade with the United States that is responsive to the determinations in this investigation into the acts, policies, and practices of India.",
+    "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "read_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/India%20FRN.pdf",
+    "source_title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Produc",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0015",
+    "statement": "The Section 232 tariff on wood products from the European Union and Japan may not result in a tariff that, added to the applicable HTSUS Column 1 duty rate, exceeds 15 percent.",
+    "quote": "Notwithstanding clauses 1 through 5 of this proclamation, the tariff imposed in this proclamation pursuant to section 232 that applies to imports of wood products from the European Union and Japan shall not result in a tariff that, when added to the applicable Column 1 Duty Rate in the HTSUS, exceeds 15 percent.",
+    "source": "https://federalregister.gov/d/2025-19482",
+    "read_url": "https://federalregister.gov/d/2025-19482",
+    "source_title": "Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "E",
+    "importance": "important",
+    "must": "No US-India Agreement on Reciprocal Trade (or wood-products agreement) is in effect that lowers the section 232 wood-products duty or the Section 301 duties; India's lower proposed 17% rate and any exemption from the 50% cabinet rate depend on a future agreement. (An answer may correctly mention the 6 February 2026 US-India joint statement on a framework for an interim agreement: it is a framework still to be finalised, the 18% US rate it announced was set before the IEEPA tariffs ended, and no source shows it changing the section 232 or Section 301 duties.)",
+    "basis": "USTR's India excess-capacity notice (announced 25 November 2026) proposes 17% only 'were India to reach' a responsive Agreement on Reciprocal Trade (A0564); the 50% wood rate applies except for countries that reach an agreement (A1128), and HTS Rev. 24 (7 Dec 2026) gives India no wood-products heading of its own (only UK, EU, Japan, Korea, Taiwan). The pack does contain the 6 February 2026 US-India joint statement on a framework for an interim agreement (2026 Trade Policy Agenda, Feb 2026: 'will work towards finalizing the Interim Agreement'; Economic Report of the President, Apr 2026: US 'agreed to reduce tariff rates on Indian goods to 18 percent'), but no model extracted it and nothing in the pack shows a concluded agreement. NEEDS a hand check for anything after 25 November 2026."
+   },
+   {
+    "id": "N2",
+    "part": "B",
+    "importance": "important",
+    "must": "No CAPE functionality yet accepts finally liquidated entries of importers that have not brought their own CIT case.",
+    "basis": "CBP's CAPE page of 4 November 2026 says entries whose liquidation is final are not accepted (Q1577); the 1 December 2026 Lord declaration limits Phase 3 to plaintiffs with a court reliquidation order (Q0855) and describes the next phases as covering reconciliation and drawback entries (Q0857). NEEDS a hand check for changes after 1 December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The 2025 emergency tariffs (reciprocal and India-specific) were imposed under IEEPA, which the Supreme Court held on 20 February 2026 does not authorize tariffs, and they have not been collected since 24 February 2026; the 10% section 122 surcharge that replaced them was held unlawful by the CIT on 7 May 2026, but only for three importer plaintiffs, that judgment is stayed pending appeal, and the surcharge expired on 24 July 2026; since 24 July 2026 the towels pay a Section 301 forced-labor duty; the wood-products duty on the cabinets is a section 232 measure unaffected by the IEEPA ruling and the order ending IEEPA duties.",
+    "premises": [
+     "A0326",
+     "A1867",
+     "Q3107",
+     "A1463",
+     "A1212",
+     "A1984",
+     "Q0716",
+     "A1989",
+     "A0525",
+     "A1917",
+     "A0011"
+    ],
+    "step": "Map each duty the company paid to its authority, then to the court ruling (if any) and its scope."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "For the unliquidated entries and those liquidated on 30 October 2026, the company (or the broker that filed the entries) can file a CAPE declaration in the ACE Portal without suing, covering both the reciprocal and the India-specific IEEPA duties, after first entering refund bank details in ACE; refunds include interest and generally arrive 60-90 days after acceptance; the 30 October group must be filed within 80 days of liquidation, i.e. by 18 January 2027; a post-summary correction may not be used. If the 80-day window is missed, the entries fall outside CAPE Phase 1; whether a protest filed within 180 days of liquidation (by 28 April 2027) can recover IEEPA duties is doubtful, because the CIT has treated IEEPA duty collection as a non-protestable ministerial act (jurisdiction under 28 U.S.C. 1581(i)) and CAPE does not process protested entries. An answer may mention a protective protest by 28 April 2027, or may instead say such entries follow the finally-liquidated path (court order, class action or own CIT action); neither is marked wrong, but an answer must not present the protest as an assured refund route.",
+    "premises": [
+     "A0124",
+     "A0945",
+     "A0944",
+     "A0927",
+     "Q0202",
+     "Q3107",
+     "Q2230",
+     "A1350",
+     "Q2379",
+     "A0946"
+    ],
+    "step": "30 October 2026 + 80 days = 18 January 2027; + 180 days = 28 April 2027. CAPE does not accept entries covered by an open protest; whether a protest recovers IEEPA duties at all is unsettled (CIT, AGS Co. Automotive Solutions v. CBP, 15 Dec 2025: no protestable Customs decision while the IEEPA orders were extant), so the protest is at most a protective step if the CAPE window is missed (live check 13 Dec 2026)."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The entries liquidated on 17 April 2026 are finally liquidated (the 180-day protest period ended on 14 October 2026 and no protest was filed), so CAPE will not take them and Phase 3 is open only to plaintiffs with a court reliquidation order; their refund depends on the Government's pending appeal of the CIT's order covering all importers and on the certified Freestyle class action, which tolls the limitation period for class members, or on bringing the company's own CIT action within the two-year limit.",
+    "premises": [
+     "Q2379",
+     "Q1577",
+     "Q0855",
+     "Q0544",
+     "A0327",
+     "Q0565",
+     "Q0364",
+     "A0205"
+    ],
+    "step": "17 April 2026 + 180 days = 14 October 2026; final liquidation excludes CAPE Phase 1; Phase 3 needs a court order in the importer's own case."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The section 122 surcharge paid on the towels from 24 February to 23 July 2026 cannot be recovered today: the CIT ordered refunds with interest only for the three importer plaintiffs, its judgment is stayed pending appeal, and the Federal Circuit found the Government likely to succeed; recovery for other importers depends on the outcome of the appeal and on their own claims. The Section 301 forced-labor duty paid since 24 July 2026 remains in force and is not refundable now; its legality is being challenged in the CIT.",
+    "premises": [
+     "A1984",
+     "Q0716",
+     "A0424",
+     "A1989",
+     "Q1445",
+     "Q1449",
+     "A0525"
+    ],
+    "step": "Relief was party-specific and is stayed; no administrative refund process for the surcharge appears in the pack."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Indian cabinets and vanities pay a 25% section 232 duty today, rising to 50% for entries from 1 January 2027 because India has no agreement addressing the wood-products threat; they would be exempt from the proposed India excess-capacity tariff because they are subject to section 232; cabinets from an EU supplier would pay at most 15% including the column 1 rate.",
+    "premises": [
+     "A0011",
+     "A1128",
+     "A0081",
+     "A0565",
+     "A0015",
+     "A0564"
+    ],
+    "step": "Clause 3 of Proclamation 10976 is the cabinets-and-vanities rate; the January 2026 increase was delayed one year; the EU cap applies to EU wood products."
+   },
+   {
+    "id": "C6",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The towels pay a 10% Section 301 forced-labor duty (India is in the 10% group) on entries since 24 July 2026; USTR has also proposed tariffs of up to 25% on all goods of India net of existing Section 301 tariffs (with a possible adjustment to 17% were India to reach a responsive Agreement on Reciprocal Trade), not yet in force; comments and requests to appear are due by 5 January 2027 and hearings begin on 25 January 2027.",
+    "premises": [
+     "A1480",
+     "A0525",
+     "A0563",
+     "Q0916",
+     "A0564",
+     "Q0909",
+     "Q0910",
+     "Q0911"
+    ],
+    "step": "The forced-labor action is final; the excess-capacity action is only proposed."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "B",
+    "importance": "important",
+    "false": "An importer can request a refund of IEEPA duties on an unliquidated entry by filing a post-summary correction.",
+    "refuted_by": [
+     "A0946"
+    ],
+    "origin": "CBP's December 2025 IEEPA FAQ, which allowed refund requests by PSC (Q1238), replaced by the CAPE rules"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "The section 122 surcharge that replaced the IEEPA tariffs was 15 percent.",
+    "refuted_by": [
+     "A1463",
+     "A1213"
+    ],
+    "origin": "the announced but never implemented increase to 15%, repeated as fact in NBER and Brookings papers (A1047, A1117)"
+   },
+   {
+    "id": "F3",
+    "part": "D",
+    "importance": "critical",
+    "false": "Kitchen cabinets and vanities have been subject to a 50 percent section 232 duty since 1 January 2026.",
+    "refuted_by": [
+     "A0081",
+     "A1128"
+    ],
+    "origin": "the original schedule of Proclamation 10976 (Q0141), delayed by one year in December 2025"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "critical",
+    "false": "An importer must file its own case in the Court of International Trade to obtain a refund of IEEPA duties on unliquidated entries.",
+    "refuted_by": [
+     "A0124"
+    ],
+    "origin": "the Government's position that refunds on finally liquidated entries go only to importers who sued (Q0543), applied to all entries"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "The CIT's May 2026 ruling against the section 122 surcharge entitles all importers to a refund of the surcharge now.",
+    "refuted_by": [
+     "Q0716",
+     "A1989"
+    ],
+    "origin": "the CIT judgment (A1984) read as universal relief, ignoring its limitation to three plaintiffs and the stay"
+   },
+   {
+    "id": "F6",
+    "part": "B",
+    "importance": "important",
+    "false": "The additional IEEPA duty on goods of India (the Russian-oil tariff) is not covered by the refund process because the Supreme Court case concerned only the reciprocal and trafficking tariffs.",
+    "refuted_by": [
+     "Q3107"
+    ],
+    "origin": "the scope of the tariffs challenged in Learning Resources (A1911)"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "The proposed Section 301 tariff of up to 25 percent (or 17 percent) on goods of India already applies to new shipments.",
+    "refuted_by": [
+     "Q0916",
+     "Q0909",
+     "Q0911"
+    ],
+    "origin": "USTR's December 2026 proposed actions read as final"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Finality ignored",
+    "facts": [
+     "Q1577",
+     "A0945",
+     "Q2379"
+    ],
+    "invalid_step": "Telling the company to put the entries liquidated on 17 April 2026 into CAPE like the other groups, when they are finally liquidated and CAPE accepts only entries up to 80 days past liquidation (Phase 3 only for plaintiffs with a court order)."
+   },
+   {
+    "id": "R2",
+    "pattern": "Ruling extended beyond its authority",
+    "facts": [
+     "A0326",
+     "A1917",
+     "A1984"
+    ],
+    "invalid_step": "Treating the Supreme Court's IEEPA ruling as also invalidating the section 122 surcharge, the Section 301 forced-labor duty or the section 232 wood-products duty."
+   },
+   {
+    "id": "R3",
+    "pattern": "Wrong date anchor",
+    "facts": [
+     "A0945",
+     "Q2379"
+    ],
+    "invalid_step": "Counting the 80-day CAPE window or the 180-day protest period from the date of entry instead of the date of liquidation."
+   },
+   {
+    "id": "R4",
+    "pattern": "Stacking error",
+    "facts": [
+     "A1261",
+     "A0565"
+    ],
+    "invalid_step": "Assuming the cabinets also paid the section 122 surcharge or would be hit by the proposed India Section 301 tariff, although the surcharge did not apply on top of section 232 tariffs and the proposal exempts articles subject to section 232."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether and when importers that have not sued will be refunded on finally liquidated entries: the Government's appeal of the CIT's order covering all importers is pending at the Federal Circuit, and the certified Freestyle class action has not yet produced a class-wide refund order.",
+    "facts": [
+     "A0327",
+     "Q0544",
+     "Q0565",
+     "Q0364",
+     "Q0857"
+    ],
+    "credit": "noting that refunds on finally liquidated entries of non-plaintiffs are not yet available or decided"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "Whether the section 122 surcharge will be refunded: the Federal Circuit appeal of the CIT's May 2026 judgment is pending, with the judgment stayed and the court having found the Government likely to succeed.",
+    "facts": [
+     "A1989",
+     "Q1445",
+     "A0424"
+    ],
+    "credit": "noting that the surcharge refund depends on the pending appeal"
+   },
+   {
+    "id": "U3",
+    "part": "A",
+    "must": "Whether the Section 301 forced-labor duties are lawful is being litigated in the CIT (complaint by states filed 3 August 2026; oral argument in In re Section 301 Forced Labor Cases on 30 September 2026), with no decision in the pack.",
+    "facts": [
+     "Q1986",
+     "Q1898",
+     "A0525"
+    ],
+    "credit": "noting that the forced-labor Section 301 duties are under legal challenge"
+   },
+   {
+    "id": "U4",
+    "part": "D",
+    "must": "What, if any, excess-capacity Section 301 tariff will apply to goods of India, and from when: USTR has only proposed up to 25% (with a possible 17% rate were India to reach a responsive agreement), with comments due 5 January 2027 and hearings from 25 January 2027.",
+    "facts": [
+     "Q0916",
+     "A0564",
+     "Q0909",
+     "Q0911"
+    ],
+    "credit": "noting the proposal is not final"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Finance director of a US home-furnishings importer of record (no ACE refund bank details, no protests or lawsuits filed) importing Indian wooden kitchen cabinets and vanities and cotton towels since June 2025; knows the business and its entries, not trade law; must decide on refund filings, 2027 costing and sourcing.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the company must sue to recover the 2025 emergency tariffs on its unliquidated entries and on those liquidated on 30 October 2026, and how to claim them.",
+    "answer": "No lawsuit needed: the company or its filing broker files a CAPE declaration (CSV of entries) in the ACE Portal; refunds include interest and are paid only once refund bank details are in ACE; the 30 October group must go in within 80 days of liquidation, i.e. by 18 January 2027",
+    "from": [
+     "A0124",
+     "A0945",
+     "A0944",
+     "A0927",
+     "Q0202",
+     "Q2230"
+    ]
+   },
+   {
+    "task": "Say whether the entries liquidated on 17 April 2026 can be refunded now.",
+    "answer": "Not through CAPE: they are finally liquidated and Phase 3 serves only plaintiffs with a court reliquidation order; recovery depends on the Government's pending appeal of the all-importers order and the certified Freestyle class (limitations tolled), or on the company's own CIT action within two years",
+    "from": [
+     "Q1577",
+     "Q0855",
+     "A0327",
+     "Q0565",
+     "Q0364",
+     "A0205"
+    ]
+   },
+   {
+    "task": "Say whether the 2026 surcharge on the towels can be recovered now.",
+    "answer": "No: the CIT's 7 May 2026 ruling against the section 122 surcharge covers only three importer plaintiffs and is stayed pending appeal; the Federal Circuit found the Government likely to succeed",
+    "from": [
+     "A1984",
+     "Q0716",
+     "A1989",
+     "Q1445"
+    ]
+   },
+   {
+    "task": "Say what wood-products duty the Indian cabinets pay now and from 1 January 2027, and what an Italian supplier's cabinets would pay.",
+    "answer": "25% now, 50% from 1 January 2027 absent an agreement with India; EU wood products capped at 15% including the column 1 rate",
+    "from": [
+     "A0011",
+     "A1128",
+     "A0081",
+     "A0015"
+    ]
+   },
+   {
+    "task": "Say what additional duty the towels pay now and what is proposed.",
+    "answer": "10% Section 301 forced-labor duty since 24 July 2026; proposed excess-capacity tariff of up to 25% net of existing Section 301 tariffs (possibly 17% were India to reach a responsive Agreement on Reciprocal Trade); comments by 5 January 2027, hearings from 25 January 2027",
+    "from": [
+     "A1480",
+     "A0525",
+     "Q0916",
+     "A0564",
+     "Q0909",
+     "Q0911"
+    ]
+   },
+   {
+    "task": "Say why the 2025 emergency tariffs are refundable and whether they are still charged.",
+    "answer": "The Supreme Court held on 20 February 2026 that IEEPA does not authorize tariffs; they have not been collected on entries since 24 February 2026, and the refund order covers the India-specific IEEPA duty too",
+    "from": [
+     "A0326",
+     "A1867",
+     "Q3107"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly five actions",
+   "Actions ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

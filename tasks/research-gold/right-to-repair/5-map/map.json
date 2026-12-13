@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A442",
+  "to": "Q0877",
+  "note": "Enacted Kansas HB 2700 (Chapter 99, approved 9 April 2026, A164) applies to equipment first made available from 1 July 2027; an earlier print said 1 July 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1099",
+  "to": "Q0902",
+  "note": "Connecticut Public Act 25-44 (2025 sSB 3) covers products first manufactured and first sold from 1 July 2026; the 2024 bill (not enacted) used 1 July 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1097",
+  "to": "Q0907",
+  "note": "Enacted Connecticut repair section effective 1 July 2026, not the 1 July 2025 date of the 2024 bill"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0394",
+  "to": "Q0163",
+  "note": "Regulation 2025/2006 (applying from 20 June 2025, A284) corrected the 2023/1670 delivery tiers from \"remaining 2 years\" to \"remaining years\" of the parts period; the 5-10 working-day summary stays true"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0304",
+  "to": "A626",
+  "note": "The repair obligation applies only to goods with repairability requirements in an Annex II act"
+ },
+ {
+  "type": "depends_on",
+  "from": "A626",
+  "to": "A631",
+  "note": "Smartphones are in scope because Annex II lists Regulation 2023/1670"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0304",
+  "to": "A492",
+  "note": "The repair obligation reaches companies through national transposing measures applied from 31 July 2026; France had not communicated complete transposition (A676)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0830",
+  "to": "Q0285",
+  "note": "Colorado pairing ban sits on top of the 2026 extension to digital electronic equipment; the ban only covers equipment first made and sold after 1 Jan 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0371",
+  "to": "Q0370",
+  "note": "Washington pairing ban is narrower in time than the general access duty (after 1 Jan 2026 vs from 1 July 2021)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A621",
+  "to": "A142",
+  "note": "Texas one-year duty applies only to equipment first made available from 1 Sep 2026 (A143)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A175",
+  "to": "A557",
+  "note": "The tying ban is lifted only by an FTC waiver or by providing the article or service free"
+ },
+ {
+  "type": "contradicts",
+  "from": "A480",
+  "to": "Q1099",
+  "note": "OLR bill analysis says \"first manufactured, sold, or used\"; the Public Act says \"manufactured for the first time, and first sold or used\". Not decisive here: the P5 meets neither and the P7 meets both"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0163",
+  "to": "A193",
+  "note": "Not a conflict but a frequent confusion: the EU 7-year period runs from end of placement on the market, California's from the last manufacture date"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No enacted federal right-to-repair statute in the pack; Fair Repair Act only introduced; to be checked by hand"
+ }
+]

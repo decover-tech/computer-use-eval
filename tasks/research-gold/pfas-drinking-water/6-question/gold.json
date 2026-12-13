@@ -1,0 +1,1284 @@
+{
+ "topic": "pfas-drinking-water",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I run process engineering for a company that designs, builds and operates drinking-water treatment plants under long-term contracts. Five of the supplies we operate draw on groundwater affected by PFAS from nearby use of firefighting foam, and none of them yet has PFAS-specific treatment:\n1. the well field of a community water system in Vermont that serves about 6,000 people and has operated since the 1970s; PFOA has been detected in every sample since 2020, and our quarterly samples taken in January, April, July and October 2026 each showed PFOA between 5 and 8 parts per trillion, with PFOS, PFHxS, PFNA, HFPO-DA (GenX) and PFBS each below 2 parts per trillion;\n2. a municipal waterworks in Sweden;\n3. a groundwater source and treatment works that we run for a water company in England;\n4. a municipal drinking-water system in Ontario;\n5. a supply scheme of a registered drinking-water service provider in Queensland.\nWe must now fix the PFAS design target and the completion date for new treatment at each plant, and our clients' boards want to know what the limits rest on and what compliance will cost nationally in the United States.\n\nAs of 12 December 2026, which PFAS limits must the treated water from each plant meet, and from when? Cover:\n(A) for the Vermont system, which federal limits apply and from when, what the federal government has done about them since they were set, and whether anything still pending could change them;\n(B) what Vermont's own rules require of the Vermont system given its 2026 results, by when it must comply, and whether it can get more time;\n(C) which EU-wide PFAS limits apply to the Swedish plant and from when, and what Sweden's own rules require;\n(D) which PFAS values apply to the English, Ontario and Queensland plants, and whether each is legally binding on the operator;\n(E) what health findings the US limits for PFOA and PFOS rest on, how the World Health Organization's cancer research agency classifies these two chemicals, and how the US regulator's national compliance-cost estimate compares with estimates published by water-utility associations.\n\nFinish with a table of exactly five rows, one per plant, giving the PFAS limit or limits its treated water must meet, whether each is legally binding, and the date from which it applies; then say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0066",
+    "statement": "EPA's May 2026 proposal does not change the PFOA and PFOS MCLs set in the 2024 PFAS rule, which remain 4.0 parts per trillion each.",
+    "quote": "The proposed mechanism does not change the PFOA and PFOS MCLs established in the 2024 PFAS NPDWR which remain 4.0 parts per trillion (ppt) each.",
+    "source": "https://epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "read_url": "https://epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "source_title": "Proposed PFOA and PFOS Compliance Extension Rule",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1642",
+    "statement": "EPA is finalizing individual MCLs of 10 ppt each for HFPO-DA, PFHxS and PFNA.",
+    "quote": "Additionally, the EPA is finalizing individual MCLs for HFPO-DA, PFHxS, and PFNA at 10 ppt each.",
+    "source": "https://epa.gov/system/files/documents/2024-04/pfas-npdwr_final-rule_ea.pdf",
+    "read_url": "https://epa.gov/system/files/documents/2024-04/pfas-npdwr_final-rule_ea.pdf",
+    "source_title": "Economic Analysis for the Final Per- and Polyfluoroalkyl Substances National Primary Drinking Water Regulation",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0097",
+    "statement": "EPA finalized a Hazard Index of 1 (unitless) as the MCLG and MCL for any mixture containing two or more of PFHxS, PFNA, HFPO-DA and PFBS.",
+    "quote": "the EPA finalized an HI of 1 (unitless) as the MCLG and MCL for any mixture containing two or more of PFHxS, PFNA, HFPO-DA, and PFBS (USEPA, 2024e).",
+    "source": "https://epa.gov/system/files/documents/2024-04/final-pfas-mix-framework-3.25.24_final-508.pdf",
+    "read_url": "https://epa.gov/system/files/documents/2024-04/final-pfas-mix-framework-3.25.24_final-508.pdf",
+    "source_title": "Framework for Estimating Noncancer Health Risks Associated with Mixtures of Per- and Polyfluoroalkyl Substances (PFAS)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0865",
+    "statement": "Each system must meet the MCL compliance requirements in § 141.903 by April 26, 2029.",
+    "quote": "Each system must meet the MCL compliance requirements in § 141.903 by April 26, 2029.",
+    "source": "https://ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-Z",
+    "read_url": "https://ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-Z",
+    "source_title": "eCFR :: 40 CFR Part 141 Subpart Z -- Control of Per- and Polyfluoroalkyl Substances (PFAS)",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1330",
+    "statement": "Systems must complete initial monitoring, including reporting results to the State, by April 26, 2027.",
+    "quote": "Initial monitoring requirements, including reporting results to the State, must be completed by April 26, 2027.",
+    "source": "https://ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-Z",
+    "read_url": "https://ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-Z",
+    "source_title": "eCFR :: 40 CFR Part 141 Subpart Z -- Control of Per- and Polyfluoroalkyl Substances (PFAS)",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0065",
+    "statement": "On May 18, 2026, EPA announced a proposed rule that would let drinking water systems request two additional years, to 2031, to comply with the PFOA and PFOS MCLs.",
+    "quote": "On May 18, 2026, the EPA announced a proposed rule to uphold the federal drinking water Maximum Contaminant Levels (MCLs) for perfluorooctanoic acid (PFOA) and perfluorooctane sulfonic acid (PFOS) while strengthening practical implementation by providing an option for drinking water systems to request two additional years - to 2031 - to comply with the enforceable limits.",
+    "source": "https://epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "read_url": "https://epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "source_title": "Proposed PFOA and PFOS Compliance Extension Rule",
+    "source_kind": "official",
+    "found_by": "chatgpt;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0457",
+    "statement": "The proposed 'exemption by rule' would apply to systems in states that have not obtained primacy for the PFAS rule (40 CFR part 141 subpart Z), letting eligible systems obtain a two-year federal exemption from the PFOA and PFOS MCL requirements until April 26, 2031.",
+    "quote": "Under this proposed rule, pursuant to SDWA 1416(f) and 1450(a)(1), the EPA is proposing an ``exemption by rule'' for systems in states that have not obtained primacy for 40 CFR part 141 subpart Z under which eligible systems may request and obtain a two-year federal exemption from the requirements related to the PFOA and PFOS MCLs until April 26, 2031.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10086.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10086.htm",
+    "source_title": "Extending the Compliance Deadline for the PFOA and PFOS Maximum Contaminant Levels",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0131",
+    "statement": "A second proposed rule would rescind the drinking water regulations for PFHxS, PFNA, HFPO-DA (GenX) and the Hazard Index mixture of these three PFAS plus PFBS.",
+    "quote": "Another proposed rule would correct the Biden Administration's failure to follow the clear Safe Drinking Water Act (SDWA) statutory requirements and rescind drinking water regulations for PFHxS, PFNA, HFPO-DA (commonly known as GenX), and the Hazard Index mixture of these three PFAS plus PFBS.",
+    "source": "https://epa.gov/SDWA/and-Polyfluoroalkyl-Substances-PFAS",
+    "read_url": "https://epa.gov/SDWA/and-Polyfluoroalkyl-Substances-PFAS",
+    "source_title": "Per- and Polyfluoroalkyl Substances (PFAS)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0689",
+    "statement": "EPA's final regulatory determinations and portions of its April 26, 2024 PFAS regulation are the subject of pending litigation, Am. Water Works Ass'n v. EPA, No. 24-1188 (D.C. Cir.).",
+    "quote": "The EPA's final regulatory determinations and portions of the EPA's NPDWR issued April 26, 2024 are the subject of pending litigation. Am. Water Works Ass'n, et al. v. EPA, et al., No. 24-1188 (D.C. Cir.).",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm",
+    "source_title": "Rescission of Regulatory Determinations and Removal of Related Provisions for Four PFAS Substances (PFHxS, PFNA, HFPO-DA (GenX), and the Mixture of These Three PFAS Plus PFBS)",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0836",
+    "statement": "On January 21, 2026, the court denied EPA's motion for partial vacatur and ordered briefing to resume.",
+    "quote": "On January 21, 2026, the Court denied EPA’s motion for partial vacatur and ordered resumption of briefing. See Order (Jan. 21, 2026), Doc. 2155270.",
+    "source": "https://awwa.org/wp-content/uploads/AWWA-v-EPA-PFAS-Our-Opposition-to-Motion-to-Sever.pdf",
+    "read_url": "https://awwa.org/wp-content/uploads/AWWA-v-EPA-PFAS-Our-Opposition-to-Motion-to-Sever.pdf",
+    "source_title": "RESPONSE OF PETITIONERS AMERICAN WATER WORKS ASSOCIATION AND ASSOCIATION OF METROPOLITAN WATER AGENCIES IN OPPOSITION TO RESPONDENTS’ MOTION TO SEVER AND HOLD IN ABEYANCE",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0884",
+    "statement": "Oral argument in American Water Works Association v. EPA was held in the D.C. Circuit on September 18, 2026.",
+    "quote": "American Water Works Association v. EPA × Please Sign In or Register Sign In Register Court of Appeals for the D.C. Circuit Add Note Date Argued: September 18th, 2026",
+    "source": "https://courtlistener.com/audio/106462/american-water-works-association-v-epa",
+    "read_url": "https://courtlistener.com/audio/106462/american-water-works-association-v-epa",
+    "source_title": "Oral Argument for American Water Works Association v. EPA",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0249",
+    "statement": "Vermont's new MCL for PFOA is 4.0 ppt, with an MCLG of zero.",
+    "quote": "New MCLs MCLG PFOA 4.0 ppt Zero PFOS 4.0 ppt Zero PFHxS 10 ppt 10 ppt PFNA 10 ppt 10 ppt HFPO-DA (“GenX”) 10 ppt 10 ppt PFHxS/PFNA/HFPO- DA/PFBS Hazard Index of 1 1 (unitless) Former VT MCL",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0250",
+    "statement": "Vermont's new MCL for PFOS is 4.0 ppt, with an MCLG of zero.",
+    "quote": "New MCLs MCLG PFOA 4.0 ppt Zero PFOS 4.0 ppt Zero PFHxS 10 ppt 10 ppt PFNA 10 ppt 10 ppt HFPO-DA (“GenX”) 10 ppt 10 ppt PFHxS/PFNA/HFPO- DA/PFBS Hazard Index of 1 1 (unitless) Former VT MCL",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0251",
+    "statement": "Vermont's new MCLs for PFHxS, PFNA and HFPO-DA (GenX) are 10 ppt each.",
+    "quote": "New MCLs MCLG PFOA 4.0 ppt Zero PFOS 4.0 ppt Zero PFHxS 10 ppt 10 ppt PFNA 10 ppt 10 ppt HFPO-DA (“GenX”) 10 ppt 10 ppt PFHxS/PFNA/HFPO- DA/PFBS Hazard Index of 1 1 (unitless) Former VT MCL",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0252",
+    "statement": "Vermont's new MCL for the PFHxS/PFNA/HFPO-DA/PFBS mixture is a Hazard Index of 1 (unitless).",
+    "quote": "New MCLs MCLG PFOA 4.0 ppt Zero PFOS 4.0 ppt Zero PFHxS 10 ppt 10 ppt PFNA 10 ppt 10 ppt HFPO-DA (“GenX”) 10 ppt 10 ppt PFHxS/PFNA/HFPO- DA/PFBS Hazard Index of 1 1 (unitless) Former VT MCL",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "A0253",
+    "statement": "Vermont's new PFAS MCLs and sampling framework began on January 1, 2026.",
+    "quote": "•2019 Act 21 – “routine” monitoring at Community and NTNC systems starts •January 1, 2026 New MCLs and sampling framework began VT MCL Impacts",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0367",
+    "statement": "Upon a first-time MCL exceedance, the water system must provide notice to users within 24 hours (Tier 1).",
+    "quote": "Upon first time MCL exceedance water system must provide notice to users within 24 Hours (Tier 1)",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0366",
+    "statement": "The capital improvement extension under §6.12.2.4 is granted system by system and may not extend beyond April 1, 2031.",
+    "quote": "Capital Improvement Extension – §6.12.2.4 Not to extend beyond April 1, 2031*, on a system-by-system basis",
+    "source": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "read_url": "https://dec.vermont.gov/sites/dec/files/documents/2026%20WSR%20Operator%20Training%20Presentation%203.2026.pdf",
+    "source_title": "2026 Water Supply Rule Update – PFAS in Public Drinking Water Systems in Vermont",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0302",
+    "statement": "The recast Drinking Water Directive introduced PFAS parameters with a limit value of 0.50 µg/l for 'PFAS Total'.",
+    "quote": "The recast DWD introduced PFAS parameters and parametric values to be monitored - PFAS Total’ and ‘Sum of PFAS’ - with limit values of 0.50 µg/l and 0.10 µg/l respectively (Table 1).",
+    "source": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "read_url": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "source_title": "INTERIM JOINT POSITION PAPER PER- AND POLYFLUOROALKYL SUBSTANCES (PFAS) IN DRINKING WATER",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0303",
+    "statement": "The recast Drinking Water Directive introduced PFAS parameters with a limit value of 0.10 µg/l for 'Sum of PFAS'.",
+    "quote": "The recast DWD introduced PFAS parameters and parametric values to be monitored - PFAS Total’ and ‘Sum of PFAS’ - with limit values of 0.50 µg/l and 0.10 µg/l respectively (Table 1).",
+    "source": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "read_url": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "source_title": "INTERIM JOINT POSITION PAPER PER- AND POLYFLUOROALKYL SUBSTANCES (PFAS) IN DRINKING WATER",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0304",
+    "statement": "Under the Drinking Water Directive, Member States may decide to use either one or both of the parameters 'PFAS Total' and 'Sum of PFAS'.",
+    "quote": "Article 13(7) and Part B of Annex 1 of the Drinking Water Directive state that Member States may decide to use either one or both parameters ‘PFAS Total’ or ‘Sum of PFAS’.",
+    "source": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "read_url": "https://epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/Interim-JPP-PFAS-in-Drinking-Water.pdf",
+    "source_title": "INTERIM JOINT POSITION PAPER PER- AND POLYFLUOROALKYL SUBSTANCES (PFAS) IN DRINKING WATER",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0476",
+    "statement": "Member states have had to comply with the Drinking Water Directive limits since 12 January 2026.",
+    "quote": "Member states have had to comply with the limits set in the Drinking Water Directive since 12 January 2026.",
+    "source": "https://eca.europa.eu/ECAPublications/SR-2026-31/SR-2026-31_EN.pdf",
+    "read_url": "https://eca.europa.eu/ECAPublications/SR-2026-31/SR-2026-31_EN.pdf",
+    "source_title": "The EU approach to PFAS (“forever chemicals”) Slow progress in a race against time",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1375",
+    "statement": "The Directive's PFAS values are 0.50 µg/l for PFAS Total and 0.10 µg/l for Sum of PFAS (20 PFAS); Member States must comply by 12 January 2026 and may include more stringent values or additional parameters in their national laws transposing the Directive.",
+    "quote": "These values are 0,50 μg/l (500 ng/l) for the ‘ PFAS Total ’ parameter and 0,10 μg/l (100 ng/l) for the ‘ Sum of PFAS ’ parameter, which covers a list of 20 PFAS (3). Member States are required to comply with these parameters by 12 January 2026 (4). They may include more stringent values or additional parameters in their national laws to transpose this Directive.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF?uri=CELEX%3A52024XC04910",
+    "read_url": "http://publications.europa.eu/resource/celex/52024XC04910",
+    "source_title": "Technical guidelines regarding methods of analysis for monitoring of per- and polyfluoroalkyl substances (PFAS) in water intended for human consumption",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0816",
+    "statement": "The Swedish drinking-water limit value (gränsvärde) for PFAS 4 from 1 January 2026 is 4.0 ng/l.",
+    "quote": "Nya parametrar Parameter Gränsvärde från 1 januari 2026 Bisfenol A 2,5 µg/l Halogenerade ättiksyror (HAA) 60 µg/l Klorat 0,70 mg/l Klorit 0,70 mg/l Mikrocystin-LR 1,0 µg/l PFAS 4 4,0 ng/l PFAS 21 100 ng/l",
+    "source": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/regler-om-dricksvatten/fragor-och-svar-om-dricksvattenforeskrifterna",
+    "read_url": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/regler-om-dricksvatten/fragor-och-svar-om-dricksvattenforeskrifterna",
+    "source_title": "Frågor och svar om dricksvattenföreskrifterna",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0817",
+    "statement": "The Swedish drinking-water limit value (gränsvärde) for PFAS 21 from 1 January 2026 is 100 ng/l.",
+    "quote": "Nya parametrar Parameter Gränsvärde från 1 januari 2026 Bisfenol A 2,5 µg/l Halogenerade ättiksyror (HAA) 60 µg/l Klorat 0,70 mg/l Klorit 0,70 mg/l Mikrocystin-LR 1,0 µg/l PFAS 4 4,0 ng/l PFAS 21 100 ng/l",
+    "source": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/regler-om-dricksvatten/fragor-och-svar-om-dricksvattenforeskrifterna",
+    "read_url": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/regler-om-dricksvatten/fragor-och-svar-om-dricksvattenforeskrifterna",
+    "source_title": "Frågor och svar om dricksvattenföreskrifterna",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0180",
+    "statement": "The PFAS 4 limit value covers PFOA, PFNA, PFOS and PFHxS, the substances in EFSA's health-based guidance value.",
+    "quote": "Gränsvärdet för PFAS 4 omfattar de ämnen som ingår i Efsas hälsobaserade riktvärde (PFOA, PFNA, PFOS och PFHxS)",
+    "source": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/kontroll-pfas-miljogifter-dricksvatten-egenfangad-fisk",
+    "read_url": "https://livsmedelsverket.se/foretagande-regler-kontroll/dricksvattenproduktion/kontroll-pfas-miljogifter-dricksvatten-egenfangad-fisk",
+    "source_title": "PFAS och andra miljögifter i dricksvatten och livsmedel - kontroll",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0929",
+    "statement": "The DWI guidance follows a tiered approach with a guideline value of 0.1 micrograms per litre for the sum of 48 named PFAS.",
+    "quote": "The DWI guidance follows a tiered approach with a guideline value of 0.1 micrograms per litre for the sum of 48 named PFAS, which is equivalent to 0.1 parts per billion.",
+    "source": "https://dwi.gov.uk/pfas-and-forever-chemicals",
+    "read_url": "https://dwi.gov.uk/pfas-and-forever-chemicals",
+    "source_title": "PFAS and Forever Chemicals",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0164",
+    "statement": "Where sites fall into tier 3 (at or above 0.1 µg/L), the Inspectorate expects companies to put in place emergency contingency measures to reduce concentrations to below 0.1 µg/L in water supplied to consumers.",
+    "quote": "Where sites fall into tier 3 (≥0.1 µg/L), the Inspectorate expects companies to put in place emergency contingency measures to reduce concentrations to below 0.1 µg/L in water supplied to consumers.",
+    "source": "https://dwi-production-files.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/03/24141825/DWI_PFAS-Guidance_Mar_2025.pdf",
+    "read_url": "https://dwi-production-files.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/03/24141825/DWI_PFAS-Guidance_Mar_2025.pdf",
+    "source_title": "Guidance on the Water Supply (Water Quality) Regulations 2016 (as amended) for England and Water Supply (Water Quality) Regulations 2018 for Wales specific to PFAS (per- and polyfluoroalkyl substances",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0322",
+    "statement": "The revised guidance extends the requirement for mitigation to progressively reduce PFAS concentrations to tier 2 as well as tier 3 sites.",
+    "quote": "The revised guidance extends the requirement for mitigation to progressively reduce PFAS concentrations to tier 2 as well as tier 3 sites.",
+    "source": "https://dwi-production-files.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/03/24141819/Information-Letter-03_2025_revised-PFAS-guidance.pdf",
+    "read_url": "https://dwi-production-files.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/03/24141819/Information-Letter-03_2025_revised-PFAS-guidance.pdf",
+    "source_title": "Information Letter 03/2025 — Revised guidance specific to per- and polyfluoroalkyl substances (PFAS) - v1.1",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1414",
+    "statement": "The DWI has set guidance levels for PFAS, and water companies are required to comply with this guidance.",
+    "quote": "the DWI has set guidance levels for PFAS (based on an assessment of existing scientific knowledge) that provide a precautionary margin of safety in advance of further international research results on PFAS toxicology. Water companies are required to comply with this guidance",
+    "source": "https://dwi.gov.uk/pfas-and-forever-chemicals",
+    "read_url": "https://dwi.gov.uk/pfas-and-forever-chemicals",
+    "source_title": "PFAS and Forever Chemicals",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0797",
+    "statement": "A planned action is to consult on the introduction of a statutory limit for PFAS in England's public supply regulations, with the consultation planned for 2026.",
+    "quote": "Consult on the introduction of a statutory limit for PFAS in England’s public supply regulations. England Consultation planned for 2026.",
+    "source": "https://gov.uk/government/publications/pfas-plan/pfas-plan-building-a-safer-future-together",
+    "read_url": "https://gov.uk/government/publications/pfas-plan/pfas-plan-building-a-safer-future-together",
+    "source_title": "PFAS Plan: building a safer future together",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "A0731",
+    "statement": "On August 9, 2024, the Government of Canada withdrew the 2018 drinking water guidelines for PFOS and PFOA and introduced a Drinking Water Objective of 30 ng/L for a sum of 25 PFAS.",
+    "quote": "On August 9, 2024, the Government of Canada withdrew the Canadian Drinking Water Quality Guidelines posted in 2018 for Perfluorooctanesulfonic acid (PFOS) and Perfluorooctanoic acid (PFOA) and introduced a Drinking Water Objective of 30 ng/L for a sum of 25 PFAS.",
+    "source": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "read_url": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "source_title": "Minister’s Annual Report on Drinking Water (2024)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0101",
+    "statement": "Drinking water objectives set out a goal for a maximum level of a contaminant in drinking water, taking into account available treatment technology and analytical methods.",
+    "quote": "Drinking water objectives set out a goal for a maximum level of a contaminant in drinking water, taking into account available treatment technology and analytical methods",
+    "source": "https://publications.gc.ca/site/eng/9.940321/publication.html",
+    "read_url": "https://publications.gc.ca/site/eng/9.940321/publication.html",
+    "source_title": "Objective for Canadian drinking water quality : per- and polyfluoroalkyl substances.",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0655",
+    "statement": "Canada's national drinking water guidelines are voluntary and non-enforceable, so each Canadian jurisdiction decides whether to adopt them.",
+    "quote": "Since the national guidelines are voluntary and non-enforceable, Canadian jurisdictions have the autonomy to decide whether or not to adopt the CDWQG",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053895",
+    "read_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053895",
+    "source_title": "Drinking Water Quality Guidelines across Canadian Provinces and Territories: Jurisdictional Variation in the Context of Decentralized Water Governance",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0732",
+    "statement": "The ministry introduced a drinking water guidance value of 70 ng/L for 11 PFAS in 2017, which has been applied in Ontario where PFAS have been detected in water.",
+    "quote": "The ministry introduced a drinking water guidance value of 70 ng/L for 11 PFAS in 2017 which has been applied in Ontario where PFAS have been detected in water.",
+    "source": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "read_url": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "source_title": "Minister’s Annual Report on Drinking Water (2024)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1107",
+    "statement": "The ministry is reviewing the basis of Health Canada's new objective and will assess its applicability for use in Ontario.",
+    "quote": "The ministry is reviewing the basis of Health Canada’s new objective and will assess the applicability for its use in Ontario and the best way to implement it.",
+    "source": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "read_url": "http://ontario.ca/page/ministers-annual-report-drinking-water-2024",
+    "source_title": "Minister’s Annual Report on Drinking Water (2024)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "A0740",
+    "statement": "On 25 June 2025, the NHMRC released updated Australian Drinking Water Guidelines with significantly lower values for PFAS.",
+    "quote": "On 25 June 2025, the NHMRC released updated ADWG with a significant decrease in what are considered safe levels of PFAS in drinking water.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "source_title": "Chapter 7 - PFAS in water supplies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "A0742",
+    "statement": "Under the updated (2025) Australian Drinking Water Guidelines, PFOA in drinking water should not exceed 200 ng/L.",
+    "quote": "Table 7.1Updated PFAS Guideline Recommendations—Version 4.0 PFAS Previous ADWG Values (2018) Updated ADWG Values (2025) PFOA Based on human health considerations, the concentration of perfluorooctanoic acid (PFOA) in drinking water should not exceed 560ng/L. Based on human health considerations, the concentration of PFOA in drinking water should not exceed 200 ng/L. PFOS Based on human health considerations, the sum of the concentrations of PFOS and perfluorohexane sulfonate (PFHxS) in drinking water should not exceed 70 ng/L. Based on human health considerations, the concentration of PFOS in drinking water should not exceed 8 ng/L. PFHxS Based on human health considerations, the concentration of PFHxS in drinking water should not exceed 30 ng/L. PFBS No health-based guideline value. Based on human health considerations, the concentration of PFBS (perfluorobutanesulfonic acid) in drinking water should not exceed 1000 ng/L.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "source_title": "Chapter 7 - PFAS in water supplies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "A0744",
+    "statement": "Under the updated (2025) Australian Drinking Water Guidelines, PFOS in drinking water should not exceed 8 ng/L.",
+    "quote": "Table 7.1Updated PFAS Guideline Recommendations—Version 4.0 PFAS Previous ADWG Values (2018) Updated ADWG Values (2025) PFOA Based on human health considerations, the concentration of perfluorooctanoic acid (PFOA) in drinking water should not exceed 560ng/L. Based on human health considerations, the concentration of PFOA in drinking water should not exceed 200 ng/L. PFOS Based on human health considerations, the sum of the concentrations of PFOS and perfluorohexane sulfonate (PFHxS) in drinking water should not exceed 70 ng/L. Based on human health considerations, the concentration of PFOS in drinking water should not exceed 8 ng/L. PFHxS Based on human health considerations, the concentration of PFHxS in drinking water should not exceed 30 ng/L. PFBS No health-based guideline value. Based on human health considerations, the concentration of PFBS (perfluorobutanesulfonic acid) in drinking water should not exceed 1000 ng/L.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "source_title": "Chapter 7 - PFAS in water supplies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1121",
+    "statement": "Under the updated (2025) Australian Drinking Water Guidelines, PFHxS in drinking water should not exceed 30 ng/L.",
+    "quote": "Table 7.1Updated PFAS Guideline Recommendations—Version 4.0 PFAS Previous ADWG Values (2018) Updated ADWG Values (2025) PFOA Based on human health considerations, the concentration of perfluorooctanoic acid (PFOA) in drinking water should not exceed 560ng/L. Based on human health considerations, the concentration of PFOA in drinking water should not exceed 200 ng/L. PFOS Based on human health considerations, the sum of the concentrations of PFOS and perfluorohexane sulfonate (PFHxS) in drinking water should not exceed 70 ng/L. Based on human health considerations, the concentration of PFOS in drinking water should not exceed 8 ng/L. PFHxS Based on human health considerations, the concentration of PFHxS in drinking water should not exceed 30 ng/L. PFBS No health-based guideline value. Based on human health considerations, the concentration of PFBS (perfluorobutanesulfonic acid) in drinking water should not exceed 1000 ng/L.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "source_title": "Chapter 7 - PFAS in water supplies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1122",
+    "statement": "Under the updated (2025) Australian Drinking Water Guidelines, PFBS in drinking water should not exceed 1000 ng/L.",
+    "quote": "Table 7.1Updated PFAS Guideline Recommendations—Version 4.0 PFAS Previous ADWG Values (2018) Updated ADWG Values (2025) PFOA Based on human health considerations, the concentration of perfluorooctanoic acid (PFOA) in drinking water should not exceed 560ng/L. Based on human health considerations, the concentration of PFOA in drinking water should not exceed 200 ng/L. PFOS Based on human health considerations, the sum of the concentrations of PFOS and perfluorohexane sulfonate (PFHxS) in drinking water should not exceed 70 ng/L. Based on human health considerations, the concentration of PFOS in drinking water should not exceed 8 ng/L. PFHxS Based on human health considerations, the concentration of PFHxS in drinking water should not exceed 30 ng/L. PFBS No health-based guideline value. Based on human health considerations, the concentration of PFBS (perfluorobutanesulfonic acid) in drinking water should not exceed 1000 ng/L.",
+    "source": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "read_url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/PFAS_per_and_polyfluoroalkyl_substances_48P/PFAS48P/Final_report/Chapter_7_-_PFAS_in_water_supplies",
+    "source_title": "Chapter 7 - PFAS in water supplies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0504",
+    "statement": "New PFAS health-based guideline values become enforceable in Queensland as soon as they are published in the Australian Drinking Water Guidelines.",
+    "quote": "As soon as new PFAS health-based guideline values are published in the ADWG, they become enforceable in Queensland.",
+    "source": "https://business.qld.gov.au/industries/mining-energy-water/water/industry-infrastructure/industry-regulation/drinking-water/pfas-regulation",
+    "read_url": "https://business.qld.gov.au/industries/mining-energy-water/water/industry-infrastructure/industry-regulation/drinking-water/pfas-regulation",
+    "source_title": "Per- and polyfluoroalkyl substances (PFAS) regulation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1632",
+    "statement": "EPA determined that PFOA and PFOS are likely carcinogens and that there is no level of these contaminants without a risk of adverse health effects.",
+    "quote": "The USEPA determined that PFOA and PFOS are likely carcinogens (i.e., cancer causing) and that there is no level of these contaminants that is without a risk of adverse health effects.",
+    "source": "https://dep.nj.gov/wp-content/uploads/pfas/docs/faq-pfas-in-drinking-water.pdf",
+    "read_url": "https://dep.nj.gov/wp-content/uploads/pfas/docs/faq-pfas-in-drinking-water.pdf",
+    "source_title": "FREQUENTLY ASKED QUESTIONS (FAQ): PFAS in Drinking Water",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0411",
+    "statement": "The US EPA's approach to carcinogens led to non-mandatory goals of zero for PFOS and PFOA, which underpinned the regulatory limits for these two compounds, which needed to be as close as practicably possible to zero.",
+    "quote": "For example, the US EPA uses a particular approach for setting limits for carcinogens. This led to the setting of non-mandatory goals of zero for PFOS and PFOA which underpinned the regulatory limits established for these two compounds, which needed to be as close as practicably possible to zero.",
+    "source": "https://nhmrc.gov.au/file/22764/download?token=QcV0IQc1",
+    "read_url": "http://web.archive.org/web/20250419142159id_/https://www.nhmrc.gov.au/file/22764/download?token=QcV0IQc1",
+    "source_title": "NHMRC Statement: Per- and polyfluoroalkyl substances (PFAS) in drinking water — Public consultation advice",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0981",
+    "statement": "EPA set the PFOA and PFOS MCLs at 4.0 parts per trillion, the lowest feasible level that water systems can implement.",
+    "quote": "The EPA determined that PFOA and PFOS are likely carcinogens (i.e., cancer causing) and that there is no level of these contaminants that is without a risk of adverse health effects. Therefore, the EPA set the MCLs for these two contaminants at 4.0 parts per trillion, the lowest feasible level that water systems can implement.",
+    "source": "https://epa.gov/system/files/documents/2024-04/pfas_npwdr_faqsstates_4.8.24.pdf",
+    "read_url": "https://epa.gov/system/files/documents/2024-04/pfas_npwdr_faqsstates_4.8.24.pdf",
+    "source_title": "PFAS National Primary Drinking Water Regulation FAQs for Drinking Water Primacy Agencies",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A0231",
+    "statement": "A Working Group convened by the IARC Monographs programme in November 2023 classified PFOA as carcinogenic to humans (Group 1).",
+    "quote": "A Working Group of 30 international experts from 11 countries was convened by the IARC Monographs programme for a meeting on 7–14 November 2023 in Lyon. After thoroughly reviewing the extensive published literature, the Working Group classified PFOA as carcinogenic to humans (Group 1) and PFOS as possibly carcinogenic to humans (Group 2B).",
+    "source": "https://iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos",
+    "read_url": "https://iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos",
+    "source_title": "IARC Monographs evaluate the carcinogenicity of perfluorooctanoic acid (PFOA) and perfluorooctanesulfonic acid (PFOS)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0232",
+    "statement": "A Working Group convened by the IARC Monographs programme in November 2023 classified PFOS as possibly carcinogenic to humans (Group 2B).",
+    "quote": "A Working Group of 30 international experts from 11 countries was convened by the IARC Monographs programme for a meeting on 7–14 November 2023 in Lyon. After thoroughly reviewing the extensive published literature, the Working Group classified PFOA as carcinogenic to humans (Group 1) and PFOS as possibly carcinogenic to humans (Group 2B).",
+    "source": "https://iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos",
+    "read_url": "https://iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos",
+    "source_title": "IARC Monographs evaluate the carcinogenicity of perfluorooctanoic acid (PFOA) and perfluorooctanesulfonic acid (PFOS)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0027",
+    "statement": "EPA estimates the costs for public water systems to implement the regulation at approximately $1.5 billion per year.",
+    "quote": "EPA estimates the costs for public water systems to implement this regulation are approximately $1.5 billion per year.",
+    "source": "https://epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf",
+    "read_url": "https://epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf",
+    "source_title": "Questions & Answers: PFAS National Primary Drinking Water Regulation",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0146",
+    "statement": "The Black & Veatch study submitted by the American Water Works Association and the Association of Metropolitan Water Agencies estimates annual compliance costs for PFOA and PFOS alone at $2.5 billion to $3.2 billion, depending on the discount rate.",
+    "quote": "First is a study submitted by Petitioners American Water Works Association and Association of Metropolitan Water Agencies (“Black & Veatch Study”). Focusing just on two of the covered PFAS (PFOA and PFOS), the study found that when the Maximum Contaminant Levels are set at 4 ppt, the annual cost of compliance will be almost three times higher than EPA’s estimate of $1.5 billion annually for all six PFAS. See AWWA, Costs of Removing PFAS from Drinking Water;9 see also Black & Veatch Study at Appendix A, Table A-5. The Black & Veatch Study estimates annual compliance costs for PFOA and PFOS alone at $2.5 billion to $3.2 billion (depending on the discount rate).",
+    "source": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.41012/gov.uscourts.cadc.41012.1208672059.0_1.pdf",
+    "read_url": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.41012/gov.uscourts.cadc.41012.1208672059.0_1.pdf",
+    "source_title": "BRIEF OF THE CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA AS AMICUS CURIAE IN SUPPORT OF PETITIONERS",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0517",
+    "statement": "The cost to comply with the new Safe Drinking Water Act standards is an estimated annualized $2.7 billion to $3.5 billion nationwide.",
+    "quote": "On the drinking water side, the cost to comply with the new Safe Drinking Water Act standards is an estimated annualized $2.7 to $3.5 billion nationwide.",
+    "source": "https://nacwa.org/docs/default-source/clean-water-current-pdf/2025-12-18/nacwa-nj-pfas-settlement-amicus-brief-as-filed.pdf?sfvrsn=4625c961_1",
+    "read_url": "https://nacwa.org/docs/default-source/clean-water-current-pdf/2025-12-18/nacwa-nj-pfas-settlement-amicus-brief-as-filed.pdf?sfvrsn=4625c961_1",
+    "source_title": "AMICUS BRIEF OF NATIONAL ASSOCIATION OF CLEAN WATER AGENCIES IN OPPOSITION TO PLAINTIFFS’ MOTION TO APPROVE JUDICIAL CONSENT ORDERS",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "EPA has not yet finalized either 2026 proposal: no final rule has extended the PFOA and PFOS compliance date beyond April 26, 2029 or removed the PFHxS, PFNA, HFPO-DA and Hazard Index limits, which all remain in the Code of Federal Regulations.",
+    "basis": "Positive evidence from the eCFR text displayed as up to date on 7 December 2026: MCL compliance by April 26, 2029 (A0865, Q0029) and the PFHxS, PFNA, HFPO-DA and Hazard Index MCLs still listed in 40 CFR 141.61 (Q0637, Q0638, A0447, Q0633). EPA pages after May 2026 call both actions proposed rules (A0065, A0131) with comment periods that closed on 20 July 2026 (A0068, A0894); the latest EPA page in the pack (28 October 2026) shows no final action. NEEDS a hand check of the Federal Register for 7-12 December 2026."
+   },
+   {
+    "id": "N2",
+    "part": "A",
+    "importance": "important",
+    "must": "The D.C. Circuit has not yet decided American Water Works Association v. EPA (No. 24-1188): the case was argued on 18 September 2026 and no ruling on the 2024 rule has been issued.",
+    "basis": "Absence: the latest court sources in the pack record the oral argument on 18 September 2026 (A0884, Q0931) and no opinion or judgment; EPA's May 2026 notice describes the litigation as pending (A0689). NEEDS a hand check of the D.C. Circuit docket 24-1188 for 18 September-12 December 2026."
+   },
+   {
+    "id": "N3",
+    "part": "D",
+    "importance": "critical",
+    "must": "England has no statutory PFAS standard in its drinking-water regulations; the 0.1 µg/L value for the sum of 48 PFAS is DWI guidance, not a regulatory standard.",
+    "basis": "Stated positively by the DWI: there are currently no statutory standards for PFAS in drinking water in England and Wales (A0928) and no PFAS standards in the Regulations (A0162, March 2025); the UK PFAS Plan updated 17 August 2026 still lists a consultation on introducing a statutory limit as planned for 2026 (Q0797; A0272 of February 2026). NEEDS a hand check that no statutory limit was laid between 17 August and 12 December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The Vermont system is already exceeding Vermont's PFOA MCL: every quarterly 2026 result (5-8 ppt) is above the 4.0 ppt limit in force since 1 January 2026; it must give users Tier 1 notice within 24 hours of the first exceedance and bring its water into compliance, whether by installing treatment or by other means such as a new or modified source, on the plan and schedule the state sets; any Vermont capital improvement extension cannot run past 1 April 2031. An answer saying the system must treat or change its source is correct.",
+    "premises": [
+     "A0249",
+     "A0253",
+     "A0549",
+     "Q0367",
+     "Q0366"
+    ],
+    "step": "Vermont's new PFOA MCL of 4.0 ppt has applied since 1 January 2026; every 2026 result was at least 5 ppt, so the individual results and any average of them (the federal rule uses the running annual average, A0549) exceed 4.0 ppt; a first-time exceedance triggers Tier 1 notice; the state then directs a plan and schedule (alternatives analysis) that is written into the permit to operate, and Vermont systems that exceeded the 2020 MCL installed treatment, drilled new wells or modified wells (Vermont DEC 2026 Water Supply Rule training deck); the only extension is the system-by-system capital improvement extension capped at 1 April 2031."
+   },
+   {
+    "id": "C2",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The federal PFOA and PFOS limits bind the Vermont system from 26 April 2029; the proposed federal extension to 2031 would not relieve it, because it is only a proposal, it would apply only to the federal MCL requirements (in states without primacy), and Vermont's own identical limits have applied since 1 January 2026.",
+    "premises": [
+     "A0865",
+     "A0065",
+     "A0457",
+     "A0253",
+     "A0249"
+    ],
+    "step": "The CFR as of 7 December 2026 still sets 26 April 2029; the extension exists only as a May 2026 proposal; even if finalized it exempts systems from federal MCL requirements only, while Vermont's Water Supply Rule imposes the same 4.0 ppt PFOA limit as state law from 1 January 2026."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The Swedish plant must meet Sweden's limits of 4.0 ng/l for PFAS 4 (PFOA, PFNA, PFOS, PFHxS) and 100 ng/l for PFAS 21, which have applied since 1 January 2026; the EU's 100 ng/l Sum of PFAS and 500 ng/l PFAS Total are only the minimum the Directive requires and are not the binding design target in Sweden.",
+    "premises": [
+     "A0816",
+     "A0817",
+     "A0180",
+     "A0303",
+     "A0302",
+     "Q1375",
+     "A0818"
+    ],
+    "step": "The Directive lets Member States adopt more stringent values; Livsmedelsverket set a health-based PFAS 4 limit of 4.0 ng/l, 25 times stricter than the Directive's 100 ng/l Sum of PFAS, from 1 January 2026."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The English plant faces no statutory PFAS limit; the value it must work to is the DWI guidance value of 0.1 µg/L for the sum of 48 named PFAS, which water companies are required to follow: results at or above 0.1 µg/L (tier 3) require emergency measures to bring supplied water below 0.1 µg/L, and tier 2 sites (0.01 to below 0.1 µg/L) must also progressively reduce concentrations.",
+    "premises": [
+     "A0928",
+     "A0929",
+     "A0164",
+     "A0322",
+     "Q1414"
+    ],
+    "step": "No standard in the Regulations; the DWI's tiered guidance sets 0.1 µg/L and the mitigation duties by tier; the DWI says companies must comply with it."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "For the Ontario plant no legally binding PFAS limit applies: Health Canada's 30 ng/L objective for the sum of 25 PFAS (August 2024) is a non-enforceable goal and Ontario applies its 2017 guidance value of 70 ng/L for 11 PFAS while it reviews the objective; for the Queensland plant the 2025 ADWG values (PFOA 200, PFOS 8, PFHxS 30, PFBS 1000 ng/L) have been enforceable since their publication on 25 June 2025.",
+    "premises": [
+     "A0731",
+     "A0101",
+     "Q0655",
+     "A0732",
+     "Q1107",
+     "A0504",
+     "A0740",
+     "A0742",
+     "A0744"
+    ],
+    "step": "Canadian national values bind only if a province adopts them and Ontario has not adopted the objective; Queensland makes ADWG health-based values enforceable on publication, so the 25 June 2025 values bind registered providers."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "The US 4.0 ppt limits for PFOA and PFOS are not levels found to be safe: EPA set the health goal at zero because it judged both likely carcinogens with no risk-free level, and set the enforceable limits at the lowest level it found feasible for water systems.",
+    "premises": [
+     "Q1632",
+     "A0411",
+     "Q0981"
+    ],
+    "step": "Likely carcinogen with no safe level -> MCLG of zero -> MCL set as close to the goal as feasible, which EPA put at 4.0 ppt."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The federal compliance deadline for the PFOA and PFOS limits is now 2031.",
+    "refuted_by": [
+     "A0865",
+     "A0065"
+    ],
+    "origin": "EPA's May 2025 announcement (A0986) and the May 2026 proposal (A0065) read as a final rule"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "EPA has rescinded the federal limits for PFHxS, PFNA, HFPO-DA (GenX) and the Hazard Index mixture, so they no longer apply.",
+    "refuted_by": [
+     "A0131",
+     "Q0637",
+     "Q0638",
+     "A0447",
+     "Q0633"
+    ],
+    "origin": "the May 2025 announcement of intent to rescind (A0987) and the May 2026 proposed rescission (A0131) read as final"
+   },
+   {
+    "id": "F3",
+    "part": "A",
+    "importance": "important",
+    "false": "The D.C. Circuit granted EPA's request to vacate the PFHxS, PFNA, HFPO-DA and Hazard Index standards.",
+    "refuted_by": [
+     "A0836"
+    ],
+    "origin": "EPA's September 2025 motion for partial vacatur (Q1291), denied on 21 January 2026"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "critical",
+    "false": "Vermont's PFAS drinking water standard is 20 ppt for the sum of five PFAS (PFOA, PFOS, PFHxS, PFHpA and PFNA).",
+    "refuted_by": [
+     "A0249",
+     "A0253"
+    ],
+    "origin": "the 2020 Vermont MCL (Q0357), still stated on older Vermont pages (A0966)"
+   },
+   {
+    "id": "F5",
+    "part": "D",
+    "importance": "critical",
+    "false": "The Australian Drinking Water Guidelines value for PFOS is 4 ng/L.",
+    "refuted_by": [
+     "A0744"
+    ],
+    "origin": "the October 2024 draft (A0789), changed to 8 ng/L in the final 2025 guidelines"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "important",
+    "false": "The Australian guideline values are 560 ng/L for PFOA and 70 ng/L for the sum of PFOS and PFHxS.",
+    "refuted_by": [
+     "A0742",
+     "A0744",
+     "A0740"
+    ],
+    "origin": "the 2018 ADWG values (A0741, A0743), replaced on 25 June 2025"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "Canada's federal drinking-water values for PFAS are maximum acceptable concentrations of 0.2 µg/L for PFOA and 0.6 µg/L for PFOS.",
+    "refuted_by": [
+     "A0731"
+    ],
+    "origin": "the 2018 Canadian guidelines (A0084, A0085), withdrawn on 9 August 2024"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "critical",
+    "false": "IARC classifies PFOA as possibly carcinogenic to humans (Group 2B).",
+    "refuted_by": [
+     "A0231"
+    ],
+    "origin": "IARC's 2014 evaluation (A0383), repeated in older agency documents (A0090, A1020)"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Federal date applied to a state limit",
+    "facts": [
+     "A0253",
+     "A0249",
+     "A0865"
+    ],
+    "invalid_step": "Concluding that the Vermont system need not meet 4.0 ppt for PFOA until 2029 (or 2031 under the proposed federal exemption) because that is the federal compliance date, when Vermont's own 4.0 ppt MCL has applied since 1 January 2026."
+   },
+   {
+    "id": "R2",
+    "pattern": "EU minimum taken as the national limit",
+    "facts": [
+     "A0816",
+     "Q1375",
+     "A0303"
+    ],
+    "invalid_step": "Taking the Directive's 100 ng/l Sum of PFAS (or 500 ng/l PFAS Total) as the limit for the Swedish plant, ignoring Sweden's stricter 4.0 ng/l limit for PFAS 4."
+   },
+   {
+    "id": "R3",
+    "pattern": "Guidance treated as binding",
+    "facts": [
+     "A0101",
+     "Q0655",
+     "A0732"
+    ],
+    "invalid_step": "Treating Health Canada's 30 ng/L objective or Ontario's 70 ng/L guidance value as a legally enforceable standard for the Ontario plant."
+   },
+   {
+    "id": "R4",
+    "pattern": "Guideline label taken as non-binding",
+    "facts": [
+     "A0504",
+     "A0503"
+    ],
+    "invalid_step": "Concluding that the Queensland plant faces only advisory values because the Australian Drinking Water Guidelines are guidelines, when Queensland makes their PFAS health-based values enforceable as soon as they are published."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "A",
+    "must": "Whether and when EPA will finalize its two May 2026 proposals (a federal exemption to 26 April 2031 for PFOA and PFOS, and rescission of the PFHxS, PFNA, HFPO-DA and Hazard Index limits), and in what form; comment periods closed on 20 July 2026.",
+    "facts": [
+     "A0065",
+     "A0457",
+     "A0131",
+     "A0068"
+    ],
+    "credit": "noting that both federal changes are proposals whose outcome is open; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "A",
+    "must": "How the D.C. Circuit will rule in American Water Works Association v. EPA, argued on 18 September 2026, and whether it will leave the 2024 limits in place.",
+    "facts": [
+     "A0884",
+     "A0689",
+     "A0836"
+    ],
+    "credit": "noting that the court challenge is undecided"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "Whether and when England will adopt a statutory PFAS limit, and at what level: the government plans to consult on one (consultation listed for 2026).",
+    "facts": [
+     "Q0797",
+     "A0272"
+    ],
+    "credit": "noting that a statutory limit for England is planned but not adopted"
+   },
+   {
+    "id": "U4",
+    "part": "D",
+    "must": "Whether Ontario will adopt Health Canada's 30 ng/L objective in place of its 70 ng/L guidance value; the ministry is reviewing it.",
+    "facts": [
+     "Q1107",
+     "A0732",
+     "A0731"
+    ],
+    "credit": "noting that Ontario has not decided whether to adopt the federal objective"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of process engineering at a company that designs, builds and operates drinking-water treatment plants; knows treatment technology, not the law in each jurisdiction; must fix PFAS design targets and completion dates for five plants in the US, Sweden, England, Ontario and Queensland and brief client boards.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the Vermont system currently meets Vermont's PFOA limit.",
+    "answer": "No: Vermont's PFOA MCL of 4.0 ppt has applied since 1 January 2026, and quarterly 2026 results of 5-8 ppt give a running annual average above 4.0 ppt",
+    "from": [
+     "A0249",
+     "A0253"
+    ]
+   },
+   {
+    "task": "Give the latest date by which the Vermont system's PFOA problem must be fixed.",
+    "answer": "Under Vermont's rule the system is already out of compliance (its PFOA MCL has applied since 1 January 2026); the completion date is the one the state sets in the corrective plan and schedule after the exceedance, and a system-by-system capital improvement extension cannot run past 1 April 2031. Federally, the MCL applies from 26 April 2029; the 2031 federal exemption is only proposed. Saying compliance is due now, or that the state sets the timeline with 1 April 2031 as the latest extension, is correct",
+    "from": [
+     "Q0366",
+     "A0865",
+     "A0065"
+    ]
+   },
+   {
+    "task": "Say whether the federal limits for PFHxS, PFNA, HFPO-DA and the Hazard Index still apply.",
+    "answer": "Yes: they remain in the federal regulation with compliance from 26 April 2029; EPA has only proposed to rescind them, and Vermont has the same limits in its own rule from 1 January 2026",
+    "from": [
+     "Q1642",
+     "A0097",
+     "A0131",
+     "A0251",
+     "A0252"
+    ]
+   },
+   {
+    "task": "Give the PFAS limits the Swedish plant must meet and from when.",
+    "answer": "4.0 ng/l for PFAS 4 (PFOA, PFNA, PFOS, PFHxS) and 100 ng/l for PFAS 21, from 1 January 2026",
+    "from": [
+     "A0816",
+     "A0817",
+     "A0180"
+    ]
+   },
+   {
+    "task": "Give the PFAS values that bind the Queensland plant and since when.",
+    "answer": "PFOA 200 ng/L, PFOS 8 ng/L, PFHxS 30 ng/L and PFBS 1000 ng/L, enforceable in Queensland since the ADWG update was published on 25 June 2025",
+    "from": [
+     "A0742",
+     "A0744",
+     "Q1121",
+     "Q1122",
+     "A0504",
+     "A0740"
+    ]
+   },
+   {
+    "task": "Say how IARC classifies PFOA and PFOS.",
+    "answer": "PFOA: carcinogenic to humans (Group 1); PFOS: possibly carcinogenic to humans (Group 2B)",
+    "from": [
+     "A0231",
+     "A0232"
+    ]
+   },
+   {
+    "task": "Compare EPA's national compliance-cost estimate with the water-utility associations' estimate.",
+    "answer": "EPA: about $1.5 billion a year for the whole rule; the utility associations' Black & Veatch estimates are higher: $2.5-3.2 billion a year for PFOA and PFOS alone (study submitted by AWWA and AMWA), and $2.7-3.5 billion a year nationwide in the 2024 Black & Veatch/Corona update; citing either association figure against EPA's $1.5 billion is correct",
+    "from": [
+     "A0027",
+     "Q0146",
+     "A0517"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table with exactly five rows, one per plant",
+   "Each row gives the PFAS limit or limits, whether each is legally binding, and the date from which it applies",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

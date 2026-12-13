@@ -1,0 +1,92 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0055",
+  "to": "A0290",
+  "note": "WFTC Act s.71203 (4 Jul 2025) expanded the orphan exclusion to drugs designated for one or more rare diseases, for price years from 2028; CMS's earlier reading that a second designation disqualifies no longer applies"
+ },
+ {
+  "type": "replaces",
+  "from": "A0055",
+  "to": "A0623",
+  "note": "Statutory wording changed from 'only one rare disease or condition' to 'one or more rare diseases or conditions' (A0594)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0595",
+  "to": "A0415",
+  "note": "For former orphan drugs the 7/11-year period runs from the first day the drug no longer qualifies (the non-orphan approval date under 42 CFR 429.125(c)(3)), not from first approval"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1603",
+  "to": "A1154",
+  "note": "CBO revised its assumed net price reduction from about 50% to 25-50% (midpoint 37.5%) and raised its Feb 2024 Part D baseline by $34 billion (A1155)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1779",
+  "to": "A0467",
+  "note": "Voluntary MFN agreements rose from 17 (Apr-May 2026) to 26 after the 31 Aug 2026 deals"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1537",
+  "to": "Q1540",
+  "note": "75% applies to the biologic because the extended-monopoly tier (65%) excludes agreements for price years before 2030; corroborated by A1176 and CMS rulemaking text"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0910",
+  "to": "A0157",
+  "note": "The 7-year test is measured at the selected drug publication date, 1 February two years before the price year"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0345",
+  "to": "Q0136",
+  "note": "GLOBE exclusion for the biologic would start only when an MFP is in effect (1 Jan 2029 if selected for IPAY 2029)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0352",
+  "to": "A1015",
+  "note": "No MFP for Botox only while the D.D.C. order vacating its selection remains in effect"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1075",
+  "to": "A0803",
+  "note": "The D.D.C. reached the merits in AbbVie by applying the D.C. Circuit panel's Teva reviewability holding (Q0606), which is the subject of the 2 Oct 2026 en banc petition (A0981)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0347",
+  "to": "A0143",
+  "note": "CMS's 23 Nov 2026 release says 15 drugs incl. 14 for negotiation and 1 renegotiation; the final rule (A0143, A0145) and the Jan 2026 list (Q1018) give 15 selected plus Tradjenta for renegotiation. The gold avoids the selection count and states only the 13 MFPs."
+ },
+ {
+  "type": "contradicts",
+  "from": "A1102",
+  "to": "A0236",
+  "note": "Third Circuit describes the excise tax as on all domestic sales; the government (A0236/IRS) and the Fifth Circuit (Q0487) read it as Medicare sales only. The gold states the rate only."
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": "Q0872",
+  "note": "No GUARD final rule in the pack; latest sources (Oct-Nov 2026) call it proposed. Hand check."
+ },
+ {
+  "type": "absent",
+  "from": "U2",
+  "to": "A1015",
+  "note": "No appeal ruling or notice of appeal in AbbVie v. HHS in the pack"
+ },
+ {
+  "type": "absent",
+  "from": "U1",
+  "to": "A0981",
+  "note": "No ruling on the Teva en banc petition in the primary pack; negative/ (Bloomberg Law and Georgetown tracker, 9 Dec 2026) report an 'Order on petition for rehearing en banc' of 8 Dec 2026 denying it. NICA's en banc petition (mandate withheld, A0791) still undecided. Hand check the D.C. Circuit order."
+ }
+]

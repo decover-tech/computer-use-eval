@@ -1,0 +1,104 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0319",
+  "to": "A0070",
+  "note": "January 2026 package extended the Transitional CbCR Safe Harbour from FYs beginning on or before 31 Dec 2026 (ending before 1 July 2028) to 31 Dec 2027 / 30 June 2029; UK draft legislation Q0183 makes the same substitution"
+ },
+ {
+  "type": "replaces",
+  "from": "A0319",
+  "to": "A0688",
+  "note": "Same extension; IRS bulletin of Aug 2024 states the original period"
+ },
+ {
+  "type": "replaces",
+  "from": "A0505",
+  "to": "A0213",
+  "note": "OECD Economic Impact Assessment 2026 update (15 July 2026): USD 91-155 bn a year, replacing the January 2024 estimate of USD 155-192 bn"
+ },
+ {
+  "type": "replaces",
+  "from": "A1082",
+  "to": "A0764",
+  "note": "For a US-parented group, the Transitional UTPR Safe Harbour (FYs beginning on or before 31 Dec 2025) is followed from FYs commencing on or after 1 Jan 2026 by the SbS Safe Harbour"
+ },
+ {
+  "type": "replaces",
+  "from": "A0764",
+  "to": "Q1060",
+  "note": "May 2026 administrative guidance (52-53-week fiscal years) extends the Transitional UTPR Safe Harbour end date from 'before 31 December 2026' to 'on or before 3 January 2027'; no effect on a calendar-year group"
+ },
+ {
+  "type": "replaces",
+  "from": "A1093",
+  "to": "A1091",
+  "note": "Revised GIR of 11 Sept 2026 (incorporating the SbS package) replaces the January 2025 GIR for FYs commencing on or after 31 Dec 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "A0395",
+  "to": "A0911",
+  "note": "Section 899 retaliatory surtax proposed in the House bill (May-June 2025) was removed after the G7 statement of 28 June 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "A1229",
+  "to": "A1228",
+  "note": "18-month deadline applies to the first accounting period only; later periods 15 months"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0258",
+  "to": "A1150",
+  "note": "Irish deemed-zero IIR/UTPR requires the UPE jurisdiction to have a qualified SbS regime, i.e. US listing in the Central Record"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0127",
+  "to": "A1150",
+  "note": "UK deems the US specified until the OECD list specifies it"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0044",
+  "to": "Q0052",
+  "note": "Irish local TIR waiver needs an activated exchange relationship; GIR MCAA exchange agreements become effective only after procedures are completed (U2)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1150",
+  "to": "Q1570",
+  "note": "SbS qualification requires the regime to credit QDMTTs; continuation reviewed in the 2029 stocktake (Q1148)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0103",
+  "to": "Q0144",
+  "note": "Court of Justice dismissed Fugro's appeal against the General Court's inadmissibility order"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0040",
+  "to": "A0039",
+  "note": "Cologne Finance Court, 24 June 2026 (3 K 2419/25): action premised on the invalidity of Directive 2022/2523 (relying on the arguments in C-519/25, Q1313) dismissed as inadmissible without a ruling on validity; leave to appeal to the Bundesfinanzhof granted"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q1175",
+  "to": "A1084",
+  "note": "Bessent (June 2025): Pillar 2 taxes will not apply to US companies; the agreed package keeps QDMTTs for all groups. Resolved: only IIR/UTPR are switched off (A0976)."
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "United States not on the GIR-MCAA signatory list as of 3 December 2026 (f942f603)"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "Section 899 not in enacted Public Law 119-21 (pack text search)"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A243",
+  "to": "A510",
+  "note": "Public Law 119-21 (4 July 2025) extended 45Z from fuel sold by 31 Dec 2027 to fuel sold by 31 Dec 2029; Notice 2025-10 states the old date"
+ },
+ {
+  "type": "replaces",
+  "from": "A181",
+  "to": "A017",
+  "note": "Same change; Notice 2025-11 states the pre-amendment 2027 end date"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1423",
+  "to": "A768",
+  "note": "The $1.75 SAF amount applies to SAF produced in 2025; for fuel produced after 31 Dec 2025 SAF gets the non-SAF amount ($0.20/$1.00, Q0908)"
+ },
+ {
+  "type": "replaces",
+  "from": "A824",
+  "to": "A299",
+  "note": "GAO (May 2025) said 6426(k) had no termination date; Public Law 119-21 ended it for sales or uses after 30 Sep 2025"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0392",
+  "to": "A146",
+  "note": "Not a change of rule: the 100% HEFA allowance covers only 2025-2026; the cap bites from 2027 (Q1510, A147)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A513",
+  "to": "A512",
+  "note": "The UCO import prohibition is the application of the US/Mexico/Canada feedstock-origin rule to fuel produced after 31 Dec 2025"
+ },
+ {
+  "type": "depends_on",
+  "from": "A109",
+  "to": "Q0767",
+  "note": "Averaging across Union airports ends on 31 Dec 2034; afterwards each airport is checked"
+ },
+ {
+  "type": "depends_on",
+  "from": "A161",
+  "to": "A450",
+  "note": "Levy threshold and collection (A164, A165) belong to the variable levy confirmed to fund the RCM; Levy Regulations still to be made under the SAF Act 2026 (A160)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A766",
+  "to": "A765",
+  "note": "The $1.75 SAF rate and 2033 extension exist only in a bill introduced on 2 Feb 2026 and referred to Finance (Q1330); US Code as of 2 Dec 2026 still ends 45Z for fuel sold after 2029 (A017)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0385",
+  "to": "A227",
+  "note": "EU revision of ReFuelEU announced in the Commission work programme 2027; consultation expected late 2026/early 2027"
+ },
+ {
+  "type": "contradicts",
+  "from": "A551",
+  "to": "A571",
+  "note": "Not a true conflict: EASA says 85% of SAF feedstocks came from outside the EU (A551) while DG MOVE says 84% of SAF was produced in the EU (A571); EASA issued a corrigendum on 2 Nov 2026 on production and import statistics (Q0437). Neither figure used as gold"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No national SAF quota may be added by Germany or the Netherlands (A862, A688): Commission position, stated positively; existing national obligations inapplicable. Germany's 2021 PtL-kerosene quota (UBA, June 2025) is not shown formally repealed; Germany implemented ReFuelEU for fuel suppliers in the BImSchG from 7 June 2026 (BT-Drs. 21/7871). Not extracted as A/Q; low-impact hand check on repeal only"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "No synthetic sub-share before 2030 (Annex I, A114; EASA 2025 calculation A203)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1510",
+  "to": "A707",
+  "note": "Same HEFA cap on two bases: 71%/35% of total SAF demand (essential guide) = 74.74%/42.16% of the main obligation (compliance guidance Table 3); 42.16% x 18.5% = 7.8% of fuel = 35% of 22%"
+ }
+]

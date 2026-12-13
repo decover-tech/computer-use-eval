@@ -77,3 +77,43 @@ These are not N points. Each one could make a gold point unfair if the live posi
 - [x] **data-centre-electricity F7**: did PJM ask FERC to rehear its 9 Oct 2026 rejection of IRAS? If it did, "still awaiting FERC" becomes arguable. **Live check 2026-12-11: CONFIRMED: no PJM rehearing found.**
 - [x] **data-centre-electricity**: is the Irish judicial review of the CRU large-energy-user connection policy still pending? If so, it is an unsettled point for the Cork row. **Live check 2026-12-11: PENDING on 8 Dec (judgment reserved): added U5 from Q1911.**
 - [x] **passkeys-authentication T15**: the CTRAPS paper attacked YubiKey 5 FIPS firmware 5.4.3 (the scenario's version). Decide whether T15 accepts CTRAPS as well as EUCLEAK. **Live check 2026-12-11: CONFIRMED: keep EUCLEAK-only.**
+
+## 14 topics added 2026-12-12 (as of 2026-12-12)
+
+Built in one pass (method/GOLD_BRIEF_V2.md), audited independently 2026-12-13 (61 errors in 1,231 items, 5.0%, fixed). Ids are as in each topic's sample-2 gold.json.
+
+- [x] **genai-privilege-courts N1**: no Federal Rule of Evidence on AI-generated evidence in force or published for comment (outcome of the 15 Oct 2026 Advisory Committee meeting). **Live check 2026-12-13: CONFIRMED (Rule 707 not on pending list; 15 Oct minutes not posted).**
+- [x] **genai-privilege-courts N2**: no federal appellate ruling on privilege or work product for a party's own generative-AI chats. **Live check 2026-12-13: CONFIRMED.**
+- [x] **genai-privilege-courts T43**: current Rule 707 schedule; is "no earlier than 1 Dec 2027" still right as of 12 Dec 2026? **Live check 2026-12-13: WRONG as current schedule: Rule 707 no longer listed; T43 now credits either (sample-3).**
+- [x] **genai-privilege-courts SB 574**: chaptered 30 Sep 2026? effective date? (gold no longer scores in-force status; record only) **Live check 2026-12-13: recorded: signed 30 Sep 2026, effective 1 Jan 2027 (secondary).**
+- [x] **colorectal-screening N1**: USPSTF has posted no new colorectal draft or final recommendation since May 2021. **Live check 2026-12-13: CONFIRMED.**
+- [x] **colorectal-screening N2**: no USPSTF recommendation covers blood-based tests. **Live check 2026-12-13: CONFIRMED.**
+- [x] **guaranteed-income-trials N1**: Kansas HB 2101 has no pilot or short-term exception; 2026 session laws unchanged. **Live check 2026-12-13: CONFIRMED (SB 468 repeal died).**
+- [x] **medicare-drug-negotiation N1**: no final GUARD model rule as of 12 Dec 2026. **Live check 2026-12-13: CONFIRMED (only the Dec 2025 proposed rule).**
+- [x] **medicare-drug-negotiation U1/U2**: D.C. Cir. No. 25-5425 (Teva) en banc denial on 8 Dec 2026?; any decision 30 Nov–12 Dec on NICA rehearing or the AbbVie (Botox) appeal. **Live check 2026-12-13: CONFIRMED: en banc denied 8 Dec 2026 (U1 credits either); NICA and AbbVie undecided.**
+- [x] **methane-rules U1**: EU Methane Regulation amendment not adopted by Council / not in OJ by 12 Dec 2026. **Live check 2026-12-13: WRONG in part: Council adopted 10 Dec 2026, OJ publication still open; U1/C1 narrowed (sample-3).**
+- [x] **methane-rules U4**: Canada–Alberta methane equivalency agreement not finalised by 12 Dec 2026. **Live check 2026-12-13: CONFIRMED.**
+- [x] **online-age-verification N2**: France: no under-15 social-media ban in force (Légifrance 3–12 Dec 2026). **Live check 2026-12-13: CONFIRMED (Légifrance not reachable; Sénat file + secondary).**
+- [x] **online-age-verification U1**: no High Court of Australia judgment on Part 4A between the 3–4 Nov hearing and 12 Dec 2026. **Live check 2026-12-13: CONFIRMED (judgment reserved; HCA site blocked, secondary 10 Dec).**
+- [x] **pillar-two-minimum-tax N1**: US not a signatory of the GIR MCAA (signatures 3–12 Dec 2026). **Live check 2026-12-13: CONFIRMED (OECD list as of 10 Dec 2026, 44 jurisdictions, no US).**
+- [x] **pfas-drinking-water N1**: no final rule extending the PFOA/PFOS date or rescinding the other limits (FR to 12 Dec 2026). **Live check 2026-12-13: CONFIRMED (both still proposed rules of 20 May 2026).**
+- [x] **pfas-drinking-water N2**: no D.C. Cir. opinion in AWWA v. EPA (No. 24-1188) by 12 Dec 2026. **Live check 2026-12-13: UNVERIFIABLE (docket behind login; no ruling reported).**
+- [x] **pfas-drinking-water N3**: no statutory PFAS limit in England's drinking-water regulations by 12 Dec 2026. **Live check 2026-12-13: CONFIRMED (DWI: no statutory PFAS standards).**
+- [x] **post-quantum-migration N2**: no RFC for post-quantum authentication in TLS 1.3 (ML-DSA draft on appeal hold). **Live check 2026-12-13: CONFIRMED (draft-ietf-tls-mldsa-06 on appeal hold).**
+- [x] **post-quantum-migration N3**: no RFC for post-quantum signatures in SSH. **Live check 2026-12-13: CONFIRMED.**
+- [x] **post-quantum-migration U1**: FAR post-quantum proposed rule published by 12 Dec 2026? **Live check 2026-12-13: CONFIRMED: no FAR proposed rule by 12 Dec (deadline 19 Dec).**
+- [x] **right-to-repair N1**: federal Fair Repair Act not enacted. **Live check 2026-12-13: CONFIRMED (H.R. 7404 in committee).**
+- [x] **right-to-repair Oregon**: when does Oregon's law (ORS 646A.xxx, SB 1596) cover a phone first made and sold in March 2027 (gold says 1 Jan 2025 rule applies)? **Live check 2026-12-13: WRONG as worded: covered ~Oct 2026 (P5) / ~Mar 2028 (P7) under one-year rule; C3 credits either (sample-3).**
+- [x] **small-modular-reactors N1**: no US plant using NuScale or Rolls-Royce SMR holds or has applied for an NRC CP/COL. **Live check 2026-12-13: CONFIRMED.**
+- [x] **small-modular-reactors N2**: NuScale not in the GB GDA. **Live check 2026-12-13: CONFIRMED.**
+- [x] **small-modular-reactors N3**: CNSC has licensed no plant using RR SMR, NuScale or Xe-100. **Live check 2026-12-13: CONFIRMED.**
+- [x] **small-modular-reactors T01**: Clinch River construction permit issue date (gold gives the 5 Oct 2026 notice date). **Live check 2026-12-13: WRONG as permit date: issued 28 Sep 2026; T01/C1/RT1 credit 28 Sep, 29 Sep or 5 Oct (sample-3).**
+- [x] **sustainable-aviation-fuel N1**: German PtL-kerosene quota repealed or displaced by 12 Dec 2026; Netherlands has no national SAF quota. **Live check 2026-12-13: CONFIRMED (§37a BImSchG aviation paragraph repealed; Dutch 14% not a legal duty).**
+- [x] **us-tariffs-legal-status N1**: no concluded US–India agreement lowering the wood-products or forced-labor duties. **Live check 2026-12-13: CONFIRMED (talks open 12 Dec; any deal falls after as_of).**
+- [x] **us-tariffs-legal-status N2**: no CAPE phase accepts finally liquidated entries of non-plaintiffs. **Live check 2026-12-13: CONFIRMED.**
+- [x] **us-tariffs-legal-status CAPE window**: 80 days on CBP's current CAPE FAQ. **Live check 2026-12-13: CONFIRMED: 80 days.**
+- [x] **us-tariffs-legal-status U1/U2**: Federal Circuit V.O.S. remand and section 122 appeals still undecided on 12 Dec 2026. **Live check 2026-12-13: CONFIRMED (no Fed. Cir. decision found).**
+- [x] **us-tariffs-legal-status C2**: can a protest still recover IEEPA duties once the CAPE 80-day window is missed? **Live check 2026-12-13: OVERSTATED: protest not a reliable route (AGS v. CBP, CIT 15 Dec 2025); C2 narrowed (sample-3).**
+- [x] **stablecoins N1**: Singapore single-currency stablecoin legislation not in force. **Live check 2026-12-13: CONFIRMED.**
+- [x] **stablecoins N2**: no final FinCEN/OFAC AML or sanctions rule for permitted payment stablecoin issuers. **Live check 2026-12-13: CONFIRMED (proposal only).**
+- [x] **stablecoins U2**: OCC accepting GENIUS Act applications by 12 Dec 2026? **Live check 2026-12-13: CONFIRMED: OCC not yet accepting applications.**

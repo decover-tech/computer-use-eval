@@ -1,0 +1,1204 @@
+{
+ "topic": "stablecoins",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I am general counsel of a privately held payments company incorporated in Delaware. We are not a bank, no bank is part of our group, and we have never issued a stablecoin anywhere. We plan to launch a US-dollar stablecoin, redeemable one-for-one in US dollars, in September 2027. In the United States it will be issued by a newly formed US subsidiary, which has not yet applied for any licence and intends to seek a federal rather than a state licence. In the EU it will be issued by our French subsidiary, which already holds an e-money institution authorisation in France. We want the coins issued by the two subsidiaries to be one interchangeable token. Issuance, redemption and management of the reserves will be carried out only by those two subsidiaries, from the United States and France. We have no office or staff in the UK, Hong Kong or Singapore, but we want business customers there to be able to buy and hold the token, and our sales team proposes to market it actively to the public in Hong Kong. Our commercial team wants both issuing subsidiaries to pay holders a reward, funded from reserve income, simply for holding the token.\n\nAs of 12 December 2026, what do the GENIUS Act, MiCA and the stablecoin rules of the UK, Hong Kong and Singapore mean for this plan? Cover:\n(A) from what date a licence is needed to issue a payment stablecoin in the United States, which federal agency would license the US subsidiary, whether the subsidiary could lawfully start issuing in September 2027 while its application is still pending, how long the agency has to decide on an application, whether that agency's implementing rules are final and from when they apply, and whether the federal anti-money-laundering and sanctions rules for issuers are final;\n(B) which assets the US subsidiary may hold as reserves and how much it must hold, how often it must publish the composition of its reserves, and whether the holding reward may be paid in the United States and in the EU;\n(C) whether the French subsidiary may issue the token under its existing authorisation and since when MiCA's stablecoin rules have applied, the minimum share of the funds it receives that must be held as deposits with credit institutions and whether that changes if the token becomes significant, what holders may demand on redemption and whether redemption fees may be charged, and whether MiCA allows the French and US subsidiaries to issue one interchangeable token, including what EU authorities have said about this and whether the question is settled;\n(D) whether issuing the token requires UK authorisation and from when the UK regime applies; whether a Hong Kong licence is needed while issuance stays outside Hong Kong, and whether that changes if we actively market the token to the public in Hong Kong; and whether Singapore's dedicated single-currency stablecoin framework is in force;\n(E) for USDC and USDT, the latest published reserve figures (reserves or assets against tokens in circulation or liabilities, with the reporting date), their main reserve assets, and how often an independent accounting firm reports on their reserves.\n\nThen give a table with one row each for the United States, the EU, the UK, Hong Kong and Singapore, stating whether the applicable stablecoin rules are in force, adopted but not yet in force, or only proposed, with the key date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0199",
+    "statement": "The GENIUS Act’s effective date is the earlier of 18 months after enactment or 120 days after the primary Federal payment stablecoin regulators issue final implementing regulations.",
+    "quote": "The GENIUS Act’s effective date is the earlier of 18 months after the enactment date (July 18, 2025) or 120 days after the primary Federal payment stablecoin regulators issue final regulations implementing the Act.",
+    "source": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-9a.pdf",
+    "read_url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-9a.pdf",
+    "source_title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the C",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A1031",
+    "statement": "Beginning January 18, 2027, a person generally must be approved as a permitted payment stablecoin issuer to issue a payment stablecoin in the United States.",
+    "quote": "Beginning on January 18, 2027, a person generally must be approved as a permitted payment stablecoin issuer to issue a payment stablecoin in the United States (the Prior Approval Requirement).",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "source_title": "GENIUS Act: Waivers and Application Submission Guidance",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0200",
+    "statement": "The GENIUS Act gives the OCC exclusive authority to license, regulate, examine, and supervise Federal qualified payment stablecoin issuers.",
+    "quote": "Section 4(b)(1) of the GENIUS Act (12 U.S.C. 5903(b)(1)) states that, notwithstanding certain Federal law addressing preemption standards for OCC-regulated institutions,15 and certain State laws, a Federal qualified payment stablecoin issuer “shall be licensed, regulated, examined, and supervised exclusively by the Comptroller.”",
+    "source": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-9a.pdf",
+    "read_url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-9a.pdf",
+    "source_title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the C",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1781",
+    "statement": "A stablecoin issuer with a substantially complete OCC application pending on or before January 18, 2027, may request a waiver from Act or final-rule requirements.",
+    "quote": "Any stablecoin issuer with a pending substantially complete application with the OCC on or before January 18, 2027, may request a waiver from the OCC for requirements of the act or final rule.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "source_title": "GENIUS Act: Waivers and Application Submission Guidance",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1784",
+    "statement": "The OCC has not identified compelling, generally applicable reasons to grant section 5(f) waivers to issuers or prospective issuers not currently operating or issuing in the United States.",
+    "quote": "the OCC has not identified compelling, generally applicable reasons to grant waivers under section 5(f) of the Act for stablecoin issuers or prospective stablecoin issuers who are not currently operating or issuing in the United States.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "source_title": "GENIUS Act: Waivers and Application Submission Guidance",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1033",
+    "statement": "The OCC will notify an applicant within 30 days of receiving an application whether it is substantially complete.",
+    "quote": "Consistent with the GENIUS Act and the final rule, the OCC will review an application and, within 30 days of receiving it, notify the applicant whether it is substantially complete.2",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "source_title": "GENIUS Act: Waivers and Application Submission Guidance",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1035",
+    "statement": "The OCC will act on applications no later than 120 days after determining that an application is substantially complete.",
+    "quote": "The OCC is committed to acting on all applications in a timely manner and no later than 120 days following a determination that an application is substantially complete.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html",
+    "source_title": "GENIUS Act: Waivers and Application Submission Guidance",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0802",
+    "statement": "The Office of the Comptroller of the Currency has finalized rules to implement the GENIUS Act.",
+    "quote": "The Office of the Comptroller of the Currency has finalized its rules to implement the act, and other federal agencies have proposed rules to implement the legislation.",
+    "source": "https://federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+    "read_url": "https://federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+    "source_title": "Financial Stability Report",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0872",
+    "statement": "The OCC final rule implementing the GENIUS Act will be effective on January 18, 2027.",
+    "quote": "The final rule will be effective on January 18, 2027.",
+    "source": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
+    "read_url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
+    "source_title": "GENIUS Act Regulations: Final Rule",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0131",
+    "statement": "Bank Secrecy Act, anti-money laundering, and Office of Foreign Asset Control sanctions rules under the GENIUS Act will be addressed in a separate rulemaking coordinated with the Department of Treasury.",
+    "quote": "It addresses all of the regulations the OCC is required to promulgate under the GENIUS Act other than those related to the Bank Secrecy Act, anti-money laundering, and Office of Foreign Asset Control sanctions, which will be addressed in a separate rulemaking in coordination with the Department of Treasury.",
+    "source": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+    "read_url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+    "source_title": "OCC Advances U.S. Digital Asset Leadership with Final Rule to Implement GENIUS Act",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0772",
+    "statement": "FinCEN and OFAC issued a proposed rule on April 10, 2026, to treat PPSIs as financial institutions under the BSA.",
+    "quote": "On April 10, 2026, FinCEN and OFAC issued a separate proposed rule that would implement the GENIUS Act's directive to treat PPSIs as financial institutions under the BSA, as well as impose several obligations specifically required by the GENIUS Act.",
+    "source": "https://federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
+    "read_url": "https://federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
+    "source_title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0059",
+    "statement": "The OCC final rule requires permitted payment stablecoin issuers to ensure reserve asset value equals or exceeds outstanding issuance value at all times.",
+    "quote": "At all times have a reserve asset value that equals or exceeds the outstanding issuance value of the permitted payment stablecoin issuer;",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21706.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21706.pdf",
+    "source_title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the C",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0060",
+    "statement": "Permitted payment stablecoin issuers may hold Treasury bills, notes, or bonds with a remaining maturity of 93 days or less as reserve assets.",
+    "quote": "Treasury bills, Treasury notes, or Treasury bonds with a remaining maturity of 93 days or less;",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21706.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-23/pdf/2026-21706.pdf",
+    "source_title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the C",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0383",
+    "statement": "The GENIUS Act permits required reserves to be held in bank deposits, short-term Treasurys, specified Treasury-backed repos or reverse repos, or government money market funds.",
+    "quote": "These reserves can be held in bank deposits, short-term Treasurys, overnight repurchase agreements (repos) or reverse repos backed by U.S. Treasurys, or government money market funds.",
+    "source": "https://federalreserve.gov/newsevents/speech/miran20251107a.htm",
+    "read_url": "https://federalreserve.gov/newsevents/speech/miran20251107a.htm",
+    "source_title": "Speech by Governor Miran on stablecoins and monetary policy",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0459",
+    "statement": "The GENIUS Act requires permitted payment stablecoin issuers to publish the monthly composition of their reserves.",
+    "quote": "Under Section 4(a)(1)(C) of the GENIUS Act, a PPSI is required to publish the monthly composition of the issuer’s reserves, containing (i) the total number of outstanding payment stablecoins issued by the issuer, and (ii) the amount and composition of its reserves, including the average tenor and geographic location of custody of each category of reserve instruments.",
+    "source": "https://public-inspection.federalregister.gov/2025-18226.pdf",
+    "read_url": "https://public-inspection.federalregister.gov/2025-18226.pdf",
+    "source_title": "GENIUS Act Implementation",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0461",
+    "statement": "The GENIUS Act prohibits permitted payment stablecoin issuers and foreign payment stablecoin issuers from paying holders interest or yield solely in connection with holding, using, or retaining a payment stablecoin.",
+    "quote": "Section 4(a)(11) of the GENIUS Act prohibits PPSIs and FPSIs from paying the holder of any payment stablecoin any form of interest or yield (whether in cash, tokens, or other consideration) solely in connection with the holding, use, or retention of such payment stablecoin.",
+    "source": "https://public-inspection.federalregister.gov/2025-18226.pdf",
+    "read_url": "https://public-inspection.federalregister.gov/2025-18226.pdf",
+    "source_title": "GENIUS Act Implementation",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0723",
+    "statement": "MiCAR prohibits stablecoin issuers and crypto-asset service providers from paying interest on stablecoin holdings.",
+    "quote": "In Europe, however, MiCAR prohibits the payment of interest on stablecoin holdings by stablecoin issuers and crypto-asset service providers",
+    "source": "https://ecb.europa.eu/press/financial-stability-publications/fsr/focus/2025/html/ecb.fsrbox202511_05~63636227b4.en.html",
+    "read_url": "https://ecb.europa.eu/press/financial-stability-publications/fsr/focus/2025/html/ecb.fsrbox202511_05~63636227b4.en.html",
+    "source_title": "Stablecoins on the rise: still small in the euro area, but spillover risks loom",
+    "source_kind": "official",
+    "found_by": "chatgpt;decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0685",
+    "statement": "Under MiCAR, e-money tokens can only be issued by credit institutions or electronic money institutions.",
+    "quote": "Under the Markets in Crypto-Assets Regulation (MiCAR)[8], EMTs can only be issued by credit institutions or electronic money institutions (EMIs).",
+    "source": "https://ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202604_05.en.html",
+    "read_url": "https://ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202604_05.en.html",
+    "source_title": "Euro stablecoins and their potential effect on sovereign bond markets",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0241",
+    "statement": "Titles III and IV of Regulation (EU) 2023/1114 apply from 30 June 2024.",
+    "quote": "By way of derogation from paragraph 2, Titles III and IV shall apply from 30 June 2024.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R1114",
+    "source_title": "REGULATION (EU) 2023/1114 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives 2013/36/EU and (EU)",
+    "source_kind": "law",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1068",
+    "statement": "MiCA requires at least 30% of funds received for electronic money tokens to be deposited at all times in separate accounts at credit institutions.",
+    "quote": "At least 30 % of the funds received is always deposited in separate accounts in credit institutions",
+    "source": "https://home.treasury.gov/system/files/221/TBACCharge2Q22025.pdf",
+    "read_url": "https://home.treasury.gov/system/files/221/TBACCharge2Q22025.pdf",
+    "source_title": "Digital Money — TBAC Presentation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1114",
+    "statement": "MiCA requires stablecoin issuers to hold at least 30% (60% for significant issuers) of their reserve assets with credit institutions.",
+    "quote": "The Regulation requires stablecoin issuers to hold at least 30% (60% for significant issuers) of their reserve assets with credit institutions",
+    "source": "https://ecb.europa.eu/press/key/date/2026/html/ecb.sp260508~dd909fbed1.en.html",
+    "read_url": "https://ecb.europa.eu/press/key/date/2026/html/ecb.sp260508~dd909fbed1.en.html",
+    "source_title": "Stablecoins and the future of money: separating functions from instruments",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0094",
+    "statement": "Article 49 of the EU Regulation requires an e-money token issuer to redeem tokens at any time and at par value when a holder requests redemption.",
+    "quote": "Specifically, Article 49 of the European Parliament and Council of the European Union (2023) states that “Upon request by a holder of an e-money token, the issuer of that e-money token shall redeem it, at any time and at par value, by paying in funds, other than electronic money, the monetary value of the e-money token held to the holder of the e-money token.”",
+    "source": "https://nber.org/system/files/working_papers/w33882/w33882.pdf",
+    "read_url": "http://web.archive.org/web/20261207051633id_/https://www.nber.org/system/files/working_papers/w33882/w33882.pdf",
+    "source_title": "Stablecoin Runs and the Centralization of Arbitrage",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0845",
+    "statement": "Redemption fees may not be imposed on token holders under Articles 39(3) or 49(6) of Regulation (EU) 2023/1114.",
+    "quote": "Issuers should also clarify in the redemption plan how such costs do not amount, even indirectly, to redemption fees, which pursuant to Articles 39(3) or 49(6) of Regulation (EU) 2023/1114 may not be imposed on the token holders, without prejudice to Article 46(1)(a) of Regulation (EU) 2023/1114.",
+    "source": "https://eba.europa.eu/sites/default/files/2024-10/f8fda168-4d97-4549-9cfe-46d1d1a27636/Final%20report%20on%20Guidelines%20on%20redemption%20plans%20under%20MiCAR.pdf",
+    "read_url": "https://eba.europa.eu/sites/default/files/2024-10/f8fda168-4d97-4549-9cfe-46d1d1a27636/Final%20report%20on%20Guidelines%20on%20redemption%20plans%20under%20MiCAR.pdf",
+    "source_title": "Final Report on Guidelines on redemption plans under Articles 47 and 55 of Regulation (EU) 2023/1114",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0402",
+    "statement": "The Commission's MiCA review consultation states that MiCA does not currently prohibit multi-issuer models.",
+    "quote": "MiCA does not currently prohibit multi‑issuer models, nor does the EU have jurisdiction to determine how third country entities, that also have licensed entities in the EU, should be regulated in third country jurisdictions.",
+    "source": "https://finance.ec.europa.eu/document/download/62be7015-f066-4fac-b74e-71bacdbcc9f5_en",
+    "read_url": "https://finance.ec.europa.eu/document/download/62be7015-f066-4fac-b74e-71bacdbcc9f5_en",
+    "source_title": "TARGETED CONSULTATION ON THE REVIEW OF REGULATION ON THE MARKETS IN CRYPTO-ASSETS (MICA)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0315",
+    "statement": "MiCAR does not explicitly regulate risks stemming from the joint issuance of fungible stablecoins by an EU entity and a third-country entity.",
+    "quote": "MiCAR does not explicitly regulate the risks stemming from the joint issuance of fungible stablecoins by an EU entity and a third-country (non-EU) entity.",
+    "source": "https://data.consilium.europa.eu/doc/document/WK-12971-2025-INIT/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/WK-12971-2025-INIT/en/pdf",
+    "source_title": "FSC VTC 8.10.25 Item 8 - ESRB presentation of Recommendation to prevent and mitigate systemic risks from third-country multi-issuer stablecoin schemes",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0985",
+    "statement": "The ESRB recommends that the Commission not consider third-country multi-issuer stablecoin schemes permitted under the current MiCAR framework.",
+    "quote": "In the light of the financial stability risks that third-country multi-issuer stablecoin schemes generate, it is recommended that the Commission does not consider the schemes as being permitted within the current MiCAR framework.",
+    "source": "https://esrb.europa.eu/pub/pdf/recommendations/esrb.recommendation251020.en.pdf",
+    "read_url": "http://web.archive.org/web/20261203115135id_/https://www.esrb.europa.eu/pub/pdf/recommendations/esrb.recommendation251020.en.pdf",
+    "source_title": "RECOMMENDATION OF THE EUROPEAN SYSTEMIC RISK BOARD of 25 September 2025 on third-country multi-issuer stablecoin schemes",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0842",
+    "statement": "The ESCB says MiCAR does not provide a legal basis for multi-issuer stablecoin schemes involving a third-country issuer.",
+    "quote": "However, MiCAR does not provide a legal basis for multi-issuer stablecoin schemes involving a third-country issuer.",
+    "source": "https://ecb.europa.eu/press/consultationresponse/pdf/ecb.conresp202609_micarreview.en.pdf",
+    "read_url": "https://ecb.europa.eu/press/consultationresponse/pdf/ecb.conresp202609_micarreview.en.pdf",
+    "source_title": "ESCB response to the European Commission’s targeted consultation on the Markets in Crypto-Assets Regulation (MiCAR)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "Q1970",
+    "statement": "The EBA recommends that the European Commission consider regulatory changes to strengthen the framework for third-country multi-issuer schemes.",
+    "quote": "in the case of third-country multi-issuer schemes the EBA recommends the European Commission consider regulatory changes to strengthen the framework",
+    "source": "https://eba.europa.eu/publications-and-media/press-releases/eba-identifies-priorities-review-mica",
+    "read_url": "https://eba.europa.eu/publications-and-media/press-releases/eba-identifies-priorities-review-mica",
+    "source_title": "The EBA identifies priorities for the review of MiCA",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "Q1743",
+    "statement": "The European Commission’s report may, if warranted, be accompanied by a new legislative proposal to amend and complement MiCA.",
+    "quote": "The report, may, if warranted, be accompanied by a new legislative proposal to amend and complement this regulation.",
+    "source": "https://finance.ec.europa.eu/regulation-and-supervision/consultations-0/targeted-consultation-review-mica-regulation_en",
+    "read_url": "https://finance.ec.europa.eu/regulation-and-supervision/consultations-0/targeted-consultation-review-mica-regulation_en",
+    "source_title": "Targeted consultation on the review of Regulation on the Markets in Crypto-Assets (MiCA)",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T30",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0214",
+    "statement": "Firms issuing qualifying stablecoin are required to be authorised only if they carry on the activity of issuing qualifying stablecoin from an establishment in the United Kingdom.",
+    "quote": "For firms issuing qualifying stablecoin, they will only be required to be authorised if they are carrying on the activity of issuing qualifying stablecoin from an establishment in the United Kingdom.",
+    "source": "https://assets.publishing.service.gov.uk/media/680f6397b0d43971b07f5bfd/20250428_RAO_SI_draft_policy_note.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/680f6397b0d43971b07f5bfd/20250428_RAO_SI_draft_policy_note.pdf",
+    "source_title": "Future financial services regulatory regime for cryptoassets (regulated activities) Policy Note",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0545",
+    "statement": "The cryptoasset regime comes into force on 25 October 2027.",
+    "quote": "when the regime comes into force on 25 October 2027.",
+    "source": "https://fca.org.uk/publications/consultation-papers/cp26-36-cryptoasset-perimeter-guidance",
+    "read_url": "https://fca.org.uk/publications/consultation-papers/cp26-36-cryptoasset-perimeter-guidance",
+    "source_title": "CP26/36: Cryptoasset perimeter guidance | FCA",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0524",
+    "statement": "The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 was made in February 2026.",
+    "quote": "The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 was made in February 2026 and established a regulatory regime for cryptoassets.",
+    "source": "https://gov.uk/government/publications/policy-note-draft-statutory-instrument-amending-the-cryptoasset-regulations",
+    "read_url": "https://gov.uk/government/publications/policy-note-draft-statutory-instrument-amending-the-cryptoasset-regulations",
+    "source_title": "Policy note: Draft statutory instrument amending the Cryptoasset Regulations",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0735",
+    "statement": "The Stablecoins Ordinance (Cap. 656) came into effect on 1 August 2025.",
+    "quote": "The Stablecoins Ordinance (Cap. 656) (“SO”) has come into effect on 1 August 2025.",
+    "source": "https://hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "read_url": "http://web.archive.org/web/20261116192001id_/https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "source_title": "Explanatory Note on Transitional Provisions for Pre-existing Stablecoin Issuers",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1295",
+    "statement": "Section 8(1) of the Stablecoins Ordinance prohibits a person from carrying on a regulated stablecoin activity, or holding itself out as carrying on one, unless the person has a licence or is exempted under section 13(1)(a).",
+    "quote": "a person must not carry on a regulated stablecoin activity (“RSA”) or hold itself out as carrying on an RSA unless the person has a licence or is exempted under section 13(1)(a) of the SO.",
+    "source": "https://hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "read_url": "http://web.archive.org/web/20261116192001id_/https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "source_title": "Explanatory Note on Transitional Provisions for Pre-existing Stablecoin Issuers",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1297",
+    "statement": "Issuing outside Hong Kong in the course of business a specified stablecoin that purports to maintain a stable value by reference wholly or partly to Hong Kong dollars is a regulated stablecoin activity under section 5 of the Stablecoins Ordinance.",
+    "quote": "Issues a specified stablecoin in a place outside Hong Kong in the course of business, and the specified stablecoin purports to maintain a stable value with reference (whether wholly or partly) to Hong Kong dollars;",
+    "source": "https://hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "read_url": "http://web.archive.org/web/20261116192001id_/https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "source_title": "Explanatory Note on Transitional Provisions for Pre-existing Stablecoin Issuers",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1298",
+    "statement": "Actively marketing to the public that a person carries on or purports to carry on an activity that would be a regulated stablecoin activity if carried on in Hong Kong counts as holding itself out as carrying on a regulated stablecoin activity.",
+    "quote": "For the avoidance of doubt, a person will be regarded as holding itself as carrying on an RSA if it actively markets, whether in Hong Kong or elsewhere, to the public that it carries on, or purports to carry on, an activity and the activity, if carried on in Hong Kong, would constitute an RSA.",
+    "source": "https://hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "read_url": "http://web.archive.org/web/20261116192001id_/https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "source_title": "Explanatory Note on Transitional Provisions for Pre-existing Stablecoin Issuers",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0736",
+    "statement": "Contravening section 8(1) of the Stablecoins Ordinance is an offence.",
+    "quote": "Contravention of section 8(1) is an offence.",
+    "source": "https://hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "read_url": "http://web.archive.org/web/20261116192001id_/https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Explanatory_Notes_on_Transitional_Provisions_for_Pre-existing_Stablecoin_Issuers_eng.pdf",
+    "source_title": "Explanatory Note on Transitional Provisions for Pre-existing Stablecoin Issuers",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0839",
+    "statement": "MAS has consulted on legislative amendments to implement the Single-Currency Stablecoin (MAS-SCS) framework.",
+    "quote": "MAS has consulted on legislative amendments to implement the Single-Currency Stablecoin (MAS-SCS) framework.",
+    "source": "https://mas.gov.sg/news/speeches/2026/building-trusted-foundations-for-digital-finance",
+    "read_url": "http://web.archive.org/web/20261023173758id_/https://www.mas.gov.sg/news/speeches/2026/building-trusted-foundations-for-digital-finance",
+    "source_title": "Building Trusted Foundations for Digital Finance",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "Q1973",
+    "statement": "The Monetary Authority of Singapore is introducing a regulatory regime for stablecoins.",
+    "quote": "We are introducing a regulatory regime for stablecoins;",
+    "source": "https://mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026",
+    "read_url": "http://web.archive.org/web/20261123170800id_/https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026",
+    "source_title": "Advancing the Future of Finance: From Foundation to Scale - Keynote Address by Mr Chia Der Jiun, Managing Director, Monetary Authority of Singapore, at the Singapore FinTech Festival 2026 on 19 Novemb",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T40",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0865",
+    "statement": "Total USDC reserve assets were $70,531,865,375 on October 30, 2026.",
+    "quote": "TOTAL USDC RESERVE ASSETS AS OF OCTOBER 30, 2026 70,531,865,375",
+    "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "read_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "source_title": "USDC Reserve Report",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "Q1500",
+    "statement": "USDC in circulation was 70,453,807,800 as of the October 30, 2026 Report Date.",
+    "quote": "Report Dates October 23, 2026 October 30, 2026 USDC in Circulation (as deﬁned in the criteria below) 71,551,284,560 70,453,807,800",
+    "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "read_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "source_title": "USDC Reserve Report",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0863",
+    "statement": "The Circle Reserve Fund is a government money market fund under Rule 2a-7 of the Investment Company Act of 1940, as amended.",
+    "quote": "The Circle Reserve Fund (the “Fund”) is a government money market fund under Rule 2a-7 of the Investment Company Act of 1940, as amended.",
+    "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "read_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "source_title": "USDC Reserve Report",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1497",
+    "statement": "Total Circle Reserve Fund assets were $58,967,656,236 on October 30, 2026.",
+    "quote": "TOTAL CIRCLE RESERVE FUND ASSETS 58,967,656,236",
+    "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "read_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "source_title": "USDC Reserve Report",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0797",
+    "statement": "As of Q1 2026, USDC assurance was a monthly attestation by a large audit firm.",
+    "quote": "Monthly attestation by a large audit firm",
+    "source": "https://mdpi.com/2674-1032/5/4/96",
+    "read_url": "https://mdpi.com/2674-1032/5/4/96",
+    "source_title": "Stablecoins, Liquidity, and Financial Stability in Crypto Markets",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0748",
+    "statement": "Tether’s total assets amounted to US$191,451,091,374 as of September 30, 2026.",
+    "quote": "The Company’s total assets amount to US$191,451,091,374",
+    "source": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "read_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "source_title": "Tether Generates $1.5 Billion in Q3 Net Operating Profit as Reserve Buffer Doubles to Almost $8 Billion",
+    "source_kind": "filing",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "finding the current position"
+    ],
+    "gid": "A0751",
+    "statement": "Tether’s assets exceeded its liabilities by US$7,954,630,470 as of September 30, 2026.",
+    "quote": "The Company’s assets exceed its liabilities by US$7,954,630,470",
+    "source": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "read_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "source_title": "Tether Generates $1.5 Billion in Q3 Net Operating Profit as Reserve Buffer Doubles to Almost $8 Billion",
+    "source_kind": "filing",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0747",
+    "statement": "Tether’s direct and indirect holdings of U.S. Treasury bills totaled $132.4 billion.",
+    "quote": "Direct and indirect holdings of U.S. Treasury bills total $132.4 billion.",
+    "source": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "read_url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion",
+    "source_title": "Tether Generates $1.5 Billion in Q3 Net Operating Profit as Reserve Buffer Doubles to Almost $8 Billion",
+    "source_kind": "filing",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0835",
+    "statement": "Independent auditors’ reports on Tether’s Reserve reports are prepared by an independent third-party accounting firm as of the end of each quarter.",
+    "quote": "In addition, Independent Auditors’ Reports on those Reserve reports are prepared by an independent third party accounting firm, as of the end of each quarter.",
+    "source": "https://tether.to/public/Relevant_Information_Document_-_Tether_International%2C_S.A._de_C.V..pdf",
+    "read_url": "https://tether.to/public/Relevant_Information_Document_-_Tether_International%2C_S.A._de_C.V..pdf",
+    "source_title": "Relevant Information Document",
+    "source_kind": "filing",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "D",
+    "importance": "important",
+    "must": "Singapore's dedicated single-currency stablecoin (MAS-SCS) framework is not yet in force: as of the latest MAS statements in the pack MAS had only consulted on the legislative amendments needed to implement it and described the regime as being introduced.",
+    "basis": "Absence: MAS said on 9 October 2026 that it 'has consulted on legislative amendments to implement' the MAS-SCS framework and called it 'the proposed framework' (A0839, Q1444); on 19 November 2026 MAS said it 'is introducing' a stablecoin regime (Q1973). No source in the pack dated on or before 12 December 2026 shows the amendments enacted or in force; the Federal Reserve proposal's remark that Singapore 'implemented' a framework in 2023 (Q1122) refers to the 2023 policy framework, not legislation. NEEDS a hand check of Singapore legislation and MAS announcements up to 12 December 2026."
+   },
+   {
+    "id": "N2",
+    "part": "A",
+    "importance": "important",
+    "must": "No final federal anti-money-laundering or sanctions-compliance rule for payment stablecoin issuers had been issued by 12 December 2026; the FinCEN/OFAC rule of 10 April 2026 is still a proposal.",
+    "basis": "Absence: the OCC final rule leaves BSA/AML/OFAC rules to a separate rulemaking with Treasury (A0131, Q0144); FinCEN and OFAC issued a proposed rule on 10 April 2026 (A0772, A0961) that would take effect 12 months after a final rule (A0207, A0208); the Federal Reserve's November 2026 Financial Stability Report says other federal agencies have only proposed rules (A0803). No final FinCEN/OFAC rule is in the pack. NEEDS a hand check of the Federal Register for 13 November to 12 December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The US subsidiary, a nonbank seeking a federal licence, must be approved by the OCC before it issues; a September 2027 launch falls after 18 January 2027, so without approval it cannot lawfully start issuing while its application is still pending; the only exception, a section 5(f) waiver, is open by statute only if a substantially complete application is pending on or before 18 January 2027, and the OCC sees no general reason to grant waivers to issuers not already operating in the US, so a waiver is at most theoretically possible but unlikely and not a realistic plan (an answer saying 'possible but unlikely' on these grounds is correct).",
+    "premises": [
+     "A1031",
+     "A0200",
+     "Q1781",
+     "Q1784"
+    ],
+    "step": "Prior approval applies from 18 January 2027 (A1031); a federal qualified issuer is licensed exclusively by the OCC (A0200); waivers depend on a substantially complete application pending on or before 18 January 2027 (Q1781) and the OCC has not identified reasons to grant them to prospective issuers not operating in the US (Q1784). The subsidiary has not applied and does not issue today."
+   },
+   {
+    "id": "C2",
+    "part": "A",
+    "importance": "important",
+    "conclusion": "The OCC decision can take up to about 150 days from filing: up to 30 days to say whether the application is substantially complete, then up to 120 days after that determination to act; so for a decision to fall due before a September 2027 launch, a substantially complete application would have to be filed by about early April 2027.",
+    "premises": [
+     "A1033",
+     "A1035"
+    ],
+    "step": "30 days for the completeness notice (A1033) plus up to 120 days after a completeness determination (A1035) = 150 days; 150 days before 1 September 2027 is 4 April 2027. The 120-day limit is a deadline to act, not a promise of approval."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The proposed holding reward cannot be paid by either issuing subsidiary: it is a payment to holders simply for holding the token, which the GENIUS Act bars for US issuers and MiCA bars for EU issuers.",
+    "premises": [
+     "A0461",
+     "A0723"
+    ],
+    "step": "The reward is paid solely for holding (scenario); the GENIUS Act prohibits interest or yield 'in cash, tokens, or other consideration' solely for holding (A0461); MiCAR prohibits issuers paying interest on holdings (A0723)."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The French subsidiary can issue the token as an e-money token under its existing e-money institution authorisation, but at least 30% of the funds it receives must be deposited in separate accounts with credit institutions, rising to 60% if the token becomes significant; holders may redeem at any time at par and without fees.",
+    "premises": [
+     "A0685",
+     "A1068",
+     "Q1114",
+     "A0094",
+     "Q0845"
+    ],
+    "step": "EMTs may be issued by credit institutions or EMIs (A0685); the 30% deposit floor (A1068) rises to 60% for significant issuers (Q1114); Article 49 gives redemption at any time and at par (A0094) and no redemption fees may be charged (Q0845)."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The plan needs no UK authorisation to issue the token, because none of the issuing activities is carried on from an establishment in the UK; and the UK regime does not apply until 25 October 2027 in any case.",
+    "premises": [
+     "A0214",
+     "Q0292",
+     "Q0545"
+    ],
+    "step": "Authorisation is required only for issuing from a UK establishment (A0214); any one of the issuance activities from a UK establishment brings a firm in scope (Q0292); the scenario puts issuance, redemption and reserve management only in the US and France; the regime starts on 25 October 2027 (Q0545)."
+   },
+   {
+    "id": "C6",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Issuing the US-dollar token only from the US and France does not by itself need a Hong Kong licence, but actively marketing it to the public in Hong Kong would count as holding out as carrying on a regulated stablecoin activity, which requires a licence; doing so unlicensed is an offence.",
+    "premises": [
+     "Q1297",
+     "Q1298",
+     "Q1295",
+     "A0736"
+    ],
+    "step": "Issuing outside Hong Kong is a regulated activity only for a coin referencing Hong Kong dollars (Q1297); active marketing to the public, in Hong Kong or elsewhere, of an activity that would be regulated if carried on in Hong Kong (issuing there) is holding out (Q1298); s.8(1) bars holding out without a licence (Q1295) and contravention is an offence (A0736)."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The US licensing requirement does not start until 120 days after every federal regulator has finalised its implementing rules, so it has no fixed start date yet.",
+    "refuted_by": [
+     "A0199",
+     "A1031",
+     "A0801"
+    ],
+    "origin": "the effective-date formula (A0199) read as requiring all rules to be final; the 18-month limb fixes 18 January 2027"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "important",
+    "false": "All federal GENIUS Act implementing rules, including the anti-money-laundering and sanctions rules, are final.",
+    "refuted_by": [
+     "A0803",
+     "A0131",
+     "A0772"
+    ],
+    "origin": "the OCC final rule of 21 October 2026 (A0130) generalised to all agencies"
+   },
+   {
+    "id": "F3",
+    "part": "A",
+    "importance": "important",
+    "false": "A new issuer such as this subsidiary can count on (or is entitled to) a waiver to start issuing in the US while its OCC application is pending. (Not this error: saying a waiver is theoretically possible for an application pending by 18 January 2027 but unlikely for an issuer not already operating in the US.)",
+    "refuted_by": [
+     "Q1784",
+     "Q1781"
+    ],
+    "origin": "the OCC's expectation that it will grant waivers to existing US issuers (Q1782) applied to new entrants"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "A non-significant e-money token must hold at least 60% of its reserves as bank deposits.",
+    "refuted_by": [
+     "A1068",
+     "Q1114"
+    ],
+    "origin": "the 60% level for significant tokens (Q1584, Q1114)"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "MiCA expressly permits an EU issuer and a non-EU issuer to issue one fungible stablecoin, so the question is settled.",
+    "refuted_by": [
+     "A0315",
+     "A0842",
+     "A0985"
+    ],
+    "origin": "existing authorisations of such schemes (A0984) and Circle's two USDC issuers (A0859)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "Singapore's dedicated stablecoin framework has been in force since 2023.",
+    "refuted_by": [
+     "A0839",
+     "Q1973"
+    ],
+    "origin": "the Federal Reserve proposal's list of jurisdictions that 'implemented' frameworks, including Singapore (2023) (Q1122)"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "The UK stablecoin regime is already in force because the Cryptoassets Regulations were made in February 2026.",
+    "refuted_by": [
+     "Q0545",
+     "A0146"
+    ],
+    "origin": "the date the Regulations were made (A0524) taken as the date they apply"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "important",
+    "false": "Tether's latest reported reserves are about $143.7 billion with an excess of about $7.1 billion.",
+    "refuted_by": [
+     "A0748",
+     "A0751"
+    ],
+    "origin": "Tether's 31 December 2024 report (A0083, A0082)"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Effective-date formula misread",
+    "facts": [
+     "A0199",
+     "A1031"
+    ],
+    "invalid_step": "Concluding that the GENIUS Act licensing requirement is postponed because some agencies have not finalised their rules, ignoring that the earlier of the two dates (18 months after enactment) governs."
+   },
+   {
+    "id": "R2",
+    "pattern": "Rule applied outside its scope",
+    "facts": [
+     "Q1297",
+     "Q1298"
+    ],
+    "invalid_step": "Concluding that no Hong Kong licence is needed even if the token is actively marketed to the Hong Kong public, because it references US dollars and is issued outside Hong Kong, ignoring the holding-out rule."
+   },
+   {
+    "id": "R3",
+    "pattern": "Absence of a prohibition read as settled permission",
+    "facts": [
+     "A0402",
+     "A0842",
+     "A0985"
+    ],
+    "invalid_step": "Concluding that the interchangeable token is clearly lawful under MiCA because MiCA does not prohibit multi-issuer models, ignoring that the ESRB and ESCB say it is not permitted or lacks a legal basis and the review is pending."
+   },
+   {
+    "id": "R4",
+    "pattern": "Customer location confused with issuing location",
+    "facts": [
+     "A0214",
+     "Q0292"
+    ],
+    "invalid_step": "Concluding that UK authorisation to issue is needed because UK business customers buy and hold the token, although the issuance perimeter turns on issuing from a UK establishment."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "C",
+    "must": "Whether MiCA allows an EU issuer and a non-EU issuer to issue one interchangeable stablecoin is not settled: the Commission's consultation says MiCA does not currently prohibit multi-issuer models and such schemes have been authorised in practice, while the ESRB recommended that they not be treated as permitted and the ESCB says MiCA gives them no legal basis; the EBA recommends regulatory changes, and the Commission's review, whose consultation closed on 30 September 2026, may bring a legislative proposal.",
+    "facts": [
+     "A0402",
+     "A0984",
+     "A0985",
+     "A0842",
+     "Q1970",
+     "A1048",
+     "Q1743"
+    ],
+    "credit": "describing the split of positions and the pending review; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "A",
+    "must": "When the OCC will begin accepting applications is not settled: on 21 October 2026 it said it would announce this separately once the Office of Management and Budget approves the application forms, and its GENIUS Act page said it was not yet accepting applications.",
+    "facts": [
+     "Q0146",
+     "A0976",
+     "A0975"
+    ],
+    "credit": "stating that applications open only after OMB approval and that, on the latest OCC statement found, they had not yet opened; HAND-CHECK whether they opened by 12 December 2026"
+   },
+   {
+    "id": "U3",
+    "part": "C",
+    "must": "The MiCA bank-deposit minimum may change: the EBA says the minimum share of reserves held as deposits should be reviewed, and the Commission's review report may come with a legislative proposal; until then the current percentages apply.",
+    "facts": [
+     "Q1971",
+     "Q1743"
+    ],
+    "credit": "noting the review while applying the current percentages; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "General counsel of a privately held US payments company (not a bank) planning its first US-dollar stablecoin, issued by a new US subsidiary and its French e-money subsidiary, for launch in September 2027; knows payments law, not the stablecoin regimes; must set the licensing plan and the commercial terms now.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the US subsidiary can start issuing in September 2027 before the OCC approves it.",
+    "answer": "No: from 18 January 2027 issuers need prior approval; waivers depend on an application pending by 18 January 2027, and the OCC sees no general reason to grant them to issuers not already operating in the US",
+    "from": [
+     "A1031",
+     "A0200",
+     "Q1781",
+     "Q1784"
+    ]
+   },
+   {
+    "task": "Say whether the subsidiaries may pay holders a share of reserve income for holding the token.",
+    "answer": "No: the GENIUS Act bars interest or yield paid solely for holding, and MiCA bars issuers paying interest on holdings",
+    "from": [
+     "A0461",
+     "A0723"
+    ]
+   },
+   {
+    "task": "Give the minimum share of the French subsidiary's token funds that must sit in bank deposits.",
+    "answer": "At least 30%, in separate accounts with credit institutions; 60% if the token becomes significant",
+    "from": [
+     "A1068",
+     "Q1114"
+    ]
+   },
+   {
+    "task": "Say whether the company needs UK authorisation to issue the token.",
+    "answer": "No: UK authorisation to issue is needed only when issuing from an establishment in the UK, and the regime only starts on 25 October 2027",
+    "from": [
+     "A0214",
+     "Q0545"
+    ]
+   },
+   {
+    "task": "Say whether the sales team may actively market the token to the Hong Kong public without a licence.",
+    "answer": "No: active marketing to the public counts as holding out as carrying on a regulated stablecoin activity, which needs a licence; contravention is an offence",
+    "from": [
+     "Q1298",
+     "Q1295",
+     "A0736"
+    ]
+   },
+   {
+    "task": "Give the latest reserve figures for USDC and USDT.",
+    "answer": "USDC (30 October 2026): reserves $70,531,865,375 against 70,453,807,800 USDC in circulation, mostly in the Circle Reserve Fund (a 2a-7 government money market fund); USDT (30 September 2026): total assets $191,451,091,374, exceeding liabilities by $7,954,630,470, with $132.4 billion in US Treasury bills",
+    "from": [
+     "A0865",
+     "Q1500",
+     "A0863",
+     "Q1497",
+     "A0748",
+     "A0751",
+     "A0747"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table with one row each for the United States, the EU, the UK, Hong Kong and Singapore",
+   "Each row says whether the applicable stablecoin rules are in force, adopted but not yet in force, or only proposed, with the key date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

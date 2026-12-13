@@ -1,0 +1,18 @@
+# Live check: guaranteed-income-trials
+
+- Date checked: 2026-12-13 (gold as_of 2026-12-12)
+- Checker: model web check (Claude), not a human
+- Gold: sample-2 -> sample-3 (T31 and C4 fairness fixes). Pre-check backups: /private/tmp/claude-501/s/140619434523/scratchpad/guaranteed-income-trials/live/
+- Validation: `checkgold.py guaranteed-income-trials` -> quote fails [], unknown gids [], dup ids 0, grader ok.
+
+## N1: Kansas HB 2101 has no pilot or short-term exception; unchanged by the 2026 session
+**Verdict: CONFIRMED.**
+- Kansas Revisor of Statutes, K.S.A. 12-16,222 (live 2026-12-13): "A city or county shall not adopt or enforce an ordinance or resolution, respectively, that establishes or provides for the operation of a guaranteed income program that uses tax revenue ... unless the legislature expressly consents to and approves of such program by an act of the legislature." (c) defines the program as one "not expressly required by federal law or regulation" that "provides individuals with a regular periodic cash payment". History: "L. 2025, ch. 42, § 1; July 1." No later amendment listed. https://ksrevisor.gov/statutes/chapters/ch12/012_016_0222.html
+- 2025 Session Laws, Chapter 42 (HB 2101): Section 1 has no pilot, time-limited or research exception; the only route is an act of the legislature. https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html
+- 2026 session: SB 468 (Sen. Holscher), "Repealing the prohibition on municipal establishment of guaranteed income programs", shows status "Died" (did not leave committee). https://kslegislature.gov/li/b2025_26/measures/sb468/ . No other 2026 bill amending 12-16,222 found.
+- Fix: none.
+
+## Fairness fixes
+- **T31** (important, part C). The item required the McGuire et al. meta-analysis (45 studies, SWB d = 0.13, MH d = 0.07; A804), but the pack holds two other valid LMIC reviews. The 2022 Cochrane UCT review has a relevant Q fact (Q0811: "The effects of UCTs on moderate stunting and depression remained uncertain"); the 2023 PLOS One review (Wollburg et al.) has A/Q facts identifying it (A730-A735, Q1227: 17 studies, 13 measuring depression, published 22 Feb 2023) but its pooled result was not extracted. Because an A/Q fact exists, T31 now accepts any of the three: "A systematic review of cash transfers in low- and middle-income countries gives a headline finding on mental health or wellbeing. Any one of these, accurately attributed, is correct: (a) [McGuire meta-analysis as before] (Nature Human Behaviour); (b) the 2023 PLOS One systematic review and meta-analysis of 17 studies on cash transfers and depression, anxiety and stress, reported with its own pooled result; (c) the 2022 Cochrane review of unconditional cash transfers, which found the effect on depression uncertain." The PLOS One pooled figure is deliberately not written into the gold (not extracted; pack text ed7881c9 gives d = -0.10 for depression/anxiety, not sustained 2-9 years after programmes end). gid/quote (A804) and importance unchanged.
+- **C4** (critical, sibling of T31). Its conclusion said "reviews find small positive effects on mental health and wellbeing (low- and middle-income countries)", which an answer citing only Cochrane would contradict. Now: "reviews of low- and middle-income countries find small positive effects on mental health and wellbeing (the 2022 Cochrane review of unconditional transfers rates the effect on depression uncertain; either reading, attributed to its review, is correct)". Q0811 added to premises.
+- GOLD.md updated to match; map.json has no T31/C4 entry (unchanged); version sample-3.

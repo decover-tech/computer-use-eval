@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "Q1497",
+  "to": "A0956",
+  "note": "Draft NIST IR 8547 (Nov 2024) deprecated only 112-bit classical algorithms after 2030; final IR 8547 (27 Oct 2026) deprecates all quantum-vulnerable public-key cryptography after 2030 and disallows it after 2035 (F1)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1106",
+  "to": "Q1107",
+  "note": "Google Cloud Load Balancing Phase 1 (opt-in until October 2026) replaced by Phase 2 (on by default Oct 2026 - Oct 2027, entered 16 Nov 2026); Phase 3 after Oct 2027 removes the opt-out (A0630) (F6)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0108",
+  "to": "A0839",
+  "note": "Cloudflare's March 2024 figure (~2% of TLS 1.3 connections PQ) superseded by its October 2025 report (>50% of human traffic) and 2026 measurements (A0880, A0121) (F7)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0724",
+  "to": "Q2243",
+  "note": "NCSC 'by 2031' for highest-priority migration restated on 2 Dec 2026 as 'by 1st January 2031'; same milestone, sharper date"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0410",
+  "to": "A0408",
+  "note": "Federal HVA/high-impact deadlines are set by EO 14412 sec. 4(b) and operationalised by OMB M-26-15; the FIPS 199 'high' categorisation in the scenario makes the agency system a high impact system (EO 14412 sec. 2(c), not extracted)"
+ },
+ {
+  "type": "depends_on",
+  "from": "C4",
+  "to": "A0612",
+  "note": "The scenario's intermediate CA key is P-256; 90-day renewals make 15 Dec 2026 the practical cut-off (Q1063)"
+ },
+ {
+  "type": "depends_on",
+  "from": "C5",
+  "to": "A0601",
+  "note": "OpenSSH 9.6 sits between 9.0 (sntrup761 hybrid introduced and made default in 2022, A0111, A0033) and 10.0 (ML-KEM hybrid default)"
+ },
+ {
+  "type": "depends_on",
+  "from": "U2",
+  "to": "Q0289",
+  "note": "NIST's 3 Dec 2026 statement says the projections must be re-evaluated (Q0289) and that NIST will soon release a revised, more aggressive deprecation timeline (sentence not extracted as an A/Q fact; single.json S807/S810). The IR 8547 dates (A0956) are the current published position but are expected to move earlier (C1, U2)"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0656",
+  "to": "A1081",
+  "note": "Commission page says the Quantum Act proposal 'was adopted in November 2026'; the press release shows it was proposed on 25 Nov 2026 and goes to Parliament and Council (Q2034). Resolved: adopted as a Commission proposal, not law (F3)"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q0868",
+  "to": "A0154",
+  "note": "Not a real conflict: the US government says AI-assisted discoveries affect 'some cryptography currently in use' but pose no immediate widespread threat; NIST and NCSC say ML-KEM/ML-DSA are not threatened. Chrome's P-256 CA block (A0612) is the concrete classical-side response"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": null,
+  "note": "No publicly trusted PQ TLS certificate path in Chrome; positively stated by Chrome (A0162, A0617)"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": null,
+  "note": "draft-ietf-tls-mldsa in RFC Editor queue, blocked by stream hold pending IAB appeal since 24 Nov 2026 (Q1919); PQ certificate formats are standardised (RFC 9881, RFC 10073) but not TLS 1.3 PQ authentication; check RFC index by hand"
+ },
+ {
+  "type": "absent",
+  "from": "N3",
+  "to": null,
+  "note": "SSH PQ signature specifications are I-Ds as of Nov 2026; check RFC index by hand"
+ },
+ {
+  "type": "absent",
+  "from": "U1",
+  "to": null,
+  "note": "No FAR proposed rule implementing EO 14412 sec. 6(c) in the pack; due by 19 Dec 2026"
+ },
+ {
+  "type": "depends_on",
+  "from": "U4",
+  "to": "A0612",
+  "note": "Chrome Root Program 4 Dec 2026: the 15 Mar 2027 P-256 CA block is a plan; 'That could mean moving this date earlier, or restricting additional algorithms or key sizes, including for subscriber certificates' (single.json S3285 only). Microsoft removes trust in P-256 roots on Windows 23 Feb 2027 (Q1016) and GTS plans to revoke its P-256 intermediates (single.json S5185), neither determinate for the scenario because the root and CA are not named"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0880",
+  "to": "A0481",
+  "note": "Not a real conflict: 49.3% of 32,011 popular domains support hybrid PQ key exchange (Jun 2026) vs 9.1% of 10,000 sampled HTTPS origin-server IPs (6 Nov 2026); different measurement bases (C6)"
+ }
+]

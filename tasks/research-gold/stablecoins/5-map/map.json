@@ -1,0 +1,98 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0748",
+  "to": "A0083",
+  "note": "Tether's 30 Sep 2026 total assets ($191.45bn, A0748) replace the 31 Dec 2024 reserves figure ($143.7bn)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0751",
+  "to": "A0082",
+  "note": "Excess of $7.95bn at 30 Sep 2026 replaces $7.09bn at 31 Dec 2024"
+ },
+ {
+  "type": "replaces",
+  "from": "A0751",
+  "to": "A0745",
+  "note": "Q3 2026 buffer $7.95bn replaces the $4.1bn end-Q2 2026 buffer"
+ },
+ {
+  "type": "replaces",
+  "from": "A0865",
+  "to": "A0220",
+  "note": "USDC reserves at 30 Oct 2026 (Nov 2026 report) replace the 30 Sep 2026 figure ($73.96bn) in the Oct 2026 report"
+ },
+ {
+  "type": "replaces",
+  "from": "Q1500",
+  "to": "Q0304",
+  "note": "USDC in circulation 70,453,807,800 at 30 Oct 2026 replaces 73,878,861,314 at 30 Sep 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A0802",
+  "to": "A0877",
+  "note": "The OCC proposal of 25 Feb 2026 was replaced by the final rule announced 21 Oct 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0545",
+  "to": "Q0294",
+  "note": "HM Treasury's 2025 plan to legislate by end-2025 was overtaken: Regulations made Feb 2026 (A0524), regime in force 25 Oct 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1031",
+  "to": "A0199",
+  "note": "18 Jan 2027 is the 18-month limb of the effective-date formula (earlier of 18 months or 120 days after final rules)"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1784",
+  "to": "Q1781",
+  "note": "Waiver availability depends on a substantially complete application pending by 18 Jan 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1298",
+  "to": "Q1295",
+  "note": "Active marketing is caught because s.8(1) also bars holding out as carrying on a regulated stablecoin activity"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q1114",
+  "to": "A0049",
+  "note": "The 60% level applies only if the token is classified as significant (EUR 5bn market-size criterion among others, A0347)"
+ },
+ {
+  "type": "contradicts",
+  "from": "Q1122",
+  "to": "A0839",
+  "note": "Fed proposal lists Singapore as having implemented a framework in 2023; MAS in Oct 2026 had only consulted on the legislative amendments to implement the MAS-SCS framework"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0402",
+  "to": "A0842",
+  "note": "Commission consultation: MiCA does not currently prohibit multi-issuer models; ESCB: MiCAR provides no legal basis for third-country multi-issuer schemes"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0984",
+  "to": "A0985",
+  "note": "Two multi-issuer schemes authorised by Sept 2025 while the ESRB recommends they not be treated as permitted"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": "A0839",
+  "note": "No source shows the MAS-SCS legislative amendments enacted or in force by 12 Dec 2026"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": "A0772",
+  "note": "No final FinCEN/OFAC rule for payment stablecoin issuers in the pack; latest is the 10 Apr 2026 proposal"
+ }
+]

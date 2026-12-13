@@ -1,0 +1,104 @@
+[
+ {
+  "type": "replaces",
+  "from": "Q0675",
+  "to": "A314",
+  "note": "NCD 210.3 reconsideration effective 8 June 2026 replaced the 2021 blood-based criterion (>=74% sensitivity, >=90% specificity) with two criteria for all non-invasive biomarker tests"
+ },
+ {
+  "type": "replaces",
+  "from": "A471",
+  "to": "A226",
+  "note": "ACS (May 2026): CMS had not covered mt-sRNA; ColoSense payable from 8 June 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "A236",
+  "to": "Q0412",
+  "note": "SimpleScreen was under FDA review in May 2026; approved 24 July 2026"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0799",
+  "to": "A592",
+  "note": "CT colonography covered from 1 Jan 2025 (CY2025 PFS); the 2023 NCD version still listed it as non-covered (2009 decision, A494); the June 2026 NCD no longer lists it"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0863",
+  "to": "Q0862",
+  "note": "Special coinsurance for tissue removal at screening colonoscopy: 15% in 2023-2026, 10% in 2027-2029, 0% from 2030 (Q0864)"
+ },
+ {
+  "type": "replaces",
+  "from": "A656",
+  "to": "A249",
+  "note": "USPSTF 2021 lowered the start age from 50 (2016) to 45"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0994",
+  "to": "A095",
+  "note": "The 2008 grade D against screening over 85 is not in the 2021 statement, which says evidence is lacking"
+ },
+ {
+  "type": "replaces",
+  "from": "A523",
+  "to": "A522",
+  "note": "ACS May 2026 update (same 45-75 band; adds mt-sRNA; blood tests recommended but not preferred)"
+ },
+ {
+  "type": "replaces",
+  "from": "Q0767",
+  "to": "A415",
+  "note": "Supreme Court (27 June 2025) reversed the Braidwood rulings"
+ },
+ {
+  "type": "depends_on",
+  "from": "A646",
+  "to": "Q0829",
+  "note": "NCD effective 8 June 2026; contractor implementation 4 January 2027"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0863",
+  "to": "Q1380",
+  "note": "The 10% rate applies to screening colonoscopy involving removal of tissue in the same encounter (410.37(j))"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0338",
+  "to": "A717",
+  "note": "Follow-up colonoscopy is integral to the USPSTF-recommended screening"
+ },
+ {
+  "type": "contradicts",
+  "from": "A744",
+  "to": "A155",
+  "note": "CONFIRM end: VA page September 2028, trial listing December 2028 (estimated); an older paper said 2027 (Q1390). Not decisive: results unavailable either way"
+ },
+ {
+  "type": "contradicts",
+  "from": "A490",
+  "to": "A063",
+  "note": "AGA says Shield and SimpleScreen are the only FDA-approved blood tests; Epi proColon was approved in 2016 for people who had not completed screening. Not decisive: the question asks about primary screening"
+ },
+ {
+  "type": "absent",
+  "from": "N1",
+  "to": "Q0128",
+  "note": "No new USPSTF draft in the pack; NEEDS a hand check"
+ },
+ {
+  "type": "absent",
+  "from": "N2",
+  "to": "A489",
+  "note": "No USPSTF recommendation on blood tests"
+ },
+ {
+  "type": "depends_on",
+  "from": "Q0911",
+  "to": "Q0863",
+  "note": "A follow-on colonoscopy after a positive stool/blood test is free only if no tissue is removed; with polypectomy the special coinsurance applies (10% in 2027-2029). Source: CY2023 PFS final rule (doc d92a102a238b9695ffe9, FR 18 Nov 2022); not extracted by any model (audit 2026-12-13)"
+ }
+]

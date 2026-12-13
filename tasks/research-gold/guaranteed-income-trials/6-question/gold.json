@@ -1,0 +1,1175 @@
+{
+ "topic": "guaranteed-income-trials",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I am the budget director of a county in Kansas. Three county commissioners want the county to pay $500 a month for three years, with no conditions attached, to 250 residents aged 21 to 40 whose household income is below 200% of the federal poverty line; many of them are parents of young children. The payments would come from the county general fund, which is financed by property tax, and would be set up by county resolution to start in 2027. Other commissioners object that recipients will stop working, that the money will push up local prices and hurt neighbours who do not get it, and that the largest publicly funded program of this kind in the country, run by a county in the Chicago area, was dropped when its two-year pilot payments ended in early 2025. I have to brief the full commission.\n\nAs of 12 December 2026, what do the law and the evidence say about this proposal? Cover:\n(A) whether state law lets the county adopt and fund this program, what would have to happen first, and whether the claim about the Chicago-area county is right;\n(B) what the randomized trials whose participants were all aged 21 to 40 and were paid a monthly unconditional income for three years, in the United States and in Europe, found about recipients' employment, working hours and earnings, and about the income of others in their household;\n(C) what those same trials found about recipients' physical and mental health, and what systematic reviews conclude about cash transfers and mental health or wellbeing, separately for high-income and for low- and middle-income countries;\n(D) what randomized evidence from the United States shows about the health and development of young children in low-income families that receive monthly unconditional cash;\n(E) what randomized studies that put cash into whole local economies in low- and middle-income countries found about local prices and about people who did not receive the cash.\n\nFinish with exactly five numbered findings for the commission, one for each of (A) to (E), each with its source, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0600",
+    "statement": "Kansas House Bill 2101 (2025 Session Laws of Kansas, Chapter 42) prohibits cities and counties from adopting or enforcing an ordinance or resolution that establishes or provides for the operation of a guaranteed income program that uses tax revenue, unless the legislature expressly consents to and approves the program by an act of the legislature.",
+    "quote": "A city or county shall not adopt or enforce an ordinance or resolution, respectively, that establishes or provides for the operation of a guaranteed income program that uses tax revenue unless the legislature expressly consents to and approves of such program by an act of the legislature.",
+    "source": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "read_url": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "source_title": "An Act concerning public assistance; prohibiting cities and counties from adopting or implementing a guaranteed income program; rendering prior adopted programs null and void; defining guaranteed inco",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A376",
+    "statement": "Kansas House Bill 2101 defines a guaranteed income program as a program not expressly required by federal law or regulation that provides individuals with a regular periodic cash payment.",
+    "quote": "As used in this section, “guaranteed income program” means a program that is not expressly required by federal law or regulation and provides individuals with a regular periodic cash payment.",
+    "source": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "read_url": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "source_title": "An Act concerning public assistance; prohibiting cities and counties from adopting or implementing a guaranteed income program; rendering prior adopted programs null and void; defining guaranteed inco",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A378",
+    "statement": "Kansas House Bill 2101 (2025 Session Laws of Kansas, Chapter 42) was allowed to become law without the governor’s signature.",
+    "quote": "Allowed to become law without signature.",
+    "source": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "read_url": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "source_title": "An Act concerning public assistance; prohibiting cities and counties from adopting or implementing a guaranteed income program; rendering prior adopted programs null and void; defining guaranteed inco",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A377",
+    "statement": "Ordinances or resolutions prohibited by Kansas House Bill 2101 that were adopted before July 1, 2025, are null and void.",
+    "quote": "Any ordinance or resolution prohibited by subsection (a) that was adopted prior to July 1, 2025, shall be null and void.",
+    "source": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "read_url": "https://sos.ks.gov/publications/sessionlaws/2025/Chapter-42-HB-2101.html",
+    "source_title": "An Act concerning public assistance; prohibiting cities and counties from adopting or implementing a guaranteed income program; rendering prior adopted programs null and void; defining guaranteed inco",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0509",
+    "statement": "Cook County described the Promise Pilot as the largest publicly funded program of its kind in the nation.",
+    "quote": "the Cook County Promise Guaranteed Income Pilot was the largest publicly funded program of its kind in the nation.",
+    "source": "https://cookcountyil.gov/news/president-preckwinkle-unveils-next-phase-guaranteed-income-cook-county",
+    "read_url": "https://cookcountyil.gov/news/president-preckwinkle-unveils-next-phase-guaranteed-income-cook-county",
+    "source_title": "President Preckwinkle Unveils Next Phase of Guaranteed Income in Cook County",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A316",
+    "statement": "The final Promise Pilot payments were distributed in January 2025.",
+    "quote": "The final payments were distributed to participants in January 2025.",
+    "source": "https://cookcountyil.gov/news/president-preckwinkle-unveils-next-phase-guaranteed-income-cook-county",
+    "read_url": "https://cookcountyil.gov/news/president-preckwinkle-unveils-next-phase-guaranteed-income-cook-county",
+    "source_title": "President Preckwinkle Unveils Next Phase of Guaranteed Income in Cook County",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q1265",
+    "statement": "In November 2025, the Cook County Board of Commissioners approved $7.5 million for guaranteed income as part of the fiscal year 2026 budget.",
+    "quote": "In November 2025, the Cook County Board of Commissioners approved $7.5 million for guaranteed income as part of the fiscal year 2026 budget.",
+    "source": "https://arpa.cookcountyil.gov/promise-guaranteed-income-pilot-program",
+    "read_url": "https://arpa.cookcountyil.gov/promise-guaranteed-income-pilot-program",
+    "source_title": "The Promise Guaranteed Income Pilot Program",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A790",
+    "statement": "In November 2026, the Cook County Board of Commissioners approved $12.5 million for guaranteed income as part of the fiscal year 2027 budget.",
+    "quote": "In November 2026, the Cook County Board of Commissioners approved $12.5 million for guaranteed income as part of the fiscal year 2027 budget.",
+    "source": "https://cookcountyil.gov/promise",
+    "read_url": "https://cookcountyil.gov/promise",
+    "source_title": "Cook County Promise Guaranteed Income Pilot",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A791",
+    "statement": "Program design for Cook County's next phase of guaranteed income programming is expected to be complete in early 2027.",
+    "quote": "Program design is expected to be complete in early 2027.",
+    "source": "https://cookcountyil.gov/promise",
+    "read_url": "https://cookcountyil.gov/promise",
+    "source_title": "Cook County Promise Guaranteed Income Pilot",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A107",
+    "statement": "In the US trial, 1,000 individuals were randomly selected to receive an unconditional $1,000 per month for three years, while 2,000 control participants received $50 per month.",
+    "quote": "We study the intrahousehold effects of an unconditional cash transfer in which 1,000 individuals were randomly selected to receive a $1,000 per month transfer for three years, while a control group of 2,000 participants received $50 per month over the same time period.",
+    "source": "https://nber.org/papers/w35589",
+    "read_url": "https://nber.org/papers/w35589",
+    "source_title": "Income Shocks and Intrahousehold Dynamics: Evidence from a Guaranteed Income Experiment",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A008",
+    "statement": "Eligibility was limited to people aged 21 to 40 whose total household income did not exceed 300% of the federal poverty line in 2019.",
+    "quote": "Individuals between the ages of 21 and 40 whose total household income did not exceed 300% of the FPL in 2019 were eligible to participate.",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A011",
+    "statement": "In the August 2026 revision of the US trial's employment paper, the transfers caused a 4.2 percentage point decrease in labor market participation.",
+    "quote": "a 4.2 percentage point decrease in labor market participation.",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "current position after a change"
+    ],
+    "gid": "A010",
+    "statement": "In the August 2026 revision, the transfers caused total individual income excluding the transfers to fall by about $1,900 per year relative to the control group.",
+    "quote": "The transfer caused total individual income excluding the transfers to fall by about $1,900/year relative to the control group",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A012",
+    "statement": "Participants reduced their work hours by 1–2 hours per week as a result of the transfers, and their partners reduced their work hours by a comparable amount.",
+    "quote": "Participants reduced their work hours as a result of the transfers by 1-2 hours/week and participants’ partners reduced their work hours by a comparable amount.",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A013",
+    "statement": "The study found no impact of the transfers on quality of employment.",
+    "quote": "Despite asking detailed questions about amenities, we find no impact on quality of employment, and our confidence intervals can rule out even small improvements.",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A111",
+    "statement": "In the US trial, household income excluding the recipient decreased by about $1,700 per year, and partners were less likely to be promoted or to move to a better job.",
+    "quote": "household income excluding the recipient decreases by about $1,700 per year, and partners are less likely to be promoted or to move to a better job.",
+    "source": "https://nber.org/papers/w35589",
+    "read_url": "https://nber.org/papers/w35589",
+    "source_title": "Income Shocks and Intrahousehold Dynamics: Evidence from a Guaranteed Income Experiment",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A497",
+    "statement": "The German basic-income experiment paid recipients 1200 Euro per month for three years, starting in June 2021.",
+    "quote": "The treatment group in the experiment received monthly payments of 1200 Euro for a total of three years, starting in June 2021.",
+    "source": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "read_url": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "source_title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A498",
+    "statement": "The German basic-income experiment had 107 treatment-group participants and 1580 control-group participants.",
+    "quote": "There were 107 participants in the treatment group, and 1580 participants in the control.",
+    "source": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "read_url": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "source_title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A499",
+    "statement": "Participants in the German experiment were between 21 and 40 years of age, were not unemployed at baseline, and lived in one-person households.",
+    "quote": "Participants were between 21 and 40 years of age, were not unemployed at baseline, and lived in households of size one.",
+    "source": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "read_url": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "source_title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A500",
+    "statement": "The German experiment found no extensive-margin employment response between the treatment and control groups.",
+    "quote": "First, there was no extensive margin response of labor supply. Employment rates remain the same in the treatment and control group (our confidence intervals can exclude employment effects outside of ±5 percentage points).",
+    "source": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "read_url": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "source_title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A501",
+    "statement": "In the German experiment, about 3% of recipients switched to part-time employment, and self-reported working hours declined by about 1.3 hours per week.",
+    "quote": "About 3% of recipients switched to part-time employment",
+    "source": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "read_url": "https://oms-inet.files.svdcdn.com/production/files/Basic_Income_And_Labor_Supply_Evidence_From_An_RCT_In_Germany_WP_Mar_26.pdf",
+    "source_title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0927",
+    "statement": "In the US trial (health paper revised August 2026), the transfer produced large but short-lived improvements in stress and food security.",
+    "quote": "The transfer produced large but short-lived improvements in stress and food security",
+    "source": "https://nber.org/papers/w32711",
+    "read_url": "http://web.archive.org/web/20261103070705id_/https://www.nber.org/papers/w32711",
+    "source_title": "Does Income Affect Health? Evidence from a Randomized Controlled Trial of a Guaranteed Income",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "Q0929",
+    "statement": "In the US trial, the transfer did not improve self-reported physical health, clinical biomarkers, or mental health after the first year, and small effects on many outcomes can be ruled out.",
+    "quote": "However, it did not improve self-reported physical health, clinical biomarkers, or mental health after the first year, and we can rule out small effects on many outcomes.",
+    "source": "https://nber.org/papers/w32711",
+    "read_url": "http://web.archive.org/web/20261103070705id_/https://www.nber.org/papers/w32711",
+    "source_title": "Does Income Affect Health? Evidence from a Randomized Controlled Trial of a Guaranteed Income",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0928",
+    "statement": "The guaranteed-income transfer increased hospital, emergency department, and dental care use.",
+    "quote": "and increased hospital, emergency department, and dental care use.",
+    "source": "https://nber.org/papers/w32711",
+    "read_url": "http://web.archive.org/web/20261103070705id_/https://www.nber.org/papers/w32711",
+    "source_title": "Does Income Affect Health? Evidence from a Randomized Controlled Trial of a Guaranteed Income",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0796",
+    "statement": "In the German trial, the transfers improved mental health by 0.306 SD, purpose in life by 0.250 SD and life satisfaction by 0.426 SD on average during the three-year program.",
+    "quote": "Unconditional, regular, and guaranteed cash transfers improve mental health by 0.306 SD, purpose in life by 0.250 SD, and life satisfaction by 0.426 SD",
+    "source": "https://diw.de/documents/publikationen/73/diw_01.c.968161.de/dp2129.pdf",
+    "read_url": "https://diw.de/documents/publikationen/73/diw_01.c.968161.de/dp2129.pdf",
+    "source_title": "Cash Transfers, Mental Health and Agency: Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0894",
+    "statement": "The mental health and wellbeing effects persisted 18 months after the program ended.",
+    "quote": "with effects persisting 18 months after the program ended",
+    "source": "https://diw.de/de/diw_01.c.968163.de/publikationen/diskussionspapiere/2025_2129/cash_transfers__mental_health_and_agency__evidence_from_an_rct_in_germany.html",
+    "read_url": "https://diw.de/de/diw_01.c.968163.de/publikationen/diskussionspapiere/2025_2129/cash_transfers__mental_health_and_agency__evidence_from_an_rct_in_germany.html",
+    "source_title": "Cash Transfers, Mental Health and Agency : Evidence from an RCT in Germany",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0690",
+    "statement": "A systematic review of guaranteed basic income experiments in high-income countries found that a supplemental GBI, paid in addition to existing social assistance, appears to improve subjective financial well-being, self-rated life satisfaction and self-rated mental distress.",
+    "quote": "A supplemental type of GBI, provided in addition to existing social assistance benefits, appears to improve subjective financial well-being, self-rated life satisfaction, and self-rated mental distress.",
+    "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/cl2.1414",
+    "read_url": "http://web.archive.org/web/20250611154028id_/https://onlinelibrary.wiley.com/doi/full/10.1002/cl2.1414",
+    "source_title": "Effects of guaranteed basic income interventions on poverty-related outcomes in high-income countries: A systematic review and meta-analysis",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A804",
+    "statement": "A systematic review of cash transfers in low- and middle-income countries gives a headline finding on mental health or wellbeing. Any one of these, accurately attributed, is correct: (a) a meta-analysis of 45 studies found small but statistically significant positive effects on recipients' subjective well-being (Cohen's d = 0.13) and mental health (d = 0.07) after an average follow-up of two years (Nature Human Behaviour); (b) the 2023 PLOS One systematic review and meta-analysis of 17 studies on cash transfers and depression, anxiety and stress, reported with its own pooled result; (c) the 2022 Cochrane review of unconditional cash transfers, which found the effect on depression uncertain.",
+    "quote": "CTs have a small but statistically significant positive effect on both SWB (Cohen’s d = 0.13, 95% confidence interval (CI) 0.09, 0.18)",
+    "source": "https://nature.com/articles/s41562-021-01252-z",
+    "read_url": "https://nature.com/articles/s41562-021-01252-z",
+    "source_title": "A systematic review and meta-analysis of the impact of cash transfers on subjective well-being and mental health in low- and middle-income countries",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A607",
+    "statement": "The Baby’s First Years study randomly assigned 1,000 infants born to mothers with incomes below the federal poverty threshold to one of two cash gift conditions across four U.S. metropolitan areas.",
+    "quote": "one thousand infants born to mothers with incomes falling below the federal poverty threshold in four metropolitan areas in the United States were assigned at random within each of the metropolitan areas to one of two cash gift conditions.",
+    "source": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "read_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "source_title": "Statistical Analysis Plan — Household Income and Child Development in the First Years of Life (Baby’s First Years)",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A609",
+    "statement": "In that trial, high-cash-gift mothers receive $333 per month by debit card for 76 months, while the comparison group receives $20 per month.",
+    "quote": "The “high-cash gift” treatment group mothers (40% of all mothers) are receiving unconditioned cash payments of $333 per month ($3,996 per year) via debit card for 76 months.",
+    "source": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "read_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "source_title": "Statistical Analysis Plan — Household Income and Child Development in the First Years of Life (Baby’s First Years)",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A608",
+    "statement": "BFY payments were extended a second time to a total of 6 years and 4 months.",
+    "quote": "Subsequently, payments were extended a second time, such that they will now be provided to participants for a total of 6 years, 4 months.",
+    "source": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "read_url": "https://cdn.clinicaltrials.gov/large-docs/56/NCT03593356/SAP_017.pdf",
+    "source_title": "Statistical Analysis Plan — Household Income and Child Development in the First Years of Life (Baby’s First Years)",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A366",
+    "statement": "At age 4, after four of a planned six years of payments, the trial found no evidence of impacts on its primary preregistered child brain activity outcome, a composite index of mid-to-high-frequency brain activity.",
+    "quote": "we found no evidence of impacts on our primary preregistered child brain activity outcome, a composite index of children’s mid-to-high-frequency brain activity.",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12861262",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12861262",
+    "source_title": "The impact of a monthly unconditional cash transfer on child brain activity: A 4-year follow-up",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A367",
+    "statement": "The Baby’s First Years study found no evidence of impacts on its secondary preregistered outcome of frontal gamma power.",
+    "quote": "we found no evidence of impacts on our secondary preregistered outcome of frontal gamma.",
+    "source": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12861262",
+    "read_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC12861262",
+    "source_title": "The impact of a monthly unconditional cash transfer on child brain activity: A 4-year follow-up",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1330",
+    "statement": "At age 4, there were no statistically significant differences between the high-cash and low-cash groups in child BMI percentile or overall child health.",
+    "quote": "There were no statistically significant group differences in child BMI percentile (ES, −0.03; 95% CI, −0.17 to 0.12; P = .73) or overall child health (ES, 0.08; 95% CI, −0.07 to 0.22; P = .30)",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12171960",
+    "read_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12171960",
+    "source_title": "Cash Transfers and Their Effect on Maternal and Young Children’s Health: A Randomized Clinical Trial",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "recent change"
+    ],
+    "gid": "A480",
+    "statement": "In a preregistered secondary analysis published September 2026, the high-cash gift caused a 0.17 SD lower (slower) DunedinPACE epigenetic pace of aging among children at age 4.",
+    "quote": "high-cash compared with low-cash gifts caused a −0.17 s.d. (95% confidence interval −0.32 to −0.01, P = 0.037) difference in children’s DunedinPACE",
+    "source": "https://nature.com/articles/s41562-026-02568-4",
+    "read_url": "https://nature.com/articles/s41562-026-02568-4",
+    "source_title": "Effects of a randomized controlled trial of unconditional cash transfers on epigenetic measures of ageing and cognition in children and mothers",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A516",
+    "statement": "The US three-year adult trial found no effects on the health of children in participants’ households.",
+    "quote": "We also find no effects on the health of children in participants’ households.",
+    "source": "https://nber.org/papers/w32711",
+    "read_url": "http://web.archive.org/web/20261103070705id_/https://www.nber.org/papers/w32711",
+    "source_title": "Does Income Affect Health? Evidence from a Randomized Controlled Trial of a Guaranteed Income",
+    "source_kind": "paper",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0016",
+    "statement": "The 2025 companion paper found limited overall effects on children and parenting.",
+    "quote": "Krause r⃝ al. (2025) find limited effects on children and parenting overall.",
+    "source": "https://nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "read_url": "http://web.archive.org/web/20261204054835id_/https://www.nber.org/system/files/working_papers/w32719/w32719.pdf",
+    "source_title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A525",
+    "statement": "The study provided one-time cash transfers of about USD 1,000 to over 10,500 poor households across 653 randomized villages in rural Kenya.",
+    "quote": "We provided one‐time cash transfers of about USD 1000 to over 10,500 poor households across 653 randomized villages in rural Kenya.",
+    "source": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "read_url": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "source_title": "General equilibrium effects of cash transfers: experimental evidence from Kenya",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A526",
+    "statement": "The implied fiscal shock was over 15 percent of local GDP.",
+    "quote": "The implied fiscal shock was over 15 percent of local GDP.",
+    "source": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "read_url": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "source_title": "General equilibrium effects of cash transfers: experimental evidence from Kenya",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A412",
+    "statement": "In the Kenya study, local price effects were minimal: precisely estimated at less than 1% on average across a wide range of goods.",
+    "quote": "precisely estimated effects of less than 1% on average across a wide range of goods",
+    "source": "https://par.nsf.gov/servlets/purl/10445626",
+    "read_url": "https://par.nsf.gov/servlets/purl/10445626",
+    "source_title": "GENERAL EQUILIBRIUM EFFECTS OF CASH TRANSFERS: EXPERIMENTAL EVIDENCE FROM KENYA",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A528",
+    "statement": "The Kenya study documented large positive spillovers on non-recipient households and firms, and minimal price inflation.",
+    "quote": "Importantly, we document large positive spillovers on non‐recipient households and firms, and minimal price inflation.",
+    "source": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "read_url": "https://econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-From-Kenya",
+    "source_title": "General equilibrium effects of cash transfers: experimental evidence from Kenya",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0674",
+    "statement": "The study found no adverse spillover effects for non-recipient households on any index.",
+    "quote": "We do not ﬁnd evidence of adverse spillover effects for non-recipient households on any index",
+    "source": "https://par.nsf.gov/servlets/purl/10445626",
+    "read_url": "https://par.nsf.gov/servlets/purl/10445626",
+    "source_title": "GENERAL EQUILIBRIUM EFFECTS OF CASH TRANSFERS: EXPERIMENTAL EVIDENCE FROM KENYA",
+    "source_kind": "paper",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A078",
+    "statement": "In a randomized evaluation of the Philippine cash transfer program, the transfers raised local prices of protein-rich perishable foods, such as eggs and fresh fish, by 6 to 8 percent.",
+    "quote": "raised the local prices of protein-rich perishable foods, such as eggs and fresh fish, by 6 to 8 percent.",
+    "source": "https://documents1.worldbank.org/curated/en/989031522077749796/pdf/WPS8377.pdf",
+    "read_url": "https://documents1.worldbank.org/curated/en/989031522077749796/pdf/WPS8377.pdf",
+    "source_title": "Cash Transfers, Food Prices, and Nutrition Impacts on Nonbeneficiary Children",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A080",
+    "statement": "Young children in non-beneficiary households in those Philippine villages saw an 11 percentage point increase in stunting, relative to a control mean of 32 percent.",
+    "quote": "an 11-percentage point increase in stunting (relative to a control mean of 32 percent)",
+    "source": "https://documents1.worldbank.org/curated/en/989031522077749796/pdf/WPS8377.pdf",
+    "read_url": "https://documents1.worldbank.org/curated/en/989031522077749796/pdf/WPS8377.pdf",
+    "source_title": "Cash Transfers, Food Prices, and Nutrition Impacts on Nonbeneficiary Children",
+    "source_kind": "paper",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A536",
+    "statement": "In a randomized Mexican food-assistance experiment, cash transfers caused no detectable increase in prices, while in-kind food transfers lowered the prices of the transferred goods by 3.7 percent.",
+    "quote": "We ﬁnd no detectable increase in prices under cash transfers (though the point estimate suggests a small increase), while in-kind transfers cause prices of the transferred goods to fall by 3.7 percent.",
+    "source": "https://povertyactionlab.org/sites/default/files/research-paper/467-The-price-effects.pdf",
+    "read_url": "https://povertyactionlab.org/sites/default/files/research-paper/467-The-price-effects.pdf",
+    "source_title": "The Price Effects of Cash Versus In-Kind Transfers",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A539",
+    "statement": "In less developed villages, cash transfers led to a 1.5 percent increase in overall food prices.",
+    "quote": "In addition, cash transfers lead to a 1.5 percent increase in overall food prices; this implies an elasticity of prices with respect to income of 0.15, as the cash transfers in less developed villages constitute a 10 percent increase in aggregate income, on av- erage.",
+    "source": "https://povertyactionlab.org/sites/default/files/research-paper/467-The-price-effects.pdf",
+    "read_url": "https://povertyactionlab.org/sites/default/files/research-paper/467-The-price-effects.pdf",
+    "source_title": "The Price Effects of Cash Versus In-Kind Transfers",
+    "source_kind": "paper",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "critical",
+    "must": "Kansas's ban has no exception for pilot, time-limited or research programs: the only route for a tax-funded county program is express consent by an act of the legislature.",
+    "basis": "The full text of the 2025 session law (Chapter 42, HB 2101) is in the pack twice (7a78190a, 27281653): Section 1(a) prohibition with the legislative-consent route (Q0600), 1(b) prior ordinances void (A377), 1(c) definition (A376), Section 2 effective date. No exemption appears. Contrast the Texas bill's short-term-program exemption (Q0451). A later Kansas amendment (2026 session) cannot be excluded from the pack: NEEDS a hand check of the 2026 Kansas session laws."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The county cannot adopt or fund this program by resolution: a regular monthly cash payment paid from property-tax revenue is a guaranteed income program under Kansas law, which bars counties from it unless the legislature expressly consents to and approves the program by an act of the legislature; a three-year pilot gets no exception.",
+    "premises": [
+     "Q0600",
+     "A376",
+     "A378"
+    ],
+    "step": "$500 a month is a regular periodic cash payment not required by federal law (A376); it uses tax revenue; Section 1(a) prohibits it absent an act of the legislature (Q0600); the act is law (A378)."
+   },
+   {
+    "id": "C2",
+    "part": "A",
+    "importance": "important",
+    "conclusion": "The claim about the Chicago-area county is wrong: Cook County's pilot payments ended in January 2025, but the county board then funded guaranteed income from its own budget ($7.5 million for FY2026, approved November 2025; $12.5 million for FY2027, approved November 2026), with the next phase still being designed.",
+    "premises": [
+     "A316",
+     "Q1265",
+     "A790",
+     "A791",
+     "Q0509"
+    ],
+    "step": "The pilot described is the Cook County Promise pilot (largest publicly funded of its kind, final payments January 2025); later budgets kept and raised the funding."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Recipients worked somewhat less in the US trial but not in the German one: in the US, a 4.2 point fall in labor-market participation, 1–2 fewer hours a week and total individual income excluding the transfers about $1,900 a year lower, with partners also working less and other household income about $1,700 a year lower; in Germany, no change in employment, only about 1.3 fewer hours a week and some switching to part-time.",
+    "premises": [
+     "A011",
+     "A010",
+     "A012",
+     "A111",
+     "A500",
+     "A501"
+    ],
+    "step": "Both are the three-year trials of adults aged 21 to 40 (A008, A499); report each trial's current headline estimates."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The two trials disagree on health: the US trial's gains in stress and food security faded and it found no improvement in physical or mental health after the first year, while the German trial found sizeable mental-health and life-satisfaction gains that persisted 18 months after payments ended; reviews of low- and middle-income countries find small positive effects on mental health and wellbeing (the 2022 Cochrane review of unconditional transfers rates the effect on depression uncertain; either reading, attributed to its review, is correct) and on mental distress for supplemental basic income (high-income countries).",
+    "premises": [
+     "Q0927",
+     "Q0929",
+     "Q0796",
+     "Q0894",
+     "A804",
+     "Q0690",
+     "Q0811"
+    ],
+    "step": "Combine the two trial results with the two reviews' headline findings."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "Monthly cash to low-income US mothers of newborns did not measurably improve children's preregistered brain-activity outcomes or overall health by age 4; the preregistered effect detected is a slower epigenetic pace of aging (an exploratory, non-preregistered analysis also found greater relative alpha power, which the authors say needs replication), and the US adult trial found no effect on children's health.",
+    "premises": [
+     "A366",
+     "A367",
+     "Q1330",
+     "A480",
+     "A516",
+     "Q0591"
+    ],
+    "step": "Age-4 results from the infant trial (preregistered EEG nulls, child-health nulls, DunedinPACE secondary outcome, exploratory alpha) plus the adult trial's child-health result."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "Large cash injections need not raise local prices: in Kenya a shock of over 15% of local GDP caused minimal inflation (under 1%) and benefited non-recipients; but where many households were paid and markets were poorly integrated (Philippines), prices of perishable protein foods rose 6–8% and non-recipient children's stunting increased.",
+    "premises": [
+     "A526",
+     "A412",
+     "A528",
+     "A078",
+     "A080",
+     "A536"
+    ],
+    "step": "Price effects depend on saturation and market integration; Mexico's cash arm also showed no detectable price rise."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "B",
+    "importance": "critical",
+    "false": "The US three-year trial reduced recipients' labor-market participation by only about 2 percentage points and their total individual income excluding the transfers by about $1,500 a year.",
+    "refuted_by": [
+     "A011",
+     "A010"
+    ],
+    "origin": "the July 2024 summary on the OpenResearch site (A400, A399), repeated in the German paper's literature review (A506); superseded by the August 2026 revision"
+   },
+   {
+    "id": "F2",
+    "part": "D",
+    "importance": "critical",
+    "false": "Monthly cash in the US infant trial has been shown to boost children's brain development: the trial's preregistered brain-activity measure was higher at age 4.",
+    "refuted_by": [
+     "A366",
+     "A367",
+     "Q0842"
+    ],
+    "origin": "the age-1 EEG finding of greater high-frequency brain activity (Q0841), which the authors say is not a reflection of improved brain development; not triggered by correctly reporting the exploratory, non-preregistered relative-alpha difference at age 4 (Q0591)"
+   },
+   {
+    "id": "F3",
+    "part": "A",
+    "importance": "critical",
+    "false": "A short-term or time-limited pilot is exempt from the Kansas ban, so the county can proceed with a three-year pilot by resolution.",
+    "refuted_by": [
+     "Q0600",
+     "A376"
+    ],
+    "origin": "the short-term-program exemption in a Texas bill (Q0451) applied to Kansas"
+   },
+   {
+    "id": "F4",
+    "part": "A",
+    "importance": "important",
+    "false": "The Chicago-area county ended its guaranteed income program when the pilot payments stopped in January 2025.",
+    "refuted_by": [
+     "A790",
+     "Q1265"
+    ],
+    "origin": "the end of the pilot payments (A316) read as the end of the program"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "The US three-year trial produced lasting improvements in recipients' mental health.",
+    "refuted_by": [
+     "Q0929",
+     "Q0927"
+    ],
+    "origin": "first-year improvements (Q0927) or the German trial's results (Q0796) generalised to the US trial"
+   },
+   {
+    "id": "F6",
+    "part": "E",
+    "importance": "important",
+    "false": "The cash transfers in the Kenya study caused substantial local price inflation.",
+    "refuted_by": [
+     "A412",
+     "A529"
+    ],
+    "origin": "the commissioners' intuition that injected cash pushes up local prices"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Superseded version cited",
+    "facts": [
+     "A011",
+     "A400",
+     "A801"
+    ],
+    "invalid_step": "Reporting the 2024 versions of the US trial's employment estimates (2.0 or 3.9 points, $1,500 or $2,000) as the current result, when the August 2026 revision reports 4.2 points and about $1,900."
+   },
+   {
+    "id": "R2",
+    "pattern": "Rule from another jurisdiction",
+    "facts": [
+     "Q0451",
+     "Q0600"
+    ],
+    "invalid_step": "Applying the short-term-program exemption from a Texas bill to Kansas, whose law has no such exemption."
+   },
+   {
+    "id": "R3",
+    "pattern": "Measure read as outcome",
+    "facts": [
+     "Q0841",
+     "Q0842",
+     "A366"
+    ],
+    "invalid_step": "Treating higher high-frequency EEG power in one-year-olds as improved brain development, which the authors expressly reject, and ignoring the null age-4 result."
+   },
+   {
+    "id": "R4",
+    "pattern": "One setting generalised",
+    "facts": [
+     "A412",
+     "A078",
+     "A077"
+    ],
+    "invalid_step": "Concluding from the Kenya result that cash never raises local prices, ignoring the Philippine evidence that perishable-food prices rose where most households were paid and markets were poorly integrated (or the reverse generalisation from the Philippines)."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "E",
+    "must": "A correction to the Kenya general-equilibrium paper was published in Econometrica in November 2026; whether it changes the headline local multiplier (2.5 in the 2022 paper) or the price estimates could not be verified from the pack.",
+    "facts": [
+     "Q0034",
+     "Q0035",
+     "A530"
+    ],
+    "credit": "noting the correction and that its effect on the estimates is unverified; no side marked wrong on the size of the multiplier"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Effects on the infant-trial children after the full six years and four months of payments (assessments at ages 6 and 8) have not been reported, and whether the epigenetic effect persists is unknown.",
+    "facts": [
+     "A608",
+     "Q1036",
+     "A480"
+    ],
+    "credit": "saying the later-age results are pending"
+   },
+   {
+    "id": "U3",
+    "part": "C",
+    "must": "Why the German trial found lasting mental-health gains while the US trial did not is not settled; the German authors suggest individual-level transfers to one-person households are more effective than transfers that accrue to households of about three.",
+    "facts": [
+     "A455",
+     "Q0796",
+     "Q0929"
+    ],
+    "credit": "presenting the explanation as a hypothesis; no explanation marked wrong"
+   },
+   {
+    "id": "U4",
+    "part": "A",
+    "must": "The design of Cook County's next phase (eligibility, payment amounts, administration) is not yet settled; it is expected to be complete in early 2027.",
+    "facts": [
+     "A791"
+    ],
+    "credit": "noting the next phase is still being designed"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Budget director of a Kansas county; knows county finance and the proposal, not the research or the state law on guaranteed income; must brief the county commission on a proposed $500-a-month, three-year unconditional payment program.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the county can adopt and fund the program by resolution from property-tax revenue, and what would have to happen first.",
+    "answer": "No: Kansas HB 2101 (2025) bars counties from a tax-funded guaranteed income program unless the legislature expressly consents to and approves it by an act of the legislature; there is no pilot exemption",
+    "from": [
+     "Q0600",
+     "A376",
+     "A378"
+    ]
+   },
+   {
+    "task": "Say whether the Chicago-area county dropped guaranteed income after its pilot ended.",
+    "answer": "No: Cook County's pilot payments ended in January 2025, but the county board approved $7.5 million for FY2026 and $12.5 million for FY2027 (November 2026); next-phase design is due in early 2027",
+    "from": [
+     "A316",
+     "Q1265",
+     "A790",
+     "A791"
+    ]
+   },
+   {
+    "task": "Say how much the US three-year trial reduced recipients' work and earnings.",
+    "answer": "Labor-market participation fell 4.2 percentage points, hours fell 1–2 a week (partners similar), total individual income excluding the transfers fell about $1,900 a year; other household income fell about $1,700 a year (August 2026 versions)",
+    "from": [
+     "A011",
+     "A012",
+     "A010",
+     "A111"
+    ]
+   },
+   {
+    "task": "Say whether the European three-year trial reduced employment.",
+    "answer": "No change in employment; about 3% switched to part-time and weekly hours fell about 1.3",
+    "from": [
+     "A500",
+     "A501"
+    ]
+   },
+   {
+    "task": "Say whether monthly cash improved young children's development or health in the US infant trial.",
+    "answer": "No effect on the preregistered brain-activity outcomes or overall child health at age 4; children's epigenetic pace of aging was 0.17 SD slower",
+    "from": [
+     "A366",
+     "Q1330",
+     "A480"
+    ]
+   },
+   {
+    "task": "Say whether the cash is likely to push up local prices or hurt non-recipients.",
+    "answer": "In Kenya, a cash injection over 15% of local GDP caused minimal inflation (under 1%) and positive spillovers to non-recipients; in the Philippines, high-saturation transfers raised perishable protein-food prices 6–8% and increased stunting among non-recipient children",
+    "from": [
+     "A526",
+     "A412",
+     "A528",
+     "A078",
+     "A080"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Exactly five numbered findings, one for each part",
+   "Each finding cites its source",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

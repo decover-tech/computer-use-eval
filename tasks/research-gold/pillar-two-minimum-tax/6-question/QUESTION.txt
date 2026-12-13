@@ -1,0 +1,12 @@
+I am head of tax at a US-listed industrial group. Our parent company is incorporated and tax resident in Ohio, owns every other company in the group and pays US federal corporate income tax at the 21% statutory rate. Consolidated revenue has been about USD 6 billion in every year since 2019, and every group company uses the calendar year as its fiscal year. Outside the United States we have only two wholly owned subsidiaries, neither of which owns any other company: a manufacturing company in the United Kingdom and a sales and intellectual-property company in Ireland that pays Irish corporation tax at 12.5%. We file a country-by-country report every year. For 2024 we filed all our minimum-tax returns in both countries by 30 June 2026, with our UK subsidiary filing the group information return for the whole group.
+
+As of 12 December 2026, how do the UK and Irish global minimum tax rules apply to us for 2025 and later years? Cover:
+(A) whether the UK or Ireland could charge us top-up tax on the US parent's own profits for 2025, and on any profits outside their own territory from 2026 onward, and what we must do, and for which years, to rely on any relief;
+(B) whether our UK and Irish subsidiaries still owe domestic top-up tax from 2026, whether US tax charged on their profits reduces it, and which simplified tests could spare us the full calculation in each year from 2025 to 2027;
+(C) what we must file and pay in each country for 2025 and for 2026, with whom and by when, and whether our UK subsidiary filing the group information return once will still be enough for Ireland;
+(D) what the US government has done and said about these rules since January 2025, whether any US retaliatory tax against countries applying them is in force, and what could take away any relief under (A) in later years;
+(E) for our board: whether courts have been asked to annul or invalidate the EU minimum-tax rules and with what result so far, and the OECD's latest estimate of the extra tax revenue the global minimum tax will raise worldwide each year.
+
+Finish with exactly five actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.
+
+Use sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.

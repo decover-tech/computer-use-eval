@@ -1,0 +1,86 @@
+[
+ {
+  "type": "replaces",
+  "from": "A0737",
+  "to": "A0613",
+  "note": "Article 28(1) MRV equivalence 'from 1 January 2027' (first report 31 May 2028) -> 'by 31 May 2030' under the amendment agreed 19 Nov 2026 (PE-CONS 71/26); takes effect only on OJ publication (A1123, Q1098)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0084",
+  "to": "A0613",
+  "note": "Commission proposal of 14 Oct 2026 (one-year delay, 31 May 2029) superseded by the co-legislators' two-year delay (31 May 2030)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0245",
+  "to": "A0615",
+  "note": "Methane-intensity reporting 5 Aug 2028 -> 5 Aug 2030 under the agreed amendment (Commission had proposed 5 Aug 2029, A0249)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0246",
+  "to": "A0616",
+  "note": "Maximum-intensity demonstration 5 Aug 2030 -> 5 Aug 2031; contract condition (concluded or renewed after 5 Aug 2030) unchanged"
+ },
+ {
+  "type": "replaces",
+  "from": "A0206",
+  "to": "A0042",
+  "note": "OOOOc state-plan deadline 9 Mar 2026 -> 22 Jan 2027 (July 2025 IFR, reaffirmed Dec 2025)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0107",
+  "to": "A0212",
+  "note": "RY2025 GHGRP deadline 31 Mar 2026 -> 30 Oct 2026 (Feb 2026 rule) -> 10 Mar 2027 (Oct 2026 interim final rule)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0830",
+  "to": "A1091",
+  "note": "Waste emissions charge start: calendar-year 2024 emissions (IRA 2022) -> calendar-year 2034 (Pub. L. 119-21, 4 Jul 2025; A0836, A1092)"
+ },
+ {
+  "type": "replaces",
+  "from": "A0018",
+  "to": "A0027",
+  "note": "Canada-Alberta MOU: methane equivalency agreement by 1 Apr 2026 -> agreement-in-principle 25 Mar 2026, final agreement targeted for end of 2026 (May 2026)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0613",
+  "to": "A1123",
+  "note": "The postponed dates apply only after Council approval and OJ publication; the Council 'A' item note (A0434) sent approval to a forthcoming meeting; live check: Council voting-result note 17089/26 records adoption on 10 Dec 2026, OJ publication not found by 12 Dec (U1)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1101",
+  "to": "A0042",
+  "note": "Existing-source compliance flows through state plans due 22 Jan 2027 or a federal plan (A0045)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A0646",
+  "to": "A1073",
+  "note": "The Alberta non-application order ceases when the 2025 agreement terminates; agreement expires 23 Oct 2030, or earlier if replaced (A0140)"
+ },
+ {
+  "type": "depends_on",
+  "from": "A1021",
+  "to": "Q1658",
+  "note": "Super Emitter Program rescission is only proposed; comment period ends 18 Dec 2026"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0180",
+  "to": "Q0856",
+  "note": "Two 2026 inversions of the US oil and gas excess over the EPA inventory: +17% (2019-2022) vs +64% (2019-2024); different methods and periods; both stand"
+ },
+ {
+  "type": "contradicts",
+  "from": "A0132",
+  "to": "A0616",
+  "note": "IEA summary says all imports must meet the threshold from 2030; the Regulation limits it to contracts concluded or renewed after 5 Aug 2030 (F3)"
+ }
+]

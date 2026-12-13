@@ -1,0 +1,1263 @@
+{
+ "topic": "small-modular-reactors",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I lead new-build strategy at a state-owned power and district-heating utility in a mid-sized EU country that has never had a nuclear plant. The government has asked us to recommend, by March 2027, which small modular reactor designs should go into a two-year site-specific feasibility study. Four designs are on our list: GE Vernova Hitachi's BWRX-300, the Rolls-Royce SMR, NuScale's power-module plant and, for a chemical-industry customer that needs high-temperature steam, X-energy's Xe-100. Our newly created nuclear regulator has told us it will lean heavily on the work of the US Nuclear Regulatory Commission, the Canadian Nuclear Safety Commission and Great Britain's nuclear regulators, and our board wants evidence from regulators' records, real projects and official filings rather than vendor claims.\n\nAs of 12 December 2026, how far has each of these four designs actually got? Cover:\n(A) for each design, what the US NRC has approved for the design itself, if anything, and which US plants using it hold, or have formally applied for, an NRC construction permit, with dates;\n(B) which of the designs the Canadian regulator has licensed a plant for and how far that plant has got, and the outcome and current status of each design's generic design assessment in Great Britain;\n(C) for each design, the plant in North America or Europe that is first in line to use it: its owner, the furthest step it has reached (regulatory permit, vendor contract, final investment decision, construction), and the owner's latest published cost estimate, if one exists;\n(D) which projects in North America or Europe that had committed to one of these designs through a vendor agreement or an investment decision have since been cancelled, dropped the design or announced that they will miss their in-service date, when, for what official reason, and, for any cancelled project, its last published cost estimate;\n(E) which of the designs need uranium enriched above 5% (HALEU), and for any that do, what enrichment and fuel-fabrication supply is licensed, contracted or funded today, and whether any commercial HALEU supply outside Russia exists yet.\n\nFinish with a table with exactly one row per design (four rows) and these four columns: furthest US NRC step; furthest Canadian and British regulatory step; first-in-line project and its status; fuel and supply status. Then say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "Q0239",
+    "statement": "The NRC issued TVA's Clinch River Nuclear Unit 1 construction permit; the notice of its issuance, with the record of decision, was published on October 5, 2026. (The permit, CPAR-2, was issued on 28 September 2026 and announced by the NRC on 29 September 2026; an answer giving the issue date, the announcement date or the notice date is credited.)",
+    "quote": "10/05/2026\n\n                Notice; issuance.\n\n                Tennessee Valley Authority; Clinch River Nuclear Unit 1; Construction Permit and Record of Decision",
+    "source": "https://federalregister.gov/documents/2025/11/07/2025-19809/tennessee-valley-authority-clinch-river-nuclear-site-unit-1-draft-supplemental-environmental",
+    "read_url": "https://federalregister.gov/documents/2025/11/07/2025-19809/tennessee-valley-authority-clinch-river-nuclear-site-unit-1-draft-supplemental-environmental",
+    "source_title": "Tennessee Valley Authority; Clinch River Nuclear Site, Unit 1; Draft Supplemental Environmental Impact Statement",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A153",
+    "statement": "The proposed Clinch River Nuclear Site, Unit 1 facility would house one GE Hitachi BWRX-300 reactor.",
+    "quote": "to construct one GE Hitachi BWRX-300 reactor at a site in Roane County, Tennessee, designated as Clinch River Nuclear Site, Unit 1 (CRN-1).",
+    "source": "https://federalregister.gov/documents/2025/11/07/2025-19809/tennessee-valley-authority-clinch-river-nuclear-site-unit-1-draft-supplemental-environmental",
+    "read_url": "https://federalregister.gov/documents/2025/11/07/2025-19809/tennessee-valley-authority-clinch-river-nuclear-site-unit-1-draft-supplemental-environmental",
+    "source_title": "Tennessee Valley Authority; Clinch River Nuclear Site, Unit 1; Draft Supplemental Environmental Impact Statement",
+    "source_kind": "official",
+    "found_by": "chatgpt",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A295",
+    "statement": "The NRC staff accepted for review and docketed Part 1 of Blue Energy Global's phased construction permit application, including a Limited Work Authorization request.",
+    "quote": "The NRC staff has determined that Part 1 of Blue Energy's phased CP application, including the LWA request, is acceptable for docketing in accordance with 10 CFR 2.101(a) and 10 CFR part 50, and assigned docket number “50-620” for BECPV-N01.",
+    "source": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "read_url": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "source_title": "Blue Energy Global, Inc.; Blue Energy Center-Port of Victoria Nuclear Unit 1; Phased Construction Permit Application-Limited Work Authorization",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A296",
+    "statement": "Blue Energy Center—Port of Victoria Nuclear Unit 1 is a proposed single-unit BWRX-300 plant to be located in Victoria County, Texas.",
+    "quote": "The application is for a single-unit BWRX-300 plant to be located in Victoria County, Texas. The unit is named Blue Energy Center—Port of Victoria Nuclear Unit 1 (BECPV-N01).",
+    "source": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "read_url": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "source_title": "Blue Energy Global, Inc.; Blue Energy Center-Port of Victoria Nuclear Unit 1; Phased Construction Permit Application-Limited Work Authorization",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0446",
+    "statement": "Blue Energy Global, Inc. submitted the first part of its phased construction permit application to the NRC on September 15, 2026.",
+    "quote": "On September 15, 2026, Blue Energy filed with the NRC the first part of a phased construction permit (CP) application for a utilization facility pursuant to Section 103 of the Atomic Energy Act and part 50 of title 10 of the Code of Federal Regulations (10 CFR)",
+    "source": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "read_url": "https://federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "source_title": "Blue Energy Global, Inc.; Blue Energy Center-Port of Victoria Nuclear Unit 1; Phased Construction Permit Application-Limited Work Authorization",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A090",
+    "statement": "The U.S. Nuclear Regulatory Commission issued Construction Permit No. CPAR-3 to Long Mott Energy, LLC for the Long Mott Generating Station reactor facility.",
+    "quote": "The U.S. Nuclear Regulatory Commission (NRC or the Commission) is providing notice of the issuance of Construction Permit (CP) No. CPAR-3 to Long Mott Energy, LLC (LME) for the Long Mott Generating Station (LMGS) reactor facility.",
+    "source": "https://federalregister.gov/documents/2026/11/12/2026-23029/long-mott-energy-llc-long-mott-generating-station-construction-permit",
+    "read_url": "https://federalregister.gov/documents/2026/11/12/2026-23029/long-mott-energy-llc-long-mott-generating-station-construction-permit",
+    "source_title": "Long Mott Energy, LLC; Long Mott Generating Station; Construction Permit",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A091",
+    "statement": "Construction Permit No. CPAR-3 was issued on November 9, 2026.",
+    "quote": "The Construction Permit No. CPAR-3 was issued on November 9, 2026.",
+    "source": "https://federalregister.gov/documents/2026/11/12/2026-23029/long-mott-energy-llc-long-mott-generating-station-construction-permit",
+    "read_url": "https://federalregister.gov/documents/2026/11/12/2026-23029/long-mott-energy-llc-long-mott-generating-station-construction-permit",
+    "source_title": "Long Mott Energy, LLC; Long Mott Generating Station; Construction Permit",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A698",
+    "statement": "Long Mott Energy, LLC submitted a construction permit application to the NRC to build an Xe-100 reactor in Seadrift, Texas.",
+    "quote": "In addition to the construction permit submitted by Long Mott Energy, LLC, to build an Xe-100 in Seadrift, Texas, NRC is in pre-application activities with Energy Northwest for a construction permit application for up to 12 Xe-100 small modular reactors on the Department of Energy’s Hanford Reservation in Benton County, Washington.",
+    "source": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "read_url": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "source_title": "NUCLEAR FUEL: Actions Needed to Enhance Cost Reporting and Economic Analysis for Federal Uranium Supply Efforts",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A513",
+    "statement": "The final rule certifying the NuScale standard design is effective on February 21, 2023.",
+    "quote": "This final rule is effective on February 21, 2023.",
+    "source": "https://federalregister.gov/documents/2023/01/19/2023-00729/nuscale-small-modular-reactor-design-certification[^1",
+    "read_url": "https://federalregister.gov/documents/2023/01/19/2023-00729/nuscale-small-modular-reactor-design-certification[^1",
+    "source_title": "NuScale Small Modular Reactor Design Certification",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A479",
+    "statement": "The NuScale US460 standard design approval was issued on May 29, 2025.",
+    "quote": "The SDA was issued on May 29, 2025.",
+    "source": "https://nrc.gov/docs/ML2513/ML25136A290.pdf",
+    "read_url": "http://web.archive.org/web/20260421054221id_/https://www.nrc.gov/docs/ML2513/ML25136A290.pdf",
+    "source_title": "NuScale Power, LLC; NuScale US460 Small Modular Reactor; Standard Design Approval",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A676",
+    "statement": "Rolls-Royce has entered the US regulatory process for its SMR.",
+    "quote": "It comes as Rolls-Royce announces it has entered the US regulatory process for its SMR.",
+    "source": "https://gov.uk/government/news/golden-age-of-nuclear-delivers-uk-us-deal-on-energy-security",
+    "read_url": "https://gov.uk/government/news/golden-age-of-nuclear-delivers-uk-us-deal-on-energy-security",
+    "source_title": "Golden age of nuclear delivers UK-US deal on energy security",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A080",
+    "statement": "In April 2025, the Commission issued Ontario Power Generation a licence to construct 1 BWRX-300 reactor at the Darlington New Nuclear Project site.",
+    "quote": "In April 2025, the Commission issued OPG a licence to construct 1 BWRX-300 reactor at the DNNP site.",
+    "source": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "read_url": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "source_title": "Darlington New Nuclear Project",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A079",
+    "statement": "The Darlington New Nuclear Project has 1 unit under construction, according to the Canadian Nuclear Safety Commission.",
+    "quote": "Current status: 1 unit under construction",
+    "source": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "read_url": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "source_title": "Darlington New Nuclear Project",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A082",
+    "statement": "The Canadian Nuclear Safety Commission removed RHP-1, the first regulatory hold point concerning installation of the reactor building foundation, on March 30, 2026.",
+    "quote": "The CNSC has verified that the commitments for RHP-1 (for installation of the reactor building foundation) were met, and the hold point was removed on March 30, 2026.",
+    "source": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "read_url": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project",
+    "source_title": "Darlington New Nuclear Project",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A195",
+    "statement": "Ontario Power Generation applied for a licence to operate the Darlington New Nuclear Project on March 25, 2026.",
+    "quote": "OPG applies for licence to operate (Source: OPG)\n            -\n            Completed by OPG\n            March 25, 2026",
+    "source": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/project-timeline",
+    "read_url": "https://cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/project-timeline",
+    "source_title": "Darlington New Nuclear Project timeline",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A124",
+    "statement": "The regulators completed Step 2 of the BWRX-300 Generic Design Assessment in December 2025.",
+    "quote": "The regulators completed GDA Step 2 of the BWRX-300 small modular reactor in December 2025.",
+    "source": "https://gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
+    "read_url": "https://gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
+    "source_title": "New nuclear power stations: assessing reactor designs",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A125",
+    "statement": "The BWRX-300 Generic Design Assessment ended in December 2025, and the regulators were not asked to carry out Step 3.",
+    "quote": "This GDA ended in December 2025. The regulators were not asked to carry out Step 3 of GDA, ‘Detailed Assessment’.",
+    "source": "https://gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
+    "read_url": "https://gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
+    "source_title": "New nuclear power stations: assessing reactor designs",
+    "source_kind": "official",
+    "found_by": "claude;decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A011",
+    "statement": "The requesting party has stated that it has no plans to undertake Step 3 of the GDA and obtain a Design Acceptance Confirmation.",
+    "quote": "The RP has stated that at this time it has no plans to undertake Step 3 of GDA and obtain a Design Acceptance Confirmation (DAC).",
+    "source": "https://onr.org.uk/media/iucmkocy/bwrx-300-gda-step-2-assessment-report-radiological-protection.pdf",
+    "read_url": "https://onr.org.uk/media/iucmkocy/bwrx-300-gda-step-2-assessment-report-radiological-protection.pdf",
+    "source_title": "ONR Assessment Report: Generic Design Assessment of the BWRX-300 – Step 2 Assessment of Radiological Protection",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A504",
+    "statement": "Regulators found no fundamental safety, security, safeguards, or environmental protection shortfalls in the BWRX-300 design that could prevent its deployment in Great Britain.",
+    "quote": "Regulators have confirmed that their assessment has identified no fundamental safety, security, safeguards or environmental protection shortfalls with the design that could prevent its deployment in Great Britain.",
+    "source": "https://onr.org.uk/news/all-news/2025/12/ge-vernova-hitachi-bwrx-300-completes-gda",
+    "read_url": "https://onr.org.uk/news/all-news/2025/12/ge-vernova-hitachi-bwrx-300-completes-gda",
+    "source_title": "GE Vernova Hitachi’s BWRX-300 completes Generic Design Assessment",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A445",
+    "statement": "Step 3 of the Rolls-Royce SMR Generic Design Assessment commenced in July 2024 (30 July 2024; ONR also describes its Step 3 examination as running since August 2024, so either July or August 2024 is credited).",
+    "quote": "July 2024 Step 3 commenced",
+    "source": "https://onr.org.uk/generic-design-assessment/assessment-of-reactors/rolls-royce-smr",
+    "read_url": "https://onr.org.uk/generic-design-assessment/assessment-of-reactors/rolls-royce-smr",
+    "source_title": "Rolls-Royce SMR | Office for Nuclear Regulation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "Q0930",
+    "statement": "The regulator agreed to Rolls-Royce SMR Ltd’s request to extend GDA Step 3 to the end of 2027.",
+    "quote": "This required us to agree to Rolls-Royce SMR Ltd’s request to extend GDA Step 3 to the end of 2027, allowing it time to update the analysis and documentation to reflect the modified design.",
+    "source": "https://onr.org.uk/media/nraflb0o/onr-cni-report-2026-appendices-102.pdf",
+    "read_url": "https://onr.org.uk/media/nraflb0o/onr-cni-report-2026-appendices-102.pdf",
+    "source_title": "Chief Nuclear Inspector’s annual report on Great Britain’s nuclear industry — Appendices",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A659",
+    "statement": "A Design Acceptance Confirmation or Statement of Design Acceptability will only be issued at the end of Step 3 if the design meets the regulatory standards.",
+    "quote": "A Design Acceptance Confirmation (DAC) or Statement of Design Acceptability (SoDA), from ONR and the environmental regulators respectively, will only be issued at the end of Step 3 of the GDA if the design meets the high safety, security, safeguards, environmental protection and waste management standards expected by our regulatory frameworks.",
+    "source": "https://naturalresourceswales.gov.uk/about-us/news-and-blogs/news/rolls-royce-small-modular-reactor-design-completes-second-step-of-regulatory-assessment?lang=en",
+    "read_url": "https://naturalresourceswales.gov.uk/about-us/news-and-blogs/news/rolls-royce-small-modular-reactor-design-completes-second-step-of-regulatory-assessment?lang=en",
+    "source_title": "Rolls-Royce Small Modular Reactor design completes second step of regulatory assessment",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A263",
+    "statement": "The government directed regulators to accept the X-energy reactor into the Generic Design Assessment a year after the September 2025 partnership.",
+    "quote": "X-energy and Centrica signed a partnership to develop this project in September 2025, and a year later, the government directed regulators to accept their reactor into the Generic Design Assessment, which marked a significant milestone towards commercial licensing.",
+    "source": "https://gov.uk/government/news/next-generation-nuclear-project-endorsed",
+    "read_url": "https://gov.uk/government/news/next-generation-nuclear-project-endorsed",
+    "source_title": "Next generation nuclear project endorsed",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1077",
+    "statement": "The OPG Board of Directors approved the $7.7 billion release-quality estimate for the first DNNP SMR and shared infrastructure.",
+    "quote": "The total budget of  \n$7.7 billion represents the release-quality estimate for both the first SMR and shared infrastructure, and was \napproved by the OPG Board of Directors (Board).",
+    "source": "https://oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "read_url": "http://web.archive.org/web/20251209195610id_/https://www.oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "source_title": "OPG reports 2025 first quarter financial results",
+    "source_kind": "filing",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A662",
+    "statement": "The first DNNP SMR is expected to cost $6.1 billion.",
+    "quote": "The first unit SMR is expected to cost $6.1 billion, along with systems and services that would be common to all four SMRs planned as part of the project of $1.6 billion.",
+    "source": "https://oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "read_url": "http://web.archive.org/web/20251209195610id_/https://www.oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "source_title": "OPG reports 2025 first quarter financial results",
+    "source_kind": "filing",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A663",
+    "statement": "Systems and services common to all four planned DNNP SMRs are expected to cost $1.6 billion.",
+    "quote": "along with systems and services that would be common to all four SMRs planned as part of the project of $1.6 billion.",
+    "source": "https://oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "read_url": "http://web.archive.org/web/20251209195610id_/https://www.oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "source_title": "OPG reports 2025 first quarter financial results",
+    "source_kind": "filing",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A661",
+    "statement": "The total cost of the four-unit DNNP, including interest, cost escalation, and contingency, is estimated at approximately $20.9 billion.",
+    "quote": "The total cost of the four-unit DNNP, including interest, cost escalation, and contingency, is currently estimated at approximately $20.9 billion.",
+    "source": "https://oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "read_url": "http://web.archive.org/web/20251209195610id_/https://www.oeb.ca/sites/default/files/2025%20Q1%20Financial%20Statements.pdf",
+    "source_title": "OPG reports 2025 first quarter financial results",
+    "source_kind": "filing",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A667",
+    "statement": "Great British Energy – Nuclear signed a contract with Rolls-Royce SMR that formally commenced technology design activities for delivery of the UK’s first small modular reactors.",
+    "quote": "Great British Energy - Nuclear (GBE‑N) has signed a contract with Rolls‑Royce SMR, formally commencing technology design activities that will enable the delivery of the UK’s first Small Modular Reactors (SMRs) as part of the Government’s clean energy mission.",
+    "source": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "read_url": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "source_title": "Great British Energy - Nuclear and Rolls-Royce SMR sign contract",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A628",
+    "statement": "Wylfa on Anglesey was selected to host the UK’s first small modular reactor nuclear power plant.",
+    "quote": "as the Prime Minister today confirms that Wylfa has been selected to host the UK’s first small modular reactor nuclear power plant.",
+    "source": "https://gov.uk/government/news/north-wales-to-pioneer-uks-first-small-modular-reactors",
+    "read_url": "https://gov.uk/government/news/north-wales-to-pioneer-uks-first-small-modular-reactors",
+    "source_title": "North Wales to pioneer UK’s first small modular reactors",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A672",
+    "statement": "The contract unlocks delivery of Rolls-Royce SMR’s first three units.",
+    "quote": "This contract unlocks the delivery of our first three units and brings certainty to the UK SMR programme.",
+    "source": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "read_url": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "source_title": "Great British Energy - Nuclear and Rolls-Royce SMR sign contract",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1079",
+    "statement": "The contract requires Rolls-Royce SMR to undertake site-specific design, regulatory engagement, and planning ahead of a future Final Investment Decision.",
+    "quote": "The contract will require Rolls-Royce SMR to work with GBE-N to deliver against key milestones as it commences site-specific design, regulatory engagement, and planning processes, ahead of a future Final Investment Decision.",
+    "source": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "read_url": "https://gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+    "source_title": "Great British Energy - Nuclear and Rolls-Royce SMR sign contract",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A679",
+    "statement": "The shareholders of SN Nuclearelectrica SA approved the final investment decision for the Doicești SMR project on 12 February 2026.",
+    "quote": "The shareholders of SN Nuclearelectrica SA approved today, 12 February 2026, the final investment decision for the Small Modular Reactors (SMR) Project in Doicești.",
+    "source": "https://nuclearelectrica.ro/snn/en/2026/02/12/the-doicesti-small-modular-reactors-smr-project-obtains-the-final-investment-decision-and-enters-the-third-stage-of-development",
+    "read_url": "https://nuclearelectrica.ro/snn/en/2026/02/12/the-doicesti-small-modular-reactors-smr-project-obtains-the-final-investment-decision-and-enters-the-third-stage-of-development",
+    "source_title": "The Doicești Small Modular Reactors (SMR) project obtains the Final Investment Decision and enters the third stage of development",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0175",
+    "statement": "ENTRA1 Energy continues discussions with the Tennessee Valley Authority toward a definitive power purchase agreement.",
+    "quote": "ENTRA1 Energy (ENTRA1), continues to advance discussions with the Tennessee Valley Authority (TVA) toward a definitive power purchase agreement",
+    "source": "https://nuscalepower.com/hubfs/Website/Investors/2026/SMR3Q26-Presentation.pdf",
+    "read_url": "https://nuscalepower.com/hubfs/Website/Investors/2026/SMR3Q26-Presentation.pdf",
+    "source_title": "NuScale Power Third Quarter 2026 Earnings Presentation",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T34",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A224",
+    "statement": "UAMPS and NuScale announced a mutual agreement to terminate the Carbon Free Power Project on November 8, 2023.",
+    "quote": "On November 8, 2023, UAMPS and NuScale announced the mutual agreement to terminate the Carbon Free Power Project (CFPP).",
+    "source": "https://uamps.com/carbon-free",
+    "read_url": "https://uamps.com/carbon-free",
+    "source_title": "Carbon Free Power Project",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A225",
+    "statement": "The Carbon Free Power Project was unlikely to achieve sufficient subscription to remain viable.",
+    "quote": "After careful consideration of various factors that affected the project’s viability, it was determined that the project was unlikely to achieve sufficient subscription to remain viable and ending the project was therefore the most prudent decision for both parties.",
+    "source": "https://uamps.com/carbon-free",
+    "read_url": "https://uamps.com/carbon-free",
+    "source_title": "Carbon Free Power Project",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A544",
+    "statement": "The Class 3 projected total cost of acquisition and construction for the Carbon Free Power Project, including financing, was $9.3 billion.",
+    "quote": "Total cost of acquisition and construction, including financing: $9.3 billion",
+    "source": "https://ieefa.org/sites/default/files/2023-01/UAMPS%20Talking%20Points%20_%20Class%203%20_%2020230102%20_%20Final.pdf",
+    "read_url": "https://ieefa.org/sites/default/files/2023-01/UAMPS%20Talking%20Points%20_%20Class%203%20_%2020230102%20_%20Final.pdf",
+    "source_title": "TALKING POINTS — Class 3 Project Cost Estimate; Economic Competitiveness Test; Revised Budget and Plan of Finance; Development Cost Reimbursement Agreement",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A518",
+    "statement": "The SMR Project Implementation Strategy and the Final Investment Decision were conditionally approved in early 2026.",
+    "quote": "the Implementation Strategy and the FID (Final Investment Decision), which were conditionally approved in early 2026.",
+    "source": "https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support",
+    "read_url": "https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support",
+    "source_title": "The SMR investment continues with USA support",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0884",
+    "statement": "By the expiry of the communicated deadlines, NuScale had not provided the firm commitments and contractual instruments required.",
+    "quote": "până la expirarea termenelor comunicate nu au fost obținute din partea NuScale angajamentele ferme și instrumentele contractuale necesare",
+    "source": "https://nuclearelectrica.ro/snn/2026/12/09/investitia-smr-continua-cu-sprijinul-sua",
+    "read_url": "https://nuclearelectrica.ro/snn/2026/12/09/investitia-smr-continua-cu-sprijinul-sua",
+    "source_title": "Investiția SMR continuă cu sprijinul SUA",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "Q0874",
+    "statement": "Another American partner is to replace NuScale in Romania’s SMR project because NuScale failed to meet essential conditions.",
+    "quote": "pentru proiectul Reactoarelor Modulare Mici (SMR) va fi cooptat un alt partener american, având în vedere că partenerul inițial al acestui proiect, NuScale, nu a îndeplinit condițiile esențiale asumate pentru derularea proiectului.",
+    "source": "https://nuclearelectrica.ro/snn/2026/12/09/investitia-smr-continua-cu-sprijinul-sua",
+    "read_url": "https://nuclearelectrica.ro/snn/2026/12/09/investitia-smr-continua-cu-sprijinul-sua",
+    "source_title": "Investiția SMR continuă cu sprijinul SUA",
+    "source_kind": "filing",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A035",
+    "statement": "The Applicants notified the Ontario Energy Board that the first small modular reactor unit and the common scope facilities were no longer expected to achieve the forecast October 2030 in-service date.",
+    "quote": "On November 10, 2026, the Applicants notified the OEB that the first small modular \nreactor unit and the common scope facilities under construction are no longer expected \nto achieve the forecast October 2030 in-service date.",
+    "source": "https://rds.oeb.ca/CMWebDrawer/Record/964051/File/document",
+    "read_url": "https://rds.oeb.ca/CMWebDrawer/Record/964051/File/document",
+    "source_title": "Procedural Order No. 10",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0242",
+    "statement": "SMRs use low-enriched uranium fuel up to 5%.",
+    "quote": "They use low-e nriched uranium fuel up to 5%",
+    "source": "https://assets.publishing.service.gov.uk/media/698483397da3dc19896c7ddc/advanced-nuclear-framework.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/698483397da3dc19896c7ddc/advanced-nuclear-framework.pdf",
+    "source_title": "Advanced Nuclear Framework",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T42",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0464",
+    "statement": "High-temperature reactors use ‘TRISO’ particles of uranium enriched between 5 and 20% (HALEU) as fuel.",
+    "quote": "High-temperature reactor\n‘TRISO’ particle of uranium enriched between 5 and 20% (HALEU)",
+    "source": "https://regulation-oversight.asnr.fr/oversight/small-modular-reactors/small-modular-reactor-smr-and-their-fuels",
+    "read_url": "https://regulation-oversight.asnr.fr/oversight/small-modular-reactors/small-modular-reactor-smr-and-their-fuels",
+    "source_title": "Small modular reactor (SMR) and their fuels",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T43",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A451",
+    "statement": "Centrus signed a definitive contract to provide X-energy with LEU and HALEU enrichment services.",
+    "quote": "Centrus Energy Corp. (NYSE: LEU) (“Centrus”), a trusted supplier of nuclear fuel, services and technology, today announced a signed definitive contract for Centrus to provide X-energy with enrichment services for Low-Enriched Uranium (“LEU”) and High-Assay, Low-Enriched Uranium (“HALEU”)",
+    "source": "https://centrusenergy.com/news/4769-2",
+    "read_url": "https://centrusenergy.com/news/4769-2",
+    "source_title": "Centrus Energy Signs LEU and HALEU Supply Agreement with X-energy",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A452",
+    "statement": "The expected contract quantities are intended to support X-energy’s initial Xe-100 small modular reactors and TRISO-X fuel deployments.",
+    "quote": "with quantities that are expected to support X-energy’s initial Xe-100 small modular reactors and TRISO-X fuel deployments.",
+    "source": "https://centrusenergy.com/news/4769-2",
+    "read_url": "https://centrusenergy.com/news/4769-2",
+    "source_title": "Centrus Energy Signs LEU and HALEU Supply Agreement with X-energy",
+    "source_kind": "filing",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1116",
+    "statement": "At the time described, Piketon was the only U.S. facility licensed to enrich uranium up to 19.75 percent for commercial purposes.",
+    "quote": "the only U.S facility currently licensed to enrich uranium up to 19.75 percent for commercial purposes.",
+    "source": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "read_url": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "source_title": "NUCLEAR FUEL: Actions Needed to Enhance Cost Reporting and Economic Analysis for Federal Uranium Supply Efforts",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T46",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1117",
+    "statement": "DOE issued $1.8 billion in awards to two companies to build HALEU capacity in the United States to support advanced reactor development.",
+    "quote": "DOE also issued $1.8 billion in awards to two companies to build HALEU capacity in the U.S. to support development of advanced reactors.",
+    "source": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "read_url": "https://files.gao.gov/reports/GAO-26-107385/index.html",
+    "source_title": "NUCLEAR FUEL: Actions Needed to Enhance Cost Reporting and Economic Analysis for Federal Uranium Supply Efforts",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T47",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A173",
+    "statement": "The NRC issued Special Nuclear Materials License No. SNM-7007 to TRISO-X, LLC on February 13, 2026.",
+    "quote": "Special Nuclear Materials License No. SNM-7007 was issued on February 13, 2026.",
+    "source": "https://nrc.gov/docs/ML2605/ML26056A053.pdf",
+    "read_url": "http://web.archive.org/web/20260419161042id_/https://www.nrc.gov/docs/ML2605/ML26056A053.pdf",
+    "source_title": "TRISO-X, LLC; Special Nuclear Material License for the TRISO-X Fuel Fabrication Facility;",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "current position after a change"
+    ],
+    "gid": "Q0642",
+    "statement": "Russia is currently the only source of commercial HALEU supply.",
+    "quote": "Currently the only commercial supply of this fuel exists from Russia.",
+    "source": "https://gov.uk/government/publications/civil-nuclear-fuel-use-statement/statement-on-civil-nuclear-fuel-use",
+    "read_url": "https://gov.uk/government/publications/civil-nuclear-fuel-use-statement/statement-on-civil-nuclear-fuel-use",
+    "source_title": "Statement on civil nuclear fuel use",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A392",
+    "statement": "Commercial operations for Urenco’s Capenhurst HALEU enrichment capability are targeted for 2031.",
+    "quote": "In May 2024, the Government awarded the first tranche of HALEU funding, allocating £196 million to Urenco to deliver a first-of-a-kind commercial-scale HALEU enrichment capability at Capenhurst, with commercial operations targeted for 2031.",
+    "source": "https://gov.uk/government/publications/civil-nuclear-fuel-use-statement/statement-on-civil-nuclear-fuel-use",
+    "read_url": "https://gov.uk/government/publications/civil-nuclear-fuel-use-statement/statement-on-civil-nuclear-fuel-use",
+    "source_title": "Statement on civil nuclear fuel use",
+    "source_kind": "official",
+    "found_by": "decover;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "important",
+    "must": "No US plant using NuScale's design or the Rolls-Royce SMR holds, or has applied for, an NRC construction permit or combined licence; NuScale's US deployment is still at the stage of power-purchase discussions.",
+    "basis": "Absence: the NRC application and permit lists in the pack (CRS overview updated 5 Aug 2026, A016-A024; GAO report of 20 Aug 2026, A697-A700; SMR Regulators' Forum newsletter Nov 2026, A056-A059; Federal Register notices to 2 Dec 2026) name construction-permit actions for BWRX-300, Xe-100, Natrium, KRONOS, Hermes and an SMR-300 limited work authorization, none for NuScale or Rolls-Royce SMR. Rolls-Royce only 'entered the US regulatory process' (A676); NuScale's partner ENTRA1 is still in discussions with TVA toward a definitive PPA (Q0175, Nov 2026); the CFPP COLA was never filed (A224, A540). NEEDS a hand check of the NRC new-reactor applications page."
+   },
+   {
+    "id": "N2",
+    "part": "B",
+    "importance": "minor",
+    "must": "NuScale's design has not entered Great Britain's generic design assessment (or the regulators' early-engagement process).",
+    "basis": "Absence: the joint regulators' page listing every GDA and early-engagement design (EA guidance page, updated to June 2026: BWRX-300, SMR-300, Rolls-Royce SMR, Natrium, plus PWR-20, FLEX, LFR-AS-200, Xe-100, Natrium in early engagement; A123-A134, Q0191-Q0203), ONR's Chief Nuclear Inspector report appendices (Oct 2026, A568-A578) and the SMR Regulators' Forum newsletter UK section (Nov 2026, Q0092-Q0097) list no NuScale design. Pack lists are recent and complete; a quick hand check of the ONR GDA page is still advisable."
+   },
+   {
+    "id": "N3",
+    "part": "B",
+    "importance": "important",
+    "must": "The Canadian Nuclear Safety Commission has not licensed a plant using the Rolls-Royce SMR, NuScale's design or the Xe-100; the only plant licensed with one of the four designs is OPG's Darlington BWRX-300.",
+    "basis": "Absence: the CNSC pages in the pack cover the new-reactor projects (Darlington BWRX-300, A079-A084; NB Power ARC-100, A327-A330; Global First Power MMR, A689-A692) and its May 2026 status report (A354-A357); the Xe-100 has only a completed pre-licensing vendor design review (Q0286, Q1040, Q1041). NEEDS a hand check of the CNSC licensing pages."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "In the US, two of the four designs already have a plant with an NRC construction permit: the BWRX-300 (TVA's Clinch River Unit 1, permit CPAR-2 issued 28 September 2026 with the notice of issuance published 5 October 2026, either date credited, with a second BWRX-300 application, Blue Energy's Part 1 filed on 15 September 2026, accepted for docketing) and the Xe-100 (Long Mott, permit CPAR-3 issued 9 November 2026). NuScale holds the design-level approvals (certification effective 21 February 2023; US460 standard design approval 29 May 2025) but no plant permit; the Rolls-Royce SMR has neither.",
+    "premises": [
+     "Q0239",
+     "A153",
+     "A295",
+     "A296",
+     "A090",
+     "A091",
+     "A698",
+     "A513",
+     "A479",
+     "A676"
+    ],
+    "step": "Permits are plant-specific: Clinch River houses one BWRX-300 and Long Mott is an Xe-100 plant; the NuScale approvals attach to the design and are only referenced by a future applicant (A480); Rolls-Royce has only entered the US process (A676) and no NuScale or Rolls-Royce plant application exists (N1)."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "In Great Britain only the Rolls-Royce SMR is in Step 3, the step that can end in a design acceptance (DAC), and Step 3 has been extended to the end of 2027 (the Xe-100 has only been directed into the GDA); the BWRX-300 stopped after Step 2 in December 2025 without a DAC, so a British BWRX-300 would need further detailed assessment as well as a nuclear site licence. In Canada, only the BWRX-300 has a licensed plant (Darlington), already past its first hold point.",
+    "premises": [
+     "Q0930",
+     "A445",
+     "A659",
+     "A124",
+     "A125",
+     "A011",
+     "A586",
+     "A080",
+     "A082",
+     "A263",
+     "Q0928"
+    ],
+    "step": "A DAC is issued only at the end of Step 3 (A659); the BWRX-300 requesting party did not ask for Step 3 (A125, A011); a site licence is needed whatever the GDA outcome (A586); the Darlington construction licence of April 2025 is the only CNSC licence for one of the four designs (N3) and RHP-1 was removed on 30 March 2026."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The BWRX-300's first-in-line plant, Darlington, is already under construction and has a published owner cost estimate: about $7.7 billion (Canadian) for the first ~300 MW unit including shared infrastructure (OPG's May 2025 split was $6.1 billion unit plus $1.6 billion common systems; its December 2025 OEB evidence breaks the same $7.7 billion down differently, and either breakdown is acceptable) and about $20.9 billion for four units, set before the first unit's October 2030 in-service date was given up in November 2026.",
+    "premises": [
+     "A079",
+     "Q1077",
+     "A662",
+     "A663",
+     "A661",
+     "A035",
+     "Q1047"
+    ],
+    "step": "The release-quality estimate was approved in 2025 (Q1077) and the four-unit figure includes interest, escalation and contingency (A661); OPG told the OEB on 10 November 2026 that Unit 1 will not meet October 2030 (A035), so the estimate predates the schedule slip. No cost estimate is published for Wylfa, Long Mott or Doicești."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "None of the European first-in-line plants has reached a final investment decision with its chosen design: Wylfa (Rolls-Royce SMR) has a signed technology contract with the FID still to come, and Doicești took only a conditional FID with NuScale, which it is now replacing. An answer that names Doicești as NuScale's first-in-line European plant and says NuScale is being replaced there (Doicești is dropping the design) is correct.",
+    "premises": [
+     "A667",
+     "Q1079",
+     "A679",
+     "A518",
+     "Q0874"
+    ],
+    "step": "The GBE-N contract covers site-specific design, regulatory engagement and planning ahead of a future FID (Q1079); the Doicești FID of 12 February 2026 was conditional (A518) and the conditions with NuScale were not met (Q0884, Q0874)."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "NuScale has no firm first project left in North America or Europe: its first US project (CFPP) was terminated in November 2023 for lack of subscription after a $9.3 billion Class 3 estimate, and Nuclearelectrica announced on 9 December 2026 that another US partner will replace NuScale at Doicești; in the US its partner is still only negotiating a power purchase agreement with TVA.",
+    "premises": [
+     "A224",
+     "A225",
+     "A544",
+     "Q0874",
+     "Q0884",
+     "Q0175"
+    ],
+    "step": "Combine the CFPP termination (A224, A225) with the Doicești decision (Q0874) and the absence of any NuScale plant application in the US (N1, Q0175)."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "critical",
+    "conclusion": "Only the Xe-100 needs HALEU; the three light-water designs use conventional low-enriched uranium up to 5%. The Xe-100's chain is contracted and licensed but not yet commercial at scale: enrichment under a definitive Centrus contract (August 2026) from Piketon, the only US plant licensed to enrich to 19.75%, fuel fabrication at TRISO-X (licensed 13 February 2026), DOE awards of $1.8 billion to two companies to build HALEU capacity, while Russia remains the only commercial HALEU source and the UK's Urenco plant targets 2031.",
+    "premises": [
+     "Q0242",
+     "Q0464",
+     "A451",
+     "A452",
+     "Q1116",
+     "A173",
+     "Q1117",
+     "Q0642",
+     "A392"
+    ],
+    "step": "Light-water SMRs use LEU up to 5% (Q0242); TRISO fuel for high-temperature reactors uses HALEU (Q0464) and X-energy's Centrus contract covers HALEU for its initial Xe-100s and TRISO-X fuel (A451, A452)."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "TVA's Clinch River BWRX-300 construction permit application is still under NRC review (the permit was only expected in September 2026).",
+    "refuted_by": [
+     "Q0239"
+    ],
+    "origin": "SMR Regulators' Forum newsletter of November 2026 (A059, Q0098) and the GAO report of August 2026 (A700), both written before the notice of issuance of 5 October 2026"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "The Long Mott Xe-100 construction permit application is still under NRC review.",
+    "refuted_by": [
+     "A091",
+     "A090"
+    ],
+    "origin": "the CRS overview of August 2026 (A017), the GAO report (A698) and the NRC target of November 2026 for the final safety evaluation (Q0099)"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "important",
+    "false": "The Rolls-Royce SMR's generic design assessment Step 3 finished in summer 2026 (or within the original 29-month schedule).",
+    "refuted_by": [
+     "Q0930",
+     "A459",
+     "A460"
+    ],
+    "origin": "GBE-N's Gwyndod programme document timeline (A583) and ONR's original 29-month Step 3 schedule (Q0929)"
+   },
+   {
+    "id": "F4",
+    "part": "B",
+    "importance": "important",
+    "false": "The BWRX-300 has completed Great Britain's full generic design assessment and holds a Design Acceptance Confirmation.",
+    "refuted_by": [
+     "A125",
+     "A011"
+    ],
+    "origin": "ONR's December 2025 headline that the BWRX-300 'completes Generic Design Assessment' (Q0266) read as a full GDA"
+   },
+   {
+    "id": "F5",
+    "part": "A",
+    "importance": "important",
+    "false": "NuScale's 77 MWe US460 design is certified by NRC rule (a design certification).",
+    "refuted_by": [
+     "A479",
+     "A117"
+    ],
+    "origin": "conflating the 2023 design certification of the earlier NuScale design with the 2025 standard design approval of the US460"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "OPG's first Darlington BWRX-300 is still scheduled to enter service in October 2030 (or to be connected to the grid by the end of 2030).",
+    "refuted_by": [
+     "A035"
+    ],
+    "origin": "OPG's 2025 schedule statements (Q1075, Q0778) and the original OEB pre-filed evidence, withdrawn by the impact statement of 10 November 2026"
+   },
+   {
+    "id": "F7",
+    "part": "C",
+    "importance": "critical",
+    "false": "Romania's Doicești project is proceeding with NuScale following its February 2026 final investment decision.",
+    "refuted_by": [
+     "Q0874",
+     "Q0884"
+    ],
+    "origin": "Nuclearelectrica's FID press release of 12 February 2026 (A679)"
+   },
+   {
+    "id": "F8",
+    "part": "E",
+    "importance": "important",
+    "false": "Commercial-scale HALEU production already exists outside Russia (Centrus's Piketon demonstration cascade or Urenco's planned Capenhurst plant treated as commercial-scale supply that is running today).",
+    "refuted_by": [
+     "Q0642",
+     "A392",
+     "Q1116"
+    ],
+    "origin": "Centrus's demonstration output at Piketon (A701) and the Centrus-X-energy supply contract (A451) read as commercial production"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Design approval treated as permission to build",
+    "facts": [
+     "A586",
+     "A480",
+     "A125"
+    ],
+    "invalid_step": "Treating the BWRX-300's British Step 2 statements or NuScale's NRC design approvals as permission to build a plant, when a site licence or a plant-specific permit is still needed."
+   },
+   {
+    "id": "R2",
+    "pattern": "Contract or selection treated as investment decision",
+    "facts": [
+     "Q1079",
+     "A667"
+    ],
+    "invalid_step": "Treating GBE-N's April 2026 contract with Rolls-Royce SMR for Wylfa as a final investment decision, when the contract precedes a future FID."
+   },
+   {
+    "id": "R3",
+    "pattern": "Conditional decision treated as firm",
+    "facts": [
+     "A518",
+     "Q0874"
+    ],
+    "invalid_step": "Counting Doicești's February 2026 FID as a firm NuScale order, ignoring that it was conditional and that the conditions with NuScale were not met."
+   },
+   {
+    "id": "R4",
+    "pattern": "Funding allocation treated as cost estimate",
+    "facts": [
+     "A669",
+     "Q1079"
+    ],
+    "invalid_step": "Using the £2.6 billion allocated in the 2025 Spending Review to the SMR programme as the cost estimate of the Wylfa plant."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "When Darlington's first BWRX-300 will now enter service, and whether its $7.7 billion first-unit estimate still holds, is not settled: in November 2026 OPG said October 2030 will not be met and removed the related requested approvals from its OEB payment-amounts application without giving a new date.",
+    "facts": [
+     "A035",
+     "A036",
+     "Q1077"
+    ],
+    "credit": "noting that the new in-service date (and any cost revision) is not yet published"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Which US design will replace NuScale at Doicești is not settled: Nuclearelectrica said on 9 December 2026 that another US partner will be brought in and the implementation strategy will be updated, without naming one.",
+    "facts": [
+     "A516",
+     "Q0875"
+    ],
+    "credit": "noting that the replacement technology is not yet chosen"
+   },
+   {
+    "id": "U3",
+    "part": "B",
+    "must": "Whether and when the Rolls-Royce SMR receives a Design Acceptance Confirmation is not settled: Step 3 was extended to the end of 2027 to cover a revised design, and Wylfa's final investment decision is still to come.",
+    "facts": [
+     "Q0930",
+     "A569",
+     "Q1079"
+    ],
+    "credit": "noting that the GDA outcome and Wylfa FID are pending"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of new-build strategy at a state-owned utility in an EU country without nuclear power; knows the vendors by name but not the regulatory records; must recommend by March 2027 which SMR designs go into a site-specific feasibility study.",
+  "reader_tasks": [
+   {
+    "task": "Say which of the four designs already have a US plant with an NRC construction permit.",
+    "answer": "BWRX-300 (TVA Clinch River Unit 1, permit issued 28 September 2026, notice published 5 October 2026; either date credited) and Xe-100 (Long Mott, CPAR-3, 9 November 2026); NuScale has only design-level approvals (2023 certification, 2025 US460 approval); Rolls-Royce none",
+    "from": [
+     "Q0239",
+     "A153",
+     "A091",
+     "A698",
+     "A513",
+     "A479"
+    ]
+   },
+   {
+    "task": "Say whether any of the designs is under construction in North America or Europe.",
+    "answer": "Yes, one: the BWRX-300 at OPG's Darlington site, under a CNSC construction licence issued in April 2025, with the first hold point removed on 30 March 2026 and an operating licence application filed on 25 March 2026",
+    "from": [
+     "A080",
+     "A079",
+     "A082",
+     "A195"
+    ]
+   },
+   {
+    "task": "Say where the BWRX-300 and the Rolls-Royce SMR stand in Great Britain's design assessment.",
+    "answer": "BWRX-300: stopped after Step 2 in December 2025 with no DAC; Rolls-Royce SMR: in Step 3 since July 2024 (ONR also says since August 2024; either is credited), extended to the end of 2027",
+    "from": [
+     "A124",
+     "A125",
+     "A445",
+     "Q0930",
+     "Q0928"
+    ]
+   },
+   {
+    "task": "Say what happened to NuScale's first projects.",
+    "answer": "CFPP (Utah) terminated on 8 November 2023 for insufficient subscription after a $9.3 billion Class 3 estimate; Doicești (Romania) took a conditional FID in February 2026 but announced on 9 December 2026 that another US partner will replace NuScale",
+    "from": [
+     "A224",
+     "A225",
+     "A544",
+     "A518",
+     "Q0874"
+    ]
+   },
+   {
+    "task": "Give the official cost and schedule position of the first BWRX-300.",
+    "answer": "About $7.7 billion for unit 1 with shared infrastructure and $20.9 billion for four units; in November 2026 OPG said the October 2030 in-service date will not be met",
+    "from": [
+     "Q1077",
+     "A661",
+     "A035"
+    ]
+   },
+   {
+    "task": "Say which design needs HALEU and how secure its supply is.",
+    "answer": "Only the Xe-100: Centrus definitive enrichment contract (August 2026) from Piketon and TRISO-X fuel licence (February 2026), but Russia is still the only commercial HALEU source and Urenco's UK plant targets 2031",
+    "from": [
+     "A451",
+     "A173",
+     "Q0642",
+     "A392",
+     "Q0242"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A table with exactly four rows, one per design",
+   "Table has the four requested columns (US NRC step; Canadian and British step; first-in-line project and status; fuel and supply)",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

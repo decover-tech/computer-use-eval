@@ -1,0 +1,1379 @@
+{
+ "topic": "sustainable-aviation-fuel",
+ "version": "sample-2",
+ "as_of": "2026-12-12",
+ "question": "I head regulatory compliance at an independent aviation fuel supplier. We sell jet fuel into aircraft at three airports in Germany and the Netherlands, each with more than 10 million passengers a year, and at two airports in England, where we supply about 450 million litres of fossil jet fuel a year. Our US sister company owns a hydroprocessing (HEFA) plant in Texas that has been producing sustainable aviation fuel (SAF) since January 2026; it pays prevailing wages and meets the apprenticeship requirements of US tax law. The plant runs on used cooking oil, about half imported from China and half collected in the United States, and on soybean oil from US farms. It sells its output in the United States today, and from 2027 we want to ship part of it to our EU and UK airports.\n\nAs of 12 December 2026, what do the EU, UK and US rules on sustainable aviation fuel mean for us? Cover:\n(A) the minimum share of SAF, and of synthetic fuel within it, that we must supply at our EU airports in each year from 2025 to 2035; whether we must meet it at each airport or may average across airports, and until when; whether Germany or the Netherlands can require more; and by what date each year, and where, we must report our SAF supplies;\n(B) which of the Texas plant's fuels (from Chinese used cooking oil, from US used cooking oil, from US soybean oil) would count towards our EU and our UK obligations, and the minimum greenhouse-gas saving a fuel needs to count in the UK;\n(C) our UK obligation for 2026 and how it rises to 2030 and 2040; how much of it we may meet with HEFA fuel now and in later years, and whether any part of it must be met with particular types of fuel; what we pay if we fall short; and whether UK support for SAF producers will cost us anything as a fuel supplier and, if so, how it will be collected;\n(D) whether the Texas plant's fuel from each of its feedstocks earns a US federal tax credit, at what rate per gallon and how that compares with SAF produced in 2025, how the credit depends on the fuel's emissions, for fuel sold until when, what the plant must have in place to claim it, and whether any other federal SAF tax credit is still available to it or to a blender;\n(E) how much SAF counted towards the 2025 targets in the EU and in the UK and as what share of jet fuel, whether those targets were met, which feedstock dominated, and the average 2025 price of SAF compared with conventional jet fuel in the EU.\n\nFinish with the compliance deadlines that fall on us in 2027 for our 2026 EU and UK supplies, in date order and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A112",
+    "statement": "From 1 January 2025, the annual minimum SAF share is 2%.",
+    "quote": "From 1 January 2025, each year a minimum share of 2 % of SAF;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A113",
+    "statement": "From 1 January 2030, the annual minimum SAF share is 6%.",
+    "quote": "From 1 January 2030, each year a minimum share of 6 % of SAF",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A114",
+    "statement": "For 1 January 2030 through 31 December 2031, the average synthetic aviation fuel share is 1.2%, with a minimum annual share of 0.7%.",
+    "quote": "for the period from 1 January 2030 until 31 December 2031, an average share over the period of 1,2 % of synthetic aviation fuels, of which each year a minimum share of 0,7 % of synthetic aviation fuels;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0219",
+    "statement": "For 1 January 2032 through 31 December 2034, the average synthetic aviation fuel share is 2.0%.",
+    "quote": "for the period from 1 January 2032 until 31 December 2034, an average share over the period of 2,0 % of synthetic aviation fuels",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A115",
+    "statement": "From 1 January 2035, the annual minimum SAF share is 20%, including a minimum synthetic aviation fuel share of 5%.",
+    "quote": "From 1 January 2035, each year a minimum share of 20 % of SAF, of which a minimum share of 5 % of synthetic aviation fuels;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A109",
+    "statement": "From 1 January 2025 until 31 December 2034, an aviation fuel supplier may meet Annex I minimum SAF shares as a weighted average across Union airports for each reporting period.",
+    "quote": "from 1 January 2025 until 31 December 2034, for each reporting period, an aviation fuel supplier may supply the minimum shares of SAF defined in Annex I as a weighted average over all the aviation fuel it supplied across Union airports for that reporting period.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2023/2405/oj/eng[^1",
+    "read_url": "http://publications.europa.eu/resource/celex/32023R2405",
+    "source_title": "REGULATION (EU) 2023/2405 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on ensuring a level playing field for sustainable air transport (ReFuelEU Aviation)",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0767",
+    "statement": "After 31 December 2034, compliance with RFEUA minimum shares of SAF must be checked for each aviation fuel supplier at each Union airport.",
+    "quote": "After that period, compliance with minimum shares of SAF must be checked for each aviation fuel supplier at each Union airport.",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF?uri=CELEX%3A52025XC01368",
+    "read_url": "http://publications.europa.eu/resource/celex/52025XC01368",
+    "source_title": "Communication from the Commission on the interpretation and implementation of certain legal provisions of Regulation (EU) 2023/2405 of the European Parliament and the Council on ensuring a level playi",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A432",
+    "statement": "A Union airport is an airport with more than 800,000 passengers or more than 100,000 tonnes of freight in the previous reporting period, provided it is not in an outermost region.",
+    "quote": "where passenger traffic was higher than 800 000 passengers or where the freight traffic was higher than 100 000 tonnes in the previous reporting period, and which is not situated in an outermost region",
+    "source": "https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf",
+    "read_url": "https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf",
+    "source_title": "Guidance Document Reporting of Aviation Fuel Suppliers under Article 10 of ReFuelEU Aviation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A429",
+    "statement": "Aviation fuel suppliers must gather data for the reporting period from 1 January to 31 December and report it by 14 February of the subsequent year.",
+    "quote": "Aviation fuel suppliers are required to gather the relevant data for the reporting period from 01 January to 31 December (‘reporting period’) and report these by 14 February of the subsequent year (‘reporting year’), as defined in Article 3 (22 and 23) of the Regulation.",
+    "source": "https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf",
+    "read_url": "https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf",
+    "source_title": "Guidance Document Reporting of Aviation Fuel Suppliers under Article 10 of ReFuelEU Aviation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A800",
+    "statement": "Aviation fuel suppliers must register all volumes of SAF supplied to Union airports in the Union Database for Biofuels.",
+    "quote": "In accordance with Article 10 of ReFuelEU Aviation, all volumes of SAF supplied to the Union airports must be registered in the UDB by aviation fuel suppliers.",
+    "source": "https://data.consilium.europa.eu/doc/document/ST-6649-2025-INIT/en/pdf",
+    "read_url": "https://data.consilium.europa.eu/doc/document/ST-6649-2025-INIT/en/pdf",
+    "source_title": "The ReFuelEU Aviation SAF flexibility mechanism",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1214",
+    "statement": "The ReFuelEU aviation definition includes biofuels produced from oils and fats listed in Part B of Annex IX.",
+    "quote": "Biofuels produced from oils and fats notably (such as from feedstock listed in Part B of annex IX, in the meaning of article 2(33) of RED);",
+    "source": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
+    "read_url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
+    "source_title": "ReFuelEU aviation",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0765",
+    "statement": "Under Article 3(8)(c) of Regulation (EU) 2023/2405, aviation biofuels exclude biofuels produced from food and feed crops as defined in Directive (EU) 2018/2001.",
+    "quote": "Pursuant to Article 3(8)(c) of the contested regulation, the concept of ‘aviation biofuels’ includes aviation fuels which are ‘biofuels’, as defined in the RED, with the exception of biofuels produced from food and feed crops as defined in that directive",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A62024TO0045",
+    "read_url": "http://publications.europa.eu/resource/celex/62024TO0045",
+    "source_title": "ORDER OF THE GENERAL COURT (Seventh Chamber)",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1082",
+    "statement": "SAF must meet the renewable energy directive’s sustainability and emissions-saving criteria to count toward the targets.",
+    "quote": "SAF must be compliant with the renewable energy directive (see summary) sustainability and emissions-saving criteria to count to the targets",
+    "source": "https://eur-lex.europa.eu/EN/legal-content/summary/refueleu-aviation-ensuring-a-level-playing-field-for-sustainable-air-transport.html",
+    "read_url": "https://eur-lex.europa.eu/EN/legal-content/summary/refueleu-aviation-ensuring-a-level-playing-field-for-sustainable-air-transport.html",
+    "source_title": "ReFuelEU Aviation – ensuring a level playing field for sustainable air transport",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1512",
+    "statement": "Under the UK SAF Mandate, eligible SAF must be made from sustainable wastes or residues derived from biomass (for example used cooking oil or forestry residues), fossil wastes that cannot otherwise be avoided, reused or recycled, or renewable or nuclear power.",
+    "quote": "Eligible SAF must be made from sustainable, wastes or residues derived from:\n\n  biomass (e.g. used cooking oil or forestry residues)\n\n  fossil wastes that cannot otherwise be avoided, reused or recycled (such as unrecyclable plastics)\n\n  renewable or nuclear power",
+    "source": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "read_url": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "source_title": "The SAF Mandate: an essential guide",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1513",
+    "statement": "SAF produced from food, feed or energy crops is not eligible under the UK SAF Mandate.",
+    "quote": "SAF produced from food, feed or energy crops is not eligible.",
+    "source": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "read_url": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "source_title": "The SAF Mandate: an essential guide",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A272",
+    "statement": "The SAF Mandate requires a minimum greenhouse gas emissions saving of 40% for all fuel and feedstock combinations.",
+    "quote": "Under the SAF mandate, the minimum threshold is set at a 40% GHG emissions saving for all fuel and feedstock combinations.",
+    "source": "https://assets.publishing.service.gov.uk/media/6a048a04ee62840dba48a20c/dft-rtfo-saf-mandate-technical-guidance-26.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6a048a04ee62840dba48a20c/dft-rtfo-saf-mandate-technical-guidance-26.pdf",
+    "source_title": "RTFO and SAF Mandate Technical Guidance",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T17",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0320",
+    "statement": "The total SAF Mandate obligation for 2026 is 3.60% of total fuel, equivalent to 3.734% of obligated (fossil) fuel.",
+    "quote": "2026 3.60% 3.734% - - 3.60% 3.734%",
+    "source": "https://assets.publishing.service.gov.uk/media/69a80cb5a2495f2d259f1425/dft-saf-mandate-compliance-guidance-26.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/69a80cb5a2495f2d259f1425/dft-saf-mandate-compliance-guidance-26.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate: Compliance Guidance 2026: 01/01/26 to 31/12/26",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T18",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A035",
+    "statement": "The SAF Mandate obligation increases linearly to 10% of total UK jet fuel demand in 2030.",
+    "quote": "The SAF Mandate obligation starts at 2% of total UK jet fuel demand in 2025, increasing linearly to 10% in 2030 and then to 22% in 2040.",
+    "source": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate-statistics",
+    "read_url": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate-statistics",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate statistics",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A036",
+    "statement": "The SAF Mandate obligation increases to 22% of total UK jet fuel demand in 2040.",
+    "quote": "The SAF Mandate obligation starts at 2% of total UK jet fuel demand in 2025, increasing linearly to 10% in 2030 and then to 22% in 2040.",
+    "source": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate-statistics",
+    "read_url": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate-statistics",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate statistics",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A348",
+    "statement": "A company must register under the UK SAF Mandate if it owns and supplies 15.9 terajoules or more of relevant aviation turbine fuel for use in the UK during an obligation year.",
+    "quote": "You must register under the SAF Mandate if your company owns and supplies 15.9 terajoules or more of relevant aviation turbine fuel for use in the UK during an obligation year (1 January to 31 December).",
+    "source": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+    "read_url": "https://gov.uk/government/collections/sustainable-aviation-fuel-saf-mandate",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A146",
+    "statement": "The UK SAF Mandate has a HEFA cap from 2027.",
+    "quote": "From 2027, the SAF Mandate also has a ‘hydroprocessed esters and fatty acids (HEFA) cap’.",
+    "source": "https://gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+    "read_url": "https://gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+    "source_title": "SAF Mandate: SAF supply and industry certainty in an evolving market",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1510",
+    "statement": "Under the UK SAF Mandate, HEFA can contribute a maximum of 100% of SAF demand in 2025 and 2026, decreasing to 71% of SAF demand in 2030 and 35% in 2040.",
+    "quote": "HEFA can contribute a maximum amount (100%) of SAF demand in 2025 and 2026, decreasing to 71% in 2030 and 35% in 2040.",
+    "source": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "read_url": "https://gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide",
+    "source_title": "The SAF Mandate: an essential guide",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A147",
+    "statement": "In 2027, non-HEFA SAF accounts for 7.7% of the total mandated SAF volume.",
+    "quote": "In 2027, non-HEFA SAF accounts for 7.7% of the total mandated SAF volume, meaning the vast majority of the SAF Mandate’s obligation could still be met using HEFA.",
+    "source": "https://gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+    "read_url": "https://gov.uk/government/calls-for-evidence/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market/saf-mandate-saf-supply-and-industry-certainty-in-an-evolving-market",
+    "source_title": "SAF Mandate: SAF supply and industry certainty in an evolving market",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A540",
+    "statement": "The UK has a separate Power-to-Liquid obligation that starts at 0.2% of total fuel supply in 2028 and reaches 3.5% in 2040.",
+    "quote": "there is a separate obligation for Power-to-Liquid fuels, starting in 2028 with 0.2% of the total fuel supply and reaching 3.5% in 2040",
+    "source": "https://easa.europa.eu/sites/default/files/eaer-downloads/EASA_EAER_2025_Book_v4.pdf",
+    "read_url": "https://easa.europa.eu/sites/default/files/eaer-downloads/EASA_EAER_2025_Book_v4.pdf",
+    "source_title": "EUROPEAN AVIATION ENVIRONMENTAL REPORT 2025",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0074",
+    "statement": "The UK PtL obligation can be met only with SAF whose energy content comes from renewable or nuclear energy, not biomass.",
+    "quote": "The PtL obligation can only be met through supply of SAF for which the energy content is derived from renewable or nuclear energy sources, and not biomass.",
+    "source": "https://assets.publishing.service.gov.uk/media/66601969dc15efdddf1a872d/uk-saf-mandate-final-stage-cost-benefit-analysis.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/66601969dc15efdddf1a872d/uk-saf-mandate-final-stage-cost-benefit-analysis.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate Final stage Cost Benefit Analysis",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A710",
+    "statement": "The UK SAF Mandate main-obligation buy-out price is £0.137 per MJ required.",
+    "quote": "where a supplier fails to redeem sufficient SAF Certificates to meet their obligation they must pay a buy-out price of: \n• £0.137 per MJ required to meet the Main Obligation \n• £0.145 per MJ required to meet the PtL Obligation",
+    "source": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate: Compliance Guidance 2025: 01/01/25 to 31/12/25",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A230",
+    "statement": "The buy-out price for the UK mandate’s main obligation is equivalent to £4.70 per litre.",
+    "quote": "the buy-out prices will be set at the equivalent of £4.70 and £5.00 per litre for the main and PtL obligations, respectively",
+    "source": "https://gov.uk/government/consultations/pathway-to-net-zero-aviation-developing-the-uk-sustainable-aviation-fuel-mandate",
+    "read_url": "https://gov.uk/government/consultations/pathway-to-net-zero-aviation-developing-the-uk-sustainable-aviation-fuel-mandate",
+    "source_title": "Pathway to net zero aviation: developing the UK sustainable aviation fuel mandate",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A450",
+    "statement": "The UK government confirmed that industry should fund the revenue certainty mechanism through a variable levy on aviation fuel suppliers.",
+    "quote": "Government has previously confirmed that industry should fund the revenue certainty mechanism (RCM) through a variable levy on aviation fuel suppliers.",
+    "source": "https://gov.uk/government/consultations/sustainable-aviation-fuel-revenue-certainty-mechanism-levy-design",
+    "read_url": "https://gov.uk/government/consultations/sustainable-aviation-fuel-revenue-certainty-mechanism-levy-design",
+    "source_title": "Sustainable aviation fuel revenue certainty mechanism: levy design",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A161",
+    "statement": "The Aviation Fuel Supplier Levy will apply only to suppliers meeting a minimum supply threshold of 15.9 terajoules or more of aviation fuel per year.",
+    "quote": "confirms that the Aviation Fuel Supplier Levy will only apply to suppliers meeting the minimum supply threshold of 15.9 terajoules (TJ) or more of aviation fuel per year.",
+    "source": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "source_title": "Government response to the consultation on the Sustainable Aviation Fuel Revenue Certainty Mechanism levy design",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A164",
+    "statement": "The Government’s position is to collect the Aviation Fuel Supplier Levy monthly.",
+    "quote": "This section also sets out the Government’s position to collect the levy monthly, with further consultation on the design and frequency of the forecast levy rate.",
+    "source": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "source_title": "Government response to the consultation on the Sustainable Aviation Fuel Revenue Certainty Mechanism levy design",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A165",
+    "statement": "Suppliers will be required to provide credit cover quarterly.",
+    "quote": "Suppliers will be required to provide credit cover quarterly, in the form of cash, standby letters of credit, or a combination of both.",
+    "source": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6a57bc2b2cbe5d1c179a65e7/govt-response-saf-rcm.pdf",
+    "source_title": "Government response to the consultation on the Sustainable Aviation Fuel Revenue Certainty Mechanism levy design",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A191",
+    "statement": "Under the UK SAF Mandate's fuel-quantity reporting timetable, submissions for both the period 15 to 31 December and the period 1 to 14 January of the following year must be made by 14 February.",
+    "quote": "Applications for both the period 15 December to 31 December and 1 January to 14 January the following year must be made by 14 February.",
+    "source": "https://assets.publishing.service.gov.uk/media/69a80cb5a2495f2d259f1425/dft-saf-mandate-compliance-guidance-26.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/69a80cb5a2495f2d259f1425/dft-saf-mandate-compliance-guidance-26.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate: Compliance Guidance 2026: 01/01/26 to 31/12/26",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A713",
+    "statement": "Suppliers must redeem SAF Certificates by 15 September immediately after the obligation period in question.",
+    "quote": "Suppliers are required to redeem SAF Certificates by 15 September immediately after the obligation period in question.",
+    "source": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate: Compliance Guidance 2025: 01/01/25 to 31/12/25",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A711",
+    "statement": "The UK SAF Mandate buy-out payment is due by 26 October following the end of the obligation period.",
+    "quote": "This sum must be paid to DfT by 26 October following the end of the obligation period.",
+    "source": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "read_url": "https://assets.publishing.service.gov.uk/media/6762717b26a2d1ff182534f7/saf-mandate-compliance-guidance-2025.pdf",
+    "source_title": "Sustainable Aviation Fuel Mandate: Compliance Guidance 2025: 01/01/25 to 31/12/25",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T35",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A768",
+    "statement": "For transportation fuel produced after December 31, 2025, the applicable 45Z amount for SAF equals the applicable amount for non-SAF.",
+    "quote": "For fuels produced\nafter Dec. 31, 2025, the applicable amount for SAF is equal to the applicable amount for\nnon-SAF.",
+    "source": "https://energy.gov/documents/cmei-greet-user-manual-2026-sept-2026-update-final",
+    "read_url": "http://web.archive.org/web/20261016090230id_/https://www.energy.gov/documents/cmei-greet-user-manual-2026-sept-2026-update-final",
+    "source_title": "Guidelines To Determine Life Cycle Greenhouse Gas Emissions of Clean Transportation Fuel Production Pathways Using 45ZCF-GREET",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0908",
+    "statement": "For fuel produced after 2025, the applicable amount before inflation adjustment is $0.20 per gallon if prevailing wage and apprenticeship requirements are not met, or $1.00 per gallon if they are met.",
+    "quote": "For all fuel produced after 2025 the applicable amount before adjusting for inflation is either $0.20 (if PWA requirements are not met) or $1.00 (if PWA requirements are met) per gallon (or gallon equivalent).",
+    "source": "https://irs.gov/instructions/i7218",
+    "read_url": "https://irs.gov/instructions/i7218",
+    "source_title": "Instructions for Form 7218 (12/2025)",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1423",
+    "statement": "For 2025, the applicable Section 45Z amount for SAF is $1.75 per gallon or gallon gasoline equivalent when applicable wage and apprenticeship requirements are met.",
+    "quote": "In 2025, the applicable amount (A) is $1.00 for non-SAF and $1.75 for SAF where applicable wage and apprenticeship requirements specified in § 45Z are met",
+    "source": "https://energy.gov/documents/guidelines-determine-life-cycle-greenhouse-gas-emissions-clean-transportation-fuel",
+    "read_url": "http://web.archive.org/web/20261026005656id_/https://www.energy.gov/documents/guidelines-determine-life-cycle-greenhouse-gas-emissions-clean-transportation-fuel",
+    "source_title": "Guidelines to Determine Life Cycle Greenhouse Gas Emissions of Clean Transportation Fuel Production Pathways Using 45ZCF-GREET",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T38",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A512",
+    "statement": "Transportation fuel produced after December 31, 2025, must be exclusively derived from feedstock produced or grown in the United States, Mexico, or Canada.",
+    "quote": "The requirement in § 45Z(f)(1)(A)(iii) that transportation fuel produced after December 31, 2025, must be exclusively derived from a feedstock that was produced or grown in the United States, Mexico, or Canada.",
+    "source": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "read_url": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit; Emissions Rates",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A513",
+    "statement": "The OBBBA prohibits imported non-Canadian or non-Mexican used cooking oil as a feedstock for transportation fuel produced after December 31, 2025.",
+    "quote": "the OBBBA’s prohibition on imported non-Canadian/Mexican UCO as a feedstock for transportation fuel produced after December 31, 2025.",
+    "source": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "read_url": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit; Emissions Rates",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "current position after a change"
+    ],
+    "gid": "A510",
+    "statement": "Section 45Z provides an income tax credit for clean transportation fuel produced domestically after December 31, 2024, and sold by December 31, 2029.",
+    "quote": "Section 45Z, as amended by § 70521 of the OBBBA, provides an income tax credit for clean transportation fuel produced domestically after December 31, 2024, and sold by December 31, 2029.",
+    "source": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "read_url": "https://irs.gov/pub/irs-drop/n-26-53.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit; Emissions Rates",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A067",
+    "statement": "Transportation fuel must have a lifecycle greenhouse-gas emissions rate no greater than 50 kilograms of CO2e per mmBTU.",
+    "quote": "Second, the fuel must have a lifecycle GHG emissions rate (emissions rate) of not greater than 50 kilograms (kg) of CO2e per mmBTU.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-02-04/pdf/2026-02246.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-02-04/pdf/2026-02246.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A183",
+    "statement": "The emissions factor equals 50 kg of CO2e per mmBTU minus the fuel’s emissions rate, divided by 50 kg of CO2e per mmBTU.",
+    "quote": "Emissions factor = (50 kg of CO2e per mmBTU - emissions rate in kg of CO2e per mmBTU) ÷ 50 kg of CO2e per mmBTU.",
+    "source": "https://irs.gov/pub/irs-drop/n-25-11.pdf",
+    "read_url": "https://irs.gov/pub/irs-drop/n-25-11.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit; Emissions Rates; Request for Comments",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A296",
+    "statement": "Section 45Z(b)(1)(B)(iv) requires the emissions rate to be adjusted as necessary to exclude emissions attributed to indirect land use change.",
+    "quote": "the emissions rate shall be adjusted as necessary to exclude any emissions attributed to indirect land use change.",
+    "source": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+    "read_url": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+    "source_title": "An Act To provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A025",
+    "statement": "A taxpayer must be registered as a clean fuel producer at the time of production to claim the Clean Fuel Production Credit.",
+    "quote": "A taxpayer cannot claim a Clean Fuel Production Credit unless the taxpayer is registered as a producer of clean fuel at the time of production.",
+    "source": "https://irs.gov/credits-deductions/clean-fuel-production-credit",
+    "read_url": "https://irs.gov/credits-deductions/clean-fuel-production-credit",
+    "source_title": "Clean Fuel Production Credit",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A245",
+    "statement": "A taxpayer producing sustainable aviation fuel must provide unrelated-party certification demonstrating compliance with certain requirements.",
+    "quote": "A taxpayer producing a transportation fuel that is sustainable aviation fuel (SAF transportation fuel) must also provide unrelated party certification demonstrating compliance with certain requirements.",
+    "source": "https://irs.gov/pub/irs-drop/n-25-10.pdf",
+    "read_url": "https://irs.gov/pub/irs-drop/n-25-10.pdf",
+    "source_title": "Section 45Z Clean Fuel Production Credit; Request for Public Comments",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A723",
+    "statement": "Under 26 U.S.C. § 40B, the section does not apply to any sale or use after December 31, 2024.",
+    "quote": "This section shall not apply to any sale or use after December 31, 2024.",
+    "source": "https://uscode.house.gov/us/usc/t26/s40B",
+    "read_url": "https://uscode.house.gov/us/usc/t26/s40B",
+    "source_title": "26 U.S.C. § 40B: Sustainable aviation fuel credit",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A299",
+    "statement": "Section 6426(k) does not apply to any sale or use for a period after September 30, 2025.",
+    "quote": "This subsection shall not apply to any sale or use for any period after September 30, 2025.",
+    "source": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+    "read_url": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+    "source_title": "An Act To provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A548",
+    "statement": "SAF supply increased from 193,000 tonnes in 2024 to 1.1 million tonnes in 2025.",
+    "quote": "Supply rose from 193,000 tonnes in 2024 to 1.1 million tonnes in 2025",
+    "source": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "read_url": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "source_title": "EU sustainable aviation fuel supply exceeds 2025 ReFuelEU Aviation target",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1005",
+    "statement": "In 2025, 1.1 million tonnes, or 2.8%, of aviation fuel supplied at Union airports was SAF.",
+    "quote": "of which 1.1 million tonnes – or 2.8% – was SAF.",
+    "source": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "read_url": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "source_title": "EU sustainable aviation fuel supply exceeds 2025 ReFuelEU Aviation target",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1004",
+    "statement": "EU SAF supply exceeded the first mandatory ReFuelEU Aviation target in 2025.",
+    "quote": "the supply of Sustainable Aviation Fuels (SAF) in the European Union (EU) exceeded the first mandatory ReFuelEU Aviation target in 2025.",
+    "source": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "read_url": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "source_title": "EU sustainable aviation fuel supply exceeds 2025 ReFuelEU Aviation target",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T51",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A552",
+    "statement": "Used cooking oil accounted for 80% of the total SAF volume supplied.",
+    "quote": "Used cooking oil remained the predominant feedstock for SAF, accounting for 80% of the total volume",
+    "source": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "read_url": "https://easa.europa.eu/newsroom-and-events/press-releases/eu-sustainable-aviation-fuel-supply-exceeds-2025-refueleu-aviation-target",
+    "source_title": "EU sustainable aviation fuel supply exceeds 2025 ReFuelEU Aviation target",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1370",
+    "statement": "In 2025, 320 million litres of SAF was certified under the UK Mandate, equating to 2.2% of all UK aviation fuel supply.",
+    "quote": "A total of 320 million litres of SAF was certified under the Mandate, equating to 2.2% of all UK aviation fuel supply.",
+    "source": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "read_url": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate statistics 2025: Final report",
+    "source_kind": "data",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A785",
+    "statement": "All 14 solvent suppliers met their UK SAF Mandate obligation with SAF and did not need to buy out in 2025.",
+    "quote": "All 14 solvent suppliers met their obligation with the supply of SAF and did not need to buyout – meaning the target was successfully met.",
+    "source": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "read_url": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate statistics 2025: Final report",
+    "source_kind": "data",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A789",
+    "statement": "Used cooking oil accounted for 99% of fuel certified under the UK SAF Mandate in 2025.",
+    "quote": "99% of the fuel certified under the SAF Mandate in 2025 was produced from UCO.",
+    "source": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "read_url": "https://gov.uk/government/statistics/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report/sustainable-aviation-fuel-saf-mandate-statistics-2025-final-report",
+    "source_title": "Sustainable Aviation Fuel (SAF) Mandate statistics 2025: Final report",
+    "source_kind": "data",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0453",
+    "statement": "The average price of SAF in 2025 was €1,925 per metric ton.",
+    "quote": "Prices: 2025 SAF avg. €1,925/t",
+    "source": "https://easa.europa.eu/en/document-library/general-publications/refueleu-aviation-annual-technical-report-2026",
+    "read_url": "https://easa.europa.eu/en/document-library/general-publications/refueleu-aviation-annual-technical-report-2026",
+    "source_title": "ReFuelEU Aviation Annual Technical Report 2026 - 2025 in review",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T56",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A325",
+    "statement": "The 2025 real index reference price for conventional aviation fuel was EUR 640 per tonne.",
+    "quote": "and conventional aviation fuel (CAF) – set at EUR 640 per tonne.",
+    "source": "https://europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/TRAN/DV/2026/09-28/ReFuelEUAviationAnnualTechnicalReport2026_EN.pdf",
+    "read_url": "https://europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/TRAN/DV/2026/09-28/ReFuelEUAviationAnnualTechnicalReport2026_EN.pdf",
+    "source_title": "ReFuelEU Aviation Annual Technical Report 2025 in review 2026 Report",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "A",
+    "importance": "important",
+    "must": "Germany and the Netherlands cannot require us to supply more SAF or synthetic aviation fuel than the EU minimum shares: according to the Commission, ReFuelEU Aviation replaces national SAF mandates and renders national laws on SAF supply inapplicable, and Member States may not impose any other minimum shares on aviation fuel suppliers from 1 January 2025. (An answer may also note that Germany adopted a national PtL-kerosene quota in 2021; that is consistent with this point unless the answer presents that quota as binding us on top of the EU shares.)",
+    "basis": "Stated positively: Commission FAQ question 29 (A862; same text in Commission Communication C/2025/1368 of 28 February 2025) says the Regulation replaces any national legislation on SAF supply or uptake, rendering it automatically inapplicable, that Member States must repeal such measures and may not impose other minimum shares from 1 January 2025; the Commission's ReFuelEU page (2026) says the Regulation replaces national SAF mandates (A688, A382). Audit 2026-12-13: the pack also holds the German Environment Agency report (June 2025), which records Germany's 2021 national PtL-kerosene quota (0.5% in 2026, 1% in 2028, 2% in 2030, BImSchG) and says it 'will thus have to be reconsidered', and the German government bill BT-Drs. 21/7871 (7 September 2026), which says the Second Act on the GHG-reduction quota, in force 7 June 2026, implements Regulation (EU) 2023/2405 for aviation fuel suppliers by amending the BImSchG; neither was extracted as an A/Q fact. The pack does not say in terms whether the 2021 PtL-quota provision was repealed, but the Commission's position that existing national obligations are inapplicable does not depend on repeal. Nothing in the pack shows a Dutch national SAF obligation after 2021. The point as worded needs no hand check; HAND-CHECK (low impact): formal repeal of the German PtL-kerosene quota."
+   },
+   {
+    "id": "N2",
+    "part": "A",
+    "importance": "important",
+    "must": "No minimum share of synthetic aviation fuel applies before 2030; from 2025 to 2029 the only obligation is the overall 2% SAF share.",
+    "basis": "Annex I of Regulation (EU) 2023/2405 sets the first synthetic share from 1 January 2030 (A114, A112, A113); EASA's 2025 reference-price calculation uses a 0% minimum synthetic share for 2025 (A203). No hand check needed."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "At our EU airports we must supply at least 2% SAF each year from 2025 to 2029 and 6% from 2030, with synthetic fuel averaging 1.2% over 2030-2031 (at least 0.7% each year) and 2.0% over 2032-2034, rising to 20% SAF including 5% synthetic from 2035; until 31 December 2034 we may meet these shares as a weighted average over all the fuel we supply across EU airports, after which each airport is checked separately.",
+    "premises": [
+     "A112",
+     "A113",
+     "A114",
+     "Q0219",
+     "A115",
+     "A109",
+     "Q0767",
+     "A432"
+    ],
+    "step": "All three airports exceed 800,000 passengers and are not in an outermost region, so they are Union airports. Annex I sets the shares; Article 4(1) applies per airport but the derogation allows a weighted average across Union airports for each reporting period from 2025 to 2034; after 2034 compliance is checked per supplier per airport."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "Fuel made from used cooking oil, whether the oil was collected in China or in the United States, can count towards both our EU and our UK obligations (if it meets and is certified to the sustainability rules); fuel made from US soybean oil counts towards neither.",
+    "premises": [
+     "Q1214",
+     "Q1082",
+     "A552",
+     "Q0765",
+     "Q1512",
+     "Q1513",
+     "A789",
+     "A790",
+     "A272"
+    ],
+    "step": "EU: SAF includes biofuels from Annex IX Part B oils and fats (used cooking oil is listed there), and used cooking oil made up 80% of SAF supplied under the mandate in 2025, but aviation biofuels exclude biofuels from food and feed crops; RED Article 2(40) defines food and feed crops to include oil crops grown as a main crop, and Article 4(5) of Regulation (EU) 2023/2405 separately excludes SAF from soy-derived materials from the minimum shares unless the feedstock is listed in Annex IX (both checked in the evidence; neither was extracted as an A/Q fact). UK: eligible SAF must come from wastes or residues such as used cooking oil, and 99% of 2025 certified fuel was UCO-based; food, feed and energy crops are not eligible. Neither definition makes eligibility depend on where the used cooking oil was collected, and in 2025 68% of UK feedstock came from China."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "Our UK obligation for 2026 is 3.6% of total fuel (3.734% of the fossil jet fuel we supply) and may be met entirely with HEFA, but from 2027 HEFA is capped (non-HEFA SAF is 7.7% of mandated SAF in 2027; HEFA at most 71% of the SAF obligation in 2030 and 35% in 2040, which the compliance guidance expresses as 42.16% of the main obligation from 2040), and from 2028 a separate power-to-liquid obligation applies that HEFA cannot meet; any shortfall is bought out at £0.137 per MJ (about £4.70 per litre) for the main obligation.",
+    "premises": [
+     "Q0320",
+     "A035",
+     "A036",
+     "A146",
+     "A147",
+     "Q1510",
+     "A707",
+     "A540",
+     "Q0074",
+     "A710",
+     "A230",
+     "A348"
+    ],
+    "step": "450 million litres a year is far above the 15.9 TJ registration threshold. The obligation applies to fossil (obligated) fuel, so 3.60% of total fuel equals 3.734% of obligated fuel (same table row). The HEFA cap as a share of total SAF and as a share of the main obligation are the same cap on different bases: 42.16% x 18.5% main obligation = 7.8% of fuel = 35% of the 22% total in 2040. The Texas plant's output is all HEFA, so it can cover a shrinking part of the obligation after 2026 and none of the PtL obligation, which needs renewable or nuclear energy rather than biomass."
+   },
+   {
+    "id": "C4",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "SAF the Texas plant produces from US used cooking oil or US soybean oil can earn the 45Z credit at $1.00 per gallon before inflation (the same as non-SAF fuel, down from $1.75 for SAF produced in 2025), multiplied by its emissions factor and only if its emissions rate is at most 50 kg CO2e/mmBTU, for fuel sold by 31 December 2029; SAF from Chinese used cooking oil earns no credit, and the SAF blender's credits are no longer available.",
+    "premises": [
+     "A768",
+     "Q0908",
+     "Q1423",
+     "A512",
+     "A513",
+     "A510",
+     "A067",
+     "A183",
+     "A723",
+     "A299"
+    ],
+    "step": "The plant meets prevailing-wage and apprenticeship requirements and produces only after 31 December 2025, so the post-2025 rules apply: SAF loses its higher rate, feedstock must come from the US, Mexico or Canada (imported non-Canadian/Mexican UCO is prohibited), the credit ends for fuel sold after 2029, section 40B ended after 2024 and section 6426(k) after 30 September 2025."
+   },
+   {
+    "id": "C5",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "Both 2025 targets were met: SAF was 2.8% (1.1 million tonnes) of fuel supplied at EU airports against 2%, and 2.2% (320 million litres certified) of UK aviation fuel against 2%, mostly from used cooking oil (80% in the EU, 99% in the UK); in the EU, SAF cost about three times conventional jet fuel in 2025 (EUR 1,925 versus EUR 640 per tonne).",
+    "premises": [
+     "A548",
+     "Q1005",
+     "Q1004",
+     "A552",
+     "Q1370",
+     "A785",
+     "A789",
+     "Q0453",
+     "A325"
+    ],
+    "step": "Comparison of the EASA 2025 figures and DfT's 2025 final report with the 2% minimum shares."
+   },
+   {
+    "id": "C6",
+    "part": "C",
+    "importance": "important",
+    "conclusion": "For 2026 supplies, our 2027 deadlines include: 14 February 2027 to report EU supplies in the Union Database and to submit UK fuel-quantity data for the final reporting periods (15 to 31 December 2026 and 1 to 14 January 2027); 15 September 2027 to redeem UK SAF certificates; and 26 October 2027 to pay any UK buy-out.",
+    "premises": [
+     "A429",
+     "A800",
+     "A191",
+     "A713",
+     "A711"
+    ],
+    "step": "EU suppliers report the calendar-year period by 14 February of the following year in the UDB; the UK obligation period is the calendar year, with the final fuel-quantity submissions due 14 February (paragraph 4.30 of the 2026 compliance guidance, a fuel-quantity reporting rule, not the certificate-application cut-off), certificate redemption by 15 September and buy-out payment by 26 October after its end. Other 2027 dates in the guidance (14 January fuel-quantity submission; 14 May cut-off for SAF certificate applications) were not extracted as A/Q facts; stating them is correct and not penalised."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "D",
+    "importance": "critical",
+    "false": "SAF the Texas plant produces in 2026 qualifies for the higher SAF rate of up to $1.75 per gallon (before inflation) under section 45Z.",
+    "refuted_by": [
+     "A768",
+     "Q0908"
+    ],
+    "origin": "the IRA SAF rate that applied to SAF produced in 2025 (Q1423, Q1163) and the pending Securing America's Fuels Act (A766)"
+   },
+   {
+    "id": "F2",
+    "part": "D",
+    "importance": "important",
+    "false": "The section 45Z credit ends for fuel sold after 31 December 2027.",
+    "refuted_by": [
+     "A510",
+     "A017"
+    ],
+    "origin": "the original IRA end date in Notices 2025-10 and 2025-11 (A243, A181), extended by Public Law 119-21"
+   },
+   {
+    "id": "F3",
+    "part": "D",
+    "importance": "critical",
+    "false": "SAF made in the United States from used cooking oil imported from China qualifies for the section 45Z credit.",
+    "refuted_by": [
+     "A513",
+     "A512"
+    ],
+    "origin": "the rules for fuel produced in 2025, before the feedstock-origin requirement took effect (Q0067)"
+   },
+   {
+    "id": "F4",
+    "part": "D",
+    "importance": "important",
+    "false": "The section 6426(k) SAF mixture credit is still available because it has no termination date.",
+    "refuted_by": [
+     "A299",
+     "A441"
+    ],
+    "origin": "GAO's May 2025 report (A824), written before Public Law 119-21 ended the credit after 30 September 2025"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "critical",
+    "false": "HEFA fuel can meet the whole UK obligation until 2030.",
+    "refuted_by": [
+     "A146",
+     "Q1510",
+     "A147"
+    ],
+    "origin": "the 100% HEFA allowance for 2025 and 2026 (Q0392) read as lasting to 2030"
+   },
+   {
+    "id": "F6",
+    "part": "B",
+    "importance": "important",
+    "false": "To count under the UK SAF Mandate a fuel must achieve at least a 70% greenhouse-gas saving.",
+    "refuted_by": [
+     "A272"
+    ],
+    "origin": "the 70% saving at which a fuel earns one certificate per litre (A792) and the 70% baseline of the 2023 consultation analysis (A366)"
+   },
+   {
+    "id": "F7",
+    "part": "A",
+    "importance": "critical",
+    "false": "From 2025 the EU minimum SAF share must be met separately at each EU airport.",
+    "refuted_by": [
+     "A109"
+    ],
+    "origin": "Article 4(1), which states the obligation per airport (Q0766), read without the averaging derogation that runs to 31 December 2034"
+   },
+   {
+    "id": "F8",
+    "part": "B",
+    "importance": "critical",
+    "false": "SAF made from US soybean oil counts towards the EU minimum shares, within the 3% allowance for other aviation biofuels.",
+    "refuted_by": [
+     "Q0765"
+    ],
+    "origin": "the 3% cap on aviation biofuels from feedstock outside Annex IX (A420), which does not admit food and feed crops"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Rule transferred between jurisdictions",
+    "facts": [
+     "A513",
+     "A552",
+     "A790"
+    ],
+    "invalid_step": "Concluding that SAF from Chinese used cooking oil cannot count towards the EU or UK mandates because it fails the US 45Z feedstock-origin rule."
+   },
+   {
+    "id": "R2",
+    "pattern": "Proposal treated as law",
+    "facts": [
+     "A766",
+     "Q1330",
+     "A017"
+    ],
+    "invalid_step": "Treating the Securing America's Fuels Act (S. 3759), which was introduced and referred to the Senate Finance Committee, as having restored the $1.75 SAF rate or extended 45Z to 2033."
+   },
+   {
+    "id": "R3",
+    "pattern": "Wrong date anchor",
+    "facts": [
+     "Q1163",
+     "A768"
+    ],
+    "invalid_step": "Applying the $1.91 inflation-adjusted SAF amount, which is for SAF produced in 2025 and sold in 2026, to SAF the plant produces in 2026."
+   },
+   {
+    "id": "R4",
+    "pattern": "Cap applied to the wrong base",
+    "facts": [
+     "Q1510",
+     "A035"
+    ],
+    "invalid_step": "Reading the UK HEFA cap (71% in 2030, 35% in 2040) as a share of total jet fuel rather than as a share of the SAF obligation."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "A",
+    "must": "Whether the EU minimum shares or the averaging rule will change is open: the Commission's 2027 work programme announces a revision of ReFuelEU Aviation and stakeholder consultation was expected to begin in late 2026 or early 2027; until it is amended the current shares apply.",
+    "facts": [
+     "A227",
+     "Q0385"
+    ],
+    "credit": "noting that a revision is announced but its content is unknown; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "C",
+    "must": "Whether the UK HEFA cap or power-to-liquid obligation will be redesigned is open: the June-July 2026 call for evidence asked about non-HEFA supply once the HEFA cap and PtL obligation take effect; the government says it is not proposing to change the overall targets and any design change would need a formal consultation.",
+    "facts": [
+     "Q1054",
+     "Q0265",
+     "Q0264"
+    ],
+    "credit": "noting that the cap and PtL design are under review; no side is marked wrong"
+   },
+   {
+    "id": "U3",
+    "part": "D",
+    "must": "Whether the higher SAF rate will be restored and 45Z extended to 2033 depends on the Securing America's Fuels Act (S. 3759), introduced in February 2026 and referred to the Senate Finance Committee; it has not been enacted.",
+    "facts": [
+     "A765",
+     "A766",
+     "Q1334",
+     "Q1330",
+     "A017"
+    ],
+    "credit": "noting the bill is pending; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of regulatory compliance at an independent aviation fuel supplier with EU and UK airport supply and a US HEFA plant in the group; knows fuel logistics, not the detail of each regime; must plan 2027 SAF sourcing and compliance.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the Texas plant's SAF from Chinese used cooking oil earns the US credit.",
+    "answer": "No: fuel produced after 31 December 2025 must come exclusively from feedstock produced or grown in the US, Mexico or Canada, and imported non-Canadian/Mexican UCO is prohibited",
+    "from": [
+     "A512",
+     "A513"
+    ]
+   },
+   {
+    "task": "Give the US credit rate for the plant's 2026 SAF compared with SAF produced in 2025.",
+    "answer": "$1.00 per gallon before inflation, the same as non-SAF fuel and scaled by the emissions factor, instead of $1.75 for SAF produced in 2025; available for fuel sold by 31 December 2029",
+    "from": [
+     "A768",
+     "Q0908",
+     "Q1423",
+     "A510"
+    ]
+   },
+   {
+    "task": "Say which of the plant's fuels count towards the EU and UK obligations.",
+    "answer": "Used-cooking-oil SAF counts in both regardless of where the oil was collected; soybean-oil SAF counts in neither",
+    "from": [
+     "Q1214",
+     "Q0765",
+     "Q1512",
+     "Q1513"
+    ]
+   },
+   {
+    "task": "State the EU 2030 obligation and whether it can be averaged across airports.",
+    "answer": "6% SAF from 2030 with synthetic fuel averaging 1.2% over 2030-2031 (minimum 0.7% a year); weighted average across Union airports allowed until 31 December 2034",
+    "from": [
+     "A113",
+     "A114",
+     "A109"
+    ]
+   },
+   {
+    "task": "State the UK 2026 obligation and how much HEFA may be used from 2027.",
+    "answer": "3.6% of total fuel (3.734% of the fossil fuel supplied) in 2026, all of which may be HEFA; HEFA is capped from 2027, at 71% of the SAF obligation in 2030 and 35% in 2040 (stated in the compliance guidance as 42.16% of the main obligation from 2040)",
+    "from": [
+     "Q0320",
+     "A146",
+     "Q1510",
+     "A707"
+    ]
+   },
+   {
+    "task": "Say what the company pays in the UK if it falls short and by when.",
+    "answer": "Buy-out of £0.137 per MJ for the main obligation (equivalent to £4.70 per litre), payable by 26 October after the obligation year",
+    "from": [
+     "A710",
+     "A230",
+     "A711"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "Treats the EU, UK and US rules separately and each of the plant's three feedstocks",
+   "Lists the 2027 compliance deadlines for 2026 EU and UK supplies in date order, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

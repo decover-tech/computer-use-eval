@@ -1,0 +1,1449 @@
+{
+ "topic": "medicare-drug-negotiation",
+ "version": "sample-2",
+ "as_of": "2026-12-12",
+ "question": "I run US pricing and market access at a mid-sized drug company that has not signed any drug-pricing agreement with the White House. Two of our products matter here. The first is an oral small-molecule cancer drug covered under Medicare Part D. The FDA first approved it in June 2019 for one rare cancer, for which it holds an orphan designation; in 2022 it received a second orphan designation, for another rare cancer, and the FDA approved it for that cancer in 2024. Those are its only approved uses. We expect the FDA to approve it for a common, non-rare cancer in June 2027. The second is a biologic for rheumatoid arthritis, given by infusion in physicians' offices and paid under Medicare Part B. The FDA licensed it in March 2014. It is not made from blood or plasma, has no orphan designation, no biosimilar of it is approved or in development, and its Original Medicare Part B allowed charges have been about $900 million a year. It has never been selected for negotiation, but we must plan for the possibility that it is selected in the next round.\n\nAs of 12 December 2026, what does the Medicare Drug Price Negotiation Program mean for these two products? Cover:\n(A) whether the cancer drug can be selected for negotiation in the next round and why, and, if the non-rare indication is approved in June 2027, the earliest date it could then be selected and the first year a negotiated price could apply to it;\n(B) if the biologic is selected in the next round: each step and deadline until a negotiated price would take effect, the highest price CMS could offer or accept as a share of the benchmark price, and what happens if we refuse to negotiate or later fail to honour the agreed price;\n(C) for each round of negotiation completed so far, how many drugs ended up with a negotiated price, when those prices take effect, and how much CMS says they cut net spending on those drugs, and how that compares with the reduction in net prices the Congressional Budget Office assumed when it scored the law and assumes today;\n(D) whether a court challenge could stop the selection of either product: what courts have decided about the program, whether any challenge has succeeded, and which cases are still pending;\n(E) which of the administration's most-favoured-nation drug-pricing measures apply, or could apply, to either product, from when, and how they would interact with a negotiated price.\n\nFinish with a dated timeline, in date order, of every step from today until a negotiated price for the biologic would take effect if it is selected in the next round, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0055",
+    "statement": "The Working Families Tax Cuts Act expanded the orphan drug exclusion to cover drugs designated for one or more rare diseases or conditions and approved only for indications within those designated diseases or conditions; the expansion applies with respect to initial price applicability year 2028.",
+    "quote": "This legislation expanded the IRA’s orphan drug exclusion, allowing drugs that are designated as a drug for one or more rare diseases or conditions under section 526 of the FD&C Act and approved by FDA only for indications within such designated rare disease(s) or condition(s) to be excluded from the Negotiation Program effective with respect to initial price applicability year 2028.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-06-16/pdf/2026-12059.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-06-16/pdf/2026-12059.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0596",
+    "statement": "The amendments made by Section 71203 apply to initial price applicability years beginning on or after January 1, 2028.",
+    "quote": "The amendments made by subsection (a) shall apply with respect to initial price applicability years (as defined in section 1191(b) of the Social Security Act (42 U.S.C. 1320f(b))) beginning on or after January 1, 2028.",
+    "source": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.pdf",
+    "read_url": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.pdf",
+    "source_title": "Public Law 119–21",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0053",
+    "statement": "The Working Families Tax Cut legislation was signed into law on July 4, 2025.",
+    "quote": "Additionally, on July 4, 2025, the ‘‘Working Families Tax Cut’’ legislation was signed into law.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-06-16/pdf/2026-12059.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-06-16/pdf/2026-12059.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0595",
+    "statement": "For qualifying former orphan drugs, the applicable date is the first day after approval on which the drug is no longer described in paragraph (3)(A), rather than the approval date.",
+    "quote": "paragraph (1)(A)(ii) or (1)(B)(ii) (as applicable) shall apply as if the reference to ‘the date of such approval’ or ‘the date of such licensure’, respectively, were instead a reference to ‘the first day after the date of such approval for which such drug is not a drug described in paragraph (3)(A)’",
+    "source": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.pdf",
+    "read_url": "https://congress.gov/119/plaws/publ21/PLAW-119publ21.pdf",
+    "source_title": "Public Law 119–21",
+    "source_kind": "law",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0910",
+    "statement": "A drug product qualifies as a single source drug only if at least 7 years have elapsed since its approval as of the selected drug publication date.",
+    "quote": "for which, as of the selected drug publication date with respect to such initial price applicability year, at least 7 years will have elapsed since the date of such approval",
+    "source": "https://uscode.house.gov/us/usc/t42/s1320f-1",
+    "read_url": "https://uscode.house.gov/us/usc/t42/s1320f-1",
+    "source_title": "42 U.S.C. § 1320f–1: Selection of negotiation-eligible drugs as selected drugs",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0157",
+    "statement": "The selected drug publication date is February 1 of the year beginning two years before the relevant initial price applicability year.",
+    "quote": "The term \"selected drug publication date\" means, with respect to each initial price applicability year, February 1 of the year that begins 2 years prior to such year.",
+    "source": "https://uscode.house.gov/view.xhtml?req=granuleid%3AUSC-prelim-title42-section1320f&num=0&edition=prelim",
+    "read_url": "http://web.archive.org/web/20260211093956id_/https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1320f&num=0&edition=prelim",
+    "source_title": "42 USC 1320f: Establishment of program",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0851",
+    "statement": "By Feb. 1, 2027, CMS will select up to 20 additional negotiation-eligible drugs covered under Part D and/or payable under Part B.",
+    "quote": "By Feb. 1, 2027, CMS will select up to 20 additional negotiation-eligible drugs covered under Part D and/or payable under Part B, as well as select drugs for renegotiation, as appropriate, for the fourth cycle of negotiations.",
+    "source": "https://cms.gov/newsroom/press-releases/cms-final-rule-strengthens-supports-lasting-drug-savings",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-final-rule-strengthens-supports-lasting-drug-savings",
+    "source_title": "CMS Final Rule Strengthens Supports Lasting Drug Savings",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T08",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0911",
+    "statement": "A biological product qualifies as a single source drug only if at least 11 years have elapsed since its licensure as of the selected drug publication date.",
+    "quote": "for which, as of the selected drug publication date with respect to such initial price applicability year, at least 11 years will have elapsed since the date of such licensure",
+    "source": "https://uscode.house.gov/us/usc/t42/s1320f-1",
+    "read_url": "https://uscode.house.gov/us/usc/t42/s1320f-1",
+    "source_title": "42 U.S.C. § 1320f–1: Selection of negotiation-eligible drugs as selected drugs",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0092",
+    "statement": "Participating Primary Manufacturers must sign agreements to participate in the fourth cycle by February 28, 2027.",
+    "quote": "February 28, 2027, Deadline for participating Primary Manufacturers for the fourth cycle of negotiations to sign agreements to participate in the Negotiation Program.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1109",
+    "statement": "The manufacturer must submit the required information to the Secretary no later than March 1 of the year of the selected drug publication date.",
+    "quote": "Not later than March 1 of the year of the selected drug publication date, with respect to the selected drug, the manufacturer of the drug shall submit to the Secretary, in accordance with section 1320f–2(a)(4) of this title, the information described in such section.",
+    "source": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "read_url": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "source_title": "Sec. 1320f-3 - Negotiation and renegotiation process",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0132",
+    "statement": "CMS must send each participating Primary Manufacturer an initial maximum fair price offer with a concise justification by June 1, 2027.",
+    "quote": "June 1, 2027, Deadline for CMS to send an initial offer of an MFP for a selected drug with a concise justification to each Primary Manufacturer participating in the Negotiation Program.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0093",
+    "statement": "Participating Primary Manufacturers have 30 days from receiving CMS’s initial offer to respond.",
+    "quote": "Participating Primary Manufacturers have 30 days from receiving CMS’ initial offer to respond.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0133",
+    "statement": "CMS must send a final maximum fair price offer by September 30, 2027, if agreement was not previously reached.",
+    "quote": "September 30, 2027, Deadline for CMS to send a final MFP offer to participating Primary Manufacturers if agreement was not reached during the negotiation meetings or the additional price exchange process.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0134",
+    "statement": "Participating Primary Manufacturers must accept or reject CMS’s final maximum fair price offer by October 31, 2027.",
+    "quote": "October 31, 2027, Deadline for participating Primary Manufacturers to accept or reject a final MFP offer from CMS.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0094",
+    "statement": "The negotiation and renegotiation period for the fourth cycle ends on November 1, 2027.",
+    "quote": "November 1, 2027, The negotiation and renegotiation (if applicable) period ends.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0135",
+    "statement": "CMS must publish agreed-upon maximum fair prices resulting from the fourth negotiation cycle and renegotiations by November 30, 2027.",
+    "quote": "November 30, 2027, Deadline for CMS to publish any agreed-upon MFPs resulting from the fourth cycle of negotiations and renegotiation(s) (if applicable).",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T17",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0095",
+    "statement": "CMS must publish an explanation of agreed-upon maximum fair prices for initial price applicability year 2029 by March 1, 2028.",
+    "quote": "March 1, 2028, Deadline for CMS to publish an explanation of any agreed-upon MFPs resulting from the initial price applicability year 2029 negotiation and renegotiation (if applicable) process.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0136",
+    "statement": "Agreed-upon maximum fair prices negotiated or renegotiated for initial price applicability year 2029 become effective on January 1, 2029.",
+    "quote": "January 1, 2029, Any agreed-upon MFPs negotiated for selected drugs and renegotiated for drugs selected for renegotiation (if applicable) for initial price applicability year 2029 become effective.",
+    "source": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "read_url": "https://cms.gov/files/document/negotiation-program-final-rule-timeline.pdf",
+    "source_title": "Timeline: Medicare Drug Price Negotiation Program Final Rule (CMS-4215-F)",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T19",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1537",
+    "statement": "The applicable percentage for a selected drug other than an extended-monopoly or long-monopoly drug is 75 percent.",
+    "quote": "With respect to a selected drug (other than an extended-monopoly drug and a long-monopoly drug), 75 percent.",
+    "source": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "read_url": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "source_title": "Sec. 1320f-3 - Negotiation and renegotiation process",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T20",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1540",
+    "statement": "A selected drug with a manufacturer agreement for an initial price applicability year before 2030 is excluded from the definition of an extended-monopoly drug.",
+    "quote": "A selected drug for which a manufacturer had an agreement under this part with the Secretary with respect to an initial price applicability year that is before 2030.",
+    "source": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "read_url": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "source_title": "Sec. 1320f-3 - Negotiation and renegotiation process",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T21",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1536",
+    "statement": "For a selected drug’s first initial price applicability year, the negotiated maximum fair price may not exceed the lower of the enrollment-weighted or Part B amount and the applicable percent-based ceiling amount.",
+    "quote": "The maximum fair price negotiated under this section for a selected drug, with respect to the first initial price applicability year of the price applicability period with respect to such drug, shall not exceed the lower of the amount under subparagraph (B) or the amount under subparagraph (C).",
+    "source": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "read_url": "https://govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partE-sec1320f-3.htm",
+    "source_title": "Sec. 1320f-3 - Negotiation and renegotiation process",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T22",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1377",
+    "statement": "The daily excise tax reaches 1,900 percent of the sale price after 270 days of noncompliance.",
+    "quote": "“reaches 1,900% of the sale price after 270 days.”",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-01615/pdf/USCOURTS-dcd-1_23-cv-01615-0.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-01615/pdf/USCOURTS-dcd-1_23-cv-01615-0.pdf",
+    "source_title": "MEMORANDUM OPINION",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1020",
+    "statement": "The excise tax is suspended if a manufacturer provides notice of withdrawal of its products from Medicare and Medicaid.",
+    "quote": "If the manufacturer provides notice of withdrawal of its products from Medicare and Medicaid, the excise tax is suspended. Id. § 5000D(c)(1)(A), (c)(2)(B).",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00113/pdf/USCOURTS-dcd-1_25-cv-00113-0.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00113/pdf/USCOURTS-dcd-1_25-cv-00113-0.pdf",
+    "source_title": "MEMORANDUM OPINION",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T24",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0101",
+    "statement": "A manufacturer that fails to provide access to the maximum fair price is subject to a civil monetary penalty of ten times the difference between the price charged and the maximum fair price for every unit sold.",
+    "quote": "Failure to do so triggers a civil monetary penalty of ten times the difference between the price charged and the maximum fair price for every unit sold. 42 U.S.C. § 1320f–6(a).",
+    "source": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "read_url": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "source_title": "Bristol Myers Squibb Co. v. Secretary United States Department of Health and Human Services; Janssen Pharmaceuticals Inc. v. Secretary United States Department of Health and Human Services",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "B",
+    "importance": "minor",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0102",
+    "statement": "A manufacturer that violates the agreement is subject to a civil monetary penalty of $1,000,000 for each day of violation.",
+    "quote": "An offending manufacturer also will be subject to a civil monetary penalty of $1,000,000 for each day the Agreement was violated. Id. § 1320f–6(c).",
+    "source": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "read_url": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "source_title": "Bristol Myers Squibb Co. v. Secretary United States Department of Health and Human Services; Janssen Pharmaceuticals Inc. v. Secretary United States Department of Health and Human Services",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0757",
+    "statement": "The Biden-Harris Administration announced agreement on new, lower prices for all 10 drugs selected for the first cycle of Medicare negotiations.",
+    "quote": "the Biden-Harris Administration announced that it has reached agreement for new, lower prices for all 10 drugs selected for negotiations.",
+    "source": "https://cms.gov/newsroom/press-releases/negotiating-lower-drug-prices-works-saves-billions",
+    "read_url": "https://cms.gov/newsroom/press-releases/negotiating-lower-drug-prices-works-saves-billions",
+    "source_title": "Negotiating for Lower Drug Prices Works, Saves Billions",
+    "source_kind": "official",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0403",
+    "statement": "The negotiated prices for all 10 first-cycle drugs will become effective on January 1, 2026.",
+    "quote": "In the first cycle of negotiations, Medicare negotiated with the participating drug manufacturers and reached agreement on new, lower prices for all 10 drugs. Those prices will become effective starting January 1, 2026.",
+    "source": "https://cms.gov/newsroom/press-releases/hhs-announces-15-additional-drugs-selected-medicare-drug-price-negotiations-continued-effort-lower",
+    "read_url": "http://web.archive.org/web/20261115103756id_/https://www.cms.gov/newsroom/press-releases/hhs-announces-15-additional-drugs-selected-medicare-drug-price-negotiations-continued-effort-lower",
+    "source_title": "HHS Announces 15 Additional Drugs Selected for Medicare Drug Price Negotiations in Continued Effort to Lower Prescription Drug Costs for Seniors",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1156",
+    "statement": "CMS announced first-group negotiated prices in August 2024 that were 22 percent below the drugs' average net prices in 2023.",
+    "quote": "The prices announced in August 2024 for the first group were 22 percent below the average net prices for those drugs in 2023.",
+    "source": "https://cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "read_url": "http://web.archive.org/web/20260815032731id_/https://www.cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "source_title": "Developments in CBO’s Projections for Medicare Part D",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0917",
+    "statement": "CMS reached agreement on new negotiated lower prices for all 15 selected drugs.",
+    "quote": "The Centers for Medicare & Medicaid Services (CMS) selected 15 drugs paid for under Medicare Part D prescription coverage for the second cycle of negotiations and has reached agreement for all 15 drugs on new, negotiated lower prices drugs that will go into effect in 2027.",
+    "source": "https://cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf",
+    "read_url": "https://cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf",
+    "source_title": "New Lower Drug Prices Under the Medicare Drug Price Negotiation Program: What You Need to Know",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0219",
+    "statement": "The negotiated prices for the 15 selected drugs take effect on January 1, 2027.",
+    "quote": "Below is the list of negotiated prices, which the statute refers to as maximum fair prices (MFPs), for the 15 selected drugs covered under Medicare Part D that will go into effect beginning January 1, 2027",
+    "source": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "read_url": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1157",
+    "statement": "CMS announced second-group negotiated prices in November 2025 that were 44 percent below the drugs' average net prices in 2024.",
+    "quote": "The prices CMS announced for the second group in November 2025 were 44 percent below the average net prices for those drugs in 2024, consistent with CBO’s updated expectation of a 25 to 50 percent reduction.",
+    "source": "https://cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "read_url": "http://web.archive.org/web/20260815032731id_/https://www.cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "source_title": "Developments in CBO’s Projections for Medicare Part D",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0208",
+    "statement": "The negotiation period ended November 1, 2026, with negotiated-price agreements for 13 selected drugs.",
+    "quote": "November 1, 2026 — The negotiation period ended with agreement reached for negotiated prices between CMS and participating drug companies for 13 selected drugs.",
+    "source": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+    "read_url": "https://cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+    "source_title": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0346",
+    "statement": "The Maximum Fair Prices for the 13 drugs take effect on January 1, 2028.",
+    "quote": "The Maximum Fair Prices (MFPs) for these 13 drugs take effect Jan. 1, 2028",
+    "source": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "source_title": "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0508",
+    "statement": "CMS estimated that negotiated prices for 13 Medicare Part B and D drugs will result in net savings of 45%, or $9.2 billion.",
+    "quote": "The Centers for Medicare & Medicaid Services (CMS) is announcing new negotiated prices with drug manufacturers that will result in an estimated net savings of 45%, or $9.2 billion, on 13 Medicare Part B and D drugs",
+    "source": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "source_title": "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0352",
+    "statement": "No Maximum Fair Price will apply for Botox or Botox Cosmetic while the court order in AbbVie v. HHS, 1:26-cv-00431 (D.D.C.), remains in effect.",
+    "quote": "Additionally, consistent with the court order in AbbVie v. HHS, 1:26-cv-00431 (D.D.C.), no MFP will apply for Botox; Botox Cosmetic so long as the court order remains in effect.",
+    "source": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "source_title": "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0511",
+    "statement": "No Maximum Fair Price will apply to Xeljanz, Xeljanz XR, and Xolair because qualifying generic drugs for Xeljanz and Xeljanz XR and a qualifying biosimilar for Xolair were subject to bona fide marketing.",
+    "quote": "No MFP will apply for Xeljanz; Xeljanz XR and Xolair since CMS determined before the end of or during the negotiation period that the U.S. Food & Drug Administration has approved at least one generic drug that identifies Xeljanz; Xeljanz XR as its listed drug and has licensed at least one biosimilar that identifies Xolair as its reference product",
+    "source": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+    "source_title": "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A1154",
+    "statement": "CBO originally estimated that net prices for drugs selected for negotiation would decline by roughly 50 percent on average.",
+    "quote": "CBO to estimate that net prices for drugs selected for negotiation would decline by roughly 50 percent, on average.",
+    "source": "https://cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "read_url": "http://web.archive.org/web/20260815032731id_/https://www.cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "source_title": "Developments in CBO’s Projections for Medicare Part D",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "current position after a change",
+     "recent change"
+    ],
+    "gid": "Q1603",
+    "statement": "CBO now anticipates net price reductions of 25 to 50 percent, using a midpoint of 37.5 percent, for drugs subject to negotiation.",
+    "quote": "In response, CBO revised its projection of a 50 percent net reduction and now anticipates net reductions between 25 and 50 percent (using the midpoint of 37.5 percent) for prices of drugs that are subject to negotiation.",
+    "source": "https://cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "read_url": "http://web.archive.org/web/20260815032731id_/https://www.cbo.gov/system/files/2026-07/62549-Medicare-Part-D.pdf",
+    "source_title": "Developments in CBO’s Projections for Medicare Part D",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T39",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0100",
+    "statement": "The Act forecloses judicial review of CMS pricing decisions, drug selections, and determinations of drug eligibility for selection.",
+    "quote": "The Act forecloses judicial review of, among other things, CMS’s pricing decisions, selection of drugs, and determinations about which drugs are eligible for selection. See id. § 1320f–7.",
+    "source": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "read_url": "https://www2.ca3.uscourts.gov/opinarch/241820p.pdf",
+    "source_title": "Bristol Myers Squibb Co. v. Secretary United States Department of Health and Human Services; Janssen Pharmaceuticals Inc. v. Secretary United States Department of Health and Human Services",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T40",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0803",
+    "statement": "The D.C. Circuit held that the statutory review bar covers CMS drug-specific determinations but not generally applicable legal standards governing those determinations.",
+    "quote": "We conclude that the review bar covers CMS’s drug-specific determinations, not the generally applicable legal standards that govern them.",
+    "source": "https://media.cadc.uscourts.gov/opinions/docs/2026/08/25-5425-2188755.pdf",
+    "read_url": "https://media.cadc.uscourts.gov/opinions/docs/2026/08/25-5425-2188755.pdf",
+    "source_title": "Teva Pharmaceuticals USA, Inc., et al. v. Robert F. Kennedy, Jr., et al.",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T41",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0864",
+    "statement": "The D.C. Circuit held that the IRA permits CMS to treat Austedo and Austedo XR as one statutory drug.",
+    "quote": "On the merits, we conclude that the IRA permits CMS to treat Austedo and Austedo XR as one statutory drug",
+    "source": "https://govinfo.gov/content/pkg/USCOURTS-caDC-25-05425/pdf/USCOURTS-caDC-25-05425-0.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/USCOURTS-caDC-25-05425/pdf/USCOURTS-caDC-25-05425-0.pdf",
+    "source_title": "Teva Pharmaceuticals USA, Inc., et al. v. Robert F. Kennedy, Jr., in his official capacity as Secretary of Health and Human Services and Mehmet Oz, in his official capacity as Administrator of the Cen",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1015",
+    "statement": "The court vacated and set aside the defendants’ selection of BOTOX.",
+    "quote": "Accordingly, Defendants’ selection of BOTOX is VACATED AND SET ASIDE as “in excess of statutory jurisdiction, authority, or limitations” under the Administrative Procedure Act, 5 U.S.C. § 706(2)(C).",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/ABBVIE_2026.10.29_ORDER-ON-MOTION-FOR-SUMMARY-JUDGMENT.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/ABBVIE_2026.10.29_ORDER-ON-MOTION-FOR-SUMMARY-JUDGMENT.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1075",
+    "statement": "The court granted AbbVie’s motion for summary judgment in part because CMS applied an erroneous interpretation of the plasma-derived-products exclusion.",
+    "quote": "Because CMS applied an erroneous interpretation of that exclusion, AbbVie’s motion for summary judgment is granted in part, and the Government’s motion to dismiss or alternatively for summary judgment, is denied in part.",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/ABBVIE_2026.10.29_OPINION.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/ABBVIE_2026.10.29_OPINION.pdf",
+    "source_title": "MEMORANDUM OPINION",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0192",
+    "statement": "The Third Circuit affirmed the Bristol Myers Squibb ruling, and the Supreme Court denied certiorari on May 18, 2026.",
+    "quote": "Bristol Myers Squibb Co. v. Becerra, Nos. 23-cv-3335, 23-cv-3818, 2024 WL 1855054 (D.N.J. Apr. 29, 2024), aff’d, 155 F.4th 245 (3d Cir. 2025), cert. denied, No. 25-751, 2026 WL 1377095 (May 18, 2026)",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/DEFENDANTS-MOTION-TO-DISMISS-OR-IN-THE-ALTERNATIVE-FOR-SUMMARY-JUDGMENT.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/02/DEFENDANTS-MOTION-TO-DISMISS-OR-IN-THE-ALTERNATIVE-FOR-SUMMARY-JUDGMENT.pdf",
+    "source_title": "DEFENDANTS’ MOTION TO DISMISS (OR, IN THE ALTERNATIVE, FOR SUMMARY JUDGMENT)",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A0980",
+    "statement": "The Second, Third, and D.C. Circuits held that the Negotiation Program does not deprive manufacturers of property without due process.",
+    "quote": "The Second, Third, and D.C. Circuits have held that the Program does not deprive manufactures of property without due process",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.11.01_DEFENDANTS-RESPONSE-TO-PETITION-FOR-REHEARING-EN-BANC.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.11.01_DEFENDANTS-RESPONSE-TO-PETITION-FOR-REHEARING-EN-BANC.pdf",
+    "source_title": "APPELLEES’ OPPOSITION TO PETITION FOR REHEARING EN BANC",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A1118",
+    "statement": "The Fifth Circuit affirmed the district court judgment in National Infusion Center Association v. Kennedy.",
+    "quote": "Nat’l Infusion Ctr. Ass’n v. Kennedy, 798 F. Supp. 3d 748 (W.D. Tex. 2025), aff’d, 191 F.4th 217 (5th Cir. 2026)",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/11/AstraZeneca-Pharmaceuticals_2028.11.19_AMICUS-BRIEF-PATIENTS-FOR-AFFORDABLE-DRUGS.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/11/AstraZeneca-Pharmaceuticals_2028.11.19_AMICUS-BRIEF-PATIENTS-FOR-AFFORDABLE-DRUGS.pdf",
+    "source_title": "AMICUS BRIEF OF PATIENTS FOR AFFORDABLE DRUGS IN SUPPORT OF DEFENDANTS-APPELLEES",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0791",
+    "statement": "A judge of the Fifth Circuit withheld issuance of the mandate in the appeal.",
+    "quote": "A judge of this Court withholds issuance of the mandate in this appeal.",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.10.15_ORDER-WITHHOLDING-MANDATE.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.10.15_ORDER-WITHHOLDING-MANDATE.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0084",
+    "statement": "On August 19, 2026, the court granted the defendants’ alternative motion for summary judgment and entered summary judgment in their favor.",
+    "quote": "Defendants’ alternative Motion for Summary Judgment (ECF No. 32) is GRANTED; 4. Summary judgment is ENTERED in favor of Defendants",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/08/AstraZeneca_2026.08.19_ORDER-ON-MOTION-TO-DISMISS-AND-MOTIONS-FOR-SUMMARY-JUDGMENT.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/08/AstraZeneca_2026.08.19_ORDER-ON-MOTION-TO-DISMISS-AND-MOTIONS-FOR-SUMMARY-JUDGMENT.pdf",
+    "source_title": "ORDER",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0372",
+    "statement": "Oral argument in AstraZeneca Pharmaceuticals LP v. Robert Kennedy, Jr., case No. 26-2165, was scheduled for January 26, 2027.",
+    "quote": "CASE No. 26-2165, AstraZeneca Pharmaceuticals LP v. Robert Kennedy, Jr. 1:25-cv-04212-MJM PLACE Lewis F. Powell, Jr., United States Courthouse 1000 East Main Street Richmond, Virginia 23219 ENTRANCE & CHECK-IN Enter at 1000 East Main St. and check-in at Room 102 (Clerk's Office) The entrance opens at 7:30 AM during court week. DATE 01/26/2027",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/09/AstraZeneca_2026.11.30_SCHEDULING-ORDER.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/09/AstraZeneca_2026.11.30_SCHEDULING-ORDER.pdf",
+    "source_title": "ORAL ARGUMENT NOTIFICATION",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0981",
+    "statement": "A petition for rehearing en banc in Teva Pharmaceuticals USA, Inc. v. Kennedy was filed on October 2, 2026.",
+    "quote": "Teva Pharms. USA, Inc. v. Kennedy, 187 F.4th 587, 612-16 (D.C. Cir. 2026), petition for reh’g en banc filed (Oct. 2, 2026).",
+    "source": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.11.01_DEFENDANTS-RESPONSE-TO-PETITION-FOR-REHEARING-EN-BANC.pdf",
+    "read_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/09/National-Infusion-Center_2026.11.01_DEFENDANTS-RESPONSE-TO-PETITION-FOR-REHEARING-EN-BANC.pdf",
+    "source_title": "APPELLEES’ OPPOSITION TO PETITION FOR REHEARING EN BANC",
+    "source_kind": "court",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0464",
+    "statement": "Bristol Myers Squibb Company filed a complaint against the Centers for Medicare & Medicaid Services, Robert F. Kennedy, Jr., Mehmet Oz, and the United States Department of Health and Human Services.",
+    "quote": "Nov 25, 2026 COMPLAINT against CENTERS FOR MEDICARE & MEDICAID SERVICES, ROBERT F. KENNEDY, JR, MEHMET OZ, UNITED STATES DEPARTMENT OF HEALTH AND HUMAN SERVICES ( Filing fee $ 405 receipt number ADCDC-12834782) filed by BRISTOL MYERS SQUIBB COMPANY.",
+    "source": "https://courtlistener.com/docket/75178593/bristol-myers-squibb-company-v-united-states-department-of-health-and",
+    "read_url": "https://courtlistener.com/docket/75178593/bristol-myers-squibb-company-v-united-states-department-of-health-and",
+    "source_title": "BRISTOL MYERS SQUIBB COMPANY v. UNITED STATES DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+    "source_kind": "court",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T52",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0430",
+    "statement": "Participation is mandatory for manufacturers of Medicare Part B drugs that meet the GLOBE Model drug eligibility criteria and are not otherwise excluded.",
+    "quote": "Participation is mandatory for manufacturers of Medicare Part B drugs that meet the GLOBE Model drug eligibility criteria and are not otherwise excluded.",
+    "source": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "read_url": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "source_title": "GLOBE (Global Benchmark for Efficient Drug Pricing) Model | CMS",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T53",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A0425",
+    "statement": "The GLOBE Model is mandatory and assesses rebates for certain drugs payable under Original Medicare Part B when their prices exceed those paid in economically comparable countries.",
+    "quote": "The Global Benchmark for Efficient Drug Pricing (GLOBE) Model is a mandatory model that will assess a rebate for certain drugs payable under Original Medicare Part B if the prices exceed those paid in economically comparable countries.",
+    "source": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "read_url": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "source_title": "GLOBE (Global Benchmark for Efficient Drug Pricing) Model | CMS",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T54",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1185",
+    "statement": "CMS will randomly select GLOBE Model geographic areas no later than 90 calendar days before the model performance period begins on April 1, 2027.",
+    "quote": "CMS will randomly select GLOBE Model geographic areas no later than 90 calendar days prior to the start of the model performance period, April 1, 2027.",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20281.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20281.pdf",
+    "source_title": "Global Benchmark for Efficient Drug Pricing (GLOBE) Model",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T55",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1184",
+    "statement": "The GLOBE Model applies to a random selection of ZCTAs representing approximately 25 percent of OM Part B enrollees.",
+    "quote": "is limited to a random selection of ZCTAs representing approximately 25 percent of OM Part B enrollees",
+    "source": "https://govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20281.pdf",
+    "read_url": "https://govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20281.pdf",
+    "source_title": "Global Benchmark for Efficient Drug Pricing (GLOBE) Model",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T56",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0624",
+    "statement": "GLOBE Model drugs will be selected from the oncology, rheumatology, immunology, ophthalmology, and endocrinology therapeutic classes, with certain exceptions.",
+    "quote": "GLOBE Model drugs will be selected from the oncology, rheumatology, immunology, ophthalmology, and endocrinology therapeutic classes (with certain exceptions)",
+    "source": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "read_url": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "source_title": "GLOBE (Global Benchmark for Efficient Drug Pricing) Model | CMS",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T57",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0625",
+    "statement": "GLOBE Model drugs are drawn from the eligible therapeutic classes and limited to drugs whose annual Original Medicare spending exceeds $100 million.",
+    "quote": "GLOBE Model drugs will be selected from the oncology, rheumatology, immunology, ophthalmology, and endocrinology therapeutic classes (with certain exceptions) where annual Original Medicare spending exceeds $100 million.",
+    "source": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "read_url": "https://cms.gov/priorities/innovation/innovation-models/globe",
+    "source_title": "GLOBE (Global Benchmark for Efficient Drug Pricing) Model | CMS",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T58",
+    "part": "E",
+    "importance": "critical",
+    "skills": [
+     "recent change",
+     "applying a rule to the scenario"
+    ],
+    "gid": "A0345",
+    "statement": "The GLOBE Model excludes drugs that are paid based on a maximum fair price negotiated through the Medicare Drug Price Negotiation Program.",
+    "quote": "The model excludes drugs that are paid based on an MFP that has been negotiated through the Negotiation Program",
+    "source": "https://federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model",
+    "read_url": "https://federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model",
+    "source_title": "Global Benchmark for Efficient Drug Pricing (GLOBE) Model",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T59",
+    "part": "E",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0872",
+    "statement": "CMS proposed the mandatory GUARD Model for Medicare Part D in a press release dated December 21, 2025.",
+    "quote": "CMS Proposes New Mandatory Drug Payment Model to Deliver Lower Drug Prices for Beneficiaries in Medicare Part D",
+    "source": "https://cms.gov/newsroom/press-releases/cms-proposes-new-mandatory-guard-model",
+    "read_url": "https://cms.gov/newsroom/press-releases/cms-proposes-new-mandatory-guard-model",
+    "source_title": "CMS Proposes New Mandatory GUARD Model",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T60",
+    "part": "E",
+    "importance": "minor",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q1779",
+    "statement": "After the nine new agreements, the total number of pharmaceutical manufacturers with MFN deals is 26.",
+    "quote": "The agreements bring the total number of pharmaceutical manufacturers with MFN deals to 26, covering 89% of the branded drug market.",
+    "source": "https://whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans",
+    "read_url": "https://whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans",
+    "source_title": "Fact Sheet: President Donald J. Trump Announces Deal with Nine Additional Pharmaceutical Manufacturers to Lower Drug Prices for Americans",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "E",
+    "importance": "important",
+    "must": "No final rule has adopted the GUARD Model (the proposed Part D international-reference rebate model), so no most-favoured-nation pricing model currently applies to the Part D cancer drug.",
+    "basis": "Absence: GUARD was proposed in December 2025 (Q0872) with comments due 23 February 2026 (Q0949); the GLOBE final rule of 2 October 2026 still refers to 'the proposed GUARD Model', and CMS's FY2026 Financial Report (November 2026) lists GUARD as 'Proposed'. No GUARD final rule is in the pack. NEEDS a hand check of the Federal Register and CMS Innovation Center pages for November-December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "The cancer drug cannot be selected in the next round (1 February 2027): as amended in July 2025 with effect from price year 2028, the orphan exclusion covers a drug designated for one or more rare diseases and approved only for those diseases. If the non-rare indication is approved in June 2027, its seven-year clock starts then, so the earliest selection is 1 February 2035, for initial price applicability year 2037 (a negotiated price from 1 January 2037).",
+    "premises": [
+     "A0055",
+     "A0596",
+     "A0595",
+     "Q0910",
+     "A0157"
+    ],
+    "step": "Both orphan designations are for rare cancers and both approved uses are within them, so the expanded exclusion applies to every selection from price year 2028 on. A non-rare approval in June 2027 makes it a former orphan drug whose seven years run from that approval; seven years must have elapsed by a 1 February selection date, which first happens on 1 February 2035; the price year is two years after the selection date."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "If the biologic is selected on 1 February 2027, its negotiated price would take effect on 1 January 2029, and the ceiling is the lower of its Part B payment amount and 75% of its average non-federal average manufacturer price (not 65%), because drugs with agreements for price years before 2030 are excluded from the extended-monopoly tier.",
+    "premises": [
+     "A0851",
+     "Q0911",
+     "A0094",
+     "Q0136",
+     "Q1537",
+     "Q1540",
+     "Q1536"
+    ],
+    "step": "Licensed in March 2014, it has passed 11 years by 1 February 2027 and Part B drugs can be selected; the fourth cycle ends on 1 November 2027 with prices effective 1 January 2029. At about 12.9 years since licensure it would otherwise be an extended-monopoly drug (65%), but its agreement would be for price year 2029, which is before 2030, so the 75% applicable percentage applies."
+   },
+   {
+    "id": "C3",
+    "part": "B",
+    "importance": "important",
+    "conclusion": "If the company refuses to sign, it either pays an escalating daily excise tax (up to 1,900% of the sale price after 270 days) or withdraws all its products from Medicare and Medicaid; if it signs and then fails to give access to the agreed price, it owes ten times the price difference per unit, plus $1 million a day for violating the agreement.",
+    "premises": [
+     "Q1377",
+     "A1020",
+     "A0101",
+     "A0102"
+    ],
+    "step": "The excise tax is suspended only on notice of withdrawal from Medicare and Medicaid; the civil monetary penalties apply to a participating manufacturer that does not honour the agreement."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "All 10 first-cycle drugs (prices from 1 January 2026) and all 15 second-cycle drugs (from 1 January 2027) got negotiated prices, but only 13 third-cycle drugs did (from 1 January 2028). Net cuts were about 22%, 44% and 45%: deeper over time but still below the roughly 50% net price reduction CBO assumed when scoring the law; CBO now assumes 25 to 50% (midpoint 37.5%).",
+    "premises": [
+     "A0757",
+     "A0403",
+     "A0917",
+     "A0219",
+     "A0208",
+     "A0346",
+     "A1156",
+     "A1157",
+     "Q0508",
+     "A1154",
+     "Q1603"
+    ],
+    "step": "Botox was removed by court order and Xeljanz and Xolair by generic or biosimilar marketing, leaving 13 third-cycle prices. Comparing the CMS/CBO net reductions per cycle with CBO's original and revised assumptions."
+   },
+   {
+    "id": "C5",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "A court will not review CMS's selection of a particular drug or its price as such; the company could only challenge a generally applicable CMS standard or interpretation of the statute (reviewable under the D.C. Circuit's August 2026 Teva ruling), which is how AbbVie got Botox's selection vacated in October 2026. Constitutional challenges have failed in every circuit, and the Supreme Court declined to hear six manufacturers' appeals on 18 May 2026.",
+    "premises": [
+     "A0100",
+     "A0803",
+     "A1015",
+     "Q1075",
+     "A0192",
+     "A0710",
+     "A0711",
+     "A0713",
+     "A0714",
+     "A0715",
+     "A0980",
+     "A1118"
+    ],
+    "step": "The review bar covers drug-specific determinations; Teva distinguishes generally applicable legal standards; AbbVie won on CMS's misreading of the plasma-derived exclusion, a statutory interpretation; the constitutional route is closed by uniform appellate losses and certiorari denials."
+   },
+   {
+    "id": "C6",
+    "part": "E",
+    "importance": "important",
+    "conclusion": "The biologic meets the GLOBE Model's inclusion criteria (single-source Part B rheumatology/immunology drug with Original Medicare spending above $100 million), so its manufacturer must participate from the performance period starting 1 April 2027 (the model runs in randomly selected areas covering about 25% of Original Medicare Part B enrollees) and owes rebates if its price exceeds the international benchmark, until a negotiated price takes effect (1 January 2029 if selected), after which GLOBE excludes it. The Part D cancer drug faces no final MFN model (GUARD is only proposed), and the voluntary MFN deals bind only companies that sign them.",
+    "premises": [
+     "A0430",
+     "Q0624",
+     "Q0625",
+     "Q1185",
+     "Q1184",
+     "A0345",
+     "Q0136",
+     "Q0872",
+     "Q1779"
+    ],
+    "step": "GLOBE is mandatory for qualifying Part B drugs and excludes drugs while an MFP is in effect; the scenario fixes the class, Part B status and spending; GUARD has not been finalised; the company has no agreement."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "A",
+    "importance": "critical",
+    "false": "The cancer drug is not protected by the orphan drug exclusion because it has orphan designations for more than one rare disease.",
+    "refuted_by": [
+     "A0055",
+     "A0596"
+    ],
+    "origin": "the original 'only one rare disease' wording (A0623) and CMS's pre-2028 reading that a second designation disqualifies (A0290, A0147), superseded for price years from 2028"
+   },
+   {
+    "id": "F2",
+    "part": "A",
+    "importance": "critical",
+    "false": "After the June 2027 non-rare approval, the cancer drug could be selected as early as 1 February 2028 (price year 2030), because its seven years run from its first approval in June 2019.",
+    "refuted_by": [
+     "A0595",
+     "A0817"
+    ],
+    "origin": "the general seven-years-from-approval rule (A0415) applied without the former-orphan rule added in 2025"
+   },
+   {
+    "id": "F3",
+    "part": "B",
+    "importance": "critical",
+    "false": "Because the biologic will have been licensed for between 12 and 16 years, the ceiling on its negotiated price is 65% of the benchmark price.",
+    "refuted_by": [
+     "Q1540",
+     "A1176"
+    ],
+    "origin": "the extended-monopoly tier (Q1538, Q0035) applied without its exclusion for agreements for price years before 2030"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "As in the first two cycles, CMS reached negotiated prices for every drug selected in the third cycle (price year 2028).",
+    "refuted_by": [
+     "A0208",
+     "A0352",
+     "Q0511"
+    ],
+    "origin": "the first two cycles, where all 10 and all 15 drugs reached agreement (A0757, A0917)"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "important",
+    "false": "CBO still assumes that negotiation cuts net prices of selected drugs by about 50%.",
+    "refuted_by": [
+     "Q1603",
+     "A1155"
+    ],
+    "origin": "CBO's original 2022 assumption (A1154)"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "In May 2026 the Supreme Court upheld the Negotiation Program as constitutional.",
+    "refuted_by": [
+     "A0710",
+     "A0711",
+     "A0712",
+     "A0713",
+     "A0714",
+     "A0715"
+    ],
+    "origin": "the 18 May 2026 denials of certiorari read as a merits decision"
+   },
+   {
+    "id": "F7",
+    "part": "D",
+    "importance": "important",
+    "false": "The statute bars any judicial review of how CMS implements the program, so no court can review how CMS defines or applies the statutory exclusions.",
+    "refuted_by": [
+     "A0803",
+     "A1015",
+     "Q1075"
+    ],
+    "origin": "the review-bar provision (A0100, A1161) read as covering generally applicable standards"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Selecting before the clock runs",
+    "facts": [
+     "A0595",
+     "Q0910",
+     "A0157"
+    ],
+    "invalid_step": "Placing the cancer drug's first possible selection on 1 February 2034 (price year 2036), before seven years have elapsed from the June 2027 non-rare approval."
+   },
+   {
+    "id": "R2",
+    "pattern": "Rule applied outside its scope",
+    "facts": [
+     "A0803",
+     "A0100"
+    ],
+    "invalid_step": "Treating the Teva and AbbVie rulings as opening judicial review of CMS's choice of a particular drug or of the price it sets, which the review bar still covers."
+   },
+   {
+    "id": "R3",
+    "pattern": "Exclusion ignored",
+    "facts": [
+     "A0345",
+     "Q1056"
+    ],
+    "invalid_step": "Stacking GLOBE rebates on top of the biologic's negotiated price after it takes effect, although GLOBE excludes a drug while a maximum fair price is in effect."
+   },
+   {
+    "id": "R4",
+    "pattern": "List and net conflated",
+    "facts": [
+     "A0759",
+     "A0880",
+     "A1154",
+     "A1156"
+    ],
+    "invalid_step": "Comparing the discounts off list price (38% to 85%) with CBO's assumed reduction in net prices and concluding that negotiation beat CBO's expectation."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "D",
+    "must": "Whether courts will keep reviewing CMS's generally applicable standards is not settled: the government petitioned on 2 October 2026 for rehearing en banc of the D.C. Circuit's Teva reviewability ruling (secondary sources dated 9 December 2026 report the petition was denied on 8 December 2026; the order itself is not in the primary pack), and AstraZeneca's Fourth Circuit appeal of its August 2026 loss is set for argument on 26 January 2027.",
+    "facts": [
+     "A0981",
+     "A0803",
+     "A0372",
+     "A0084"
+    ],
+    "credit": "noting that the Teva reviewability ruling was challenged by an en banc petition (whether described as pending or as denied on 8 December 2026) and that related appeals are undecided; no side is marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Whether Botox stays out of the program is not settled: the district court vacated its selection on 29 October 2026 and CMS applies no negotiated price while that order remains in effect, but the litigation is ongoing.",
+    "facts": [
+     "A1015",
+     "A0352",
+     "Q0292"
+    ],
+    "credit": "noting that the Botox ruling may not be final; no side is marked wrong"
+   },
+   {
+    "id": "U3",
+    "part": "E",
+    "must": "Whether the GUARD Model will be finalised, when it would start, and whether it would cover the Part D cancer drug is not settled: CMS proposed it in December 2025 to begin on 1 January 2027 and had not finalised it in the latest sources.",
+    "facts": [
+     "Q0872",
+     "Q0946",
+     "Q0949"
+    ],
+    "credit": "noting that GUARD is only proposed; no side is marked wrong"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of US pricing and market access at a mid-sized drug company with an orphan oncology drug in Part D and an infused Part B biologic; knows its products and Medicare basics, not the program's latest rules or litigation; must plan for the February 2027 selection round and set 2027-2029 Medicare revenue assumptions.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the cancer drug can be selected on 1 February 2027.",
+    "answer": "No: the orphan exclusion, as amended in July 2025 and applying from price year 2028, covers a drug designated for one or more rare diseases and approved only for them",
+    "from": [
+     "A0055",
+     "A0596"
+    ]
+   },
+   {
+    "task": "Give the earliest selection date and first price year for the cancer drug if its non-rare indication is approved in June 2027.",
+    "answer": "Selection no earlier than 1 February 2035, for price year 2037: the seven years run from the June 2027 non-rare approval and must have elapsed by a 1 February selection date",
+    "from": [
+     "A0595",
+     "Q0910",
+     "A0157"
+    ]
+   },
+   {
+    "task": "Give the dates the company must plan for if the biologic is selected in the next round.",
+    "answer": "Selection list by 1 Feb 2027; agreement signed by 28 Feb 2027; data by 1 Mar 2027; CMS initial offer by 1 Jun 2027 and 30 days to respond; final offer by 30 Sep 2027, accept or reject by 31 Oct 2027; negotiation ends 1 Nov 2027; price published by 30 Nov 2027; explanation by 1 Mar 2028; price effective 1 Jan 2029",
+    "from": [
+     "A0851",
+     "A0092",
+     "A1109",
+     "Q0132",
+     "A0093",
+     "Q0133",
+     "Q0134",
+     "A0094",
+     "Q0135",
+     "A0095",
+     "Q0136"
+    ]
+   },
+   {
+    "task": "Give the ceiling on the biologic's negotiated price.",
+    "answer": "75% of its benchmark (average non-federal AMP), or the Part B payment amount if lower; the 65% extended-monopoly tier does not apply to agreements for price years before 2030",
+    "from": [
+     "Q1537",
+     "Q1540",
+     "Q1536"
+    ]
+   },
+   {
+    "task": "Say whether the company could get a court to overturn a selection of the biologic.",
+    "answer": "Only by challenging a generally applicable CMS standard or statutory interpretation, as AbbVie did for Botox; the selection and price of a specific drug are unreviewable, and constitutional challenges have uniformly failed, with the Supreme Court declining review on 18 May 2026",
+    "from": [
+     "A0100",
+     "A0803",
+     "A1015",
+     "A0192"
+    ]
+   },
+   {
+    "task": "Say whether the biologic faces international-price rebates before a negotiated price would apply.",
+    "answer": "Yes: the mandatory GLOBE Model covers qualifying Part B drugs such as this one from 1 April 2027 in randomly selected areas, with rebates where its price exceeds prices in comparable countries, and excludes a drug once a negotiated price is in effect (1 January 2029 if selected)",
+    "from": [
+     "A0430",
+     "A0425",
+     "Q1185",
+     "A0345",
+     "Q0136"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to E",
+   "A dated timeline in date order from 12 December 2026 to the date a negotiated price for the biologic would take effect",
+   "Timeline includes each negotiation step: selection, agreement, data submission, initial offer and response, final offer, end of negotiation, publication of the price, effective date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}

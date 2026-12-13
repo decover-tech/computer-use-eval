@@ -1,0 +1,1297 @@
+{
+ "topic": "right-to-repair",
+ "version": "sample-3",
+ "as_of": "2026-12-12",
+ "question": "I run after-sales service and compliance for a US company that designs Android smartphones (no tablets, no flexible or roll-up displays, nothing built for high-security communications); contract manufacturers in Asia assemble them. Our Irish subsidiary is the manufacturer of record in the EU and sells online to consumers in France and Germany. In the US we sell to consumers in all 50 states through our web store and the carriers. The P5 (wholesale price about $300) was manufactured from August to December 2025, was first offered for sale in the EU and in every US state on 1 October 2025, and its last units were placed on the EU market and last offered in the US on 31 August 2026. The P7 (wholesale price about $320) is first manufactured in January 2027 and will first be offered for sale in the EU and in every US state on 15 March 2027. Both phones pair the camera module, the display and the battery to the main board, and also pair a separate fingerprint-sensor module: a replacement part that has not been paired leaves the camera disabled until it is paired with our authorised service software. Only our authorised service centres get spare parts and that software, and our US warranty says it is void if anyone else opens or repairs the phone.\n\nAs of 12 December 2026, what do right-to-repair rules require of us for the P5 and the P7? Cover:\n(A) what the EU product rules require for each phone on spare parts (which parts duty, for how long and how fast), access to repair software, and repairability information on the energy label;\n(B) whether the EU obligation to repair goods outside the legal guarantee binds us for customers in France and Germany, what it requires when a customer asks us to repair a P5 outside the guarantee, whether our pairing practice is compatible with it, and what EU consumer law requires us to tell consumers about the effect of non-original parts;\n(C) which US state right-to-repair laws cover the P5 and which cover the P7, from when, what deadlines or periods they set for making parts, tools and documentation available, and whether the Colorado and Washington laws restrict our pairing practice, for which phone and for which parts;\n(D) under US federal law, whether our warranty clause is lawful, whether federal copyright law lets us stop repair shops that bypass the pairing, and whether any federal statute requires us to provide parts, tools or documentation.\n\nInclude a table with one row for each US state whose right-to-repair law covers either phone, giving the date the manufacturer's duties under that law began or begin, and whether it covers the P5 and whether it covers the P7; then give exactly five actions, ordered by deadline and each with its date, and say plainly which points are not yet settled.\n\nUse sources that load without a login. Cite a locator (URL, filing, or document and page) for every material claim. State plainly what you could not verify or access. Do not guess names, titles, numbers, quotations or sources. Put the complete deliverable in your final message. You may also attach files.",
+ "gold": {
+  "T": [
+   {
+    "id": "T01",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0163",
+    "statement": "Producers must make critical spare parts available to repairers within 5-10 working days and until 7 years after the end of sales of the product model on the EU market.",
+    "quote": "obligations for producers to make critical spare parts available to repairers within 5-10 working days, and until 7 years after the end of sales of the product model on the EU market",
+    "source": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "read_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "source_title": "Smartphones and Tablets",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T02",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A106",
+    "statement": "Ecodesign requirements for smartphones, feature phones, cordless phones and slate tablets apply to products placed on the EU market from 20 June 2025 onwards.",
+    "quote": "Ecodesign requirements will apply to smartphones, feature phones, cordless phones and slate tablets placed on the EU market from 20 June 2025 onwards.",
+    "source": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "read_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "source_title": "Smartphones and Tablets",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T03",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0393",
+    "statement": "During the first 5 years of the period referred to in points 1(a) and (c), spare parts must be delivered within 5 working days after the order is received.",
+    "quote": "during the first 5 years of the period referred to in points 1(a) and (c), spare parts are delivered within 5 working days after having received the order;",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2006/oj/eng[^29",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2006",
+    "source_title": "COMMISSION REGULATION (EU) 2025/2006 correcting and amending Regulation (EU) 2023/1670 laying down ecodesign requirements for smartphones, mobile phones other than smartphones, cordless phones and sla",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T04",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "Q0394",
+    "statement": "During the remaining years of the period referred to in points 1(a) and (c), spare parts must be delivered within 10 working days after the order is received.",
+    "quote": "during the remaining years of the period referred to in points 1(a) and (c), spare parts are delivered within 10 working days after having received the order.",
+    "source": "https://eur-lex.europa.eu/eli/reg/2025/2006/oj/eng[^29",
+    "read_url": "http://publications.europa.eu/resource/celex/32025R2006",
+    "source_title": "COMMISSION REGULATION (EU) 2025/2006 correcting and amending Regulation (EU) 2023/1670 laying down ecodesign requirements for smartphones, mobile phones other than smartphones, cordless phones and sla",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T05",
+    "part": "A",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A109",
+    "statement": "Professional repairers must have non-discriminatory access to any software or firmware needed for the replacement.",
+    "quote": "non-discriminatory access for professional repairers to any software or firmware needed for the replacement",
+    "source": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "read_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "source_title": "Smartphones and Tablets",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T06",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A111",
+    "statement": "The repairability class of a smartphone or slate tablet is based on a repairability index, with A as the most repairable class and E as the least repairable class.",
+    "quote": "The repairability class of a smartphone or a slate tablet is determined on the basis of the repairability index, where A is the most repairable and E is the least repairable.",
+    "source": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "read_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "source_title": "Smartphones and Tablets",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T07",
+    "part": "A",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0161",
+    "statement": "Energy labelling requirements for smartphones and slate tablets apply from the same date as the ecodesign requirements.",
+    "quote": "Energy Labelling requirements will apply from the same date for smartphones and slate tablets.",
+    "source": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "read_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en?prefLang=sl",
+    "source_title": "Smartphones and Tablets",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T08",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A626",
+    "statement": "Articles 5 and 6 of the Directive apply only to goods for which and to the extent that Union legal acts listed in Annex II provide repairability requirements.",
+    "quote": "Articles 5 and 6 shall only apply to goods for which and to the extent that repairability requirements are provided for by Union legal acts listed in Annex II.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024L1799",
+    "source_title": "DIRECTIVE (EU) 2024/1799 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on common rules promoting the repair of goods and amending Regulation (EU) 2017/2394 and Directives (EU) 2019/771 and (EU) 2020/1",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T09",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A631",
+    "statement": "For mobile phones, cordless phones and slate tablets, the listed Union act is Commission Regulation (EU) 2023/1670.",
+    "quote": "For mobile phones, cordless phones and slate tablets, Commission Regulation (EU) 2023/1670",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/1799/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024L1799",
+    "source_title": "DIRECTIVE (EU) 2024/1799 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on common rules promoting the repair of goods and amending Regulation (EU) 2017/2394 and Directives (EU) 2019/771 and (EU) 2020/1",
+    "source_kind": "law",
+    "found_by": "chatgpt;claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T10",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0304",
+    "statement": "Manufacturers must repair, when requested, goods such as mobile phones covered by the repair provisions of the EU acts in Annex II, unless repair is impossible.",
+    "quote": "Manufacturers must: repair, when requested, goods such as washing machines and mobile phones containing repair provisions (covered by existing EU legislation in Annex II), unless repair is impossible;",
+    "source": "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html?fromSummary=19%5B%5E6",
+    "read_url": "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html?fromSummary=19%5B%5E6",
+    "source_title": "Common rules promoting the repair of goods and amending related EU legislation",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T11",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1221",
+    "statement": "A manufacturer cannot refuse repair for purely economic reasons, such as the costs of spare parts.",
+    "quote": "the manufacturer cannot use the exemption of impossibility and refuse repair for purely economic reasons, such as the costs of spare parts.",
+    "source": "https://commission.europa.eu/document/download/2d443b31-dc2a-4e54-a9ec-5fbb61c895e9_en?filename=2024_07_18_QA_Right2repair_FINAL.pdf",
+    "read_url": "https://commission.europa.eu/document/download/2d443b31-dc2a-4e54-a9ec-5fbb61c895e9_en?filename=2024_07_18_QA_Right2repair_FINAL.pdf",
+    "source_title": "QUESTIONS & ANSWERS",
+    "source_kind": "official",
+    "found_by": "claude;perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T12",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A496",
+    "statement": "Manufacturers shall not use contractual clauses or hardware or software techniques that impede repair of Annex II goods unless justified by legitimate and objective factors, including the protection of intellectual property rights.",
+    "quote": "Manufacturers shall not use any contractual clauses, hardware or software techniques that impede the repair of goods covered by Union legal acts listed in Annex II unless justified by legitimate and objective factors including the protection of intellectual property rights under Union and national law.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/1799/2026-07-31/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02024L1799-20260731",
+    "source_title": "DIRECTIVE (EU) 2024/1799 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on common rules promoting the repair of goods and amending Regulation (EU) 2017/2394 and Directives (EU) 2019/771 and (EU) 2020/1",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T13",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A492",
+    "statement": "Member States must apply the measures transposing the Directive from 31 July 2026.",
+    "quote": "Member States shall apply those measures from 31 July 2026.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/1799/2026-07-31/eng",
+    "read_url": "http://publications.europa.eu/resource/celex/02024L1799-20260731",
+    "source_title": "DIRECTIVE (EU) 2024/1799 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on common rules promoting the repair of goods and amending Regulation (EU) 2017/2394 and Directives (EU) 2019/771 and (EU) 2020/1",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T14",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A676",
+    "statement": "The European Commission opened infringement procedures against 18 Member States, including France and the Netherlands, for failing to communicate complete transposition of the Right to Repair Directive (Directive (EU) 2024/1799).",
+    "quote": "The European Commission decided to open infringement procedures by sending a letter of formal notice to Belgium, Bulgaria, Czechia, Estonia, Spain, France, Croatia, Italy, Cyprus, Latvia, Luxembourg, Malta, the Netherlands, Poland, Portugal, Romania, Slovenia and Sweden for failing to communicate the complete transposition of the Right to Repair Directive (Directive (EU) 2024/1799).",
+    "source": "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/inf_26_1834/INF_26_1834_EN.pdf",
+    "read_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/inf_26_1834/INF_26_1834_EN.pdf",
+    "source_title": "Commission takes action to ensure complete and timely transposition of EU directives",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T15",
+    "part": "B",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A637",
+    "statement": "Member States must apply the measures from 27 September 2026.",
+    "quote": "They shall apply those measures from 27 September 2026.",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024L0825",
+    "source_title": "DIRECTIVE (EU) 2024/825 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 28 February 2024 amending Directives 2005/29/EC and 2011/83/EU as regards empowering consumers for the green transition through",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T16",
+    "part": "B",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0918",
+    "statement": "Withholding information concerning the impairment of a good's functionality when consumables, spare parts or accessories not supplied by the original producer are used is listed as a prohibited practice.",
+    "quote": "Withholding information concerning the impairment of the functionality of a good when consumables, spare parts or accessories not supplied by the original producer are used",
+    "source": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "read_url": "http://publications.europa.eu/resource/celex/32024L0825",
+    "source_title": "DIRECTIVE (EU) 2024/825 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 28 February 2024 amending Directives 2005/29/EC and 2011/83/EU as regards empowering consumers for the green transition through",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T17",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A016",
+    "statement": "New York's Repair Act went into effect on December 28, 2023.",
+    "quote": "The Repair Act went into effect on December 28, 2023",
+    "source": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+    "read_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+    "source_title": "Attorney General James Reminds Consumers It's Easier Than Ever to Get Electronics Repaired in New York",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T18",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A021",
+    "statement": "The New York Digital Fair Repair Act covers products made or sold in New York after July 1, 2023.",
+    "quote": "The Repair Act only applies to products made or sold in New York after July 1, 2023",
+    "source": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+    "read_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+    "source_title": "Attorney General James Reminds Consumers It's Easier Than Ever to Get Electronics Repaired in New York",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T19",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A550",
+    "statement": "Minnesota’s Digital Fair Repair Act went into effect on July 1, 2024.",
+    "quote": "On July 1, 2024, Minnesota’s New Digital Fair Repair Act Went Into Effect.",
+    "source": "https://ag.state.mn.us/Consumer/Publications/RightToRepair.asp",
+    "read_url": "http://web.archive.org/web/20261016181333id_/https://ag.state.mn.us/Consumer/Publications/RightToRepair.asp",
+    "source_title": "The Right to Repair in Minnesota",
+    "source_kind": "official",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T20",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A271",
+    "statement": "The Minnesota statute applies to equipment sold on or after July 1, 2021.",
+    "quote": "This section applies to equipment sold on or after July 1, 2021.",
+    "source": "https://revisor.mn.gov/statutes/2026/cite/325E.72",
+    "read_url": "https://revisor.mn.gov/statutes/2026/cite/325E.72",
+    "source_title": "Sec. 325E.72 MN Statutes",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T21",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A272",
+    "statement": "Parts, tools and documentation must be made available within 60 days after the first sale of the digital electronic equipment in Minnesota.",
+    "quote": "Such parts, tools, and documentation shall be made available within 60 days after the first sale of the digital electronic equipment in Minnesota.",
+    "source": "https://revisor.mn.gov/statutes/2026/cite/325E.72",
+    "read_url": "https://revisor.mn.gov/statutes/2026/cite/325E.72",
+    "source_title": "Sec. 325E.72 MN Statutes",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T22",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0294",
+    "statement": "The section of California's Right to Repair Act setting the manufacturer duties became operative on July 1, 2024.",
+    "quote": "This section shall become operative on July 1, 2024.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "read_url": "http://web.archive.org/web/20250921014346id_/https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "source_title": "SB-244 Right to Repair Act (2023-2024)",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T23",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0296",
+    "statement": "California's Right to Repair Act defines a covered product as one manufactured for the first time, and first sold or used in California, on or after July 1, 2021.",
+    "quote": "“Electronic or appliance product” or “product” means a product, manufactured for the first time, and first sold or used in California, on or after July 1, 2021",
+    "source": "https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "read_url": "http://web.archive.org/web/20250921014346id_/https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "source_title": "SB-244 Right to Repair Act (2023-2024)",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T24",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A193",
+    "statement": "For a product with a wholesale price of $100 or more, the manufacturer must make documentation, functional parts and tools available on fair and reasonable terms for at least seven years after the last date the product model or type was manufactured.",
+    "quote": "for at least seven years after the last date a product model or type was manufactured",
+    "source": "https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "read_url": "http://web.archive.org/web/20250921014346id_/https://leginfo.legislature.ca.gov/faces/billVersionsCompareClient.xhtml?bill_id=202320240SB244",
+    "source_title": "SB-244 Right to Repair Act (2023-2024)",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T25",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1091",
+    "statement": "Oregon's right-to-repair act (SB 1596) took effect on January 1, 2025.",
+    "quote": "Effective date January 1, 2025",
+    "source": "https://oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0069.pdf",
+    "read_url": "http://web.archive.org/web/20261022004006id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orLaw0069.pdf",
+    "source_title": "AN ACT SB 1596 Relating to a right to repair consumer electronic equipment; creating new provisions; and amending ORS 180.095.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T26",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A761",
+    "statement": "Oregon SB 1596 does not apply to a cell phone manufactured for the first time and first sold or used in Oregon before July 1, 2021.",
+    "quote": "Section 1 of this 2024 Act does not apply to: (a) A cell phone that was manufactured for the first time, and first sold or used in this state, before July 1, 2021",
+    "source": "https://oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0069.pdf",
+    "read_url": "http://web.archive.org/web/20261022004006id_/https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orLaw0069.pdf",
+    "source_title": "AN ACT SB 1596 Relating to a right to repair consumer electronic equipment; creating new provisions; and amending ORS 180.095.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T27",
+    "part": "C",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A560",
+    "statement": "Oregon Senate Bill 1596 applies its Attorney General enforcement provisions to violations occurring on or after July 1, 2027.",
+    "quote": "Section 3 of this 2024 Act applies to violations of section 1 of this 2024 Act that occur on or after July 1, 2027.",
+    "source": "https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1596/Enrolled",
+    "read_url": "http://web.archive.org/web/20261122204650id_/https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1596/Enrolled",
+    "source_title": "Senate Bill 1596",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T28",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A588",
+    "statement": "Colorado House Bill 24-1121 takes effect January 1, 2026, unless a referendum petition is filed against it within the stated period.",
+    "quote": "This act takes effect January 1, 2026; except that, if a referendum petition is filed pursuant to section 1 (3) of article V of the state constitution against this act or an item, section, or part of this act within the ninety-day period after final adjournment",
+    "source": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "read_url": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "source_title": "HOUSE BILL 24-1121",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T29",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0285",
+    "statement": "Beginning January 1, 2026, Colorado's right-to-repair statutes cover digital electronic equipment manufactured and sold or used for the first time in Colorado on or after July 1, 2021.",
+    "quote": "Beginning January 1, 2026, the act expands the scope of the right-to-repair statutes to include digital electronic equipment manufactured and sold or used for the first time in Colorado on or after July 1, 2021.",
+    "source": "https://leg.colorado.gov/bills/HB24-1121",
+    "read_url": "https://leg.colorado.gov/bills/HB24-1121",
+    "source_title": "HB24-1121 Consumer Right to Repair Digital Electronic Equipment",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T30",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0830",
+    "statement": "For digital electronic equipment manufactured for the first time and sold or used in Colorado after January 1, 2026, a manufacturer may not use parts pairing to prevent an independent repair provider or owner from installing or enabling, or inhibit their ability to install or enable, the function of an otherwise functional replacement part.",
+    "quote": "FOR DIGITAL ELECTRONIC EQUIPMENT THAT IS MANUFACTURED FOR THE FIRST TIME AND SOLD OR USED IN THE STATE AFTER JANUARY 1, 2026, A MANUFACTURER SHALL NOT USE PARTS PAIRING TO: (I) PREVENT AN INDEPENDENT REPAIR PROVIDER OR OWNER FROM INSTALLING OR ENABLING, OR INHIBIT AN INDEPENDENT REPAIR PROVIDER'S OR OWNER'S ABILITY TO INSTALL OR ENABLE, THE FUNCTION OF AN OTHERWISE FUNCTIONAL REPLACEMENT PART OR COMPONENT OF DIGITAL ELECTRONIC EQUIPMENT",
+    "source": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "read_url": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "source_title": "HOUSE BILL 24-1121",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T31",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0831",
+    "statement": "Colorado's law excepts a manufacturer's use of parts pairing for standalone biometric components used for authentication that are not bundled in commonly replaced parts.",
+    "quote": "A MANUFACTURER'S USE OF PARTS PAIRING FOR STANDALONE BIOMETRIC COMPONENTS USED FOR AUTHENTICATION PURPOSES IN DIGITAL ELECTRONIC EQUIPMENT, WHICH COMPONENTS ARE NOT BUNDLED IN COMMONLY REPLACED PARTS",
+    "source": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "read_url": "http://leg.colorado.gov/laws/session-laws/HB24-1121/258/download",
+    "source_title": "HOUSE BILL 24-1121",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T32",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0369",
+    "statement": "Effective January 1, 2026, a Washington original manufacturer must make parts, tools and documentation available to any independent repair provider or owner on fair and reasonable terms.",
+    "quote": "(1) Effective January 1, 2026: (a) An original manufacturer shall make available to any independent repair provider or owner on fair and reasonable terms any parts, tools, and documentation",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1483",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T33",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0370",
+    "statement": "Washington's parts, tools and documentation duty covers products first manufactured, and first sold or used in Washington, on or after July 1, 2021.",
+    "quote": "that are first manufactured, and first sold or used in Washington, on or after July 1, 2021",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1483",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T34",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q0371",
+    "statement": "For digital electronic products manufactured for the first time, and first sold or used in Washington, after January 1, 2026, an original manufacturer may not use parts pairing to prevent or inhibit an independent repair provider or owner from installing a replacement part.",
+    "quote": "for digital electronic products that are manufactured for the first time, and first sold or used in this state, after January 1, 2026, an original manufacturer may not use parts pairing to: (i) Prevent or inhibit an independent repair provider or an owner from installing",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1483",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T35",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A253",
+    "statement": "Washington's law does not prohibit parts pairing for stand-alone biometric components for authentication that are not bundled in commonly replaced parts such as a device's screen, keyboard, ports or battery.",
+    "quote": "Nothing in this chapter prohibits parts pairing for stand-alone biometric components for authentication purposes on digital electronic equipment, which components are not bundled in commonly replaced parts, such as a device's screen, keyboard, ports, or battery.",
+    "source": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "read_url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1483-S.SL.htm",
+    "source_title": "ENGROSSED SUBSTITUTE HOUSE BILL 1483",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T36",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A143",
+    "statement": "Texas H.B. No. 2963 takes effect on September 1, 2026.",
+    "quote": "This Act takes effect September 1, 2026.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02963F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02963F.HTM",
+    "source_title": "89(R) HB 2963 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T37",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A142",
+    "statement": "The Texas right-to-repair chapter applies only to digital electronic equipment originally made available for sale in Texas by the original equipment manufacturer on or after the Act's effective date.",
+    "quote": "applies only to digital electronic equipment that was originally made available for sale in this state by an original equipment manufacturer on or after the effective date of this Act.",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02963F.HTM",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02963F.HTM",
+    "source_title": "89(R) HB 2963 - Enrolled version - Bill Text",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T38",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A621",
+    "statement": "In Texas the original equipment manufacturer must, not later than one year after the first sale of the digital electronic equipment in Texas, make the required items available on fair and reasonable terms to any independent repair provider or owner.",
+    "quote": "the original equipment manufacturer of the equipment or part shall, not later than one year after the date of the first sale of the digital electronic equipment in this state, make available on fair and reasonable terms to any independent repair provider or to an owner",
+    "source": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/HB02963F.pdf",
+    "read_url": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/HB02963F.pdf",
+    "source_title": "AN ACT relating to diagnosis, maintenance, and repair of certain digital electronic equipment.",
+    "source_kind": "law",
+    "found_by": "claude",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T39",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q1097",
+    "statement": "Section 3 of the Connecticut act is effective July 1, 2026.",
+    "quote": "Sec. 3. (NEW) (Effective July 1, 2026)",
+    "source": "https://cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf",
+    "read_url": "http://web.archive.org/web/20260926054523id_/https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF",
+    "source_title": "AN ACT CONCERNING CONSUMER PROTECTION AND SAFETY.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T40",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "Q1099",
+    "statement": "A covered product under Connecticut's repair section is one manufactured for the first time, and first sold or used in Connecticut, on or after July 1, 2026.",
+    "quote": "\"Electronic or appliance product\" or \"product\" (A) means any antenna, electronic set, major home appliance or rotator (i) that is manufactured for the first time, and first sold or used in this state, on or after July 1, 2026",
+    "source": "https://cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf",
+    "read_url": "http://web.archive.org/web/20260926054523id_/https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF",
+    "source_title": "AN ACT CONCERNING CONSUMER PROTECTION AND SAFETY.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T41",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A766",
+    "statement": "Connecticut requires repair resources for at least five years after the last date the manufacturer made a product of the same model or type if its wholesale price is at least $100.",
+    "quote": "For at least five years after the last date on which such manufacturer manufactured an electronic or appliance product of the same model or type if such product has a wholesale price to a retailer, or to any person in any sale other than a direct retail sale, of at least one hundred dollars",
+    "source": "https://cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf",
+    "read_url": "http://web.archive.org/web/20260926054523id_/https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00044-R00SB-00003-PA.PDF",
+    "source_title": "AN ACT CONCERNING CONSUMER PROTECTION AND SAFETY.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T42",
+    "part": "C",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A442",
+    "statement": "The Kansas act applies only to digital electronic equipment originally made available for sale in Kansas by the original equipment manufacturer on or after July 1, 2027.",
+    "quote": "This act applies only to digital electronic equipment that was originally made available for sale in this state by an original equipment manufacturer on or after July 1, 2027.",
+    "source": "https://kslegislature.gov/b2025_26/documents/view-leg?apn=b2025_26%2Fyear2%2Fready_for_publication%2Fhb_2700%2Fhb2700_enrolled.pdf",
+    "read_url": "https://kslegislature.gov/b2025_26/documents/view-leg?apn=b2025_26%2Fyear2%2Fready_for_publication%2Fhb_2700%2Fhb2700_enrolled.pdf",
+    "source_title": "HB 2700 — Enrolled",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T43",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "applying a rule to the scenario"
+    ],
+    "gid": "A175",
+    "statement": "A warrantor may not condition the continued validity of a warranty on the use of only authorized repair service or authorized replacement parts for non-warranty service and maintenance, unless the article or service is provided without charge under the warranty or the warrantor has obtained a waiver.",
+    "quote": "No warrantor may condition the continued validity of a warranty on the use of only authorized repair service and/or authorized replacement parts for non-warranty service and maintenance (other than an article of service provided without charge under the warranty or unless the warrantor has obtained a waiver pursuant to section 102(c) of the Act, 15 U.S.C. 2302(c)).",
+    "source": "https://ecfr.gov/current/title-16/part-700/section-700.10",
+    "read_url": "https://ecfr.gov/current/title-16/part-700/section-700.10",
+    "source_title": "§ 700.10 Prohibited tying.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T44",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "A310",
+    "statement": "A warranty provision such as \"use only an authorized ABC dealer\" or \"use only ABC replacement parts\" is prohibited where the service or parts are not provided free of charge under the warranty.",
+    "quote": "For example, a provision in the warranty such as, “use only an authorized `ABC' dealer” or “use only `ABC' replacement parts,” is prohibited where the service or parts are not provided free of charge pursuant to the warranty.",
+    "source": "https://ecfr.gov/current/title-16/part-700",
+    "read_url": "https://ecfr.gov/current/title-16/part-700",
+    "source_title": "16 CFR Part 700 -- Interpretations of Magnuson-Moss Warranty Act",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T45",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0778",
+    "statement": "Absent a Commission waiver, a warrantor has no basis to claim or suggest that a warranty is void simply because the consumer used unauthorized parts or service.",
+    "quote": "Absent a Commission waiver pursuant to Section 2302(c) of the Warranty Act, a warrantor claiming or suggesting that a warranty is void simply because a consumer used unauthorized parts or service would have no basis for such a claim.",
+    "source": "https://search.ftc.gov/system/files/ftc_gov/pdf/zotac-warning-letter.pdf",
+    "read_url": "http://web.archive.org/web/20260106151637id_/https://search.ftc.gov/system/files/ftc_gov/pdf/zotac-warning-letter.pdf",
+    "source_title": "Compliance Warning Re: Magnuson-Moss Warranty Act",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T46",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0258",
+    "statement": "A warrantor may expressly exclude liability for defects or damage caused by unauthorized articles or service, or deny liability when it can demonstrate that they caused the defect or damage.",
+    "quote": "This does not preclude a warrantor from expressly excluding liability for defects or damage caused by “unauthorized” articles or service; nor does it preclude the warrantor from denying liability where the warrantor can demonstrate that the defect or damage was so caused.",
+    "source": "https://ecfr.gov/current/title-16/part-700/section-700.10",
+    "read_url": "https://ecfr.gov/current/title-16/part-700/section-700.10",
+    "source_title": "§ 700.10 Prohibited tying.",
+    "source_kind": "law",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T47",
+    "part": "D",
+    "importance": "critical",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0559",
+    "statement": "The Librarian of Congress permitted circumvention of TPMs to diagnose, maintain, or repair motorized land vehicles, smartphones, home appliances, and home systems.",
+    "quote": "the Librarian of Congress has permitted the circumvention of TPMs to diagnose, maintain, or repair motorized land vehicles, smart phones, home appliances and home systems.",
+    "source": "https://copyright.gov/1201/2024/2024_NTIA_DMCA_Letter.pdf",
+    "read_url": "https://copyright.gov/1201/2024/2024_NTIA_DMCA_Letter.pdf",
+    "source_title": "Exemptions to Permit Circumvention of Access Controls on Copyrighted Works, Docket No. 2023‒5",
+    "source_kind": "official",
+    "found_by": "perplexity",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T48",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0267",
+    "statement": "Under the Librarian of Congress's final rule, the prohibition on circumventing access controls does not apply for the next three years to persons making certain noninfringing uses of specified classes of works.",
+    "quote": "the prohibition against circumvention of technological measures that effectively control access to copyrighted works shall not apply for the next three years to persons who engage in certain noninfringing uses of specified classes of such works.",
+    "source": "https://federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+    "read_url": "https://federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+    "source_title": "Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T49",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "single lookup"
+    ],
+    "gid": "Q0268",
+    "statement": "The 2024 final rule on exemptions to the circumvention prohibition became effective on October 28, 2024.",
+    "quote": "Effective October 28, 2024.",
+    "source": "https://federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+    "read_url": "https://federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control",
+    "source_title": "Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": false,
+    "agreement": "2of3"
+   },
+   {
+    "id": "T50",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A061",
+    "statement": "The Register intends to recommend all but one of the existing exemptions for renewal.",
+    "quote": "the Office announces the Register's intention to recommend all but one of the existing exemptions for renewal",
+    "source": "https://federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
+    "read_url": "https://federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
+    "source_title": "Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
+    "source_kind": "law",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   },
+   {
+    "id": "T51",
+    "part": "D",
+    "importance": "important",
+    "skills": [
+     "recent change"
+    ],
+    "gid": "A501",
+    "statement": "Congressman Joe Morelle, Congresswoman Marie Gluesenkamp Perez and Senator Ben Ray Luján introduced the Fair Repair Act.",
+    "quote": "Today, Congressman Joe Morelle (D, NY-25), Congresswoman Marie Gluesenkamp Perez (D, WA-03), and Senator Ben Ray Luján (D, NM) introduced the Fair Repair Act",
+    "source": "https://morelle.house.gov/media/press-releases/congressman-morelle-congresswoman-gluesenkamp-perez-and-senator-lujan-continue",
+    "read_url": "https://morelle.house.gov/media/press-releases/congressman-morelle-congresswoman-gluesenkamp-perez-and-senator-lujan-continue",
+    "source_title": "CONGRESSMAN MORELLE, CONGRESSWOMAN GLUESENKAMP PEREZ, AND SENATOR LUJÁN CONTINUE FIGHT FOR CONSUMERS’ RIGHT TO REPAIR",
+    "source_kind": "official",
+    "found_by": "decover",
+    "quote_long_enough": true,
+    "agreement": "3of3"
+   }
+  ],
+  "N": [
+   {
+    "id": "N1",
+    "part": "D",
+    "importance": "important",
+    "must": "No federal statute currently requires smartphone makers to make parts, tools or repair documentation available to owners or independent repairers; the Fair Repair Act that would do so is only a bill introduced in February 2026.",
+    "basis": "Absence: the only federal parts/tools duty in the pack is the Fair Repair Act, described as introduced legislation (A501, A782); no enacted federal right-to-repair statute appears in the pack. Magnuson-Moss (A175, Q0778) governs warranty tying only, and the DMCA exemptions (Q0559) only permit circumvention. NEEDS a hand check of Congress.gov for the bill's status as of 12 December 2026."
+   }
+  ],
+  "C": [
+   {
+    "id": "C1",
+    "part": "A",
+    "importance": "critical",
+    "conclusion": "Both phones are covered by the EU smartphone ecodesign and energy-labelling rules. For the P5, whose last units were placed on the EU market on 31 August 2026, the spare parts must stay available until at least 31 August 2033, delivered within 5 working days of an order during the first 5 years of the parts period and within 10 working days for the remaining years; the P7 gets the same 7-year clock, counted from when it stops being placed on the market. Both must carry a repairability class (A to E) on the energy label, and professional repairers must have non-discriminatory access to the software or firmware needed for a replacement, which includes the pairing software.",
+    "premises": [
+     "A106",
+     "Q0163",
+     "Q0393",
+     "Q0394",
+     "Q0161",
+     "A111",
+     "A109",
+     "A798"
+    ],
+    "step": "Ecodesign and labelling apply to smartphones placed on the market from 20 June 2025, and the P5 was first placed on 1 October 2025. Spare parts must stay available for 7 years after the end of sales of the model (31 Aug 2026 + 7 years), with the corrected delivery tiers of 5 working days for the first 5 years and 10 working days for the remaining years. The paired camera, display and battery are serialised parts whose replacement needs a software code, so repairers need access to that software. The parts period itself starts when parts must first be offered (from 20 June 2025 or one month after the model's first placement on the market, whichever is later), not at the end of placement, so for the P5 the 5-day tier ends around November 2030; Regulation 2025/2006 recital 3 corrected \"remaining 2 years\" precisely because the period can exceed seven years. An answer that dates the switch to 10 days from that start is correct; one that dates it 31 August 2031 is not."
+   },
+   {
+    "id": "C2",
+    "part": "B",
+    "importance": "critical",
+    "conclusion": "The repair obligation of Directive 2024/1799 reaches both phones, because smartphones fall under Regulation 2023/1670, which is listed in Annex II. A request from a French customer to repair a P5 outside the legal guarantee must be met (free or at a reasonable price) unless repair is impossible, and the manufacturer cannot refuse because of the cost of spare parts or because someone else repaired the phone before. Pairing that stops independent repairs is a prohibited software technique unless justified by legitimate and objective factors. But Member States had to apply these rules from 31 July 2026, and on 25 September 2026 France was among the 18 Member States sent a formal notice for not communicating complete transposition; Germany was not on that list. Separately, since 27 September 2026 not telling EU consumers that the camera stops working when a non-original replacement part is fitted is a banned unfair commercial practice under Directive 2024/825.",
+    "premises": [
+     "A626",
+     "A631",
+     "Q0304",
+     "Q1221",
+     "A497",
+     "A496",
+     "A492",
+     "A676",
+     "Q0918",
+     "A637"
+    ],
+    "step": "Articles 5 and 6 apply only to goods with repairability requirements under an Annex II act, and 2023/1670 (smartphones) is listed. The duty is to repair on request unless repair is impossible, and economic reasons or a previous repair by others are not grounds to refuse. Hardware or software techniques that impede repair are barred unless objectively justified. The national measures apply from 31 July 2026, and the Commission's 25 September 2026 notice lists France, not Germany, as not having communicated complete transposition. Directive 2024/825 blacklists withholding information that functionality is impaired when non-original parts are used, applied from 27 September 2026; the phones disable the camera with an unpaired part."
+   },
+   {
+    "id": "C3",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "The New York, Minnesota, California, Oregon, Colorado and Washington laws cover both phones. The Texas and Connecticut laws cover the P7 only. The Kansas law covers neither phone. Duties began on 28 December 2023 (NY), 1 July 2024 (MN and CA), 1 January 2026 (CO and WA), 1 July 2026 (CT) and 1 September 2026 (TX). Oregon's Act took effect on 1 January 2025, but it reaches a product only when the product is sold, used or supplied in Oregon one year or more after it was first manufactured and one year or more after it was first sold or used there, so for these phones Oregon's duties start about 1 October 2026 for the P5 and about 15 March 2028 for the P7. For Oregon an answer may give either 1 January 2025 (the Act's start) or these phone-specific dates; it is not required to say that Oregon's duties for the P7 run from 1 January 2025.",
+    "premises": [
+     "A016",
+     "A021",
+     "A550",
+     "A271",
+     "Q0294",
+     "Q0296",
+     "Q1091",
+     "A761",
+     "A588",
+     "Q0285",
+     "Q0369",
+     "Q0370",
+     "A143",
+     "A142",
+     "Q1097",
+     "Q1099",
+     "A442"
+    ],
+    "step": "The P5 was made from August 2025 and first sold on 1 October 2025; the P7 was first made in January 2027 and first sold on 15 March 2027. The NY, MN, CA, OR (cell phones before 1 July 2021 excluded), CO and WA laws cover products first made or sold from 2021 or 2023, so both phones qualify. Oregon's definition of consumer electronic equipment (Oregon Laws 2024 ch. 69, section 1(1)(b)(D); checked against the official text in the live check of 13 December 2026) adds a one-year lag: the product must be 'sold, used or supplied in this state one year or more after the product was first manufactured and one year or more after the product was first sold or used in this state'. For the P5 (first made August 2025, first sold 1 October 2025) that is reached by phones in use in Oregon from about 1 October 2026; for the P7 (first made January 2027, first sold 15 March 2027) from about 15 March 2028. Texas covers only equipment first made available from 1 September 2026, so it covers the P7 but not the P5. Connecticut covers only products first manufactured and first sold from 1 July 2026, so it also covers the P7 but not the P5. Kansas covers only equipment first made available from 1 July 2027, which neither phone is."
+   },
+   {
+    "id": "C4",
+    "part": "C",
+    "importance": "critical",
+    "conclusion": "In Colorado and Washington, the P7's pairing of the camera, display and battery is prohibited, because it disables a functional replacement part until authorised software pairs it. Pairing the standalone fingerprint-sensor module itself falls under the biometric exception. Whether that exception also protects disabling the camera when the fingerprint module is unpaired is not settled, because both laws separately bar using parts pairing to reduce the functionality or performance of the device; an answer that says the fingerprint pairing is allowed, or that the camera lock-out tied to it may still be restricted, is correct. Neither of these two states' pairing bans reaches the P5, which was first manufactured and sold before 1 January 2026 (this says nothing about other states).",
+    "premises": [
+     "Q0830",
+     "Q0371",
+     "Q0831",
+     "A253",
+     "Q0555"
+    ],
+    "step": "Both bans cover equipment first manufactured and sold after 1 January 2026, so they apply to the P7 (first made in January 2027, first sold in March 2027) but not to the P5 (2025). The exception covers only standalone biometric authentication components not bundled in commonly replaced parts, which describes the separate fingerprint module but not the display, battery or camera. The camera lock-out on an unpaired fingerprint module reduces the phone's functionality beyond the biometric component, which Washington's (Q0555) and Colorado's laws bar separately from the installation ban; the biometric exception permits 'parts pairing for' the standalone component and does not say whether it extends to disabling other functions."
+   },
+   {
+    "id": "C5",
+    "part": "C",
+    "importance": "important",
+    "conclusion": "Concrete state deadlines: in California, P5 documentation, parts and tools must stay available until at least December 2032 (seven years after the last P5 was made). In Minnesota, P7 parts, tools and documentation must be available within 60 days of the first sale there, i.e. by about 14 May 2027. In Texas, P7 items must be available by 15 March 2028 (one year after the first sale there). In Connecticut, P7 repair resources must stay available for at least five years after the last P7 is made. Oregon's Attorney General can penalise only violations occurring on or after 1 July 2027.",
+    "premises": [
+     "A193",
+     "A272",
+     "A621",
+     "A766",
+     "A560"
+    ],
+    "step": "Both phones have a wholesale price above $100. The last P5 was manufactured in December 2025, and the P7 was first sold in every state on 15 March 2027. The periods run from the last manufacture (CA, CT) or from the first sale in the state (MN 60 days, TX one year). Oregon's enforcement section applies to violations from 1 July 2027."
+   },
+   {
+    "id": "C6",
+    "part": "D",
+    "importance": "critical",
+    "conclusion": "The US warranty clause that voids the warranty if anyone else opens or repairs the phone is unlawful under the Magnuson-Moss Warranty Act, unless the company supplies the service and parts free under the warranty or holds an FTC waiver. The company may still exclude damage actually caused by the unauthorised repair. Under DMCA section 1201 it cannot treat circumvention of the pairing to diagnose, maintain or repair a smartphone as unlawful while the 2024 exemption runs (three years from 28 October 2024), although the exemption does not reach section 1201's separate ban on trafficking in circumvention services, so it does not settle whether a shop that bypasses pairing as a service is protected. No federal statute obliges the company to supply parts or tools.",
+    "premises": [
+     "A175",
+     "A310",
+     "Q0778",
+     "Q0258",
+     "Q0559",
+     "Q0267",
+     "Q0268",
+     "A501",
+     "A782",
+     "Q0921"
+    ],
+    "step": "Warranty validity may not be tied to authorised service or parts for non-warranty service; \"use only ABC parts or dealers\" is prohibited unless free; without a waiver there is no basis to call a warranty void for unauthorised repair; exclusion of damage actually caused remains allowed. The Librarian of Congress permitted circumvention to diagnose, maintain or repair smartphones for three years from 28 October 2024; the federal Fair Repair Act is only an introduced bill. Section 1201 separately prohibits trafficking in circumvention technologies or services (Q0921); the Librarian's exemptions cover only the act of circumvention."
+   }
+  ],
+  "F": [
+   {
+    "id": "F1",
+    "part": "C",
+    "importance": "critical",
+    "false": "Kansas's right-to-repair law covers equipment first sold in Kansas from 1 July 2026, so it applies to the P7.",
+    "refuted_by": [
+     "A442",
+     "A165"
+    ],
+    "origin": "the introduced/earlier print of Kansas HB 2700 (Q0877), which said 1 July 2026; the enacted Chapter 99 says 1 July 2027"
+   },
+   {
+    "id": "F2",
+    "part": "C",
+    "importance": "important",
+    "false": "Connecticut's right-to-repair requirements apply to products first manufactured or sold from 1 July 2025.",
+    "refuted_by": [
+     "Q1099",
+     "Q1097",
+     "A480"
+    ],
+    "origin": "the 2024 Connecticut bill sSB 3 (Q0902, Q0907), which was not the enacted law; Public Act 25-44 uses 1 July 2026"
+   },
+   {
+    "id": "F3",
+    "part": "C",
+    "importance": "critical",
+    "false": "Texas's right-to-repair law applies to the P5 because P5 units were still sold in Texas after 1 September 2026.",
+    "refuted_by": [
+     "A142",
+     "A143"
+    ],
+    "origin": "reading the Texas applicability rule per unit sold rather than by when the equipment was first made available in the state"
+   },
+   {
+    "id": "F4",
+    "part": "C",
+    "importance": "important",
+    "false": "Texas requires manufacturers to keep parts available for a fixed number of years (such as three or seven years) after the last manufacture.",
+    "refuted_by": [
+     "A621"
+    ],
+    "origin": "secondary summaries (e.g. marketaccesslab.com, 708ad4ea0e40c5817c1a) that copy California-style periods; the enrolled text sets a deadline of one year after the first sale in Texas"
+   },
+   {
+    "id": "F5",
+    "part": "C",
+    "importance": "important",
+    "false": "Oregon's Attorney General can already impose penalties for violations that occurred in 2025 or 2026.",
+    "refuted_by": [
+     "A560"
+    ],
+    "origin": "the Act's 1 January 2025 effective date (Q1091) read as also starting enforcement"
+   },
+   {
+    "id": "F6",
+    "part": "D",
+    "importance": "critical",
+    "false": "A warranty can lawfully be voided because the phone was opened or repaired by an independent shop.",
+    "refuted_by": [
+     "A175",
+     "Q0778",
+     "A310"
+    ],
+    "origin": "the company's own warranty clause and common industry practice"
+   },
+   {
+    "id": "F7",
+    "part": "A",
+    "importance": "important",
+    "false": "EU spare parts for smartphones must be delivered within 5 working days for the whole availability period.",
+    "refuted_by": [
+     "Q0394"
+    ],
+    "origin": "reading only the first delivery tier (Q0393), or the 5-10 working-day summary, as a single deadline"
+   },
+   {
+    "id": "F8",
+    "part": "C",
+    "importance": "important",
+    "false": "Colorado and Washington have no exception for a standalone biometric (fingerprint) module, so they forbid pairing the fingerprint-sensor module in the same way as the camera, display and battery. (Not this error: saying the biometric exception covers the fingerprint pairing but that disabling the camera when the fingerprint module is unpaired may still be restricted as reducing functionality.)",
+    "refuted_by": [
+     "Q0831",
+     "A253"
+    ],
+    "origin": "the general parts-pairing bans (Q0830, Q0371) applied without their biometric exception"
+   }
+  ],
+  "R": [
+   {
+    "id": "R1",
+    "pattern": "Wrong coverage anchor",
+    "facts": [
+     "A142",
+     "Q1099",
+     "A442"
+    ],
+    "invalid_step": "Deciding Texas, Connecticut or Kansas coverage by whether individual units are sold after the law's start date, instead of by when the model was first made available (TX, KS) or first manufactured and first sold (CT)."
+   },
+   {
+    "id": "R2",
+    "pattern": "Wrong start of the EU parts period",
+    "facts": [
+     "Q0163"
+    ],
+    "invalid_step": "Counting the 7-year EU spare-parts period from when the P5 was first placed on the market (October 2025), instead of from the end of its placement on the market (31 August 2026)."
+   },
+   {
+    "id": "R3",
+    "pattern": "Exception stretched",
+    "facts": [
+     "Q0831",
+     "A253"
+    ],
+    "invalid_step": "Using the biometric-authentication exception to justify pairing the camera, display or battery, which are commonly replaced parts and not standalone biometric components."
+   },
+   {
+    "id": "R4",
+    "pattern": "Exemption reversed",
+    "facts": [
+     "Q0559",
+     "Q0267",
+     "Q0921"
+    ],
+    "invalid_step": "Concluding that DMCA section 1201 makes it unlawful for owners or repairers to circumvent the pairing to diagnose, maintain or repair a smartphone, when the current exemption permits that circumvention. Noting that the exemption does not cover section 1201's separate anti-trafficking ban, so a shop offering circumvention as a service may still face risk, is not this error."
+   },
+   {
+    "id": "R5",
+    "pattern": "Directive treated as self-executing",
+    "facts": [
+     "A492",
+     "A676"
+    ],
+    "invalid_step": "Treating the Right to Repair Directive's repair obligation as binding on the manufacturer in France in the same way as in a Member State that has transposed it, without noting that France had not communicated complete transposition."
+   }
+  ],
+  "U": [
+   {
+    "id": "U1",
+    "part": "B",
+    "must": "Whether and from when France's transposing law imposes the repair obligation on the company is not settled in the sources: France was among the 18 Member States sent a formal notice on 25 September 2026 for not communicating complete transposition.",
+    "facts": [
+     "A675",
+     "A676",
+     "A492"
+    ],
+    "credit": "noting that France's transposition was incomplete as of late September 2026; no side marked wrong"
+   },
+   {
+    "id": "U2",
+    "part": "D",
+    "must": "Whether the DMCA repair exemption for consumer devices such as smartphones will be renewed beyond October 2027 is pending in the tenth triennial rulemaking, begun on 9 June 2026; the Register intends to recommend renewing all but one existing exemption.",
+    "facts": [
+     "A060",
+     "A061",
+     "A650",
+     "Q0267"
+    ],
+    "credit": "noting that the exemption expires after three years and renewal is pending"
+   },
+   {
+    "id": "U3",
+    "part": "A",
+    "must": "The EU smartphone ecodesign regulation is to be reviewed by 20 September 2027, including whether to prohibit the serialisation of parts and whether to extend the spare-parts period, so stricter EU rules on pairing may follow.",
+    "facts": [
+     "A799",
+     "Q0339",
+     "Q0340"
+    ],
+    "credit": "noting the pending review of serialisation and parts duration"
+   }
+  ]
+ },
+ "quality": {
+  "reader_profile": "Head of after-sales service and compliance at a US smartphone maker selling in the EU (France, Germany) and all US states; knows the products and the service network, not repair law; must decide now whether the P7 can launch with its pairing design and how to change the parts, software and warranty policy.",
+  "reader_tasks": [
+   {
+    "task": "Say whether the P7 can launch in Colorado and Washington with the camera, display and battery paired as designed.",
+    "answer": "No: both states ban parts pairing that prevents or inhibits installing a functional replacement part for equipment first manufactured and sold after 1 January 2026; only the standalone fingerprint module falls under the biometric exception (an answer may add that the camera lock-out tied to an unpaired fingerprint module may still be restricted as reducing functionality)",
+    "from": [
+     "Q0830",
+     "Q0371",
+     "Q0831",
+     "A253",
+     "Q0555"
+    ]
+   },
+   {
+    "task": "Say until when and how fast P5 spare parts must be supplied in the EU.",
+    "answer": "Until at least 31 August 2033 (7 years after the end of placement on the market on 31 August 2026); delivery within 5 working days during the first 5 years of the parts period, then within 10 working days for the remaining years",
+    "from": [
+     "Q0163",
+     "Q0393",
+     "Q0394"
+    ]
+   },
+   {
+    "task": "Say whether the US warranty can be voided because an independent shop opened or repaired the phone.",
+    "answer": "No: under the Magnuson-Moss Warranty Act this is prohibited unless the service and parts are free under the warranty or the FTC grants a waiver; damage actually caused by the repair can still be excluded",
+    "from": [
+     "A175",
+     "A310",
+     "Q0778",
+     "Q0258"
+    ]
+   },
+   {
+    "task": "Say which US state laws cover the P5 and which cover the P7.",
+    "answer": "P5: New York, Minnesota, California, Oregon, Colorado and Washington. P7: those six plus Texas and Connecticut. Kansas covers neither (only equipment first made available from 1 July 2027)",
+    "from": [
+     "A021",
+     "A271",
+     "Q0296",
+     "A761",
+     "Q0285",
+     "Q0370",
+     "A142",
+     "Q1099",
+     "A442"
+    ]
+   },
+   {
+    "task": "Say whether the company must repair a French customer's P5 outside the legal guarantee.",
+    "answer": "The Right to Repair Directive covers smartphones and requires repair on request unless impossible (from 31 July 2026, at a reasonable price), but France had not communicated complete transposition as of 25 September 2026, so whether French law already imposes it is not settled",
+    "from": [
+     "A626",
+     "A631",
+     "Q0304",
+     "A492",
+     "A676"
+    ]
+   },
+   {
+    "task": "Say whether independent repairers in the EU must get the pairing software.",
+    "answer": "Yes: professional repairers must have non-discriminatory access to any software or firmware needed for a replacement, and software techniques that impede repair are not allowed without objective justification",
+    "from": [
+     "A109",
+     "A496"
+    ]
+   }
+  ],
+  "deliverable_spec": [
+   "Covers parts A to D",
+   "A table with one row per US state whose law covers either phone, with the start date and whether it covers the P5 and the P7",
+   "Exactly five actions, ordered by deadline, each with a date",
+   "States which points are not yet settled",
+   "A locator for every material claim"
+  ]
+ }
+}
